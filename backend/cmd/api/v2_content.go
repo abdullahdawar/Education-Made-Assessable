@@ -30,6 +30,14 @@ type v2Objective struct {
 }
 
 type v2Lesson struct {
+	ID       string            `json:"id,omitempty"`
+	Sections []v2LessonSection `json:"sections,omitempty"`
+	Label    v2Text            `json:"label"`
+	Body     v2Text            `json:"body"`
+}
+
+type v2LessonSection struct {
+	ID    string `json:"id"`
 	Label v2Text `json:"label"`
 	Body  v2Text `json:"body"`
 }
@@ -107,10 +115,8 @@ func validateV2Unit(unit v2UnitImport, assets *os.Root) error {
 			return errors.New("invalid objective or curriculum reference")
 		}
 	}
-	for _, item := range unit.Lessons {
-		if !item.Label.valid() || !item.Body.valid() {
-			return errors.New("invalid lesson")
-		}
+	if err := validateNarrationLessons(unit.Lessons); err != nil {
+		return err
 	}
 	seen := map[string]string{}
 	homework := map[string]int{}
@@ -275,6 +281,9 @@ func importV2Bundle(ctx context.Context, db *sql.DB, units []v2UnitImport, asset
 			if _, err := tx.ExecContext(ctx, "UPDATE v2_units SET position=?,state=?,payload=? WHERE id=?", unit.Position, unit.State, payload, dest.unit); err != nil {
 				return fmt.Errorf("update unit %s: %w", unit.Slug, err)
 			}
+		}
+		if err := markStaleNarration(ctx, tx, dest.unit, content); err != nil {
+			return err
 		}
 		if err := v2ImportAssessments(ctx, tx, dest.unit, unit.Assessments); err != nil {
 			return fmt.Errorf("assessments for %s: %w", unit.Slug, err)

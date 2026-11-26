@@ -21,6 +21,8 @@ to shut down. Set `EMA_MYSQL_BIN` if MySQL 8 binaries are installed outside
 
 ## Development and release notes
 
+- [Bilingual narration integration](docs/narration-integration-report.md)
+- [Offline narration generation and review](docs/narration-generation-guide.md)
 - [Architecture, API, startup and deployment](docs/platform-v2-architecture-report.md)
 - [Content authoring and publishing](docs/content-authoring-guide.md)
 - [Grade 1 migration and PDF preservation](docs/grade-1-v2-migration.md)

@@ -123,6 +123,10 @@ if [[ -n $bundle ]]; then
   "$runtime/api" content import "$bundle"
   if [[ $default_content == true ]]; then touch "$state/grade-1-imported"; fi
 fi
+if [[ -n ${EMA_NARRATION_MANIFEST:-} ]]; then
+  [[ $profile != standard ]] || { echo 'Use a dedicated development profile for narration imports.' >&2; exit 2; }
+  "$runtime/api" narration import "$EMA_NARRATION_MANIFEST"
+fi
 if [[ ! -x frontend/node_modules/.bin/vite ]]; then (cd frontend && npm ci --no-audit --no-fund); fi
 export EMA_API_ADDR="127.0.0.1:$api_port"
 export EMA_API_ORIGIN="http://$EMA_API_ADDR"

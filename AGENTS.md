@@ -10,3 +10,5 @@
 8. Inspect Git status before every commit.
 9. Use a separate project root for every independent project.
 10. Preserve existing work and avoid destructive cleanup commands.
+
+11. Generate narration offline in the sibling Narration Lab environment. Keep model weights, datasets, and generated media outside Git. Use disposable databases for migration and private audio review.

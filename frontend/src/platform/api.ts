@@ -64,6 +64,8 @@ export interface Unit {
 }
 
 export interface Lesson {
+  id?: string
+  sections?: Array<{ id: string; label: Localized; body: Localized }>
   label: Localized
   body?: Localized
   image?: Resource

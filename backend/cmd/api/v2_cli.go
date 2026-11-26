@@ -27,6 +27,9 @@ func runV2Command(db *sql.DB, args []string) error {
 		fmt.Println("Version 2 database migrations applied")
 		return nil
 	}
+	if args[0] == "narration" {
+		return narrationCommand(ctx, db, args[1:])
+	}
 	if args[0] != "content" || len(args) != 3 {
 		return errors.New(usage)
 	}

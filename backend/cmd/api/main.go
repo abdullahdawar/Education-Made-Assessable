@@ -4,6 +4,7 @@ import (
 	"database/sql"
 	"encoding/json"
 	"log"
+	"net"
 	"net/http"
 	"os"
 	"time"
@@ -40,6 +41,12 @@ func main() {
 	addr := os.Getenv("EMA_API_ADDR")
 	if addr == "" {
 		addr = "127.0.0.1:8080"
+	}
+	if os.Getenv("EMA_EXPERIMENTAL_NARRATION") == "1" {
+		host, _, err := net.SplitHostPort(addr)
+		if err != nil || !net.ParseIP(host).IsLoopback() {
+			log.Fatal("experimental narration requires a loopback API bind")
+		}
 	}
 	log.Printf("Education Made Assessable API listening on %s", addr)
 

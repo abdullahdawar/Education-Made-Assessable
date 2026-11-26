@@ -1,4 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react'
+import NarrationPlayer from './NarrationPlayer'
+import './narration.css'
 import { AssessmentList } from './Assessment'
 import { FetchStatus } from './Platform'
 import { pick, protectedResourceURL, text } from './api'
@@ -15,6 +17,12 @@ export default function UnitViewer({ unitId, language, navigate }: {
   const tr = (en: string, ps: string) => pick(language, en, ps)
   const resources = data?.resources ?? []
   const lessons = data?.lessons ?? []
+  const sections = lessons.flatMap((lesson, index) => {
+    const id = lesson.id || `lesson-${index + 1}`
+    return lesson.sections?.length
+      ? lesson.sections.map(section => ({ ...section, id: `${id}/${section.id}` }))
+      : [{ id, label: lesson.label, body: lesson.body }]
+  })
   const photos = resources.filter(resource => ['image', 'illustration'].includes(resource.kind))
   const notes = resources.filter(resource => ['notes', 'teaching-notes', 'teaching_notes'].includes(resource.kind))
   const worksheets = resources.filter(resource => ['worksheet', 'homework', 'homework_worksheet'].includes(resource.kind))
@@ -48,10 +56,15 @@ export default function UnitViewer({ unitId, language, navigate }: {
       <section id="lessons" className="platform-panel unit-section">
         <h2>{tr('Lessons', 'درسونه')}</h2>
         {!lessons.length && <p>{tr('Lesson content is being prepared.', 'د درس منځپانګه چمتو کېږي.')}</p>}
-        {lessons.map((lesson, index) => <article className="lesson" key={index}>
-          {text(lesson.label, language) && <h3>{text(lesson.label, language)}</h3>}
-          {text(lesson.body, language).split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)}
-        </article>)}
+        {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} />}
+        {sections.map(section => {
+          const body = typeof section.body === 'string' ? section.body : section.body?.[language]
+          return <article className="lesson" key={section.id}>
+            {text(section.label, language) && <h3>{text(section.label, language)}</h3>}
+            {body ? body.split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)
+              : <p>{tr('Lesson notes are unavailable in this language.', 'درسي یادښتونه په دې ژبه کې نشته.')}</p>}
+          </article>
+        })}
         {!!photos.length && <div className="illustration-grid">
           {photos.filter(resource => !resource.language || resource.language === language).map(resource => {
             const src = protectedResourceURL(resource.url)

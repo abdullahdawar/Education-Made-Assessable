@@ -232,6 +232,19 @@ func registerV2Curriculum(mux *http.ServeMux, db *sql.DB, assets *os.Root) {
 			v2Content
 		}{id, course, slug, content})
 	})
+	experimental := os.Getenv("EMA_EXPERIMENTAL_NARRATION") == "1"
+	handle("GET /api/v2/units/{id}/narration", func(w http.ResponseWriter, r *http.Request) {
+		id, _, _, content, ok := loadUnit(w, r)
+		if ok {
+			unitNarration(w, r, db, id, content, experimental)
+		}
+	})
+	handle("GET /api/v2/units/{id}/narration/{asset}", func(w http.ResponseWriter, r *http.Request) {
+		id, _, _, content, ok := loadUnit(w, r)
+		if ok {
+			serveNarration(w, r, db, assets, id, content, experimental)
+		}
+	})
 	handle("GET /api/v2/units/{id}/resources/{resource}", func(w http.ResponseWriter, r *http.Request) {
 		_, _, _, content, ok := loadUnit(w, r)
 		if !ok {

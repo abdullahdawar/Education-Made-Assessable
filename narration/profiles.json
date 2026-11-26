@@ -1,0 +1,5 @@
+{
+  "bella": {"name":"Bella","language":"en","provider":"kokoro","id":"af_bella","mode":"fp32","experimental":false,"revision":"1"},
+  "adam": {"name":"Adam","language":"en","provider":"kokoro","id":"am_adam","mode":"fp32","experimental":false,"revision":"1"},
+  "mangal-paktika": {"name":"Mangal Paktika","language":"ps","provider":"hussain","id":"mangal-v1","mode":"fp32","experimental":true,"revision":"1"}
+}
