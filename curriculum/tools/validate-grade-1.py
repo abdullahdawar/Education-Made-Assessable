@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from assessment_prompt_audit import collisions
 
 ROOT = Path(__file__).resolve().parents[2]
 AUTHOR = ROOT / "curriculum/grade-1-v2"
@@ -32,7 +33,7 @@ def validate(directory):
     tracks = read(track_path) if track_path.is_file() else []
     audio = {(a["Subject"],a["Unit"],a["Section"],a["Language"],a["Narrator"]):a for a in tracks}
     subjects = {name:dict(planning_target=target,units=[],examinations=0) for name,target in SUBJECTS.items()}
-    errors = []
+    errors = collisions(units)
     pending = []
     identified = set()
     for unit in units:

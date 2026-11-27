@@ -2,6 +2,7 @@
 import argparse
 import copy
 from legacy_grade1_visuals import legacy_illustration
+from assessment_prompt_audit import collisions
 import html
 import hashlib
 import json
@@ -153,6 +154,9 @@ def main():
         exams = private.get(unit["subject"], {}).get("$examinations")
         if unit["position"] == 1 and exams is not None:
             unit["examinations"] = exams
+    findings = collisions(index.values())
+    if findings:
+        raise ValueError("Assessment prompt overlaps:\n" + "\n".join(findings))
     rendered = []
     if jobs:
         targets = []
