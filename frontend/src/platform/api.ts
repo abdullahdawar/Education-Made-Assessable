@@ -97,6 +97,7 @@ export interface ActivityRound {
   answer?: string | string[]
 }
 export interface AssessmentSummary {
+  unitId?: string | number
   id: string | number
   title: Localized
   instructions?: Localized

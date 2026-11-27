@@ -68,12 +68,13 @@ type v2Content struct {
 }
 
 type v2UnitImport struct {
-	Grade       int             `json:"grade"`
-	Subject     string          `json:"subject"`
-	Slug        string          `json:"slug"`
-	Position    int             `json:"position"`
-	State       string          `json:"state"`
-	Assessments json.RawMessage `json:"assessments,omitempty"`
+	Grade        int             `json:"grade"`
+	Subject      string          `json:"subject"`
+	Slug         string          `json:"slug"`
+	Position     int             `json:"position"`
+	State        string          `json:"state"`
+	Assessments  json.RawMessage `json:"assessments,omitempty"`
+	Examinations json.RawMessage `json:"examinations,omitempty"`
 	v2Content
 }
 
@@ -146,7 +147,14 @@ func validateV2Unit(unit v2UnitImport, assets *os.Root) error {
 	if err != nil {
 		return err
 	}
-	for _, assessment := range assessments {
+	exams, err := v2DecodeAssessmentSlots(unit.Examinations, 4, 5)
+	if err != nil {
+		return err
+	}
+	if len(exams) > 0 && unit.Position != 1 {
+		return errors.New("course examinations belong to the first unit")
+	}
+	for _, assessment := range append(assessments, exams...) {
 		for _, question := range assessment.Questions {
 			if question.ResourceID != "" && seen[question.ResourceID] != "illustration" {
 				return fmt.Errorf("question %q must reference a unit illustration", question.ID)
@@ -287,6 +295,9 @@ func importV2Bundle(ctx context.Context, db *sql.DB, units []v2UnitImport, asset
 		}
 		if err := v2ImportAssessments(ctx, tx, dest.unit, unit.Assessments); err != nil {
 			return fmt.Errorf("assessments for %s: %w", unit.Slug, err)
+		}
+		if err := v2ImportAssessmentSlots(ctx, tx, dest.unit, unit.Examinations, 4, 5); err != nil {
+			return fmt.Errorf("course examinations for %s: %w", unit.Slug, err)
 		}
 	}
 	if validateOnly {

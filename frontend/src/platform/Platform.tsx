@@ -9,6 +9,7 @@ import './platform.css'
 
 const UnitViewer = lazy(() => import('./UnitViewer'))
 const Assessment = lazy(() => import('./Assessment'))
+const AssessmentList = lazy(() => import('./Assessment').then(module => ({ default: module.AssessmentList })))
 const translations = {
   brand: ['Education Made Assessable', 'د ارزونې وړ زده کړه'],
   grades: ['Grades', 'ټولګي'],
@@ -79,7 +80,7 @@ export default function Platform() {
   let page: ReactNode
   if (!parts.length) page = <Home language={language} />
   else if (parts[0] === 'grades' && parts.length === 2) page = <GradeSubjects gradeId={key(1)} language={language} />
-  else if (parts[0] === 'courses' && parts.length === 2) page = <CourseJourney courseId={key(1)} language={language} />
+  else if (parts[0] === 'courses' && parts.length === 2) page = <CourseJourney courseId={key(1)} language={language} navigate={navigate} />
   else if (parts[0] === 'units' && parts.length === 2) page = <UnitViewer key={key(1)} unitId={key(1)} language={language} navigate={navigate} />
   else if (parts[0] === 'units' && parts[2] === 'attempts' && parts.length === 4) {
     page = <Assessment key={key(3)} attemptId={key(3)} unitId={key(1)} language={language} />
@@ -171,7 +172,7 @@ function GradeSubjects({ gradeId, language }: { gradeId: string; language: Langu
   </>
 }
 
-function CourseJourney({ courseId, language }: { courseId: string; language: Language }) {
+function CourseJourney({ courseId, language, navigate }: { courseId: string; language: Language; navigate: (path: string) => void }) {
   const { data, error } = useRequest<Course>(`/courses/${encodeURIComponent(courseId)}`)
   const tr: Translate = (en, ps) => pick(language, en, ps)
   const units = data?.units ?? []
@@ -193,6 +194,7 @@ function CourseJourney({ courseId, language }: { courseId: string; language: Lan
         </div>}
       </header>
       {!units.length && <p className="platform-panel">{tr('Units are being prepared for this course.', 'د دې مضمون واحدونه چمتو کېږي.')}</p>}
+      <AssessmentList courseId={courseId} language={language} navigate={navigate} />
       <ol className="journey-list">{units.map(unit => <JourneyItem key={unit.id} unit={unit} language={language} />)}</ol>
     </>}
   </>

@@ -83,6 +83,10 @@ func v2StrictJSON(r io.Reader, out any) error {
 }
 
 func v2DecodeAssessments(raw json.RawMessage) ([]v2AssessmentDefinition, error) {
+	return v2DecodeAssessmentSlots(raw, 1, 3)
+}
+
+func v2DecodeAssessmentSlots(raw json.RawMessage, first, last int) ([]v2AssessmentDefinition, error) {
 	if len(raw) == 0 {
 		return nil, nil
 	}
@@ -95,7 +99,7 @@ func v2DecodeAssessments(raw json.RawMessage) ([]v2AssessmentDefinition, error) 
 	}
 	slots := map[int]bool{}
 	for _, d := range definitions {
-		if d.Slot < 1 || d.Slot > 3 || slots[d.Slot] {
+		if d.Slot < first || d.Slot > last || slots[d.Slot] {
 			return nil, fmt.Errorf("invalid or duplicate assessment slot %d", d.Slot)
 		}
 		slots[d.Slot] = true
@@ -269,7 +273,11 @@ func (d v2AssessmentDefinition) score(responses map[string]string) (earned, pend
 }
 
 func v2ImportAssessments(ctx context.Context, tx *sql.Tx, unitID int64, raw json.RawMessage) error {
-	definitions, err := v2DecodeAssessments(raw)
+	return v2ImportAssessmentSlots(ctx, tx, unitID, raw, 1, 3)
+}
+
+func v2ImportAssessmentSlots(ctx context.Context, tx *sql.Tx, unitID int64, raw json.RawMessage, first, last int) error {
+	definitions, err := v2DecodeAssessmentSlots(raw, first, last)
 	if err != nil {
 		return err
 	}

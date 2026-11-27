@@ -5,30 +5,37 @@ import { useRequest } from './useRequest'
 
 type Navigate = (path: string) => void
 
-export function AssessmentList({ unitId, language, navigate }: { unitId: UnitID; language: Language; navigate: Navigate }) {
-  const { data, error } = useRequest<AssessmentSummary[]>(`/units/${encodeURIComponent(unitId)}/assessments`)
+export function AssessmentList({ unitId, courseId, language, navigate }: {
+  unitId?: UnitID; courseId?: UnitID; language: Language; navigate: Navigate
+}) {
+  const exams = courseId !== undefined
+  const path = exams ? `/courses/${encodeURIComponent(courseId)}/examinations`
+    : `/units/${encodeURIComponent(unitId ?? '')}/assessments`
+  const { data, error } = useRequest<AssessmentSummary[]>(path)
   const [issue, setIssue] = useState('')
   const [starting, setStarting] = useState(false)
   const tr = (en: string, ps: string) => pick(language, en, ps)
 
-  async function start(id: UnitID) {
+  async function start(id: UnitID, destination: UnitID) {
     setIssue('')
     setStarting(true)
     try {
       const attempt = await request<Attempt>(`/assessments/${encodeURIComponent(id)}/attempts`, { method: 'POST', body: '{}' })
-      navigate(`/units/${encodeURIComponent(unitId)}/attempts/${encodeURIComponent(attempt.id)}`)
+      navigate(`/units/${encodeURIComponent(destination)}/attempts/${encodeURIComponent(attempt.id)}`)
     } catch (failure) {
       setIssue(failure instanceof Error ? failure.message : String(failure))
       setStarting(false)
     }
   }
 
+  if (exams && (!data || data.length === 0)) return null
   if (error) return <p role="alert">{error.message}</p>
   if (!data) return <p role="status">{tr('Loading assessments…', 'ازموینې پورته کېږي…')}</p>
 
   const completed = data.filter(test => test.attempts?.some(attempt => attempt.state === 'submitted')).length
   return <>
-    {data.length > 0 && <p role="status">
+    {exams && <h2>{tr('Cumulative examinations', 'ټولیزې ازموینې')}</h2>}
+    {!exams && data.length > 0 && <p role="status">
       {completed} / 3 {tr('tests completed', 'بشپړې شوې ازموینې')} · {completed >= 2
         ? tr('Unit completion requirement met', 'د واحد د بشپړېدو شرط پوره شو')
         : tr('Two different tests are required to advance', 'د پرمختګ لپاره دوه بېلابېلې ازموینې اړینې دي')}
@@ -37,22 +44,23 @@ export function AssessmentList({ unitId, language, navigate }: { unitId: UnitID;
       {issue && <p role="alert">{issue}</p>}
       {data.length === 0 && <p>{tr('Assessments are being prepared for this unit.', 'د دې واحد ازموینې چمتو کېږي.')}</p>}
       {data.map(test => {
+        const destination = test.unitId ?? unitId ?? ''
         const attempts = test.attempts ?? []
         const inProgress = attempts.find(attempt => attempt.state === 'in_progress')
         const finished = attempts.filter(attempt => attempt.state === 'submitted')
         return <article className="platform-panel assessment-card" key={test.id}>
-          <span className="platform-tag">{tr('Test', 'ازموینه')} {test.slot}</span>
+          <span className="platform-tag">{exams ? tr('Exam', 'ټولیزه ازموینه') : tr('Test', 'ازموینه')} {exams ? test.slot - 3 : test.slot}</span>
           <h3>{text(test.title, language)}</h3>
           {finished.length > 0 && <p>{tr('Completed', 'بشپړ')}</p>}
           <button className="platform-primary" disabled={starting} onClick={() => {
-            if (inProgress) navigate(`/units/${encodeURIComponent(unitId)}/attempts/${encodeURIComponent(inProgress.id)}`)
-            else void start(test.id)
+            if (inProgress) navigate(`/units/${encodeURIComponent(destination)}/attempts/${encodeURIComponent(inProgress.id)}`)
+            else void start(test.id, destination)
           }}>{inProgress ? tr('Resume test', 'ازموینې ته دوام ورکړئ') : finished.length
               ? tr('Retake test', 'ازموینه بیا واخلئ') : tr('Start test', 'ازموینه پیل کړئ')}</button>
           {finished.length > 0 && <details>
             <summary>{tr('Attempt history', 'د هڅو تاریخچه')} ({finished.length})</summary>
             <ul>{finished.map((attempt, index) => <li key={attempt.id}>
-              <a href={`/units/${encodeURIComponent(unitId)}/attempts/${encodeURIComponent(attempt.id)}`}>
+              <a href={`/units/${encodeURIComponent(destination)}/attempts/${encodeURIComponent(attempt.id)}`}>
                 {tr('Attempt', 'هڅه')} {finished.length - index} · {attempt.earnedMarks}/{attempt.possibleMarks}
                 {attempt.pendingMarks > 0 ? ` · ${tr('Review pending', 'کتنې ته په تمه')}` : ''}
               </a>

@@ -151,7 +151,11 @@ func TestV2AssessmentMySQL(t *testing.T) {
 			t.Fatal(err)
 		}
 		defer tx.Rollback()
-		if err = v2ImportAssessments(ctx, tx, unit, v2TestAssessment(slot, limit, title, state)); err != nil {
+		first, last := 1, 3
+		if slot > 3 {
+			first, last = 4, 5
+		}
+		if err = v2ImportAssessmentSlots(ctx, tx, unit, v2TestAssessment(slot, limit, title, state), first, last); err != nil {
 			t.Fatal(err)
 		}
 		if err = tx.Commit(); err != nil {
@@ -161,6 +165,8 @@ func TestV2AssessmentMySQL(t *testing.T) {
 	for i := range 3 {
 		importDefinition(units[0], i+1, 0, fmt.Sprintf("Original test %d", i+1), "published")
 	}
+	importDefinition(units[0], 4, 0, "Cumulative fixture", "published")
+	importDefinition(units[0], 5, 0, "Other cumulative fixture", "published")
 	importDefinition(units[1], 1, 1, "Timed assessment", "published")
 	importDefinition(units[1], 2, 0, "Draft assessment", "draft")
 	// Importing identical content twice must not create another immutable version.
@@ -237,6 +243,17 @@ func TestV2AssessmentMySQL(t *testing.T) {
 		if len(progress) != 2 || !progress[0].Unlocked || progress[0].CompletedAssessments != completed || progress[1].Unlocked != unlocked {
 			t.Fatalf("unexpected progress: %+v", progress)
 		}
+	}
+	checkProgress(learner, 0, false)
+	var exams []v2AssessmentListItem
+	call(learner, "GET", fmt.Sprintf("/api/v2/courses/%d/examinations", course), "", 200, &exams)
+	if len(exams) != 2 || exams[0].Slot != 4 || exams[1].Slot != 5 {
+		t.Fatalf("unexpected exams: %+v", exams)
+	}
+	for _, exam := range exams {
+		var attempt v2Attempt
+		call(learner, "POST", fmt.Sprintf("/api/v2/assessments/%d/attempts", exam.ID), "{}", 201, &attempt)
+		call(learner, "POST", attemptPath(attempt.ID)+"/submit", `{"responses":{"choice":"b"}}`, 200, nil)
 	}
 	checkProgress(learner, 0, false)
 	var tests []v2AssessmentListItem

@@ -168,7 +168,7 @@ func v2Progress(ctx context.Context, db v2QueryDB, courseID, learner int64) ([]v
 		SELECT u.id, EXISTS (SELECT 1 FROM v2_unit_unlocks AS x WHERE x.learner_id=? AND x.unit_id=u.id),
 		  (SELECT COUNT(DISTINCT a.assessment_id)
 		   FROM v2_attempts AS a JOIN v2_assessments AS t ON t.id=a.assessment_id
-		   WHERE a.learner_id=? AND a.state='submitted' AND t.unit_id=u.id)
+		   WHERE a.learner_id=? AND a.state='submitted' AND t.unit_id=u.id AND t.slot<=3)
 		FROM v2_units AS u WHERE u.course_id=? AND u.state='published' ORDER BY u.position,u.id`, learner, learner, courseID)
 	if err != nil {
 		return nil, err

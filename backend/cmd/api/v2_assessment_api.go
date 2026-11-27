@@ -135,7 +135,36 @@ func registerV2Assessments(mux *http.ServeMux, db *sql.DB) {
 			v2Failure(w, err)
 			return
 		}
-		items, err := v2ListAssessments(r.Context(), db, learner, unit)
+		items, err := v2ListAssessments(r.Context(), db, learner, unit, 1, 3)
+		if err != nil {
+			v2Failure(w, err)
+			return
+		}
+		writeJSON(w, http.StatusOK, items)
+	})
+	mux.HandleFunc("GET /api/v2/courses/{course}/examinations", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Cache-Control", "private, no-store")
+		course, err := v2PathID(r, "course")
+		if err != nil {
+			v2Failure(w, err)
+			return
+		}
+		learner, err := v2Learner(w, r, db)
+		if err != nil {
+			v2Failure(w, err)
+			return
+		}
+		var unit int64
+		err = db.QueryRowContext(r.Context(), "SELECT id FROM v2_units WHERE course_id=? AND position=1 AND state='published'", course).Scan(&unit)
+		if errors.Is(err, sql.ErrNoRows) {
+			writeJSON(w, http.StatusOK, []v2AssessmentListItem{})
+			return
+		}
+		if err != nil {
+			v2Failure(w, err)
+			return
+		}
+		items, err := v2ListAssessments(r.Context(), db, learner, unit, 4, 5)
 		if err != nil {
 			v2Failure(w, err)
 			return
@@ -208,15 +237,16 @@ func registerV2Assessments(mux *http.ServeMux, db *sql.DB) {
 
 type v2AssessmentListItem struct {
 	ID       int64              `json:"id"`
+	UnitID   int64              `json:"unitId"`
 	Slot     int                `json:"slot"`
 	Title    v2Localized        `json:"title"`
 	Attempts []v2AttemptSummary `json:"attempts"`
 }
 
-func v2ListAssessments(ctx context.Context, db *sql.DB, learner, unit int64) ([]v2AssessmentListItem, error) {
+func v2ListAssessments(ctx context.Context, db *sql.DB, learner, unit int64, first, last int) ([]v2AssessmentListItem, error) {
 	rows, err := db.QueryContext(ctx, `SELECT a.id,a.slot,JSON_EXTRACT(v.definition,'$.title')
 		FROM v2_assessments a JOIN v2_assessment_versions v ON v.assessment_id=a.id
-		WHERE a.unit_id=? AND v.state='published' AND `+v2CurrentVersion+` ORDER BY a.slot`, unit)
+		WHERE a.unit_id=? AND a.slot BETWEEN ? AND ? AND v.state='published' AND `+v2CurrentVersion+` ORDER BY a.slot`, unit, first, last)
 	if err != nil {
 		return nil, err
 	}
@@ -232,6 +262,7 @@ func v2ListAssessments(ctx context.Context, db *sql.DB, learner, unit int64) ([]
 		if err = json.Unmarshal(title, &item.Title); err != nil {
 			return nil, err
 		}
+		item.UnitID = unit
 		item.Attempts = []v2AttemptSummary{}
 		positions[item.ID] = len(items)
 		items = append(items, item)
