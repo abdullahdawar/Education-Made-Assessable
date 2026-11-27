@@ -7,6 +7,11 @@ import subprocess
 import sys
 from pathlib import Path
 
+POLICY = Path(__file__).resolve().parents[1] / "backend/cmd/api/narration-policy.json"
+# Scheduling changes do not invalidate an unchanged waveform pipeline.
+RENDER_REVISION = "44e97094545cdc2b0db4f1fa69dc5d7c5bfcab4574696b8cd30f9f8bf66b1970"
+
+
 def digest(value):
     return hashlib.sha256(value if isinstance(value, bytes) else value.encode()).hexdigest()
 
@@ -61,7 +66,7 @@ def main():
     dictionary = load(args.lab / "configuration/bilingual-pronunciation.json")
     profiles = load(args.profiles)
     pashto_profiles = load(args.lab / "configuration/pashto-refinement.json")
-    adapter_version = fingerprint(Path(__file__))
+    policy = load(POLICY)
     existing = load(args.manifest) if args.manifest.exists() else []
     def key(row):
         return tuple(row[k] for k in ("Grade","Subject","Unit","Section","Narrator"))
@@ -79,6 +84,8 @@ def main():
                 continue
             for name, profile in profiles.items():
                 language = profile["language"]
+                if language not in policy.get(unit["subject"], ()) or language == "ar":
+                    continue
                 source = body.get(language,"")
                 if not source.strip() or args.language and language!=args.language or args.narrator and name not in args.narrator:
                     continue
@@ -94,7 +101,7 @@ def main():
                     model=metadata[provider_key]
                     lexicon=dictionary.get(language,{})
                     dictionary_hash=digest(encode([lexicon, pashto_profiles] if language=="ps" else lexicon))
-                    settings={"bitrate":args.bitrate,"pacing":load(pacing),"adapter":adapter_version,
+                    settings={"bitrate":args.bitrate,"pacing":load(pacing),"adapter":RENDER_REVISION,
                               "lab_code":[fingerprint(args.lab/"scripts"/filename) for filename in
                                           ("narrate.py","pacing.py","bilingual.py","hussain_pashto.py","pashto_linguistics.py")]}
                     config_hash=digest(encode([profile,model,dictionary_hash,settings]))

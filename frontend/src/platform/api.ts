@@ -1,5 +1,6 @@
+export type NarrationLanguage = "en" | "ps" | "ur"
 export type Language = 'en' | 'ps'
-export type Localized = { en?: string; ps?: string } | string
+export type Localized = { en?: string; ps?: string; ur?: string; ar?: string } | string
 
 export function text(value: Localized | undefined, language: Language): string {
   return typeof value === 'string' ? value : value?.[language] || value?.en || value?.ps || ''
@@ -50,6 +51,8 @@ export interface Course {
 
 export type UnitStatus = 'locked' | 'available' | 'completed' | 'incomplete'
 export interface Unit {
+  narrationLanguages?: NarrationLanguage[]
+  guidedRecitation?: boolean
   id: string | number
   label: Localized
   courseId?: string | number

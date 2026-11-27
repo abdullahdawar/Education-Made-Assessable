@@ -18,10 +18,12 @@ import (
 type v2Text struct {
 	En string `json:"en"`
 	Ps string `json:"ps"`
+	Ur string `json:"ur,omitempty"`
+	Ar string `json:"ar,omitempty"`
 }
 
 func (t v2Text) valid() bool {
-	return strings.TrimSpace(t.En) != "" && len(t.En) <= 100_000 && len(t.Ps) <= 100_000
+	return strings.TrimSpace(t.En) != "" && len(t.En) <= 100_000 && len(t.Ps) <= 100_000 && len(t.Ur) <= 100_000 && len(t.Ar) <= 100_000
 }
 
 type v2Objective struct {

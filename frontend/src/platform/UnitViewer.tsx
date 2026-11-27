@@ -56,7 +56,7 @@ export default function UnitViewer({ unitId, language, navigate }: {
       <section id="lessons" className="platform-panel unit-section">
         <h2>{tr('Lessons', 'درسونه')}</h2>
         {!lessons.length && <p>{tr('Lesson content is being prepared.', 'د درس منځپانګه چمتو کېږي.')}</p>}
-        {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} />}
+        {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} allowed={data.narrationLanguages ?? []} guidedRecitation={data.guidedRecitation} />}
         {sections.map(section => {
           const body = typeof section.body === 'string' ? section.body : section.body?.[language]
           return <article className="lesson" key={section.id}>

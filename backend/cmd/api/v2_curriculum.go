@@ -225,12 +225,19 @@ func registerV2Curriculum(mux *http.ServeMux, db *sql.DB, assets *os.Root) {
 				round.Image = images[round.ResourceID]
 			}
 		}
+		var subject string
+		if err := db.QueryRowContext(r.Context(), "SELECT subject FROM v2_courses WHERE id=?", course).Scan(&subject); err != nil {
+			v2CurriculumFailure(w, r, err)
+			return
+		}
 		writeJSON(w, http.StatusOK, struct {
-			ID       int64  `json:"id"`
-			CourseID int64  `json:"courseId"`
-			Slug     string `json:"slug"`
+			ID                 int64    `json:"id"`
+			CourseID           int64    `json:"courseId"`
+			Slug               string   `json:"slug"`
+			NarrationLanguages []string `json:"narrationLanguages"`
+			GuidedRecitation   bool     `json:"guidedRecitation,omitempty"`
 			v2Content
-		}{id, course, slug, content})
+		}{id, course, slug, narrationPolicy[subject], subject == "islamiyat", content})
 	})
 	experimental := os.Getenv("EMA_EXPERIMENTAL_NARRATION") == "1"
 	handle("GET /api/v2/units/{id}/narration", func(w http.ResponseWriter, r *http.Request) {

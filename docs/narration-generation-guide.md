@@ -63,3 +63,5 @@ EMA_DEV_PROFILE=narration-review EMA_WEB_PORT=5186 EMA_API_PORT=8186 \
 ```
 
 Open [the local classroom](http://127.0.0.1:5186/). For a new review, use `python3 narration/demo_bundle.py output/local/v2-grade-1 "$REVIEW"` to copy the bundle and resources. Scope generation to Grade 1 and units `counting`, `english-01`, and `science-01`; use `--language en` for `english-01`. Combine the three scoped JSON arrays to produce `tracks.json`. The copy enables the existing draft Science unit for local classroom testing. It contains the same notes; the canonical bundle keeps its original publication state.
+
+The [Grade 1 narration checkpoint](grade-1-narration-checkpoint.md) has the eligibility-filtered English resume command, the private Urdu pilot command, and the isolated classroom import command. The [subject language policy report](grade-1-narration-language-policy.md) has the allowed locales, model versions and review holds.

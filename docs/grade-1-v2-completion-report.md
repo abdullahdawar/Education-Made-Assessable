@@ -74,3 +74,7 @@ The 37 previously identified verbatim overlaps were replaced in the private bank
 All 12 revised exams were submitted against a separate disposable database. The scoring check verified 53 automatically marked points and 30 points pending adult review, no answer or rubric data in student responses, unchanged objective counts, and an unchanged locked next unit after both cumulative submissions in every subject. The Go/MySQL suite separately rechecked two-distinct-unit-tests progression. No PDFs were regenerated. The new local exam review runs at `http://127.0.0.1:5188/grades/1`. The prior populated review database remains available separately.
 
 See the [prioritized educator checklist](grade-1-educator-review-checklist.md) for outstanding curriculum, language, assessment and accessibility review. Similar prompts between unit tests themselves were observed in Pakistan Studies and Islamiyat and are listed for educator review.
+
+## Private narration checkpoint
+
+The [narration checkpoint](grade-1-narration-checkpoint.md) records the final review environment, resumable queue and validation. The [subject narration report](grade-1-narration-language-policy.md) records coverage and model provenance. The private classroom has 238 English recordings, three experimental Pashto recordings and 16 experimental Urdu excerpts. The assessment revisions and coursework totals above remain in effect.

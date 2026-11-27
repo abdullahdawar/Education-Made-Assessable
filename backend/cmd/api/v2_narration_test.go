@@ -64,8 +64,8 @@ func TestNarrationDisposableMySQL(t *testing.T) {
 	copy := v2Text{En: "Original text", Ps: "اصلي متن"}
 	content := v2Content{Label: copy, Description: copy, Lessons: []v2Lesson{{Label: copy, Body: copy}}}
 	units := []v2UnitImport{
-		{Grade: 6, Subject: "urdu", Slug: "narration-test-first", Position: 1, State: "published", v2Content: content},
-		{Grade: 6, Subject: "urdu", Slug: "narration-test-second", Position: 2, State: "published", v2Content: content},
+		{Grade: 6, Subject: "pakistan-studies", Slug: "narration-test-first", Position: 1, State: "published", v2Content: content},
+		{Grade: 6, Subject: "pakistan-studies", Slug: "narration-test-second", Position: 2, State: "published", v2Content: content},
 	}
 	if err = importV2Bundle(ctx, db, units, root, false); err != nil {
 		t.Fatal(err)
@@ -78,7 +78,7 @@ func TestNarrationDisposableMySQL(t *testing.T) {
 	entries := []narrationImport{}
 	for _, unit := range units {
 		for _, language := range []string{"en", "ps"} {
-			entries = append(entries, narrationImport{Grade: 6, Subject: "urdu", Unit: unit.Slug, Section: "lesson-1",
+			entries = append(entries, narrationImport{Grade: 6, Subject: "pakistan-studies", Unit: unit.Slug, Section: "lesson-1",
 				Narrator: "test-" + language, Label: "Test", Language: language, SourceHash: narrationHash(narrationSource(narrationSections(content.Lessons), "lesson-1", language)),
 				ConfigHash: hash, ModelVersion: hash, DictionaryHash: hash, Path: location, AudioHash: narrationHash(string(audio)),
 				Experimental: language == "ps", Settings: json.RawMessage(`{}`), Duration: 1})
@@ -167,5 +167,28 @@ func TestNarrationDisposableMySQL(t *testing.T) {
 	}
 	if err = db.QueryRowContext(ctx, "SELECT status FROM v2_narration WHERE id=?", locked).Scan(&status); err != nil || status != "stale" {
 		t.Fatalf("superseded config status %s: %v", status, err)
+	}
+}
+
+func TestNarrationPolicyAndSeparateSource(t *testing.T) {
+	for subject, langs := range map[string][]string{
+		"mathematics": {"en", "ps"}, "english": {"en"}, "science": {"en", "ps"}, "urdu": {"ur"},
+		"pakistan-studies": {"en", "ps"}, "islamiyat": {"en", "ps"}, "computer-science": {"en", "ps"},
+	} {
+		if len(narrationPolicy[subject]) != len(langs) {
+			t.Fatalf("wrong language count for %s", subject)
+		}
+		for _, lang := range langs {
+			if !narrationAllowed(subject, lang) {
+				t.Fatalf("%s is missing %s", subject, lang)
+			}
+		}
+	}
+	if narrationAllowed("english", "ps") || narrationAllowed("urdu", "en") || narrationAllowed("urdu", "ps") {
+		t.Fatal("language excluded by subject policy")
+	}
+	source := []narrationSection{{ID: "topic", Body: v2Text{En: "Instruction", Ur: "اردو", Ar: "عربي"}}}
+	if narrationSource(source, "topic", "ur") != "اردو" || narrationSource(source, "topic", "ar") != "عربي" || narrationSource(source, "topic", "ps") != "" {
+		t.Fatal("narration locale fell back to a written presentation")
 	}
 }
