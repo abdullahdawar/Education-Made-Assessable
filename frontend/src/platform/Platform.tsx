@@ -102,6 +102,9 @@ export default function Platform() {
       </div>
     </header>
     <main id="main-content" className="platform-main" ref={main} tabIndex={-1}>
+      {import.meta.env.VITE_EMA_GRADE1_REVIEW === '1' && <p className="platform-tag">
+        {tr('Private Grade 1 review · educator and language review pending', 'د لومړي ټولګي شخصي کتنه · ښوونیزه او ژبنۍ ارزونه پاتې ده')}
+      </p>}
       <Suspense fallback={<p role="status">{tr('Loading…', 'پورته کېږي…')}</p>}>{page}</Suspense>
     </main>
     <footer className="platform-footer">

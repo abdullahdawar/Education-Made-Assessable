@@ -19,6 +19,13 @@ standard start. Use `./scripts/dev.sh stop` or interrupt the start terminal
 to shut down. Set `EMA_MYSQL_BIN` if MySQL 8 binaries are installed outside
 `/usr/local/mysql/bin`.
 
+## Private Grade 1 review
+
+Run `bash scripts/grade1-review.sh start` and open [Grade 1](http://127.0.0.1:5187/grades/1).
+Use the separate review profile for local draft coursework and experimental narration.
+See the [Grade 1 completion report](docs/grade-1-v2-completion-report.md) for private
+assessment inputs, validation and curriculum sources.
+
 ## Development and release notes
 
 - [Bilingual narration integration](docs/narration-integration-report.md)

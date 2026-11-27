@@ -1,0 +1,2079 @@
+{
+  "sources": [
+    {
+      "title": "Cambridge Primary Science 0097",
+      "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/science/",
+      "edition": "September 2020 framework, first teaching September 2021",
+      "scope": "Stage 1 learning objectives; project sequence is original."
+    },
+    {
+      "title": "Cambridge-authored Stage 1 learning objectives extract",
+      "url": "https://www.pea.ae/linkfiles/Science_Primary_Framework/Stage1.pdf",
+      "edition": "September 2020 framework",
+      "scope": "Codes and strand coverage"
+    }
+  ],
+  "units": [
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-01",
+      "position": 1,
+      "state": "draft",
+      "label": {
+        "en": "Living things and their needs",
+        "ps": "ژوندي موجودات او اړتیاوې"
+      },
+      "description": {
+        "en": "A chick grows and needs food, water and air.",
+        "ps": "چرګوړی لویېږي او خوړو، اوبو او هوا ته اړتیا لري."
+      },
+      "objectives": [
+        {
+          "reference": "1TWSc.01",
+          "label": {
+            "en": "Group examples by observed similarities, such as flexible and rigid samples.",
+            "ps": "ژوندي او ناژوندي"
+          }
+        },
+        {
+          "reference": "1Bp.01",
+          "label": {
+            "en": "Observe a living goat or plant and compare with a stone or glass.",
+            "ps": "اړتیاوې"
+          }
+        },
+        {
+          "reference": "1Bp.02",
+          "label": {
+            "en": "Discuss shade and water breaks alongside food, water and air needs.",
+            "ps": "ژوندي او ناژوندي"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Living and nonliving",
+            "ps": "ژوندي او ناژوندي"
+          },
+          "body": {
+            "en": "A chick grows and needs food, water and air. A stone does not eat or breathe. A moving toy is still nonliving.",
+            "ps": "چرګوړی لویېږي او خوړو، اوبو او هوا ته اړتیا لري. ډبره نه خوري او ساه نه اخلي. خوځېدونکی نانځکه هم ناژوندۍ ده."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Needs",
+            "ps": "اړتیاوې"
+          },
+          "body": {
+            "en": "A goat and a child need food, water and air. They may eat different foods. Compare a goat eating leaves with a child eating lunch.",
+            "ps": "وزه او ماشوم خوړو، اوبو او هوا ته اړتیا لري. خواړه یې توپیر لرلی شي. د وزې پاڼې خوړل د ماشوم له غرمنۍ سره پرتله کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw one living and one nonliving thing from near your home. Label both.",
+          "ps": "له کور سره نږدې یو ژوندی او یو ناژوندی شی رسم او ونوموئ."
+        },
+        {
+          "en": "Circle the living things: hen, stone, plant, cup. Explain one choice.",
+          "ps": "ژوندي شیان په کړۍ کې ونیسئ: چرګه، ډبره، بوټی، پیاله. یوه ټاکنه تشریح کړئ."
+        },
+        {
+          "en": "Draw an animal with a food it eats and a place where it finds water.",
+          "ps": "یو حیوان، د هغه خواړه او د اوبو ځای رسم کړئ."
+        },
+        {
+          "en": "Sort a goat, a seedling, a table and a moving toy into two groups.",
+          "ps": "وزه، نیالګی، مېز او خوځېدونکې نانځکه په دوو ډلو ووېشئ."
+        },
+        {
+          "en": "Complete the sentence: A child and a chick both need __, __ and __.",
+          "ps": "جمله بشپړه کړئ: ماشوم او چرګوړی دواړه __، __ او __ ته اړتیا لري."
+        },
+        {
+          "en": "A toy car moves. Explain why moving alone does not tell you that it is alive.",
+          "ps": "موټرګی خوځېږي. تشریح کړئ چې ولې یوازې خوځېدل د ژوندي والي نښه نه ده."
+        },
+        {
+          "en": "Draw a plant and a rock. Write one way to tell which is living.",
+          "ps": "بوټی او ډبره رسم کړئ. د ژوندي شي د پېژندلو یوه لاره ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which grows as a living thing?",
+                "ps": "کوم شی ژوندی دی او وده کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "stone",
+                    "ps": "ډبره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "cup",
+                    "ps": "پیاله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "chick",
+                    "ps": "چرګوړی"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "chick matches the example.",
+                "ps": "چرګوړی له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does a goat need to drink?",
+                "ps": "وزه څه څښلو ته اړتیا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "paper",
+                    "ps": "کاغذ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "sand",
+                    "ps": "شګه"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "water matches the example.",
+                "ps": "اوبه له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is living although it does not walk?",
+                "ps": "کوم یو ژوندی دی، که څه هم نه ګرځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "plant",
+                    "ps": "بوټی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "door",
+                    "ps": "دروازه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "rock",
+                    "ps": "کاڼی"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "plant matches the example.",
+                "ps": "بوټی له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-02",
+      "position": 2,
+      "state": "draft",
+      "label": {
+        "en": "Flowering plants",
+        "ps": "ګل لرونکي بوټي"
+      },
+      "description": {
+        "en": "Look at a flowering plant.",
+        "ps": "ګل لرونکي بوټي ته وګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "1Bs.01",
+          "label": {
+            "en": "Label a familiar flowering plant diagram.",
+            "ps": "ریښې او ډنډر"
+          }
+        },
+        {
+          "reference": "1Bp.03",
+          "label": {
+            "en": "Observe plants receiving light and water. Discuss evidence from an adult-prepared comparison.",
+            "ps": "پاڼې او ګلونه"
+          }
+        },
+        {
+          "reference": "1TWSc.05",
+          "label": {
+            "en": "Annotate plant drawings and enter floating results in a table.",
+            "ps": "بوټی وڅارئ"
+          }
+        },
+        {
+          "reference": "1SIC.03",
+          "label": {
+            "en": "Discuss what learners, gardeners and crop scientists can observe about plants.",
+            "ps": "ریښې او ډنډر"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Roots and stems",
+            "ps": "ریښې او ډنډر"
+          },
+          "body": {
+            "en": "Look at a flowering plant. Roots usually hold it in the ground and take in water. The stem holds leaves and flowers up. In the picture, trace from the roots to a leaf.",
+            "ps": "ګل لرونکي بوټي ته وګورئ. ریښې عموماً بوټی په خاوره کې ټینګوي او اوبه اخلي. ډنډر پاڼې او ګلونه نیسي. په انځور کې له ریښو تر یوې پاڼې کرښه تعقیب کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Leaves and flowers",
+            "ps": "پاڼې او ګلونه"
+          },
+          "body": {
+            "en": "Leaves use light to help the plant grow. A flower is another part of some plants. Point to the part below the soil, then to the flower.",
+            "ps": "پاڼې د بوټي د ودې لپاره رڼا کاروي. ګل د ځینو بوټو بله برخه ده. د خاورې لاندې برخه وښيئ، بیا ګل وښيئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Observe a plant",
+            "ps": "بوټی وڅارئ"
+          },
+          "body": {
+            "en": "With an adult, put a potted plant in a suitable bright place. Help water it when its soil needs water. Draw the same plant today and again later. Label one change you really see. A gardener uses observations like yours.",
+            "ps": "له یوه مشر سره ګلدان رڼا لرونکي مناسب ځای ته یوسئ. کله چې خاوره اوبو ته اړتیا ولري، اوبه ورکړئ. همدا بوټی نن او وروسته رسم کړئ. یو بدلون ونوموئ چې په رښتیا یې وینئ. بڼوال هم دا ډول کتنې کوي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a flowering plant and label roots, stem, leaf and flower.",
+          "ps": "ګل لرونکی بوټی رسم او ریښې، ډنډر، پاڼه او ګل یې ونوموئ."
+        },
+        {
+          "en": "Add a soil line to your plant drawing and show where roots usually grow.",
+          "ps": "د بوټي په رسم کې د خاورې کرښه وکاږئ او د ریښو ځای وښيئ."
+        },
+        {
+          "en": "Draw two things a plant needs and label each one.",
+          "ps": "د بوټي دوه اړتیاوې رسم او ونوموئ."
+        },
+        {
+          "en": "With an adult, observe a potted plant and draw the shape of one leaf.",
+          "ps": "له مشر سره ګلدان وګورئ او د یوې پاڼې بڼه رسم کړئ."
+        },
+        {
+          "en": "Start two boxes for dated plant drawings. Fill the second after another visit.",
+          "ps": "د نېټې لرونکو رسمونو دوه چوکاټونه جوړ کړئ. دویم له بلې کتنې وروسته ډک کړئ."
+        },
+        {
+          "en": "What could a gardener look at before deciding whether to water a potted plant?",
+          "ps": "بڼوال ګلدان ته د اوبو ورکولو مخکې څه کتلی شي؟"
+        },
+        {
+          "en": "Draw a plant and tell a partner how the parts and its needs are different.",
+          "ps": "بوټی رسم کړئ او ملګري ته د برخو او اړتیاوو توپیر بیان کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which part is usually below the soil?",
+                "ps": "کومه برخه عموماً له خاورې لاندې وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "flower",
+                    "ps": "ګل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "leaf",
+                    "ps": "پاڼه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "root",
+                    "ps": "ریښه"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "root matches the example.",
+                "ps": "ریښه له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What should a plant have to help it grow?",
+                "ps": "بوټی د ودې لپاره څه ته اړتیا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "only shade",
+                    "ps": "یوازې سیوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "light and water",
+                    "ps": "رڼا او اوبه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "paper and glue",
+                    "ps": "کاغذ او سریښ"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "light and water matches the example.",
+                "ps": "رڼا او اوبه له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which record shows the change you actually saw?",
+                "ps": "کوم ثبت هغه بدلون ښيي چې تاسې لیدلی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "two dated drawings",
+                    "ps": "د نېټې لرونکي دوه رسمونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "a guess only",
+                    "ps": "یوازې اټکل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "another plant’s picture",
+                    "ps": "د بل بوټي انځور"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "two dated drawings matches the example.",
+                "ps": "د نېټې لرونکي دوه رسمونه له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 roots · 2 stem · 3 leaf · 4 flower",
+          "ps": "۱ ریښې · ۲ ډنډر · ۳ پاڼه · ۴ ګل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Flowering plants</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><path d=\"M170 115V30m0 85-30 27m30-27 25 27\" stroke=\"#386a46\" stroke-width=\"9\" fill=\"none\"/><ellipse cx=\"137\" cy=\"76\" rx=\"32\" ry=\"12\" fill=\"#68a35a\"/><ellipse cx=\"203\" cy=\"62\" rx=\"32\" ry=\"12\" fill=\"#68a35a\"/><circle cx=\"170\" cy=\"23\" r=\"18\" fill=\"#df9943\"/><path d=\"M20 115H340\" stroke=\"#9a623d\" stroke-width=\"3\"/></g><circle cx=\"158\" cy=\"146\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"158\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"172\" cy=\"101\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"172\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text><circle cx=\"207\" cy=\"64\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"207\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">3</text><circle cx=\"170\" cy=\"21\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"170\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">4</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-03",
+      "position": 3,
+      "state": "draft",
+      "label": {
+        "en": "Our bodies and senses",
+        "ps": "زموږ بدن او حواس"
+      },
+      "description": {
+        "en": "Point to your head, shoulders, arms, hands, legs and feet.",
+        "ps": "خپل سر، اوږې، مټې، لاسونه، پښې او قدمونه وښيئ."
+      },
+      "objectives": [
+        {
+          "reference": "1Bs.02",
+          "label": {
+            "en": "Match sight, hearing, taste, smell and touch to examples and body parts.",
+            "ps": "د بدن برخې"
+          }
+        },
+        {
+          "reference": "1Bs.03",
+          "label": {
+            "en": "Label a body outline and point to parts.",
+            "ps": "پنځه حواس"
+          }
+        },
+        {
+          "reference": "1Bp.04",
+          "label": {
+            "en": "Compare shared body parts and varied traits.",
+            "ps": "د خلکو ګډې ځانګړنې"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Parts of the body",
+            "ps": "د بدن برخې"
+          },
+          "body": {
+            "en": "Point to your head, shoulders, arms, hands, legs and feet. A drawing may look different from you and still show these parts. Label the hand at the end of an arm.",
+            "ps": "خپل سر، اوږې، مټې، لاسونه، پښې او قدمونه وښيئ. یو رسم ښايي له تاسې سره توپیر ولري خو همدا برخې ولري. د مټې په پای کې لاس ونوموئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Five senses",
+            "ps": "پنځه حواس"
+          },
+          "body": {
+            "en": "Eyes see, ears hear, the nose smells, the tongue tastes and skin feels touch. A dropped pencil can give two clues: you may see it move and hear it land. Never taste an unknown object.",
+            "ps": "سترګې ویني، غوږونه اوري، پوزه بوی کوي، ژبه خوند پېژني او پوستکی لمس احساسوي. لوېدونکی پنسل دوه نښې درکوي: حرکت یې لیدلی او غږ یې اورېدلی شئ. ناپېژاند شی مه څکئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "People have things in common",
+            "ps": "د خلکو ګډې ځانګړنې"
+          },
+          "body": {
+            "en": "People have many body parts in common and can look or move differently. Talk about one shared feature and one difference kindly. People may use aids such as glasses or hearing aids.",
+            "ps": "خلک د بدن ډېرې ګډې برخې لري، خو بڼه یا حرکت یې توپیر کولی شي. یوه ورته ځانګړنه او یو توپیر په درناوي بیان کړئ. ځینې خلک عینکې یا د اورېدو وسیلې کاروي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a person and label the head, shoulders, hands and feet.",
+          "ps": "یو کس رسم کړئ او سر، اوږې، لاسونه او قدمونه ونوموئ."
+        },
+        {
+          "en": "Match eyes, ears and nose to seeing, hearing and smelling.",
+          "ps": "سترګې، غوږونه او پوزه له لیدلو، اورېدو او بوی کولو سره وتړئ."
+        },
+        {
+          "en": "Name the body parts used for touch and taste. Never taste unknown things.",
+          "ps": "د لمس او خوند حواسو برخې ونوموئ. ناپېژاند شی مه څکئ."
+        },
+        {
+          "en": "Draw two people and label one external body part they both have.",
+          "ps": "دوه کسان رسم کړئ او د بدن یوه ګډه بهرنۍ برخه ونوموئ."
+        },
+        {
+          "en": "A pencil falls. Draw one clue you could see and another you could hear.",
+          "ps": "پنسل لوېږي. یوه لیدل کېدونکې او یوه اورېدل کېدونکې نښه رسم کړئ."
+        },
+        {
+          "en": "Tell an adult one respectful way to describe a feature that differs between two people.",
+          "ps": "مشر ته د دوو کسانو د یوې بېلې ځانګړنې د بیان یوه درناوي لرونکې لاره ووایئ."
+        },
+        {
+          "en": "Draw an everyday scene. Name two senses that could help you notice what happens.",
+          "ps": "ورځنۍ پېښه رسم کړئ. دوه حواس ونوموئ چې د پېښې په پېژندلو کې مرسته کوي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which body part helps you hear a bell?",
+                "ps": "د زنګ په اورېدو کې کومه برخه مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "eyes",
+                    "ps": "سترګې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "nose",
+                    "ps": "پوزه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "ears",
+                    "ps": "غوږونه"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "ears matches the example.",
+                "ps": "غوږونه له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which part is at the end of your arm?",
+                "ps": "د مټې په پای کې کومه برخه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "head",
+                    "ps": "سر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "hand",
+                    "ps": "لاس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "foot",
+                    "ps": "پښه"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "hand matches the example.",
+                "ps": "لاس له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How should you describe a difference between people?",
+                "ps": "د خلکو ترمنځ توپیر څنګه بیان کړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "kindly",
+                    "ps": "په درناوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "by teasing",
+                    "ps": "په ملنډو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "by pointing and laughing",
+                    "ps": "په اشاره او خندا"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "kindly matches the example.",
+                "ps": "په درناوي له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 head · 2 hand · 3 foot",
+          "ps": "۱ سر · ۲ لاس · ۳ قدم"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Our bodies and senses</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><circle cx=\"175\" cy=\"34\" r=\"22\"/><path d=\"M175 57V110m0-42-54 25m54-25 54 25m-54 17-36 43m36-43 36 43\" stroke=\"#386a46\" stroke-width=\"10\"/></g><circle cx=\"174\" cy=\"29\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"174\" y=\"33\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"122\" cy=\"97\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"122\" y=\"101\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text><circle cx=\"209\" cy=\"146\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"209\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">3</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-04",
+      "position": 4,
+      "state": "draft",
+      "label": {
+        "en": "Objects and materials",
+        "ps": "شیان او مواد"
+      },
+      "description": {
+        "en": "A spoon is an object.",
+        "ps": "کاشوغه یو شی دی."
+      },
+      "objectives": [
+        {
+          "reference": "1TWSc.01",
+          "label": {
+            "en": "Group examples by observed similarities, such as flexible and rigid samples.",
+            "ps": "شی که ماده؟"
+          }
+        },
+        {
+          "reference": "1TWSc.04",
+          "label": {
+            "en": "Follow the adult’s setup and cleanup steps and stop at the agreed signal.",
+            "ps": "بیان او ډلبندي"
+          }
+        },
+        {
+          "reference": "1Cm.01",
+          "label": {
+            "en": "Sort wood, plastic, metal, glass, rock, paper and fabric samples or pictures.",
+            "ps": "بڼه په خوندي ډول بدله کړئ"
+          }
+        },
+        {
+          "reference": "1Cm.02",
+          "label": {
+            "en": "Compare a spoon made of wood with one made of metal.",
+            "ps": "شی که ماده؟"
+          }
+        },
+        {
+          "reference": "1Cp.01",
+          "label": {
+            "en": "Make a chart of two properties per sample.",
+            "ps": "بیان او ډلبندي"
+          }
+        },
+        {
+          "reference": "1Cp.02",
+          "label": {
+            "en": "Compare texture or flexibility of samples.",
+            "ps": "بڼه په خوندي ډول بدله کړئ"
+          }
+        },
+        {
+          "reference": "1Cc.01",
+          "label": {
+            "en": "Bend paper, twist fabric, stretch elastic and compress a sponge under supervision.",
+            "ps": "شی که ماده؟"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Object or material?",
+            "ps": "شی که ماده؟"
+          },
+          "body": {
+            "en": "A spoon is an object. It can be made from wood, metal or plastic. Look at examples of rock, paper, fabric and glass too. Use pictures instead of handling glass.",
+            "ps": "کاشوغه یو شی دی. له لرګي، فلز یا پلاستیک څخه جوړېدای شي. د ډبرې، کاغذ، ټوکر او ښیښې بېلګې هم وګورئ. د ښیښې پر ځای انځور وګورئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Describe and sort",
+            "ps": "بیان او ډلبندي"
+          },
+          "body": {
+            "en": "A piece of cloth can be soft and flexible; a block of wood can be hard and stiff. Make two groups using one rule, for example bends easily or does not bend easily. Compare the groups.",
+            "ps": "ټوکر نرم او کږېدونکی کېدای شي، د لرګي ټوټه کلکه وي. په یوه قاعده دوه ډلې جوړې کړئ، لکه په اسانه کږېږي او په اسانه نه کږېږي. ډلې پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Change a shape safely",
+            "ps": "بڼه په خوندي ډول بدله کړئ"
+          },
+          "body": {
+            "en": "With an adult, bend paper, twist cloth and press a clean sponge. Compare each before and after. Use only adult-selected samples. Stop if a material starts to tear or break.",
+            "ps": "له مشر سره کاغذ کوږ کړئ، ټوکر تاو کړئ او پاک اسفنج کېکاږئ. هر یو مخکې او وروسته پرتله کړئ. یوازې د مشر ټاکلي مواد وکاروئ. که یو شی څیرېږي یا ماتېږي، ودرېږئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw two spoons made from different materials. Label the materials.",
+          "ps": "له بېلابېلو موادو دوه کاشوغې رسم کړئ. مواد یې ونوموئ."
+        },
+        {
+          "en": "Sort paper, a wooden block and cloth by whether they bend easily.",
+          "ps": "کاغذ، د لرګي ټوټه او ټوکر د اسانه کږېدو له مخې ووېشئ."
+        },
+        {
+          "en": "Name two observable properties of an adult-approved material.",
+          "ps": "د مشر د ټاکلي موادو دوه لیدل کېدونکې ځانګړنې ووایئ."
+        },
+        {
+          "en": "With an adult, press a clean sponge. Draw it before and during pressing.",
+          "ps": "له مشر سره پاک اسفنج کېکاږئ. مخکې او د فشار پر وخت یې رسم کړئ."
+        },
+        {
+          "en": "Look at a picture of a glass window. Name the object and then its material.",
+          "ps": "د ښیښې کړکۍ انځور وګورئ. لومړی شی او بیا مواد یې ونوموئ."
+        },
+        {
+          "en": "Which would work as a soft cloth to wipe a table: fabric or a rock? Explain.",
+          "ps": "د مېز پاکولو لپاره ټوکر ښه دی که ډبره؟ دلیل ووایئ."
+        },
+        {
+          "en": "Make a before-and-after drawing for bending paper or twisting a cloth.",
+          "ps": "د کاغذ کږولو یا د ټوکر تاوولو مخکې او وروسته رسم جوړ کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the material in a paper bag?",
+                "ps": "په کاغذي کڅوړه کې ماده کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "bag",
+                    "ps": "کڅوړه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "paper",
+                    "ps": "کاغذ"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "paper matches the example.",
+                "ps": "کاغذ له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What rule sorts cloth away from stiff wood?",
+                "ps": "په کومه قاعده ټوکر له کلک لرګي جلا کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "always round",
+                    "ps": "تل ګرد وي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "bends easily",
+                    "ps": "په اسانه کږېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "always blue",
+                    "ps": "تل شین وي"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "bends easily matches the example.",
+                "ps": "په اسانه کږېږي له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which action changes a sponge shape?",
+                "ps": "کوم کار د اسفنج بڼه بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "pressing",
+                    "ps": "کېکاږل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "naming",
+                    "ps": "نومول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "drawing nearby",
+                    "ps": "څنګ ته رسمول"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "pressing matches the example.",
+                "ps": "کېکاږل له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 stiff wood · 2 flexible cloth",
+          "ps": "۱ کلک لرګی · ۲ کږېدونکی ټوکر"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Objects and materials</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><rect x=\"45\" y=\"45\" width=\"100\" height=\"70\" fill=\"#ae8966\"/><path d=\"M215 40q60 60 0 80h90V40z\" fill=\"#78a48b\"/></g><circle cx=\"88\" cy=\"80\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"88\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"269\" cy=\"82\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"269\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-05",
+      "position": 5,
+      "state": "draft",
+      "label": {
+        "en": "Movement, pushes and pulls",
+        "ps": "حرکت، ټېل او راکاږل"
+      },
+      "description": {
+        "en": "A ball can roll and a book can slide.",
+        "ps": "توپ رغړېږي او کتاب ښویېدای شي."
+      },
+      "objectives": [
+        {
+          "reference": "1TWSc.02",
+          "label": {
+            "en": "Align a block measure and use a shallow tray for the water test.",
+            "ps": "د خوځېدو ډولونه"
+          }
+        },
+        {
+          "reference": "1TWSc.03",
+          "label": {
+            "en": "Measure travel by placing identical blocks end to end.",
+            "ps": "ټېل او راکاږل"
+          }
+        },
+        {
+          "reference": "1TWSc.04",
+          "label": {
+            "en": "Follow the adult’s setup and cleanup steps and stop at the agreed signal.",
+            "ps": "واټن اندازه کړئ"
+          }
+        },
+        {
+          "reference": "1Pf.01",
+          "label": {
+            "en": "Compare a ball rolling and a book sliding.",
+            "ps": "د خوځېدو ډولونه"
+          }
+        },
+        {
+          "reference": "1Pf.02",
+          "label": {
+            "en": "Push a toy away and pull it back.",
+            "ps": "ټېل او راکاږل"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Ways to move",
+            "ps": "د خوځېدو ډولونه"
+          },
+          "body": {
+            "en": "A ball can roll and a book can slide. A playground swing moves back and forth. Describe what moves when you roll an empty cardboard tube.",
+            "ps": "توپ رغړېږي او کتاب ښویېدای شي. زانګو مخکې او شاته ځي. ووایئ چې د تشې کاغذي نلۍ په رغړولو کې څه خوځېږي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Push and pull",
+            "ps": "ټېل او راکاږل"
+          },
+          "body": {
+            "en": "A push can move a toy away. A pull can bring it towards you. A push or pull is a force. Use a large toy car on a clear floor with an adult.",
+            "ps": "ټېل نانځکه لیرې کولی شي. راکاږل یې درنږدې کوي. ټېل یا راکاږل یوه قوه ده. له مشر سره پاک فرش باندې غټ موټرګی وکاروئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Measure distance",
+            "ps": "واټن اندازه کړئ"
+          },
+          "body": {
+            "en": "Mark where the car starts and stops. Place equal-sized blocks end to end from start to stop without spaces. Count and record them. Use the same blocks when you compare another run.",
+            "ps": "د موټرګی د پیل او درېدو ځای نښه کړئ. له پیل تر پای د برابرې اندازې ټوټې بې تشې کېږدئ. ویې شمېرئ او ثبت یې کړئ. د بل ځل پرتله کولو لپاره همدا ټوټې وکاروئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a rolling ball and a sliding book. Add arrows.",
+          "ps": "رغړېدونکی توپ او ښویېدونکی کتاب رسم کړئ. غشي ورزیات کړئ."
+        },
+        {
+          "en": "Draw a toy before and after you push it away.",
+          "ps": "نانځکه تر ټېل مخکې او وروسته رسم کړئ."
+        },
+        {
+          "en": "Draw an arrow for pulling a toy towards yourself.",
+          "ps": "د نانځکې ځان ته راکاږلو غشی رسم کړئ."
+        },
+        {
+          "en": "With an adult, mark the start and stop of a toy vehicle.",
+          "ps": "له مشر سره د موټرګي د پیل او درېدو ځایونه نښه کړئ."
+        },
+        {
+          "en": "Make a picture of equal measuring blocks set end to end.",
+          "ps": "برابرې اندازې ټوټې سر پر سر په انځور کې وښيئ."
+        },
+        {
+          "en": "Explain why leaving spaces between measuring blocks changes the count.",
+          "ps": "تشریح کړئ چې ولې د ټوټو ترمنځ تشې شمېر بدلوي."
+        },
+        {
+          "en": "Make a two-row chart for separate toy-car runs. Record what you actually measure.",
+          "ps": "د موټرګي د دوو ځلو لپاره جدول جوړ کړئ. هغه اندازه ثبت کړئ چې په رښتیا مو واخیسته."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does a ball usually do when it moves across the floor?",
+                "ps": "توپ عموماً پر فرش څنګه ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "melts",
+                    "ps": "ویلې کېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "grows",
+                    "ps": "لویېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "rolls",
+                    "ps": "رغړېږي"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "rolls matches the example.",
+                "ps": "رغړېږي له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which force brings a toy towards you?",
+                "ps": "کومه قوه نانځکه درنږدې کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "a colour",
+                    "ps": "رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "pull",
+                    "ps": "راکاږل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "push away",
+                    "ps": "لیرې ټېل"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "pull matches the example.",
+                "ps": "راکاږل له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How should measuring blocks be placed?",
+                "ps": "د اندازې ټوټې څنګه کېښودل شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "end to end with no gaps",
+                    "ps": "سر په سر بې تشې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "with wide gaps",
+                    "ps": "له لویو تشو سره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "one on top of the other",
+                    "ps": "یوه پر بله"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "end to end with no gaps matches the example.",
+                "ps": "سر په سر بې تشې له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 toy car · 2 direction of the push",
+          "ps": "۱ موټرګی · ۲ د ټېل لوری"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Movement, pushes and pulls</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><path d=\"M18 121H340\" stroke=\"#406968\" stroke-width=\"3\"/><rect x=\"50\" y=\"61\" width=\"109\" height=\"43\" rx=\"9\" fill=\"#6fad84\"/><circle cx=\"75\" cy=\"106\" r=\"13\"/><circle cx=\"135\" cy=\"106\" r=\"13\"/><path d=\"M205 79h99m-21-15 21 15-21 15\" stroke=\"#465d58\" stroke-width=\"5\" fill=\"none\"/></g><circle cx=\"106\" cy=\"80\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"106\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"261\" cy=\"79\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"261\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-06",
+      "position": 6,
+      "state": "draft",
+      "label": {
+        "en": "Floating and sinking",
+        "ps": "پر اوبو پاتې کېدل او ډوبېدل"
+      },
+      "description": {
+        "en": "Ask: What happens when a cork and a stone are placed in water? Before testing, predict what each will do and write or draw your ideas.",
+        "ps": "پوښتنه وکړئ: د کارک ټوټه او ډبره په اوبو کې څه کوي؟ تر ازموینې مخکې د هر شي اټکل ولیکئ یا رسم کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "1TWSp.01",
+          "label": {
+            "en": "Ask what will happen to a cork and a stone in water. Plan to lower each into the same basin.",
+            "ps": "سمه کتنه پلان کړئ"
+          }
+        },
+        {
+          "reference": "1TWSp.02",
+          "label": {
+            "en": "Record predictions before water testing.",
+            "ps": "خوندي ازموینه"
+          }
+        },
+        {
+          "reference": "1TWSc.02",
+          "label": {
+            "en": "Align a block measure and use a shallow tray for the water test.",
+            "ps": "ثبت او پرتله"
+          }
+        },
+        {
+          "reference": "1TWSc.04",
+          "label": {
+            "en": "Follow the adult’s setup and cleanup steps and stop at the agreed signal.",
+            "ps": "سمه کتنه پلان کړئ"
+          }
+        },
+        {
+          "reference": "1TWSc.05",
+          "label": {
+            "en": "Annotate plant drawings and enter floating results in a table.",
+            "ps": "خوندي ازموینه"
+          }
+        },
+        {
+          "reference": "1TWSa.01",
+          "label": {
+            "en": "Compare the recorded result and the earlier prediction.",
+            "ps": "ثبت او پرتله"
+          }
+        },
+        {
+          "reference": "1Pf.03",
+          "label": {
+            "en": "Observe a cork and stone in a shallow basin.",
+            "ps": "سمه کتنه پلان کړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Plan a fair observation",
+            "ps": "سمه کتنه پلان کړئ"
+          },
+          "body": {
+            "en": "Ask: What happens when a cork and a stone are placed in water? Before testing, predict what each will do and write or draw your ideas. Use the same shallow basin for both objects.",
+            "ps": "پوښتنه وکړئ: د کارک ټوټه او ډبره په اوبو کې څه کوي؟ تر ازموینې مخکې د هر شي اټکل ولیکئ یا رسم کړئ. د دواړو لپاره هماغه کم‌ژوره کاسه وکاروئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Test safely",
+            "ps": "خوندي ازموینه"
+          },
+          "body": {
+            "en": "An adult selects objects too large to swallow and pours a little water into a stable basin. Lower objects gently, one at a time. If an object stays at the surface it floats. If it goes to the bottom it sinks. Wipe up spills.",
+            "ps": "مشر داسې غټ شیان وټاکي چې تېر نه شي او په ټینګه کاسه کې لږې اوبه واچوي. شیان یو یو په کراره ښکته کړئ. پر سطحه پاتې شی لامبي او تل ته تلونکی ډوبېږي. تویې اوبه پاکې کړئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Record and compare",
+            "ps": "ثبت او پرتله"
+          },
+          "body": {
+            "en": "Draw a line for the water surface and mark the position of each object you tested. Make a table with the object, your prediction and your observation. A different result helps you change your idea.",
+            "ps": "د اوبو د سطحې کرښه رسم کړئ، بیا د هر ازمویل شوي شي ځای وښيئ. د شي، اټکل او کتنې جدول جوړ کړئ. بېله پایله درسره د نظر په بدلولو کې مرسته کوي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a basin and label the surface and bottom.",
+          "ps": "کاسه رسم کړئ او سطحه او تل یې ونوموئ."
+        },
+        {
+          "en": "Predict what will happen to two large adult-selected objects in water.",
+          "ps": "اټکل وکړئ چې د مشر ټاکلي دوه غټ شیان په اوبو کې څه کوي."
+        },
+        {
+          "en": "Put these steps in order: observe, predict, lower the object.",
+          "ps": "دا ګامونه په ترتیب کړئ: کتنه، اټکل، د شي ښکته کول."
+        },
+        {
+          "en": "With an adult, lower one object gently. Draw where it comes to rest.",
+          "ps": "له مشر سره یو شی په کراره ښکته کړئ. د درېدو ځای یې رسم کړئ."
+        },
+        {
+          "en": "Make three table columns for object, prediction and observation.",
+          "ps": "د شي، اټکل او کتنې درې ستنې لرونکی جدول جوړ کړئ."
+        },
+        {
+          "en": "A piece of cork stayed on the surface. Explain how you know it floated.",
+          "ps": "د کارک ټوټه پر سطحه پاتې شوه. تشریح کړئ چې څنګه پوهېږئ لامبي."
+        },
+        {
+          "en": "Tell an adult whether your observation matched your prediction and what safety step you followed.",
+          "ps": "مشر ته ووایئ چې کتنه مو له اټکل سره برابره وه که نه او کوم خوندي ګام مو واخیست."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "When should you write your prediction?",
+                "ps": "اټکل څه وخت ولیکئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "after the result only",
+                    "ps": "یوازې تر پایلې وروسته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "never",
+                    "ps": "هېڅکله نه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "before testing",
+                    "ps": "تر ازموینې مخکې"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "before testing matches the example.",
+                "ps": "تر ازموینې مخکې له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does an object do if it sinks?",
+                "ps": "که یو شی ډوب شي، څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "turns into water",
+                    "ps": "په اوبو بدلېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "goes to the bottom",
+                    "ps": "تل ته ځي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "stays at the surface",
+                    "ps": "پر سطحه پاتې کېږي"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "goes to the bottom matches the example.",
+                "ps": "تل ته ځي له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A learner guessed sink but saw float. What should they record?",
+                "ps": "اټکل ډوبېدل و، خو شی پر سطحه پاتې شو. څه ثبت شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "prediction sink, result float",
+                    "ps": "اټکل ډوبېدل، پایله پر سطحه پاتې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "only sink",
+                    "ps": "یوازې ډوبېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "nothing",
+                    "ps": "هېڅ"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "prediction sink, result float matches the example.",
+                "ps": "اټکل ډوبېدل، پایله پر سطحه پاتې کېدل له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 at the surface · 2 at the bottom",
+          "ps": "۱ پر سطحه · ۲ پر تل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Floating and sinking</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><path d=\"M35 36v109h288V36\" stroke=\"#465d58\" stroke-width=\"5\" fill=\"#b4ddec\"/><path d=\"M35 95H323\" stroke=\"#488da5\" stroke-width=\"4\"/><rect x=\"80\" y=\"82\" width=\"54\" height=\"20\" rx=\"4\" fill=\"#ad825b\"/><ellipse cx=\"250\" cy=\"131\" rx=\"29\" ry=\"10\" fill=\"#65756c\"/></g><circle cx=\"108\" cy=\"92\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"108\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"248\" cy=\"132\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"248\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-07",
+      "position": 7,
+      "state": "draft",
+      "label": {
+        "en": "Sounds, electricity and magnets",
+        "ps": "غږونه، برېښنا او مقناطیس"
+      },
+      "description": {
+        "en": "When you tap a drum gently, the drum is the source of the sound.",
+        "ps": "چې ډول ورو ووهئ، ډول د غږ سرچینه ده."
+      },
+      "objectives": [
+        {
+          "reference": "1TWSc.04",
+          "label": {
+            "en": "Follow the adult’s setup and cleanup steps and stop at the agreed signal.",
+            "ps": "د غږ سرچینې"
+          }
+        },
+        {
+          "reference": "1Ps.01",
+          "label": {
+            "en": "Find the sources of a drum sound, a voice and clapping.",
+            "ps": "برېښنايي شیان"
+          }
+        },
+        {
+          "reference": "1Ps.02",
+          "label": {
+            "en": "Listen to the same gentle tapping at two distances in one room.",
+            "ps": "مقناطیسونه"
+          }
+        },
+        {
+          "reference": "1Pe.01",
+          "label": {
+            "en": "Sort pictures of a battery torch, fan, hand broom and spoon.",
+            "ps": "د غږ سرچینې"
+          }
+        },
+        {
+          "reference": "1Pe.02",
+          "label": {
+            "en": "Bring a large enclosed classroom magnet near steel, wood and plastic, then touch the samples.",
+            "ps": "برېښنايي شیان"
+          }
+        },
+        {
+          "reference": "1SIC.02",
+          "label": {
+            "en": "Explain why a torch needs batteries and a hand broom does not.",
+            "ps": "مقناطیسونه"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Sound sources",
+            "ps": "د غږ سرچینې"
+          },
+          "body": {
+            "en": "When you tap a drum gently, the drum is the source of the sound. With an adult, compare the same gentle tapping from a near and a farther place in the room. Keep sounds quiet. Describe what you heard at each place.",
+            "ps": "چې ډول ورو ووهئ، ډول د غږ سرچینه ده. له مشر سره له نږدې او لیرې ځایه هماغه ورو غږ پرتله کړئ. غږ ورو وساتئ. بیان کړئ چې هر ځای مو څه اورېدلي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Electric objects",
+            "ps": "برېښنايي شیان"
+          },
+          "body": {
+            "en": "A battery torch uses electricity from its batteries. A broom does not need electricity. Use pictures or an intact battery torch with an adult. Never touch sockets, bare wires or damaged equipment.",
+            "ps": "د بټرۍ څراغ له بټریو برېښنا اخلي. جارو برېښنا ته اړتیا نه لري. له مشر سره انځورونه یا روغ څراغ وکاروئ. پریز، لوڅ تار یا خراب وسایل مه لمس کوئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Magnets",
+            "ps": "مقناطیسونه"
+          },
+          "body": {
+            "en": "An adult can bring a large enclosed classroom magnet near a steel object, a wooden object and a plastic object. Observe what happens before they touch and at contact. A magnet can pull some materials without touching them. Keep loose magnets away from children.",
+            "ps": "مشر دې د ټولګي غټ پوښل شوی مقناطیس فولادو، لرګي او پلاستیک ته نږدې کړي. له تماس مخکې او د تماس پر وخت وګورئ. مقناطیس ځینې مواد بې له تماس څخه راکاږي. جلا مقناطیسونه له ماشومانو لیرې کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a person clapping and label the source of the sound.",
+          "ps": "لاسونه پړکوونکی کس رسم کړئ او د غږ سرچینه ونوموئ."
+        },
+        {
+          "en": "With an adult, mark two places to hear a gentle tap, one nearer than the other.",
+          "ps": "له مشر سره د ورو ټک اورېدو دوه ځایونه وښيئ چې یو نږدې وي."
+        },
+        {
+          "en": "Circle the equipment that needs electricity: torch, broom, battery fan, spoon.",
+          "ps": "برېښنا ته اړ شیان په کړۍ کې ونیسئ: څراغ، جارو، د بټرۍ پکی، کاشوغه."
+        },
+        {
+          "en": "Draw a closed battery torch and label its power source. Do not open it.",
+          "ps": "تړلی د بټرۍ څراغ رسم او د برېښنا سرچینه یې ونوموئ. مه یې پرانیزئ."
+        },
+        {
+          "en": "Draw a large classroom magnet near steel and near wood. Predict what it will attract.",
+          "ps": "غټ مقناطیس فولادو او لرګي ته نږدې رسم کړئ. د راکاږلو اټکل وکړئ."
+        },
+        {
+          "en": "Why is it useful that a magnet sometimes pulls before it touches? Give an example.",
+          "ps": "ولې د تماس مخکې د مقناطیس راکاږل ګټور دي؟ بېلګه ووایئ."
+        },
+        {
+          "en": "Tell an adult one safety rule for each topic: sound, electricity and magnets.",
+          "ps": "مشر ته د غږ، برېښنا او مقناطیس لپاره یوه یوه خوندي قاعده ووایئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the source when a drum is tapped?",
+                "ps": "چې ډول ووهل شي، سرچینه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "floor",
+                    "ps": "فرش"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "window",
+                    "ps": "کړکۍ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "drum",
+                    "ps": "ډول"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "drum matches the example.",
+                "ps": "ډول له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which object here needs electricity?",
+                "ps": "کوم شی برېښنا ته اړتیا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "wooden spoon",
+                    "ps": "لرګینه کاشوغه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "battery torch",
+                    "ps": "د بټرۍ څراغ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "broom",
+                    "ps": "جارو"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "battery torch matches the example.",
+                "ps": "د بټرۍ څراغ له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which object will a classroom magnet usually attract?",
+                "ps": "مقناطیس عموماً کوم شی راکاږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "steel object",
+                    "ps": "فولادي شی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "dry paper",
+                    "ps": "وچ کاغذ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "steel object matches the example.",
+                "ps": "فولادي شی له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 drum · 2 magnet",
+          "ps": "۱ ډول · ۲ مقناطیس"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Sounds, electricity and magnets</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><ellipse cx=\"95\" cy=\"74\" rx=\"47\" ry=\"31\" fill=\"#e4a659\"/><path d=\"M55 85v36h81V85M216 44v62a39 39 0 0 0 78 0V44\" stroke=\"#517671\" stroke-width=\"13\" fill=\"none\"/><path d=\"M158 62q20 12 0 24m13-37q33 24 0 49\" stroke=\"#465d58\" stroke-width=\"3\" fill=\"none\"/></g><circle cx=\"93\" cy=\"72\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"93\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"256\" cy=\"91\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"256\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "slug": "science-08",
+      "position": 8,
+      "state": "draft",
+      "label": {
+        "en": "Earth, land and the Sun",
+        "ps": "ځمکه، وچه او لمر"
+      },
+      "description": {
+        "en": "Earth is the planet we live on.",
+        "ps": "ځمکه هغه سیاره ده چې موږ پرې ژوند کوو."
+      },
+      "objectives": [
+        {
+          "reference": "1ESp.01",
+          "label": {
+            "en": "Look at different sides of a globe and compare land and water.",
+            "ps": "زموږ سیاره"
+          }
+        },
+        {
+          "reference": "1ESp.02",
+          "label": {
+            "en": "Compare a rock and adult-provided soil in a sealed clear container.",
+            "ps": "وچه او ساتنه"
+          }
+        },
+        {
+          "reference": "1ESs.01",
+          "label": {
+            "en": "Locate Earth in a simple image of the Solar System.",
+            "ps": "هغه ستوری چې ځمکه تودوي"
+          }
+        },
+        {
+          "reference": "1ESs.02",
+          "label": {
+            "en": "Compare outdoor shade and sunshine without looking at the Sun.",
+            "ps": "زموږ سیاره"
+          }
+        },
+        {
+          "reference": "1SIC.01",
+          "label": {
+            "en": "Compare earlier drawings of land and oceans with modern observations of Earth from space.",
+            "ps": "وچه او ساتنه"
+          }
+        },
+        {
+          "reference": "1SIC.04",
+          "label": {
+            "en": "Discuss where street litter can travel when it rains and plan a change.",
+            "ps": "هغه ستوری چې ځمکه تودوي"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Our planet",
+            "ps": "زموږ سیاره"
+          },
+          "body": {
+            "en": "Earth is the planet we live on. Turn a globe to see more than one side. Water covers most of Earth’s surface; the rest is land. Images from space give scientists another way to study the whole planet.",
+            "ps": "ځمکه هغه سیاره ده چې موږ پرې ژوند کوو. کره واړوئ چې څو خواوې یې ووینئ. اوبه د ځمکې ډېره سطحه پوښي؛ پاتې وچه ده. له فضا اخیستل شوي انځورونه ساینسپوهانو ته د ټولې سیارې د څېړلو بله لار ښيي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Land and care",
+            "ps": "وچه او ساتنه"
+          },
+          "body": {
+            "en": "Land includes rock and soil. With an adult, look at a rock and soil in a closed clear container. Notice their colour or size. Rain water can carry street litter into streams. Put rubbish in a bin rather than in a drain.",
+            "ps": "په وچه کې ډبره او خاوره شته. له مشر سره ډبره او په تړلي روڼ لوښي کې خاوره وګورئ. رنګ یا اندازه یې وڅارئ. باران د کوڅې کثافات ویالو ته وړلی شي. کثافات په سطل کې واچوئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "A star that warms Earth",
+            "ps": "هغه ستوری چې ځمکه تودوي"
+          },
+          "body": {
+            "en": "The Sun is a star. It gives us light and heat. Other stars are much farther away. With an adult, compare how shade and sunlight feel without looking at the Sun. Stay out of strong heat.",
+            "ps": "لمر یو ستوری دی. موږ ته رڼا او تودوخه راکوي. نور ستوري ډېر لیرې دي. له مشر سره سیوری او لمرینه روښنايي پرتله کړئ، خو لمر ته مه ګورئ. له سختې ګرمۍ ځان وساتئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw Earth as a model. Show some land and more water.",
+          "ps": "ځمکه د نمونې په توګه رسم کړئ. لږه وچه او زیاتې اوبه وښيئ."
+        },
+        {
+          "en": "Draw a rock and soil, then label one difference.",
+          "ps": "ډبره او خاوره رسم کړئ، بیا یو توپیر یې ونوموئ."
+        },
+        {
+          "en": "Draw Earth and the Sun. Label which one is a star.",
+          "ps": "ځمکه او لمر رسم کړئ. ستوری پکې ونوموئ."
+        },
+        {
+          "en": "With an adult, notice a shaded place and a bright place without looking at the Sun. Record one difference.",
+          "ps": "له مشر سره سیوری او رڼا لرونکی ځای وګورئ؛ لمر ته مه ګورئ. یو توپیر ثبت کړئ."
+        },
+        {
+          "en": "Draw a path showing how rain can move litter from a street into a stream.",
+          "ps": "هغه لار رسم کړئ چې باران له کوڅې کثافات ویالې ته وړي."
+        },
+        {
+          "en": "Why do pictures taken from space help us learn about Earth? Draw or explain.",
+          "ps": "له فضا اخیستل شوي انځورونه څنګه د ځمکې په پېژندلو کې مرسته کوي؟ رسم یا بیان وکړئ."
+        },
+        {
+          "en": "Show one way to care for local land or water. Tell an adult why it helps.",
+          "ps": "د سیمې د وچې یا اوبو د ساتلو یوه لار وښيئ. مشر ته یې ګټه ووایئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try what you learned",
+            "ps": "خپله زده کړه وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What covers most of Earth’s surface?",
+                "ps": "د ځمکې ډېره سطحه څه پوښي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "rock only",
+                    "ps": "یوازې ډبره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "road",
+                    "ps": "سړک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "water",
+                    "ps": "اوبه"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "water matches the example.",
+                "ps": "اوبه له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What kind of object is the Sun?",
+                "ps": "لمر څه ډول شی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "moon",
+                    "ps": "سپوږمۍ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "planet",
+                    "ps": "سیاره"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-2"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "star matches the example.",
+                "ps": "ستوری له بېلګې سره سمون لري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What helps keep litter out of streams?",
+                "ps": "څه مرسته کوي چې کثافات ویالو ته لاړ نه شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "put rubbish in a bin",
+                    "ps": "کثافات په سطل کې واچوئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "drop rubbish in the street",
+                    "ps": "کثافات په کوڅه کې وغورځوئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "put rubbish into the drain",
+                    "ps": "کثافات په نالۍ کې واچوئ"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1"
+              ],
+              "hint": {
+                "en": "Read the lesson example again and compare the choices.",
+                "ps": "د درس بېلګه بیا ولولئ او ټاکنې پرتله کړئ."
+              },
+              "explanation": {
+                "en": "put rubbish in a bin matches the example.",
+                "ps": "کثافات په سطل کې واچوئ له بېلګې سره سمون لري."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Earth · 2 the Sun; sizes and distances are illustrative",
+          "ps": "۱ ځمکه · ۲ لمر؛ اندازې او واټنونه یوازې د ښودلو لپاره دي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 165\"><title>Earth, land and the Sun</title><rect width=\"360\" height=\"165\" fill=\"#edf4e9\"/><g fill=\"#386a46\"><circle cx=\"108\" cy=\"83\" r=\"55\" fill=\"#87c5e5\"/><path d=\"M88 35l25 6 12 28-35 13 22 24-2 27-21-11-7-28-20-18z\" fill=\"#71a66b\"/><circle cx=\"268\" cy=\"75\" r=\"37\" fill=\"#edb84c\"/><path d=\"M268 19v-12m0 125v13m-56-70h-13m126 0h13\" stroke=\"#edb84c\" stroke-width=\"4\"/></g><circle cx=\"107\" cy=\"83\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"107\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">1</text><circle cx=\"265\" cy=\"75\" r=\"10\" fill=\"#fffaf0\" stroke=\"#244f3d\"/><text x=\"265\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">2</text></svg>"
+      }
+    }
+  ]
+}

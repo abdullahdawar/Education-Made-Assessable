@@ -1,0 +1,7255 @@
+{
+  "review_scope": "isolated local development; independent educator and translation review pending",
+  "development_checks_passed": true,
+  "subjects": {
+    "mathematics": {
+      "planning_target": 13,
+      "units": [
+        {
+          "slug": "counting",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 1,
+          "sections": [
+            "lesson-1"
+          ],
+          "objectives": [
+            "1Nc.01",
+            "1Np.01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 1,
+            "ps": 1
+          },
+          "narration": {
+            "en": 2,
+            "ps": 1
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 13,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "number-names",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Nc.02",
+            "1Nc.03",
+            "1Ni.01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-03",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Np.02",
+            "1Np.03",
+            "1Np.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-04",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Nc.04",
+            "1Nc.05",
+            "1Nc.06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-05",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "lesson-1",
+            "lesson-2"
+          ],
+          "objectives": [
+            "1Ni.02",
+            "1Ni.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-06",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Ni.04",
+            "1Ni.05",
+            "1Ni.06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-07",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3",
+            "lesson-4"
+          ],
+          "objectives": [
+            "1Nf.01",
+            "1Nf.02",
+            "1Nf.03",
+            "1Nf.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-08",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 1,
+          "sections": [
+            "lesson-1"
+          ],
+          "objectives": [
+            "1Nm.01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 1,
+            "ps": 1
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-09",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3",
+            "lesson-4"
+          ],
+          "objectives": [
+            "1Gg.01",
+            "1Gg.03",
+            "1Gg.06",
+            "1Gg.07"
+          ],
+          "activities": 2,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-10",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 1,
+          "sections": [
+            "lesson-1"
+          ],
+          "objectives": [
+            "1Gp.01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 1,
+            "ps": 1
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-11",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3",
+            "lesson-4"
+          ],
+          "objectives": [
+            "1Gg.02",
+            "1Gg.04",
+            "1Gg.05",
+            "1Gg.08"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-12",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Gt.01",
+            "1Gt.02",
+            "1Gt.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "maths-13",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "lesson-1",
+            "lesson-2",
+            "lesson-3"
+          ],
+          "objectives": [
+            "1Ss.01",
+            "1Ss.02",
+            "1Ss.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 13,
+      "topic_count": 35,
+      "reference_coverage": [
+        "1Gg.01",
+        "1Gg.02",
+        "1Gg.03",
+        "1Gg.04",
+        "1Gg.05",
+        "1Gg.06",
+        "1Gg.07",
+        "1Gg.08",
+        "1Gp.01",
+        "1Gt.01",
+        "1Gt.02",
+        "1Gt.03",
+        "1Nc.01",
+        "1Nc.02",
+        "1Nc.03",
+        "1Nc.04",
+        "1Nc.05",
+        "1Nc.06",
+        "1Nf.01",
+        "1Nf.02",
+        "1Nf.03",
+        "1Nf.04",
+        "1Ni.01",
+        "1Ni.02",
+        "1Ni.03",
+        "1Ni.04",
+        "1Ni.05",
+        "1Ni.06",
+        "1Nm.01",
+        "1Np.01",
+        "1Np.02",
+        "1Np.03",
+        "1Np.04",
+        "1Ss.01",
+        "1Ss.02",
+        "1Ss.03"
+      ],
+      "reference_check": {
+        "expected": [
+          "1Gg.01",
+          "1Gg.02",
+          "1Gg.03",
+          "1Gg.04",
+          "1Gg.05",
+          "1Gg.06",
+          "1Gg.07",
+          "1Gg.08",
+          "1Gp.01",
+          "1Gt.01",
+          "1Gt.02",
+          "1Gt.03",
+          "1Nc.01",
+          "1Nc.02",
+          "1Nc.03",
+          "1Nc.04",
+          "1Nc.05",
+          "1Nc.06",
+          "1Nf.01",
+          "1Nf.02",
+          "1Nf.03",
+          "1Nf.04",
+          "1Ni.01",
+          "1Ni.02",
+          "1Ni.03",
+          "1Ni.04",
+          "1Ni.05",
+          "1Ni.06",
+          "1Nm.01",
+          "1Np.01",
+          "1Np.02",
+          "1Np.03",
+          "1Np.04",
+          "1Ss.01",
+          "1Ss.02",
+          "1Ss.03"
+        ],
+        "mapped": [
+          "1Gg.01",
+          "1Gg.02",
+          "1Gg.03",
+          "1Gg.04",
+          "1Gg.05",
+          "1Gg.06",
+          "1Gg.07",
+          "1Gg.08",
+          "1Gp.01",
+          "1Gt.01",
+          "1Gt.02",
+          "1Gt.03",
+          "1Nc.01",
+          "1Nc.02",
+          "1Nc.03",
+          "1Nc.04",
+          "1Nc.05",
+          "1Nc.06",
+          "1Nf.01",
+          "1Nf.02",
+          "1Nf.03",
+          "1Nf.04",
+          "1Ni.01",
+          "1Ni.02",
+          "1Ni.03",
+          "1Ni.04",
+          "1Ni.05",
+          "1Ni.06",
+          "1Nm.01",
+          "1Np.01",
+          "1Np.02",
+          "1Np.03",
+          "1Np.04",
+          "1Ss.01",
+          "1Ss.02",
+          "1Ss.03"
+        ],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "Cambridge Primary Mathematics 0096",
+          "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/mathematics/",
+          "edition": "Stage 1, v2.1 June 2025 framework per existing roadmap",
+          "scope": "Number, geometry and measure, data, and Thinking and Working Mathematically"
+        }
+      ],
+      "counts": {
+        "activities": 14,
+        "assessments": 39,
+        "questions": 79,
+        "exam_questions": 13,
+        "illustrations": 13,
+        "homework": {
+          "en": 91,
+          "ps": 91
+        },
+        "notes": {
+          "en": 13,
+          "ps": 13
+        },
+        "narration": {
+          "en": 2,
+          "ps": 1
+        }
+      }
+    },
+    "english": {
+      "planning_target": 12,
+      "units": [
+        {
+          "slug": "english-01",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 1,
+          "sections": [
+            "lesson-1"
+          ],
+          "objectives": [
+            "1Rv.04",
+            "1Rw.01",
+            "1Rw.05",
+            "1Wp.01",
+            "1Wp.02",
+            "1Ww.01",
+            "1Ww.05"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 1,
+            "ps": 1
+          },
+          "narration": {
+            "en": 2,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 12,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-02",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "1Rw.02",
+            "1Rw.03",
+            "1Rw.06",
+            "1Wp.03",
+            "1Ww.02",
+            "1Ww.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-03",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ww.07",
+            "1Rw.04",
+            "1Rw.07",
+            "1Ww.04",
+            "1Ww.06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-04",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Rv.03",
+            "*1Wv.01",
+            "*1Wv.03",
+            "1Rv.01",
+            "1Rv.02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-05",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ri.01",
+            "1Ra.02",
+            "1Ra.03",
+            "1Ri.14",
+            "1Rv.05",
+            "1SLp.01",
+            "1SLp.02",
+            "1SLp.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-06",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "1Rg.01",
+            "1Rg.02",
+            "1Rg.03",
+            "1Rg.04",
+            "1Rg.05",
+            "1Rg.06",
+            "1Rg.07",
+            "1Wg.01",
+            "1Wg.02",
+            "1Wg.03",
+            "1Wg.04",
+            "1Wg.05",
+            "1Wg.06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-07",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ri.02",
+            "*1Wc.01",
+            "1Ri.06",
+            "1Ri.07",
+            "1Rs.01",
+            "1Wc.02",
+            "1Wc.03",
+            "1Ws.01",
+            "1Wv.02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-08",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ri.03",
+            "*1Ri.04",
+            "*1Rs.02",
+            "*1Wc.04",
+            "*1Wp.05",
+            "*1Ws.02",
+            "1Ri.08",
+            "1Rs.03",
+            "1Rs.04",
+            "1Wc.05"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-09",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ri.05",
+            "*1Ri.09",
+            "*1Ri.13",
+            "1Ra.06",
+            "1Ri.10",
+            "1Ri.11",
+            "1Ri.12",
+            "1Wp.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-10",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1Ra.01",
+            "1Ra.04",
+            "1Ra.05",
+            "1Wp.06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-11",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "*1SLg.01",
+            "*1SLg.02",
+            "*1SLm.04",
+            "*1SLm.05",
+            "1SLg.03",
+            "1SLg.04",
+            "1SLm.01",
+            "1SLm.02",
+            "1SLm.03",
+            "1SLs.01",
+            "1SLs.02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "english-12",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 4,
+          "sections": [
+            "concept",
+            "reading-and-example",
+            "practice",
+            "adult-observation"
+          ],
+          "objectives": [
+            "1SLp.04",
+            "1SLp.05",
+            "1SLr.01",
+            "1SLr.02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 4,
+            "ps": 4
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 12,
+      "topic_count": 45,
+      "reference_coverage": [
+        "*1Ra.01",
+        "*1Ri.01",
+        "*1Ri.02",
+        "*1Ri.03",
+        "*1Ri.04",
+        "*1Ri.05",
+        "*1Ri.09",
+        "*1Ri.13",
+        "*1Rs.02",
+        "*1Rv.03",
+        "*1SLg.01",
+        "*1SLg.02",
+        "*1SLm.04",
+        "*1SLm.05",
+        "*1Wc.01",
+        "*1Wc.04",
+        "*1Wp.05",
+        "*1Ws.02",
+        "*1Wv.01",
+        "*1Wv.03",
+        "*1Ww.07",
+        "1Ra.02",
+        "1Ra.03",
+        "1Ra.04",
+        "1Ra.05",
+        "1Ra.06",
+        "1Rg.01",
+        "1Rg.02",
+        "1Rg.03",
+        "1Rg.04",
+        "1Rg.05",
+        "1Rg.06",
+        "1Rg.07",
+        "1Ri.06",
+        "1Ri.07",
+        "1Ri.08",
+        "1Ri.10",
+        "1Ri.11",
+        "1Ri.12",
+        "1Ri.14",
+        "1Rs.01",
+        "1Rs.03",
+        "1Rs.04",
+        "1Rv.01",
+        "1Rv.02",
+        "1Rv.04",
+        "1Rv.05",
+        "1Rw.01",
+        "1Rw.02",
+        "1Rw.03",
+        "1Rw.04",
+        "1Rw.05",
+        "1Rw.06",
+        "1Rw.07",
+        "1SLg.03",
+        "1SLg.04",
+        "1SLm.01",
+        "1SLm.02",
+        "1SLm.03",
+        "1SLp.01",
+        "1SLp.02",
+        "1SLp.03",
+        "1SLp.04",
+        "1SLp.05",
+        "1SLr.01",
+        "1SLr.02",
+        "1SLs.01",
+        "1SLs.02",
+        "1Wc.02",
+        "1Wc.03",
+        "1Wc.05",
+        "1Wg.01",
+        "1Wg.02",
+        "1Wg.03",
+        "1Wg.04",
+        "1Wg.05",
+        "1Wg.06",
+        "1Wp.01",
+        "1Wp.02",
+        "1Wp.03",
+        "1Wp.04",
+        "1Wp.06",
+        "1Ws.01",
+        "1Wv.02",
+        "1Ww.01",
+        "1Ww.02",
+        "1Ww.03",
+        "1Ww.04",
+        "1Ww.05",
+        "1Ww.06"
+      ],
+      "reference_check": {
+        "expected": [
+          "1Ra.01",
+          "1Ra.02",
+          "1Ra.03",
+          "1Ra.04",
+          "1Ra.05",
+          "1Ra.06",
+          "1Rg.01",
+          "1Rg.02",
+          "1Rg.03",
+          "1Rg.04",
+          "1Rg.05",
+          "1Rg.06",
+          "1Rg.07",
+          "1Ri.01",
+          "1Ri.02",
+          "1Ri.03",
+          "1Ri.04",
+          "1Ri.05",
+          "1Ri.06",
+          "1Ri.07",
+          "1Ri.08",
+          "1Ri.09",
+          "1Ri.10",
+          "1Ri.11",
+          "1Ri.12",
+          "1Ri.13",
+          "1Ri.14",
+          "1Rs.01",
+          "1Rs.02",
+          "1Rs.03",
+          "1Rs.04",
+          "1Rv.01",
+          "1Rv.02",
+          "1Rv.03",
+          "1Rv.04",
+          "1Rv.05",
+          "1Rw.01",
+          "1Rw.02",
+          "1Rw.03",
+          "1Rw.04",
+          "1Rw.05",
+          "1Rw.06",
+          "1Rw.07",
+          "1SLg.01",
+          "1SLg.02",
+          "1SLg.03",
+          "1SLg.04",
+          "1SLm.01",
+          "1SLm.02",
+          "1SLm.03",
+          "1SLm.04",
+          "1SLm.05",
+          "1SLp.01",
+          "1SLp.02",
+          "1SLp.03",
+          "1SLp.04",
+          "1SLp.05",
+          "1SLr.01",
+          "1SLr.02",
+          "1SLs.01",
+          "1SLs.02",
+          "1Wc.01",
+          "1Wc.02",
+          "1Wc.03",
+          "1Wc.04",
+          "1Wc.05",
+          "1Wg.01",
+          "1Wg.02",
+          "1Wg.03",
+          "1Wg.04",
+          "1Wg.05",
+          "1Wg.06",
+          "1Wp.01",
+          "1Wp.02",
+          "1Wp.03",
+          "1Wp.04",
+          "1Wp.05",
+          "1Wp.06",
+          "1Ws.01",
+          "1Ws.02",
+          "1Wv.01",
+          "1Wv.02",
+          "1Wv.03",
+          "1Ww.01",
+          "1Ww.02",
+          "1Ww.03",
+          "1Ww.04",
+          "1Ww.05",
+          "1Ww.06",
+          "1Ww.07"
+        ],
+        "mapped": [
+          "1Ra.01",
+          "1Ra.02",
+          "1Ra.03",
+          "1Ra.04",
+          "1Ra.05",
+          "1Ra.06",
+          "1Rg.01",
+          "1Rg.02",
+          "1Rg.03",
+          "1Rg.04",
+          "1Rg.05",
+          "1Rg.06",
+          "1Rg.07",
+          "1Ri.01",
+          "1Ri.02",
+          "1Ri.03",
+          "1Ri.04",
+          "1Ri.05",
+          "1Ri.06",
+          "1Ri.07",
+          "1Ri.08",
+          "1Ri.09",
+          "1Ri.10",
+          "1Ri.11",
+          "1Ri.12",
+          "1Ri.13",
+          "1Ri.14",
+          "1Rs.01",
+          "1Rs.02",
+          "1Rs.03",
+          "1Rs.04",
+          "1Rv.01",
+          "1Rv.02",
+          "1Rv.03",
+          "1Rv.04",
+          "1Rv.05",
+          "1Rw.01",
+          "1Rw.02",
+          "1Rw.03",
+          "1Rw.04",
+          "1Rw.05",
+          "1Rw.06",
+          "1Rw.07",
+          "1SLg.01",
+          "1SLg.02",
+          "1SLg.03",
+          "1SLg.04",
+          "1SLm.01",
+          "1SLm.02",
+          "1SLm.03",
+          "1SLm.04",
+          "1SLm.05",
+          "1SLp.01",
+          "1SLp.02",
+          "1SLp.03",
+          "1SLp.04",
+          "1SLp.05",
+          "1SLr.01",
+          "1SLr.02",
+          "1SLs.01",
+          "1SLs.02",
+          "1Wc.01",
+          "1Wc.02",
+          "1Wc.03",
+          "1Wc.04",
+          "1Wc.05",
+          "1Wg.01",
+          "1Wg.02",
+          "1Wg.03",
+          "1Wg.04",
+          "1Wg.05",
+          "1Wg.06",
+          "1Wp.01",
+          "1Wp.02",
+          "1Wp.03",
+          "1Wp.04",
+          "1Wp.05",
+          "1Wp.06",
+          "1Ws.01",
+          "1Ws.02",
+          "1Wv.01",
+          "1Wv.02",
+          "1Wv.03",
+          "1Ww.01",
+          "1Ww.02",
+          "1Ww.03",
+          "1Ww.04",
+          "1Ww.05",
+          "1Ww.06",
+          "1Ww.07"
+        ],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "Cambridge Primary English 0058",
+          "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/english/",
+          "edition": "Stage 1, v2.1 June 2025 framework per existing roadmap",
+          "scope": "First-language reading, writing, speaking and listening"
+        }
+      ],
+      "counts": {
+        "activities": 12,
+        "assessments": 36,
+        "questions": 72,
+        "exam_questions": 12,
+        "illustrations": 12,
+        "homework": {
+          "en": 84,
+          "ps": 84
+        },
+        "notes": {
+          "en": 12,
+          "ps": 12
+        },
+        "narration": {
+          "en": 2,
+          "ps": 0
+        }
+      }
+    },
+    "science": {
+      "planning_target": 8,
+      "units": [
+        {
+          "slug": "science-01",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "lesson-1",
+            "lesson-2"
+          ],
+          "objectives": [
+            "1Bp.01",
+            "1Bp.02",
+            "1TWSc.01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 4,
+            "ps": 2
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 16,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-02",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Bp.03",
+            "1Bs.01",
+            "1SIC.03",
+            "1TWSc.05"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-03",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Bp.04",
+            "1Bs.02",
+            "1Bs.03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-04",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Cc.01",
+            "1Cm.01",
+            "1Cm.02",
+            "1Cp.01",
+            "1Cp.02",
+            "1TWSc.01",
+            "1TWSc.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-05",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Pf.01",
+            "1Pf.02",
+            "1TWSc.02",
+            "1TWSc.03",
+            "1TWSc.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-06",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Pf.03",
+            "1TWSa.01",
+            "1TWSc.02",
+            "1TWSc.04",
+            "1TWSc.05",
+            "1TWSp.01",
+            "1TWSp.02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-07",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1Pe.01",
+            "1Pe.02",
+            "1Ps.01",
+            "1Ps.02",
+            "1SIC.02",
+            "1TWSc.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "science-08",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "topic-1",
+            "topic-2",
+            "topic-3"
+          ],
+          "objectives": [
+            "1ESp.01",
+            "1ESp.02",
+            "1ESs.01",
+            "1ESs.02",
+            "1SIC.01",
+            "1SIC.04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 4,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 8,
+      "topic_count": 23,
+      "reference_coverage": [
+        "1Bp.01",
+        "1Bp.02",
+        "1Bp.03",
+        "1Bp.04",
+        "1Bs.01",
+        "1Bs.02",
+        "1Bs.03",
+        "1Cc.01",
+        "1Cm.01",
+        "1Cm.02",
+        "1Cp.01",
+        "1Cp.02",
+        "1ESp.01",
+        "1ESp.02",
+        "1ESs.01",
+        "1ESs.02",
+        "1Pe.01",
+        "1Pe.02",
+        "1Pf.01",
+        "1Pf.02",
+        "1Pf.03",
+        "1Ps.01",
+        "1Ps.02",
+        "1SIC.01",
+        "1SIC.02",
+        "1SIC.03",
+        "1SIC.04",
+        "1TWSa.01",
+        "1TWSc.01",
+        "1TWSc.02",
+        "1TWSc.03",
+        "1TWSc.04",
+        "1TWSc.05",
+        "1TWSp.01",
+        "1TWSp.02"
+      ],
+      "reference_check": {
+        "expected": [
+          "1Bp.01",
+          "1Bp.02",
+          "1Bp.03",
+          "1Bp.04",
+          "1Bs.01",
+          "1Bs.02",
+          "1Bs.03",
+          "1Cc.01",
+          "1Cm.01",
+          "1Cm.02",
+          "1Cp.01",
+          "1Cp.02",
+          "1ESp.01",
+          "1ESp.02",
+          "1ESs.01",
+          "1ESs.02",
+          "1Pe.01",
+          "1Pe.02",
+          "1Pf.01",
+          "1Pf.02",
+          "1Pf.03",
+          "1Ps.01",
+          "1Ps.02",
+          "1SIC.01",
+          "1SIC.02",
+          "1SIC.03",
+          "1SIC.04",
+          "1TWSa.01",
+          "1TWSc.01",
+          "1TWSc.02",
+          "1TWSc.03",
+          "1TWSc.04",
+          "1TWSc.05",
+          "1TWSp.01",
+          "1TWSp.02"
+        ],
+        "mapped": [
+          "1Bp.01",
+          "1Bp.02",
+          "1Bp.03",
+          "1Bp.04",
+          "1Bs.01",
+          "1Bs.02",
+          "1Bs.03",
+          "1Cc.01",
+          "1Cm.01",
+          "1Cm.02",
+          "1Cp.01",
+          "1Cp.02",
+          "1ESp.01",
+          "1ESp.02",
+          "1ESs.01",
+          "1ESs.02",
+          "1Pe.01",
+          "1Pe.02",
+          "1Pf.01",
+          "1Pf.02",
+          "1Pf.03",
+          "1Ps.01",
+          "1Ps.02",
+          "1SIC.01",
+          "1SIC.02",
+          "1SIC.03",
+          "1SIC.04",
+          "1TWSa.01",
+          "1TWSc.01",
+          "1TWSc.02",
+          "1TWSc.03",
+          "1TWSc.04",
+          "1TWSc.05",
+          "1TWSp.01",
+          "1TWSp.02"
+        ],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "Cambridge Primary Science 0097",
+          "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/science/",
+          "edition": "September 2020 framework, first teaching September 2021",
+          "scope": "Stage 1 learning objectives; project sequence is original."
+        },
+        {
+          "title": "Cambridge-authored Stage 1 learning objectives extract",
+          "url": "https://www.pea.ae/linkfiles/Science_Primary_Framework/Stage1.pdf",
+          "edition": "September 2020 framework",
+          "scope": "Codes and strand coverage"
+        }
+      ],
+      "counts": {
+        "activities": 8,
+        "assessments": 24,
+        "questions": 32,
+        "exam_questions": 16,
+        "illustrations": 8,
+        "homework": {
+          "en": 56,
+          "ps": 56
+        },
+        "notes": {
+          "en": 8,
+          "ps": 8
+        },
+        "narration": {
+          "en": 4,
+          "ps": 2
+        }
+      }
+    },
+    "urdu": {
+      "planning_target": 12,
+      "units": [
+        {
+          "slug": "urdu-01-listen",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "spoken-directions",
+            "turns-and-introductions"
+          ],
+          "objectives": [
+            "U-01-A-01",
+            "U-01-A-02",
+            "U-01-B-04",
+            "U-01-B-06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 14,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-02-first-letters",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "read-the-row",
+            "write-the-dots"
+          ],
+          "objectives": [
+            "U-01-C-01",
+            "U-01-C-02",
+            "U-01-D-01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-03-later-letters",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "middle-groups",
+            "last-letters"
+          ],
+          "objectives": [
+            "U-01-C-01",
+            "U-01-C-02",
+            "U-01-D-01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-04-joining",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "joined-shapes",
+            "broken-joins"
+          ],
+          "objectives": [
+            "U-01-C-02",
+            "U-01-C-03",
+            "U-01-D-01"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-05-vowels",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "vowel-marks",
+            "heavy-sounds"
+          ],
+          "objectives": [
+            "U-01-C-04",
+            "U-01-C-05",
+            "U-01-E-09"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-06-blend",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "blend-and-point",
+            "notice-special-forms"
+          ],
+          "objectives": [
+            "U-01-C-03",
+            "U-01-C-06",
+            "U-01-C-08",
+            "U-01-C-09",
+            "U-01-E-10"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-07-word-meanings",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "one-many",
+            "opposite-clues"
+          ],
+          "objectives": [
+            "U-01-B-01",
+            "U-01-C-07",
+            "U-01-E-01",
+            "U-01-E-02",
+            "U-01-E-03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-08-sentences",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "name-action",
+            "end-marks"
+          ],
+          "objectives": [
+            "U-01-D-02",
+            "U-01-E-05",
+            "U-01-E-06",
+            "U-01-E-07"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-09-picture-story",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "picture-clues",
+            "story-order"
+          ],
+          "objectives": [
+            "U-01-C-06",
+            "U-01-C-12",
+            "U-01-D-02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-10-read-aloud",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "poem",
+            "prose",
+            "riddle"
+          ],
+          "objectives": [
+            "U-01-A-03",
+            "U-01-C-11",
+            "U-01-C-12",
+            "U-01-C-14"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-11-signs-and-numbers",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "signs",
+            "number-words",
+            "context"
+          ],
+          "objectives": [
+            "U-01-C-13",
+            "U-01-C-15",
+            "U-01-D-03"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "urdu-12-write-and-share",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 3,
+          "sections": [
+            "time",
+            "draft",
+            "longer-reading"
+          ],
+          "objectives": [
+            "U-01-B-02",
+            "U-01-C-10",
+            "U-01-D-04",
+            "U-01-D-05",
+            "U-01-E-04",
+            "U-01-E-08"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 3,
+            "ps": 3
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 12,
+      "topic_count": 27,
+      "reference_coverage": [
+        "U-01-A-01",
+        "U-01-A-02",
+        "U-01-A-03",
+        "U-01-B-01",
+        "U-01-B-02",
+        "U-01-B-04",
+        "U-01-B-06",
+        "U-01-C-01",
+        "U-01-C-02",
+        "U-01-C-03",
+        "U-01-C-04",
+        "U-01-C-05",
+        "U-01-C-06",
+        "U-01-C-07",
+        "U-01-C-08",
+        "U-01-C-09",
+        "U-01-C-10",
+        "U-01-C-11",
+        "U-01-C-12",
+        "U-01-C-13",
+        "U-01-C-14",
+        "U-01-C-15",
+        "U-01-D-01",
+        "U-01-D-02",
+        "U-01-D-03",
+        "U-01-D-04",
+        "U-01-D-05",
+        "U-01-E-01",
+        "U-01-E-02",
+        "U-01-E-03",
+        "U-01-E-04",
+        "U-01-E-05",
+        "U-01-E-06",
+        "U-01-E-07",
+        "U-01-E-08",
+        "U-01-E-09",
+        "U-01-E-10"
+      ],
+      "reference_check": {
+        "expected": [],
+        "mapped": [],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "Punjab Education Curriculum Training and Assessment Authority curriculum and compliance",
+          "url": "https://pectaa.edu.pk/curriculum-compliance/",
+          "edition": "Punjab SNC 2020 listing and Class I e-book index",
+          "scope": "Provincial Urdu I–V listing. Course sequence and examples are independently authored, and the Punjab listing does not establish province-wide adoption of every federal update."
+        },
+        {
+          "title": "National Curriculum Council Urdu progression grid, Grade 1 column",
+          "url": "https://ncc.gov.pk/SiteImage/Misc/files/2_%20Urdu%20-%20Progression%20Grid.pdf",
+          "edition": "NCP 2022–23 cycle; NCC curriculum site Urdu Required Standards and SLOs download",
+          "scope": "Federal learning outcomes crosswalk, including listening, speaking, reading, writing and language use. The PDF’s Grade 1 column is the source of references. Written submissions do not verify oral performance or handwriting mechanics."
+        },
+        {
+          "title": "New National Curriculum of Pakistan notification, 27 October 2026",
+          "url": "https://ncc.gov.pk/SiteImage/Misc/files/Notification%2027%20October%202026.pdf",
+          "edition": "NNCP 2026",
+          "scope": "Notification specifies implementation in Islamabad Capital Territory and federal institutions from academic year 2027–28. The notification is not cited as evidence of equivalent Punjab adoption."
+        }
+      ],
+      "counts": {
+        "activities": 12,
+        "assessments": 36,
+        "questions": 72,
+        "exam_questions": 14,
+        "illustrations": 12,
+        "homework": {
+          "en": 84,
+          "ps": 84
+        },
+        "notes": {
+          "en": 12,
+          "ps": 12
+        },
+        "narration": {
+          "en": 0,
+          "ps": 0
+        }
+      }
+    },
+    "pakistan-studies": {
+      "planning_target": 8,
+      "units": [
+        {
+          "slug": "myself",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 p. 23, My Self"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 9,
+          "exam_questions": 16,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "family-and-friends",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 p. 25, My Family and Friends"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 9,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "school-and-games",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 pp. 25, 27, Games and Rules; School"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "neighbourhood",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 p. 26, Neighbourhood"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "faith-and-courtesy",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 pp. 26, 28–29, Places of Worship; Good Manners"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "pakistan-and-flag",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 p. 27, Our Country Pakistan"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "getting-around",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 p. 28, Transportation and Traffic Rules"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "clean-and-healthy",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "SNC 2020 GK §4.1 pp. 24, 26–29, Keeping Ourselves Clean; Good Manners"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 7,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 8,
+      "topic_count": 16,
+      "reference_coverage": [
+        "SNC 2020 GK §4.1 p. 23, My Self",
+        "SNC 2020 GK §4.1 p. 25, My Family and Friends",
+        "SNC 2020 GK §4.1 p. 26, Neighbourhood",
+        "SNC 2020 GK §4.1 p. 27, Our Country Pakistan",
+        "SNC 2020 GK §4.1 p. 28, Transportation and Traffic Rules",
+        "SNC 2020 GK §4.1 pp. 24, 26–29, Keeping Ourselves Clean; Good Manners",
+        "SNC 2020 GK §4.1 pp. 25, 27, Games and Rules; School",
+        "SNC 2020 GK §4.1 pp. 26, 28–29, Places of Worship; Good Manners"
+      ],
+      "reference_check": {
+        "expected": [],
+        "mapped": [],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "PECTAA curriculum and compliance",
+          "url": "https://pectaa.edu.pk/curriculum-compliance/",
+          "edition": "Punjab listing consulted 2026-11-27",
+          "scope": "Links the Grade I–III General Knowledge curriculum under SNC 2020 and lists the Class I Waqfiyat-e-Aama textbook."
+        },
+        {
+          "title": "Single National Curriculum General Knowledge Grade I–III",
+          "url": "https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/General_Knowledge_12th_August.pdf",
+          "edition": "2020",
+          "scope": "Grade I section 4.1, pp. 23–30. The V2 Pakistan Studies title covers the civic, social and health strands. Body and senses, plants and animals, Earth and sky are cross-curricular Science objectives and require cross-course verification."
+        },
+        {
+          "title": "NNCP 2026 notification",
+          "url": "https://ncc.gov.pk/SiteImage/Misc/files/Notification%2027%20October%202026.pdf",
+          "edition": "27 October 2026",
+          "scope": "Federal 2027–28 transition for ICT and Federal Government institutions. Provincial adoption requires separate confirmation."
+        },
+        {
+          "title": "Pakistan national flag design and use",
+          "url": "https://circular.pmd.gov.pk/new/assets/circulars/circular-instructions-on-the-design-and-use-of-pakistan-flag-2025-12-16-15-01.pdf",
+          "edition": "Gazette 21 October 2025",
+          "scope": "Flag construction and use."
+        },
+        {
+          "title": "National symbols of Pakistan",
+          "url": "https://www.mofa.gov.pk/profiles/ankara-national-symbols-of-pakistan",
+          "edition": "Ministry of Foreign Affairs, undated",
+          "scope": "Flag symbolism, adoption and independence context."
+        }
+      ],
+      "counts": {
+        "activities": 8,
+        "assessments": 24,
+        "questions": 60,
+        "exam_questions": 16,
+        "illustrations": 8,
+        "homework": {
+          "en": 56,
+          "ps": 56
+        },
+        "notes": {
+          "en": 8,
+          "ps": 8
+        },
+        "narration": {
+          "en": 0,
+          "ps": 0
+        }
+      }
+    },
+    "islamiyat": {
+      "planning_target": 10,
+      "units": [
+        {
+          "slug": "quran-reading",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-A-01–05"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 10,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "quran-meaning",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-A-06–10"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "daily-words",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-A-11–14; I-01-B-12–14"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "dua-for-learning",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-A-18–22"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "tawhid",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-B-01–05"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "prayer",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-B-15–20"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "prophets",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-B-06–11; I-01-E-01–04"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "seerah",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-C-01–08"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "cleanliness",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-A-15–17; I-01-D-01–02"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        },
+        {
+          "slug": "salam",
+          "state": "published",
+          "review": "educator and fluent-speaker review pending",
+          "topics": 2,
+          "sections": [
+            "topic-1",
+            "topic-2"
+          ],
+          "objectives": [
+            "NCC Grade I Islamiyat I-01-D-03–06"
+          ],
+          "activities": 1,
+          "notes": {
+            "en": 1,
+            "ps": 1
+          },
+          "homework": {
+            "en": 7,
+            "ps": 7
+          },
+          "presentation": {
+            "en": 2,
+            "ps": 2
+          },
+          "narration": {
+            "en": 0,
+            "ps": 0
+          },
+          "assessments": 3,
+          "questions": 6,
+          "exam_questions": 0,
+          "illustrations": 1,
+          "missing_assets": [],
+          "gaps": []
+        }
+      ],
+      "examinations": 2,
+      "unit_count": 10,
+      "topic_count": 20,
+      "reference_coverage": [
+        "NCC Grade I Islamiyat I-01-A-01–05",
+        "NCC Grade I Islamiyat I-01-A-06–10",
+        "NCC Grade I Islamiyat I-01-A-11–14; I-01-B-12–14",
+        "NCC Grade I Islamiyat I-01-A-15–17; I-01-D-01–02",
+        "NCC Grade I Islamiyat I-01-A-18–22",
+        "NCC Grade I Islamiyat I-01-B-01–05",
+        "NCC Grade I Islamiyat I-01-B-06–11; I-01-E-01–04",
+        "NCC Grade I Islamiyat I-01-B-15–20",
+        "NCC Grade I Islamiyat I-01-C-01–08",
+        "NCC Grade I Islamiyat I-01-D-03–06"
+      ],
+      "reference_check": {
+        "expected": [],
+        "mapped": [],
+        "unmapped": []
+      },
+      "sources": [
+        {
+          "title": "Punjab implementation listing",
+          "url": "https://pectaa.edu.pk/curriculum-compliance/",
+          "edition": "SNC 2020 and current Punjab textbook listing",
+          "scope": "The provincial listing links Islamiyat under SNC 2020. Use the full prescribed local book and a qualified instructor for recitation."
+        },
+        {
+          "title": "NCC National Curriculum Islamiyat Grades 1–10, Standards and SLOs",
+          "url": "https://www.ncc.gov.pk/SiteImage/Misc/files/%28link%29%20Islamiyat%20%281-10%29%20-%20Required%20Standards%20and%20SLOs.pdf",
+          "edition": "NCC Grades 1–10 published PDF, Grade I pp. 16–26",
+          "scope": "Crosswalk for named Grade I SLOs. The PECTAA listing and NCC grid serve different purposes."
+        },
+        {
+          "title": "Qur’an, Al-Ikhlas 112:1",
+          "url": "https://quran.com/112/1",
+          "edition": "Canonical reference",
+          "scope": "Only the opening verse is quoted, with an original plain-language gloss."
+        },
+        {
+          "title": "Qur’an, Ta-Ha 20:114",
+          "url": "https://quran.com/20/114",
+          "edition": "Canonical reference",
+          "scope": "The prayer for knowledge at the end of the verse."
+        },
+        {
+          "title": "Sahih Muslim 223",
+          "url": "https://sunnah.com/muslim:223",
+          "edition": "Hadith reference 223",
+          "scope": "Purification and faith. The teaching is paraphrased."
+        },
+        {
+          "title": "Presidency of Religious Affairs, The Life of the Prophet Muhammad",
+          "url": "https://dijital.diyanet.gov.tr/File/Download?id=5113&path=5113_1.pdf",
+          "edition": "English teaching reference hosted by Diyanet",
+          "scope": "Makkah and the family names in the early-life topic."
+        },
+        {
+          "title": "Qur’an, Al-Fatihah 1:1–7",
+          "url": "https://quran.com/1",
+          "edition": "Canonical reference",
+          "scope": "Guidance and praise themes in the memorization topic."
+        }
+      ],
+      "counts": {
+        "activities": 10,
+        "assessments": 30,
+        "questions": 60,
+        "exam_questions": 10,
+        "illustrations": 10,
+        "homework": {
+          "en": 70,
+          "ps": 70
+        },
+        "notes": {
+          "en": 10,
+          "ps": 10
+        },
+        "narration": {
+          "en": 0,
+          "ps": 0
+        }
+      }
+    }
+  },
+  "errors": [],
+  "pending_audio": [
+    {
+      "subject": "english",
+      "unit": "english-01",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-02",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-03",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-04",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-05",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-06",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-07",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-08",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-09",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-10",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-11",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "concept",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "concept",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "concept",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "reading-and-example",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "reading-and-example",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "practice",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "practice",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "practice",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "mixed-script narration requires a compatible provider or separately sourced segments"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "adult-observation",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "english",
+      "unit": "english-12",
+      "section": "adult-observation",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-reading",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "quran-meaning",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "daily-words",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "dua-for-learning",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "tawhid",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prayer",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "prophets",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "seerah",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "cleanliness",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "islamiyat",
+      "unit": "salam",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "number-names",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-03",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-04",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-05",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-06",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-07",
+      "section": "lesson-4",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-08",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-08",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-08",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-09",
+      "section": "lesson-4",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-10",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-10",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-10",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-4",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-11",
+      "section": "lesson-4",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-12",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "mathematics",
+      "unit": "maths-13",
+      "section": "lesson-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "myself",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "family-and-friends",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "school-and-games",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "neighbourhood",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "getting-around",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "pakistan-studies",
+      "unit": "clean-and-healthy",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-02",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-03",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-04",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-05",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-06",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-07",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-1",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-1",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-2",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-2",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-3",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "science",
+      "unit": "science-08",
+      "section": "topic-3",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "spoken-directions",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "spoken-directions",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "spoken-directions",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "turns-and-introductions",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "turns-and-introductions",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-01-listen",
+      "section": "turns-and-introductions",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "read-the-row",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "read-the-row",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "read-the-row",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "write-the-dots",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "write-the-dots",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-02-first-letters",
+      "section": "write-the-dots",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "middle-groups",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "middle-groups",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "middle-groups",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "last-letters",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "last-letters",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-03-later-letters",
+      "section": "last-letters",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "joined-shapes",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "joined-shapes",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "joined-shapes",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "broken-joins",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "broken-joins",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-04-joining",
+      "section": "broken-joins",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "vowel-marks",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "vowel-marks",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "vowel-marks",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "heavy-sounds",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "heavy-sounds",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-05-vowels",
+      "section": "heavy-sounds",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "blend-and-point",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "blend-and-point",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "blend-and-point",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "notice-special-forms",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "notice-special-forms",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-06-blend",
+      "section": "notice-special-forms",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "one-many",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "one-many",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "one-many",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "opposite-clues",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "opposite-clues",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-07-word-meanings",
+      "section": "opposite-clues",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "name-action",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "name-action",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "name-action",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "end-marks",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "end-marks",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-08-sentences",
+      "section": "end-marks",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "picture-clues",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "picture-clues",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "picture-clues",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "story-order",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "story-order",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-09-picture-story",
+      "section": "story-order",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "poem",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "poem",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "poem",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "prose",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "prose",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "prose",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "riddle",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "riddle",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-10-read-aloud",
+      "section": "riddle",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "signs",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "signs",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "signs",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "number-words",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "number-words",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "number-words",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "context",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "context",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "section": "context",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "time",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "time",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "time",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "draft",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "draft",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "draft",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "longer-reading",
+      "language": "en",
+      "narrator": "bella",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "longer-reading",
+      "language": "en",
+      "narrator": "adam",
+      "reason": "source review or generation pending"
+    },
+    {
+      "subject": "urdu",
+      "unit": "urdu-12-write-and-share",
+      "section": "longer-reading",
+      "language": "ps",
+      "narrator": "mangal-paktika",
+      "reason": "source review or generation pending"
+    }
+  ]
+}
