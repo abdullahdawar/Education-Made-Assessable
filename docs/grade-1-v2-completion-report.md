@@ -77,4 +77,4 @@ See the [prioritized educator checklist](grade-1-educator-review-checklist.md) f
 
 ## Private narration checkpoint
 
-The [narration checkpoint](grade-1-narration-checkpoint.md) records the final review environment, resumable queue and validation. The [subject narration report](grade-1-narration-language-policy.md) records coverage and model provenance. The private classroom has 238 English recordings, three experimental Pashto recordings and 16 experimental Urdu excerpts. The assessment revisions and coursework totals above remain in effect.
+The [narration checkpoint](grade-1-narration-checkpoint.md) records the final review environment, resumable queue and validation. The [subject narration report](grade-1-narration-language-policy.md) records coverage and model provenance. The [current private classroom](http://127.0.0.1:5191/grades/1) retains 238 English recordings and 16 experimental Urdu excerpts. Three rejected Pashto recordings were moved out of active review and archived in the independent Lab. See the [Peshawari Pashto checkpoint](peshawari-pashto-continuation-checkpoint.md). The assessment revisions and coursework totals above remain in effect.

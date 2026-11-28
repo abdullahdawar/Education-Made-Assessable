@@ -25,7 +25,7 @@ mkdir -p "$WORK"
 
 Select scope with `--grade`, `--subject`, `--unit`, `--section`, `--language` and `--narrator`. Repeatable filters accept multiple values. Use one writer per manifest and separate overlapping generation runs. Successful jobs are recorded immediately. Repeating a command checks the cached version and byte digest, skips valid recordings, and retries missing or failed jobs. The log records duration, synthesis time, storage and per-job errors. Validation decodes each MP3 with FFmpeg. Check the exit code and job logs before registration.
 
-The lab expands numerals and mathematical expressions and applies grade pacing, pronunciation terms and regional speech rules to a derived speech string. Missing pronunciation rules can make a job fail. The Pashto provider rejects unsupported symbols and mixed-script exercises, so those sections show an unavailable state until a suitable provider is validated. Use explicit glossary entries that retain the source meaning.
+The lab expands numerals and mathematical expressions and applies grade pacing, pronunciation terms and regional speech rules to a derived speech string. Missing pronunciation rules can make a job fail. Pashto recording generation is on hold pending an approved replacement. The classroom keeps its Pashto text. Use explicit glossary entries that retain the source meaning.
 
 Use a fresh manifest when changing a profile configuration. A single import must contain only one current configuration per narrator. An updated configuration supersedes that profile's existing assets on registration. New note hashes require review again. Old files and version records remain available to local operators for audit. A preview can batch experimental and generated tracks in a dedicated development profile.
 
@@ -42,7 +42,7 @@ output/local/ema-api narration approve RECORDING_ID REVIEWER verified-language-v
 output/local/ema-api narration publish RECORDING_ID
 ```
 
-Listen to the exact asset before approval. Confirm language, voice, pronunciation, source fidelity, pacing, model terms and audio distribution rights. Pashto also needs a fluent-speaker reviewer. The current Mangal ID is permanently experimental. For a cleared model use a distinct non-experimental profile ID, generate fresh tracks, and complete review. Review provisioning binds the API to loopback and serves private no-store responses. Keep the development proxy on loopback and exclude the experimental setting from any shared or public server.
+Listen to the exact asset before approval. Confirm language, voice, pronunciation, source fidelity, pacing, model terms and audio distribution rights. Pashto also needs a fluent-speaker reviewer. Mangal Paktika is rejected and archived. Its identifier and model fingerprint are blocked during import and playback. Reconcile historical manifests before importing into a new review profile. For a cleared model use a distinct non-experimental profile ID, generate fresh tracks, and complete review. Review provisioning binds the API to loopback and serves private no-store responses. Keep the development proxy on loopback and exclude the experimental setting from any shared or public server.
 
 ## Change the model
 
@@ -64,4 +64,4 @@ EMA_DEV_PROFILE=narration-review EMA_WEB_PORT=5186 EMA_API_PORT=8186 \
 
 Open [the local classroom](http://127.0.0.1:5186/). For a new review, use `python3 narration/demo_bundle.py output/local/v2-grade-1 "$REVIEW"` to copy the bundle and resources. Scope generation to Grade 1 and units `counting`, `english-01`, and `science-01`; use `--language en` for `english-01`. Combine the three scoped JSON arrays to produce `tracks.json`. The copy enables the existing draft Science unit for local classroom testing. It contains the same notes; the canonical bundle keeps its original publication state.
 
-The [Grade 1 narration checkpoint](grade-1-narration-checkpoint.md) has the eligibility-filtered English resume command, the private Urdu pilot command, and the isolated classroom import command. The [subject language policy report](grade-1-narration-language-policy.md) has the allowed locales, model versions and review holds.
+The [Peshawari Pashto continuation checkpoint](peshawari-pashto-continuation-checkpoint.md) supersedes the old Pashto playback example. The [Grade 1 narration checkpoint](grade-1-narration-checkpoint.md) has the eligibility-filtered English resume command, the private Urdu pilot command, and the isolated classroom import command. The [subject language policy report](grade-1-narration-language-policy.md) has the allowed locales, model versions and review holds.

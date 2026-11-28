@@ -47,11 +47,9 @@ def main():
         parser.error("Select a scope before generating")
     sys.path.insert(0, str(args.lab.resolve() / "scripts"))
     from bilingual import load, save, speech_text
-    from hussain_pashto import HussainProvider
     from imageio_ffmpeg import get_ffmpeg_exe
     from narrate import KokoroProvider, fingerprint, render
     from pacing import resolve
-    from pashto_linguistics import normalize as normalize_pashto
     def validate(asset):
         subprocess.run([get_ffmpeg_exe(),"-nostdin","-v","error","-xerror","-i",str(asset),"-f","null","-"],check=True)
     if args.validate_only:
@@ -61,13 +59,22 @@ def main():
                 raise ValueError(f"Hash mismatch: {asset}")
             validate(asset)
         return 0
-    providers = {"kokoro":KokoroProvider,"hussain":HussainProvider}
+    rejected = load(POLICY.with_name("rejected-narration.json"))
+    providers = {"kokoro": KokoroProvider}
     pacing = args.lab / "configuration/pacing.json"
     dictionary = load(args.lab / "configuration/bilingual-pronunciation.json")
     profiles = load(args.profiles)
-    pashto_profiles = load(args.lab / "configuration/pashto-refinement.json")
+    if any(name in rejected["narrators"] or profile["provider"] in rejected["providers"]
+           for name, profile in profiles.items()):
+        parser.error("Requested profiles include a rejected narrator or provider")
+    if ((args.language and args.language not in {profile["language"] for profile in profiles.values()})
+            or any(name not in profiles for name in args.narrator or [])):
+        parser.error("No approved generation profile exists for the requested narrator or language")
     policy = load(POLICY)
     existing = load(args.manifest) if args.manifest.exists() else []
+    if any(row["Narrator"] in rejected["narrators"] or row["ModelVersion"] in rejected["modelVersions"]
+           for row in existing):
+        parser.error("Manifest includes rejected recordings. Reconcile it or use a fresh manifest.")
     def key(row):
         return tuple(row[k] for k in ("Grade","Subject","Unit","Section","Narrator"))
     records = {key(row):row for row in existing}
@@ -100,7 +107,7 @@ def main():
                         metadata[provider_key]=digest(encode([fingerprint(p) for p in engine.assets(selector)]))
                     model=metadata[provider_key]
                     lexicon=dictionary.get(language,{})
-                    dictionary_hash=digest(encode([lexicon, pashto_profiles] if language=="ps" else lexicon))
+                    dictionary_hash=digest(encode(lexicon))
                     settings={"bitrate":args.bitrate,"pacing":load(pacing),"adapter":RENDER_REVISION,
                               "lab_code":[fingerprint(args.lab/"scripts"/filename) for filename in
                                           ("narrate.py","pacing.py","bilingual.py","hussain_pashto.py","pashto_linguistics.py")]}
@@ -122,10 +129,6 @@ def main():
                     if provider_key not in models:
                         models[provider_key]=engine(selector)
                     spoken=speech_text(source,lexicon)
-                    if language=="ps":
-                        # Unicode formatting and model-compatible Pashto punctuation are speech-only.
-                        spoken=source.translate(str.maketrans({"·":"،","—":"،","–":"،","’":"","“":"","”":"","(": "،",")":"،",":":"،"}))
-                        spoken=normalize_pashto(spoken,lexicon,pashto_profiles,"mangal-paktika")
                     job={"text":spoken,"voice":profile["id"],"lang":"en-us" if language=="en" else language,"speed":speed,"pacing":pauses}
                     output=args.assets/rel
                     output.mkdir(parents=True,exist_ok=True)

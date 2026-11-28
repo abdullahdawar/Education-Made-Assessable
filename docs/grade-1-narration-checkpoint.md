@@ -1,5 +1,7 @@
 # Grade 1 narration checkpoint
 
+Historical checkpoint. The [Peshawari Pashto continuation checkpoint](peshawari-pashto-continuation-checkpoint.md) records the Mangal retirement and the current private review.
+
 Branch `feature/complete-grade-1-v2`. The policy and verification checkpoint is the Git commit containing this file. Its parent is `bb7e40a`, the corrected cumulative-examination checkpoint. Run `git log -1 --format='%H %s' -- docs/grade-1-narration-checkpoint.md` for the exact checkpoint commit.
 
 The private review is at [Grade 1](http://127.0.0.1:5191/grades/1). The independent comparison is at [Narration Lab](http://127.0.0.1:8766/urdu-review.html). The active classroom profile is `grade1-narration-final-review`, with its frontend on 5191 and API on 8191. An earlier private review at 5189 was preserved. Audio generation has finished. Keep the source bundles, queue, manifests, PDFs, recordings, and weights in their local directories.

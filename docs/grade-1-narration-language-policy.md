@@ -1,5 +1,7 @@
 # Grade 1 subject narration review
 
+Historical checkpoint. The [Peshawari Pashto continuation checkpoint](peshawari-pashto-continuation-checkpoint.md) records the Mangal retirement and the current private review.
+
 The canonical subject policy is `backend/cmd/api/narration-policy.json`. The backend enforces it on registration, catalog and media delivery. The classroom reads the allowed locales from the unit response. Written English and Pashto still switch independently. In English and Urdu, the narration locale stays fixed when the written presentation changes. In bilingual narration courses a learner can select English or Pashto, and the section and narrator preference behavior is retained. Computer Science inherits its policy from the same registry.
 
 The Grade 1 bundle has 166 topics and 260 required topic-language combinations before narrator variants. Each required combination has a row in the local queue. The queue tracks 426 narrator jobs with two English and two Urdu profiles and one experimental Pashto profile. Arabic guidance is a separate manual recitation queue.

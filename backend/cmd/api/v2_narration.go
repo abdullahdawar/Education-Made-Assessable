@@ -103,7 +103,7 @@ type narrationAsset struct {
 	sourceHash, assetPath, audioHash string
 }
 
-const narrationSelect = `SELECT a.id,a.section_id,n.id,n.label,n.language,a.duration,(a.status<>'published'),a.source_hash,a.path,a.audio_hash,c.subject
+const narrationSelect = `SELECT a.id,a.section_id,n.id,n.label,n.language,a.duration,(a.status<>'published'),a.source_hash,a.path,a.audio_hash,c.subject,a.model_version
  FROM v2_narration a JOIN v2_narrators n ON n.id=a.narrator_id AND n.config_hash=a.config_hash
  JOIN v2_units u ON u.id=a.unit_id JOIN v2_courses c ON c.id=u.course_id
  WHERE a.unit_id=? AND ((a.status='published' AND NOT n.experimental) OR (? AND a.status IN ('generated','under-review','approved','experimental')))`
@@ -124,11 +124,11 @@ func availableNarration(ctx context.Context, db *sql.DB, unit int64, content v2C
 	sections := narrationSections(content.Lessons)
 	for rows.Next() {
 		var a narrationAsset
-		var subject string
-		if err := rows.Scan(&a.ID, &a.Section, &a.Narrator, &a.Label, &a.Language, &a.Duration, &a.Experimental, &a.sourceHash, &a.assetPath, &a.audioHash, &subject); err != nil {
+		var subject, model string
+		if err := rows.Scan(&a.ID, &a.Section, &a.Narrator, &a.Label, &a.Language, &a.Duration, &a.Experimental, &a.sourceHash, &a.assetPath, &a.audioHash, &subject, &model); err != nil {
 			return nil, err
 		}
-		if !narrationAllowed(subject, a.Language) {
+		if !narrationAllowed(subject, a.Language) || narrationRejected(a.Narrator, model) {
 			continue
 		}
 		source := narrationSource(sections, a.Section, a.Language)
@@ -244,6 +244,7 @@ func importNarration(ctx context.Context, db *sql.DB, assets *os.Root, entries [
 	for _, entry := range entries {
 		if entry.Grade < 1 || entry.Grade > 6 || !v2Slug.MatchString(entry.Subject) || !v2Slug.MatchString(entry.Unit) ||
 			!v2Slug.MatchString(entry.Narrator) || !narrationAllowed(entry.Subject, entry.Language) ||
+			narrationRejected(entry.Narrator, entry.ModelVersion) ||
 			strings.TrimSpace(entry.Label) == "" || len(entry.Label) > 100 || entry.Duration <= 0 || entry.Duration > 86400 || !json.Valid(entry.Settings) ||
 			!narrationDigest.MatchString(entry.SourceHash) || !narrationDigest.MatchString(entry.ConfigHash) ||
 			!narrationDigest.MatchString(entry.ModelVersion) || !narrationDigest.MatchString(entry.DictionaryHash) || !narrationDigest.MatchString(entry.AudioHash) {
@@ -362,13 +363,17 @@ func changeNarrationStatus(ctx context.Context, db *sql.DB, assets *os.Root, raw
 	}
 	defer tx.Rollback()
 	var status, section, language, hash, config, current, location, digest, state string
+	var narrator, model string
 	var experimental bool
 	var raw []byte
 	if err := tx.QueryRowContext(ctx, `SELECT a.status,a.section_id,n.language,a.source_hash,a.config_hash,n.config_hash,
-  a.path,a.audio_hash,n.experimental,u.payload,u.state FROM v2_narration a JOIN v2_narrators n ON n.id=a.narrator_id
+  a.path,a.audio_hash,n.experimental,u.payload,u.state,n.id,a.model_version FROM v2_narration a JOIN v2_narrators n ON n.id=a.narrator_id
   JOIN v2_units u ON u.id=a.unit_id WHERE a.id=? FOR UPDATE`, id).Scan(&status, &section, &language, &hash, &config, &current,
-		&location, &digest, &experimental, &raw, &state); err != nil {
+		&location, &digest, &experimental, &raw, &state, &narrator, &model); err != nil {
 		return err
+	}
+	if narrationRejected(narrator, model) {
+		return errors.New("recording voice has been rejected")
 	}
 	if experimental {
 		return errors.New("experimental profiles are ineligible for approval and publication")

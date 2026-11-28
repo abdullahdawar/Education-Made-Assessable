@@ -144,6 +144,28 @@ func TestNarrationDisposableMySQL(t *testing.T) {
 	get(public, first, ps, "", 404)
 	get(review, first, ps, "bytes=5-25", 206)
 	get(review, second, locked, "", 403)
+	rejected := entries[1]
+	rejected.Narrator = rejectedNarration.Narrators[0]
+	if err = importNarration(ctx, db, root, []narrationImport{rejected}, false); err == nil {
+		t.Fatal("rejected narrator could be reimported")
+	}
+	rejected.Narrator = "renamed-pashto"
+	rejected.ModelVersion = rejectedNarration.ModelVersions[0]
+	if err = importNarration(ctx, db, root, []narrationImport{rejected}, false); err == nil {
+		t.Fatal("rejected model could be reimported under another narrator ID")
+	}
+	// Simulate an existing row created before rejection, including an alias.
+	if _, err = db.ExecContext(ctx, "UPDATE v2_narration SET model_version=? WHERE id=?", rejected.ModelVersion, ps); err != nil {
+		t.Fatal(err)
+	}
+	get(review, first, ps, "", 404)
+	tracks, err := availableNarration(ctx, db, first, content, true, 0)
+	if err != nil || len(tracks) != 1 || tracks[0].ID != en {
+		t.Fatalf("retired model appeared in review catalogue: %v, %v", tracks, err)
+	}
+	if _, err = db.ExecContext(ctx, "UPDATE v2_narration SET model_version=? WHERE id=?", hash, ps); err != nil {
+		t.Fatal(err)
+	}
 	if err = os.WriteFile(filepath.Join(storage, location), []byte("corrupted"), 0600); err != nil {
 		t.Fatal(err)
 	}

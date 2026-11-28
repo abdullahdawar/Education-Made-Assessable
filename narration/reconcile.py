@@ -38,6 +38,7 @@ def main():
     cli.add_argument("--urdu-lab",type=Path)
     args=cli.parse_args()
     policy=read(POLICY)
+    rejected=read(POLICY.with_name("rejected-narration.json"))
     bundle=read(args.bundle)
     args.output.mkdir(parents=True,exist_ok=True)
     old=read(args.previous_queue) if args.previous_queue else []
@@ -48,10 +49,13 @@ def main():
         records.extend(pilot(args.urdu_lab,args.assets,bundle))
     units={(u["subject"],u["slug"]):u for u in bundle["units"] if u["grade"]==1 and u["state"]=="published"}
     canonical={(*key,section):body for key,u in units.items() for section,body in sections(u)}
-    active,archived={},[]
+    active,archived,retired={},[],[]
     for track in records:
         key=record_key(track)
         subject,_,_,locale,_=key
+        if track["Narrator"] in rejected["narrators"] or track["ModelVersion"] in rejected["modelVersions"]:
+            retired.append({**track, "ReviewStatus": "rejected"})
+            continue
         value=canonical.get(key[:3],{}).get(locale,"")
         if locale not in policy.get(subject,[]) or not value or hash_text(value)!=track["SourceHash"]:
             archived.append(track)
@@ -66,14 +70,14 @@ def main():
                                status="verified-recitation-required"))
         for lang in policy.get(prefix[0], []):
             combinations[lang]+=1
-            for name in {"en":("bella","adam"),"ps":("mangal-paktika",),"ur":urdu_voices}[lang]:
+            for name in {"en":("bella","adam"),"ps":("replacement-pending",),"ur":urdu_voices}[lang]:
                 key=(*prefix,lang,name)
                 value=old.get(key,{})
                 category=value.get("category","")
                 if key in active:
-                    status={"en":"import-ready","ps":"experimental-available","ur":"experimental-excerpt"}[lang]
+                    status={"en":"import-ready","ps":"replacement-available","ur":"experimental-excerpt"}[lang]
                 elif lang=="ps":
-                    status="held-mixed" if category=="unsupported mixed-language" else "experimental-hold"
+                    status="replacement-voice-hold"
                 elif lang=="ur":
                     status="native-source-and-review-hold"
                 else:
@@ -83,6 +87,7 @@ def main():
     write(args.output/"import.json",bundle)
     write(args.output/"tracks.json",list(active.values()))
     write(args.output/"inactive-tracks.json",archived)
+    write(args.output/"rejected-tracks.json",retired)
     write(args.output/"excluded-jobs.json",[v for k,v in old.items() if k[3] not in policy.get(k[0],[])])
     write(args.output/"queue.json",queue)
     write(args.output/"recitation-holds.json",arabic)

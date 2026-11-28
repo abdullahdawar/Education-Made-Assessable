@@ -29,7 +29,8 @@ try {
       let playUnit=first
       let tracks=await get('/units/'+first.id+'/narration')
       assert.ok(tracks.every(t=>policy[s.slug].includes(t.language)))
-      assert.ok(tracks.filter(t=>t.language==='ps'||t.language==='ur').every(t=>t.experimental))
+      assert.ok(tracks.filter(t=>t.language==='ur').every(t=>t.experimental))
+      assert.ok(tracks.every(t=>t.language!=='ps'))
       assert.equal((await context.request.get(base+'/api/v2/units/'+second.id+'/narration')).status(),403)
       if(s.slug==='islamiyat' && !tracks.some(t=>t.language==='en')){
         await page.goto(base+'/units/'+first.id+'#lessons')
@@ -96,14 +97,10 @@ try {
         await audio.evaluate(node=>{node.currentTime=node.duration-0.05})
         await page.waitForFunction(initial=>document.querySelector('.classroom-narration select[aria-label="Section"]')?.value!==initial,startingSection)
         await active()
-        const pashto=tracks.find(track=>track.language==='ps')
-        assert.ok(pashto)
         await player.getByLabel('Narration language').selectOption('ps')
-        await section.selectOption(pashto.section)
-        await narrator.selectOption(pashto.narrator)
-        await button('Play section').click()
-        await active()
-        assert.equal(await audio.evaluate(node=>new URL(node.src).pathname),pashto.url)
+        await player.getByText('Audio is unavailable for this section.',{exact:true}).waitFor()
+        assert.equal(await audio.count(),0)
+        assert.equal(await button('Play section').count(),0)
       }
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
       console.log(`PASS ${width}px ${s.slug} policy and playback`)
