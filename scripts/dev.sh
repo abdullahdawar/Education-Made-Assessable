@@ -64,6 +64,7 @@ cleanup() {
     [[ -z $pid ]] || wait "$pid" 2>/dev/null || true
   done
   if [[ -e $lock/stop ]]; then rm -f "$lock/stop"; fi
+  rm -f "$lock/socket"
   rmdir "$lock"
   if [[ -n $runtime ]]; then
     if [[ -f $runtime/api ]]; then rm -f "$runtime/api"; fi
@@ -79,6 +80,7 @@ if (("${#runtime}" > 85)); then
   runtime=$(mktemp -d /tmp/ema-v2.XXXXXX)
 fi
 export DB_SOCKET="$runtime/mysql.sock"
+printf '%s\n' "$DB_SOCKET" >"$lock/socket"
 export DB_NAME=ema_platform_v2_dev DB_USER=ema_v2
 unset DB_ADDR
 
