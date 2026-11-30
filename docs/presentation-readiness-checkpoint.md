@@ -20,3 +20,5 @@ Base `f1757d5dbc5e766e6853317c392c7cb039b13fc1` on the existing V2 worktree. Pre
 ## Remaining work
 
 Educator review, the full Peshawari written rollout and future Urdu/Pashto voice work remain separate from meeting readiness. The public repository's historical answer-key exposure remains accessible. See [synchronisation and authentication](presentation-synchronisation.md). For the precise branch SHA, run `git rev-parse HEAD` from this checkout.
+
+Publication is pending authentication. SSH returned `Permission denied (publickey)` and HTTPS lacked a configured login. The outgoing audit and exact SSH verification and push commands are in the [synchronisation report](presentation-synchronisation.md). Current services are verified and ready on ports 5193, 8193 and 8766.

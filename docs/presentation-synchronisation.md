@@ -55,3 +55,5 @@ git ls-remote origin refs/heads/feature/presentation-readiness
 ```
 
 If you need a dedicated key, create one using `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_github_ema` after checking that the path is unused. Add only the `.pub` file in GitHub **Settings → SSH and GPG keys**. The presentation branch remains separate from main. [GitHub SSH authentication](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+
+The audited presentation payload through `9735c06` contained nine outgoing commits, 121 blobs and 87 paths. The review found no credential-shaped values, private assessment definitions in the tracked Grade 1 authoring JSON, restricted audio/models, unrelated project files or large binary additions. Student activity correct-choice fields are separate from the private assessment definitions. A read-only check also confirmed anonymous access to both historical key PDFs. HTTPS push preflight could not read a GitHub username with terminal prompts disabled. The branch stays local until authentication is restored and the outgoing range is rechecked.
