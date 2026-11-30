@@ -1,6 +1,6 @@
 # Peshawari Pashto language standard
 
-Draft for linguistic approval. This is a shared writing and narration standard for Grades 1–6. The initial review uses Grade 1 material from all six subjects.
+The written direction is approved. Individual draft passages and terminology remain subject to educator review. This is a shared writing and narration standard for Grades 1–6. The initial review uses Grade 1 material from all six subjects.
 
 ## Variety and evidence
 
@@ -32,7 +32,7 @@ Establish a reviewer-approved, source-linked pronunciation lexicon before enabli
 
 The [source inventory](peshawari-pashto-grade1-audit.json) indexes and hashes all 166 lessons. It records 22 English course topics whose presentations are identical, which the educator should inspect for protected target text versus untranslated supporting instructions. The [14 review passages](peshawari-pashto-review-passages.json) cover counting, operations, geometry, living things, plants, force, community, religious instruction and English/Urdu teaching directions. The [terminology glossary](peshawari-pashto-terminology-glossary.json) covers 50 starter entries and retains per-entry status. Approved examples should include source location, reviewer role, local variety, review date and change reason.
 
-Approve the linguistic direction in the [private comparison](http://127.0.0.1:8766/peshawari-review.html) before editing classroom assets. Then review the remaining topic text and inventory all dependent Pashto notes, worksheets, assessments, activities and labels. Regenerate affected Pashto PDFs only and verify RTL shaping, punctuation, mixed-script ordering, line wrapping, embed fonts and worksheet/answer alignment. Keep narration approval separate from written approval. The editor, validator and speech provider should all consume shared resources rather than per-component translation rules.
+Review the individual passages in the [private comparison](http://127.0.0.1:8766/peshawari-review.html) before editing classroom assets. Then review the remaining topic text and inventory all dependent Pashto notes, worksheets, assessments, activities and labels. Regenerate affected Pashto PDFs only and verify RTL shaping, punctuation, mixed-script ordering, line wrapping, embed fonts and worksheet/answer alignment. Keep narration approval separate from written approval. The editor, validator and speech provider should all consume shared resources rather than per-component translation rules.
 
 ### Selected terminology for the review
 
