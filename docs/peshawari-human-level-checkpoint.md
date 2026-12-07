@@ -1,5 +1,7 @@
 # Peshawari human-level narration checkpoint
 
+The owner subsequently approved the tested OmniVoice configuration. See the [vocabulary review and approval record](peshawari-vocabulary-review.md) for current decisions.
+
 Starting application commit `cf918e47363e1298c455c324d4d843ac1af3b2f9` on `feature/presentation-readiness`. The owner rejected the prior eSpeak diagnostics as speech candidates. The approved written language and classroom contents remain in place.
 
 - [Human-Level Narration Development Lab](http://127.0.0.1:8766/peshawari-human-level.html) opens the 81-prompt private comparison and blind-listening workflow. In the Lab, open Roots and stems for the historical controls. To run a blind session, have an operator select the passage and files, enter a pseudonymous native reviewer ID, then start blind mode before handing the screen to the reviewer.

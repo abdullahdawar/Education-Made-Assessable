@@ -1,5 +1,7 @@
 # Peshawari Pashto human-level narration development
 
+The owner subsequently approved the tested OmniVoice configuration. See the [vocabulary review and approval record](peshawari-vocabulary-review.md) for current decisions.
+
 8 December 2026. The owner again rejected the synthetic Pashto samples for unintelligibility and reaffirmed the written direction. Platform narration remains gated.
 
 ## Why the previous approach failed

@@ -5,6 +5,9 @@ The written direction is approved. Individual draft passages and terminology rem
 
 The owner reconfirmed written approval on 7 December 2026 and rejected the speech for intelligibility. See the [pronunciation correction report](peshawari-pronunciation-correction.md).
 
+
+The owner approved the tested OmniVoice Northern Pashto narration engine. The next written review concerns child-facing simplicity within the approved dialect. See the [vocabulary and licensing checkpoint](peshawari-vocabulary-review.md).
+
 ## Variety and evidence
 
 Use the Pashto of a Pakistani primary-school classroom in and around Peshawar, with north-eastern Yusufzai as the primary linguistic reference. Treat Peshawar, Mardan, Swabi and Swat usage as a range. Primary fieldwork from Mardan and Karak identifies real phonological differences, including vowel nasality, and supports distinguishing Yusufzai from Khatak. A single colloquial preference, loanword or school convention does not establish a dialect boundary. Keep a preferred form and accepted alternatives with their attestation. [Khatak–Yusufzai field study](https://onlinelibrary.wiley.com/doi/10.1111/1467-968X.12293) · [Yousafzai and Afridi contrast study](https://pscjournal.pk/index.php/pakistan/article/view/18)

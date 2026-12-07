@@ -25,7 +25,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "دانې یوه یوه وشمېرئ.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "count",
@@ -153,7 +155,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "هرې دانې ته یو ځل ګوته ونیسئ.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "math",
@@ -172,7 +176,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "دوه ډلې سره یو ځای کړئ. دې ته جمع وايي.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "math",
@@ -190,7 +196,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "څو دانې لرې کړئ. پاتې دانې وشمېرئ. دې حساب ته تفریق وايي.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "math",
@@ -352,7 +360,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "وزه، انسان او بوټی ژوندي دي.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "science",
@@ -424,7 +434,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ریښې بوټی په خاوره کې ټینګ ساتي. له خاورې اوبه اخلي.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "science",
@@ -442,7 +454,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ډنډر پاڼې او ګلونه پورته نیسي.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "science",
@@ -496,7 +510,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ټېل ورکول قوه ده. ځان ته راکاږل هم قوه ده.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "body",
@@ -669,7 +685,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "خلک چې یو بل ته نږدې اوسېږي، دا یې ګاونډ دی.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "geography",
@@ -723,7 +741,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "په جومات کې لمونځ کوو.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "religion",
@@ -759,7 +779,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "اذان چې وشي، خلک خبرېږي چې د لمانځه وخت دی.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "computer-science",
@@ -830,7 +852,9 @@
         "textbooks"
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
-      "nativeSpeakerApprovalStatus": "pending"
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "هرې دانې ته یو ځل ګوته ونیسئ.",
+      "grade1WordingStatus": "pending vocabulary review"
     },
     {
       "subject": "instruction",
@@ -904,5 +928,9 @@
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
       "nativeSpeakerApprovalStatus": "pending"
     }
-  ]
+  ],
+  "editorialStatus": {
+    "dialect": "owner-approved",
+    "childFacingVocabulary": "draft pending owner review"
+  }
 }

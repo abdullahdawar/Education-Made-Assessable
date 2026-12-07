@@ -34,7 +34,16 @@ def main():
                "everyday-11": by_id["everyday-11"]}
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--passage", choices=sources, action="append")
+    cli.add_argument("--vocabulary", action="store_true", help="Render only the fixed vocabulary review set")
     args = cli.parse_args()
+    if args.vocabulary:
+        if args.passage:
+            cli.error("--vocabulary uses its fixed set and cannot be combined with --passage")
+        rows = json.loads((ROOT / "docs/peshawari-vocabulary-samples.json").read_text())
+        sources = {row["id"]: row["simplified"] for row in rows}
+        if len(sources) != 10 or any(hashlib.sha256(row["simplified"].encode()).hexdigest() != row["speechHash"]
+                                      for row in rows):
+            raise ValueError("Vocabulary review input changed or has duplicate IDs")
     revision = subprocess.check_output(["git", "-C", RUNTIME / "src", "rev-parse", "HEAD"], text=True).strip()
     if revision != REVISION:
         raise ValueError(f"Unexpected inference runtime {revision}")
@@ -43,9 +52,9 @@ def main():
         if fingerprint(file) != expected:
             raise ValueError(f"Bad checkpoint hash for {file.name}")
 
-    directory = LAB / "samples/peshawari-human-level"
+    directory = LAB / "samples" / ("peshawari-vocabulary" if args.vocabulary else "peshawari-human-level")
     directory.mkdir(parents=True, exist_ok=True)
-    manifest = LAB / "configuration/peshawari-omnivoice.json"
+    manifest = LAB / "configuration" / ("peshawari-vocabulary-audio.json" if args.vocabulary else "peshawari-omnivoice.json")
     existing = json.loads(manifest.read_text()) if manifest.is_file() else []
     clips = list(existing)
     for passage in dict.fromkeys(args.passage or sources):
