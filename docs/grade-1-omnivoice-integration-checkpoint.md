@@ -62,3 +62,31 @@ python3 narration/grade1_omnivoice_review.py --initialize-queues
 Archive existing queue files before rebuilding them. Preserve the segment cache and raw track manifest. GitHub SSH authentication currently returns `Permission denied (publickey)`. The branch is a local checkpoint pending authenticated review of the outgoing range.
 
 The Mathematics `maths-05/lesson-1` track also passed playback at both viewport sizes. It took 459.64 seconds to render 28.24 seconds of audio and stores 226,604 bytes. The first two imported MP3s occupy 351,640 bytes in total. The local `normalization-inventory.json` records preflight results for all 94 topics. All ten staged sources pass. Among the remaining 84, 69 pass normalization alone and 15 need explicit review. Ten contain invisible controls or presentation forms and five contain values beyond the reviewed 0–20 vocabulary. A normalization pass is separate from a vocabulary or pronunciation review.
+
+## Continuation checkpoint
+
+All four representative tracks passed protected playback and English/Pashto switching at 390px and 1440px. The [live Lab progress page](http://127.0.0.1:8766/grade1-generation-progress.html) polls measured results. It reports current work, outstanding failures, private MySQL registrations, audio storage and a rolling estimate for staged topics. The estimate excludes unstaged topics and reflects the average time per finished topic. A stale indicator identifies a stopped progress monitor.
+
+The next content bundle stages ten individually rewritten normalization cases and two revised Pashto PDFs. Eight Mathematics topic revisions are held in the staging bundle because their six unit PDF packs need editable layouts or a verified replacement preserving their diagrams. Five Islamiyat cases are recorded individually in [normalization-review.json](../curriculum/grade-1-v2/peshawari/normalization-review.json) for qualified Arabic or citation review. The stage verifier checks original source hashes and runs the existing speech frontend against each proposed replacement.
+
+Run the following commands from this worktree. The original running batch predates pause-marker support. Let it finish without interruption. Later batches observe the pause marker after the current topic finishes and imports.
+
+```sh
+work=output/local/grade1-omnivoice
+nohup bash scripts/grade1-omnivoice-batch.sh queue >"$work/batch.log" 2>&1 </dev/null &
+bash scripts/grade1-omnivoice-batch.sh status
+bash scripts/grade1-omnivoice-batch.sh pause
+nohup bash scripts/grade1-omnivoice-batch.sh resume >>"$work/batch.log" 2>&1 </dev/null &
+EMA_DEMO_MODE=omnivoice bash scripts/ema-demo.sh import-omnivoice
+tail -f "$work/batch.log"
+```
+
+Resume also retries unresolved failures and skips checksum-matching tracks. If a Mac restart leaves the batch directory, verify that this batch and the Grade 1 renderer have exited using `pgrep -fl 'grade1-omnivoice-batch.sh|narration/generate.py'` before removing just `"$work/batch-running/pid"` and `"$work/batch-running/topics"` and running `rmdir "$work/batch-running"`. Keep the state directory, caches, manifests and audio.
+
+To restore the Lab monitor after restarting the Mac, copy the two files from `narration/lab/` into the existing Narration Lab and run `nohup python3 narration/grade1_progress.py --watch >"$work/progress-monitor.log" 2>&1 </dev/null &`. The classroom and Lab can be restarted with `EMA_DEMO_MODE=omnivoice bash scripts/ema-demo.sh start`.
+
+The pinned runtime has a loopback persistent server with the same 32-step default, language and seed controls. The approved configuration uses no reference audio, so there is no reference embedding to cache. The current generator already caches checked sentence WAVs and encodes once per topic. A controlled benchmark of CLI wall time, model startup, first request, warm request and PCM checksums is in `output/local/grade1-omnivoice/benchmark`. Keep the approved CLI route for classroom recordings until results and audio comparison justify a change. The benchmark runs at lower priority without stopping the active batch.
+
+GitHub rejects both the default SSH identity and an explicit attempt with the existing education identity. In the GitHub account with write access, add the public key in Settings → SSH and GPG keys. Copy only the public key with `pbcopy < ~/.ssh/id_ed25519_education.pub`. Verify with `ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_education -T git@github.com`. A successful GitHub greeting can return shell status 1. Then verify the actual repository with `GIT_SSH_COMMAND='ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_education' git ls-remote origin` before an audited push.
+
+The Science and Pakistan Studies revisions have replacement PDFs checked for text extraction and visually inspected. The staged bundle passed the structural validator with zero gaps. The local normalization continuation waits for the current batch lock to clear, then validates and imports the two eligible units into the isolated review and runs the expanded 12-topic queue. For manual continuation between batches, run `bash scripts/grade1-promote-normalization.sh` followed by `bash scripts/grade1-omnivoice-batch.sh queue`. The eight Mathematics drafts remain separate from the live bundle.
