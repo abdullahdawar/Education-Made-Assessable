@@ -5,6 +5,8 @@ import json
 import re
 import subprocess
 import sys
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 POLICY = Path(__file__).resolve().parents[1] / "backend/cmd/api/narration-policy.json"
@@ -40,6 +42,7 @@ def main():
     parser.add_argument("--section", action="append")
     parser.add_argument("--language", choices=("en", "ps"))
     parser.add_argument("--narrator", action="append")
+    parser.add_argument("--pashto-queue", type=Path, help="Source-matched Pashto review allowlist")
     parser.add_argument("--validate-only", action="store_true")
     parser.add_argument("--bitrate", type=int, choices=(48,64), default=64)
     args = parser.parse_args()
@@ -71,6 +74,10 @@ def main():
             or any(name not in profiles for name in args.narrator or [])):
         parser.error("No approved generation profile exists for the requested narrator or language")
     policy = load(POLICY)
+    pashto_queue = {tuple(row[key] for key in ("Subject", "Unit", "Section")): row["SourceHash"]
+                    for row in load(args.pashto_queue)} if args.pashto_queue else {}
+    if args.language == "ps" and (args.grade != 1 or not pashto_queue):
+        parser.error("Pashto generation requires Grade 1 and a source-matched review queue")
     existing = load(args.manifest) if args.manifest.exists() else []
     if any(row["Narrator"] in rejected["narrators"] or row["ModelVersion"] in rejected["modelVersions"]
            for row in existing):
@@ -100,6 +107,36 @@ def main():
                 try:
                     if not all(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}", part) for part in label.split("/")):
                         raise ValueError("Invalid asset path component")
+                    if profile["provider"] == "omnivoice":
+                        if unit["grade"] != 1 or pashto_queue.get((unit["subject"], unit["slug"], section)) != digest(source):
+                            continue
+                        from omnivoice import OmniVoice, SETTINGS, WEIGHTS
+                        settings = {**SETTINGS, "bitrate":args.bitrate, "segmentation":"sentence-v1",
+                                    "frontend":fingerprint(Path(__file__).with_name("peshawari.py"))}
+                        config_hash = digest(encode([profile,settings,WEIGHTS[1]]))
+                        source_hash = digest(source)
+                        rel = Path("audio")/f'grade-{unit["grade"]}'/unit["subject"]/unit["slug"]/section/language/name/digest(source_hash+config_hash)
+                        entry = dict(Grade=unit["grade"],Subject=unit["subject"],Unit=unit["slug"],Section=section,
+                                     Narrator=name,Label=profile["name"],Language=language,SourceHash=source_hash,
+                                     ConfigHash=config_hash,ModelVersion=digest(encode(WEIGHTS)),DictionaryHash=settings["frontend"],
+                                     Experimental=False,Settings=settings,Path=(rel/f"{args.bitrate}.mp3").as_posix())
+                        target = args.assets/entry["Path"]
+                        previous = records.get(key(entry), {})
+                        if previous.get("Path")==entry["Path"] and target.is_file() and previous["AudioHash"]==fingerprint(target):
+                            print(f"cached {label}", flush=True)
+                            continue
+                        if "omnivoice" not in models:
+                            models["omnivoice"] = OmniVoice(args.lab)
+                        start = time.monotonic()
+                        duration, count = models["omnivoice"].render(source,target,get_ffmpeg_exe(),args.bitrate,
+                                                                     args.manifest.parent/"segments")
+                        entry.update(Duration=duration,AudioHash=fingerprint(target),Bytes=target.stat().st_size,
+                                     GenerationSeconds=round(time.monotonic()-start,2),Segments=count,
+                                     GeneratedAt=datetime.now(timezone.utc).isoformat(),QualityStatus="technical-pass")
+                        records[key(entry)] = entry
+                        save(args.manifest,list(records.values()))
+                        print(f'{label}: {duration:.2f}s audio, {entry["GenerationSeconds"]:.2f}s elapsed', flush=True)
+                        continue
                     engine = providers[profile["provider"]]
                     selector=profile["mode"] if profile["provider"]=="kokoro" else profile["id"]
                     provider_key=(profile["provider"],selector)
@@ -139,7 +176,7 @@ def main():
                     records[key(entry)]=entry
                     save(args.manifest,list(records.values()))
                     print(f'{label}: {m["seconds"]:.1f}s audio, {m["synthesis_seconds"]:.1f}s generation, {target.stat().st_size} bytes',flush=True)
-                except (ValueError,OSError,RuntimeError,subprocess.CalledProcessError) as exc:
+                except (ValueError,OSError,RuntimeError,subprocess.CalledProcessError,subprocess.TimeoutExpired) as exc:
                     failures+=1
                     print(f"failed {label}: {exc}",file=sys.stderr,flush=True)
     return bool(failures)

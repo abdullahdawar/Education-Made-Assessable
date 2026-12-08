@@ -1,5 +1,8 @@
 # Education Made Assessable
 
+For the current private Grade 1 Peshawari Pashto classroom, local URLs and resumption commands, see the [OmniVoice integration checkpoint](docs/grade-1-omnivoice-integration-checkpoint.md).
+
+
 EMA gives primary learners a guided path from a lesson and activity to practice, feedback and the next unit. It is designed for children learning through English and Pashto written presentations, including Pakistani learners, with subject-specific narration. The classroom uses React, TypeScript and Vite, a Go REST API, and MySQL 8.
 
 The curriculum registry supports Grades 1–6. The current complete local review is Grade 1 across Mathematics, English, Science, Urdu, Pakistan Studies and Islamiyat. Computer Science begins in the Grade 4 registry. Coursework development beyond Grade 1 is planned.

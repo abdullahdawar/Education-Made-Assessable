@@ -11,6 +11,17 @@ api=http://127.0.0.1:8193
 lab_url=http://127.0.0.1:8766
 base="$root/output/local/grade1-review"
 bundle="$root/output/local/peshawari-pashto"
+web_port=5193
+api_port=8193
+if [[ ${EMA_DEMO_MODE:-} == omnivoice ]]; then
+  profile=grade1-omnivoice-review
+  state="$root/output/local/grade1-omnivoice"
+  bundle="$state"
+  web_port=5195
+  api_port=8195
+  web="http://127.0.0.1:$web_port"
+  api="http://127.0.0.1:$api_port"
+fi
 mkdir -p "$state"
 umask 077
 
@@ -55,14 +66,20 @@ start_platform() {
     test -d "$root/output/local/dev-profiles/$profile/running" || { echo 'Another service owns the configured ports.' >&2; return 1; }
     return
   fi
-  for port in 5193 8193; do
+  for port in "$web_port" "$api_port"; do
     if lsof -nPiTCP:"$port" -sTCP:LISTEN >/dev/null; then echo "Port $port is occupied." >&2; return 1; fi
   done
   for file in "$bundle/import.json" "$bundle/tracks.json"; do test -s "$file" || { echo "Missing prepared input $file." >&2; return 1; }; done
   test -d "$base/resources"
   for cmd in go node npm openssl curl; do command -v "$cmd" >/dev/null || { echo "Missing $cmd." >&2; return 1; }; done
   for bin in mysqld mysql mysqladmin; do test -x "${EMA_MYSQL_BIN:-/usr/local/mysql/bin}/$bin" || { echo 'Set EMA_MYSQL_BIN to the MySQL binary directory.' >&2; return 1; }; done
-  EMA_DEV_PROFILE="$profile" EMA_WEB_PORT=5193 EMA_API_PORT=8193 VITE_EMA_GRADE1_REVIEW=1 \
+  if [[ ${1:-} == foreground ]]; then
+    export EMA_DEV_PROFILE="$profile" EMA_WEB_PORT="$web_port" EMA_API_PORT="$api_port" VITE_EMA_GRADE1_REVIEW=1
+    export EMA_ASSETS="$base" EMA_BUNDLE="$bundle/import.json" EMA_NARRATION_MANIFEST="$bundle/tracks.json"
+    export EMA_EXPERIMENTAL_NARRATION=1
+    exec bash "$root/scripts/dev.sh" start
+  fi
+  EMA_DEV_PROFILE="$profile" EMA_WEB_PORT="$web_port" EMA_API_PORT="$api_port" VITE_EMA_GRADE1_REVIEW=1 \
     EMA_ASSETS="$base" EMA_BUNDLE="$bundle/import.json" EMA_NARRATION_MANIFEST="$bundle/tracks.json" \
     EMA_EXPERIMENTAL_NARRATION=1 nohup bash "$root/scripts/dev.sh" start </dev/null >"$state/platform.log" 2>&1 &
   local pid=$!
@@ -78,6 +95,18 @@ case "${1:-status}" in
     if [[ ${2:-} != --without-lab ]]; then check_tts; start_lab; fi
     urls
     if [[ $1 == open ]]; then open "$web/grades/1" "$lab_url/peshawari-review.html"; fi ;;
+  foreground) start_lab; urls; start_platform foreground ;;
+  import-omnivoice)
+    [[ ${EMA_DEMO_MODE:-} == omnivoice ]] || { echo 'OmniVoice review profile required.' >&2; exit 2; }
+    platform_health
+    profile_state="$root/output/local/dev-profiles/$profile"
+    read -r DB_SOCKET <"$profile_state/running/socket"
+    test -S "$DB_SOCKET"
+    export DB_SOCKET DB_NAME=ema_platform_v2_dev DB_USER=ema_v2
+    DB_PASSWORD=$(cat "$profile_state/database-password")
+    export DB_PASSWORD EMA_ASSETS="$base"
+    unset DB_ADDR
+    "$(dirname "$DB_SOCKET")/api" narration import "$bundle/ps-import.json" ;;
   stop) stop_platform; stop_lab ;;
   restart) stop_platform; bash "$0" start "${2:-}" ;;
   lab-start) start_lab ;;
@@ -91,5 +120,5 @@ case "${1:-status}" in
 
   status) platform_health && echo 'Platform ready' || echo 'Platform unavailable'; lab_health && echo 'Lab ready' || echo 'Lab unavailable'; urls ;;
   logs) for log in "$state/platform.log" "$state/lab.log"; do if [[ -f $log ]]; then tail -n 35 "$log"; fi; done ;;
-  *) echo 'Usage: ema-demo.sh start|stop|restart|status|logs|health|db-check|open|lab-start|lab-stop' >&2; exit 2 ;;
+  *) echo 'Usage: ema-demo.sh start|stop|restart|status|logs|health|db-check|open|foreground|import-omnivoice|lab-start|lab-stop' >&2; exit 2 ;;
 esac

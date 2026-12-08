@@ -1,5 +1,8 @@
 # Grade 1 subject narration review
 
+The owner approved OmniVoice for classroom use with the Peshawari Pashto configuration. The [integration checkpoint](grade-1-omnivoice-integration-checkpoint.md) records current local availability and release requirements.
+
+
 Historical checkpoint. The [Peshawari Pashto continuation checkpoint](peshawari-pashto-continuation-checkpoint.md) records the Mangal retirement and the current private review.
 
 The canonical subject policy is `backend/cmd/api/narration-policy.json`. The backend enforces it on registration, catalog and media delivery. The classroom reads the allowed locales from the unit response. Written English and Pashto still switch independently. In English and Urdu, the narration locale stays fixed when the written presentation changes. In bilingual narration courses a learner can select English or Pashto, and the section and narrator preference behavior is retained. Computer Science inherits its policy from the same registry.

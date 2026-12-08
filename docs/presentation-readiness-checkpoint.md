@@ -1,5 +1,8 @@
 # Presentation readiness checkpoint
 
+For the current local Grade 1 private classroom and independent Narration Lab review, see the [OmniVoice integration checkpoint](grade-1-omnivoice-integration-checkpoint.md).
+
+
 Base `f1757d5dbc5e766e6853317c392c7cb039b13fc1` on the existing V2 worktree. Presentation branch `feature/presentation-readiness`. The full Grade 1 bundle, approved written direction and external voice experiments are available locally. Curriculum-wide Peshawari rewrites are still pending. Existing databases and historical worktrees are preserved. See [synchronisation](presentation-synchronisation.md) and [meeting quick reference](../presentation/00_START_HERE.md).
 
 ## Local hosting and assets

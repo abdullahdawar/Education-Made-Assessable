@@ -1,5 +1,8 @@
 # Text-to-speech architecture
 
+The Grade 1 review registers the approved OmniVoice CPU preset through the existing narration provider and protected asset routes. The pretrained model and EMA’s source hashing, segmentation, audio checks and import workflow are documented in the [OmniVoice integration checkpoint](grade-1-omnivoice-integration-checkpoint.md).
+
+
 Text-to-speech converts written language to a waveform. Pretrained model parameters are learned numeric weights. EMA runs existing weights and builds the curriculum processing, validation, packaging, registration and playback around them.
 
 ```mermaid

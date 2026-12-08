@@ -1,5 +1,8 @@
 # Peshawari Pashto language standard
 
+The [terminology glossary](peshawari-pashto-terminology-glossary.json) and [classroom checkpoint](grade-1-omnivoice-integration-checkpoint.md) record the child-facing wording and its application to Grade 1.
+
+
 The written direction is approved. Individual draft passages and terminology remain subject to educator review. This is a shared writing and narration standard for Grades 1–6. The initial review uses Grade 1 material from all six subjects.
 
 

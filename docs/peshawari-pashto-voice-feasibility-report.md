@@ -1,5 +1,8 @@
 # Peshawari Pashto voice feasibility
 
+For the subsequent approval of the pinned OmniVoice voice configuration and classroom implementation status, see the [OmniVoice integration checkpoint](grade-1-omnivoice-integration-checkpoint.md).
+
+
 Private research checkpoint, 28 November 2026. Target is an adult Pakistani Peshawar-area educator speaking north-eastern Pashto in a primary classroom. Evaluate voice quality and written language independently.
 
 ## Model screening

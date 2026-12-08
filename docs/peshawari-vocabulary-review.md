@@ -1,5 +1,8 @@
 # Peshawari vocabulary and OmniVoice approval
 
+The [OmniVoice integration checkpoint](grade-1-omnivoice-integration-checkpoint.md) now tracks the use of these passages as part of complete topics in the isolated Grade 1 classroom.
+
+
 ## Recorded decisions
 
 | Area | Status |

@@ -1,5 +1,8 @@
 # Narration generation and publication
 
+For the private Grade 1 OmniVoice workflow, use the source-hashed queues and isolated MySQL import described in the [OmniVoice integration checkpoint](grade-1-omnivoice-integration-checkpoint.md).
+
+
 The canonical input is the exact localized `body` stored and shown by the V2 unit viewer. Use the published-note export or the exact imported bundle. A generation-only copy may be used in an isolated review database. Source SHA-256 checks reject assets from a different revision at import and at playback. No Lab demonstration scripts are used.
 
 ## Author a lesson
