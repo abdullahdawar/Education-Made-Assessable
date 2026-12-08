@@ -39,4 +39,5 @@ while IFS=$'\t' read -r subject unit section; do
     fi
   fi
 done <"$lock/topics"
+python3 narration/grade1_progress.py --record-batch
 exit "$failed"

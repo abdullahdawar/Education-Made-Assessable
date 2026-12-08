@@ -15,6 +15,27 @@ REVIEW = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(REVIEW)
 
 
+def legacy_layout(unit, baseline):
+    """Use the original Mathematics layouts and artwork for targeted prose changes."""
+    slug = unit["slug"]
+    if slug != "number-names" and slug not in {f"maths-{number:02d}" for number in range(3, 14)}:
+        return None
+    changed = {i: lesson["body"]["ps"] for i, (lesson, old) in
+               enumerate(zip(unit["lessons"], baseline["lessons"], strict=True), 1)
+               if lesson["body"]["ps"] != old["body"]["ps"]}
+    if slug == "number-names":
+        spec = importlib.util.spec_from_file_location("number_names_print", TOOLS / "build-number-names-pdfs.py")
+        renderer = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(renderer)
+        pages = renderer.notes_pages("ps", changed)
+    else:
+        spec = importlib.util.spec_from_file_location("maths_print", TOOLS / "build-maths-pdfs.py")
+        renderer = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(renderer)
+        pages = renderer.pages(renderer.load(int(slug[-2:])), "ps", changed)["notes"]
+    return ('<!doctype html><html lang="ps" dir="rtl"><meta charset="utf-8">'
+            f'<style>{renderer.STYLE}</style><body>{"".join(pages)}</body></html>')
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("original", type=Path)
@@ -34,7 +55,8 @@ def main():
             if [r["body"].get("ps") for r in unit["lessons"]] == [r["body"].get("ps") for r in baseline["lessons"]]:
                 continue
             resource = next((r for r in unit["resources"] if r["kind"] == "notes" and r.get("language") == "ps"),None)
-            if not resource or resource["id"] != "review-notes-ps":
+            legacy = legacy_layout(unit, baseline) if resource and resource["id"] == "ps-notes" else None
+            if not resource or (resource["id"] != "review-notes-ps" and legacy is None):
                 held.append(unit["slug"])
                 continue
             visual = next((r for r in unit["resources"] if r["kind"] == "illustration"),None)
@@ -45,7 +67,7 @@ def main():
             for topic in unit["lessons"]:
                 heading = html.escape(topic["label"]["ps"])
                 body += f"<h2>{heading}</h2>" + REVIEW.story_paragraphs(topic["body"]["ps"])
-            markup = REVIEW.page(unit["label"]["ps"],"درسي یادښتونه","ps",body)
+            markup = legacy or REVIEW.page(unit["label"]["ps"],"درسي یادښتونه","ps",body)
             revision = hashlib.sha256(markup.encode()).hexdigest()[:12]
             path = Path("resources") / "grade1-omnivoice" / f'{unit["slug"]}-{revision}.pdf'
             pdf = args.assets/path

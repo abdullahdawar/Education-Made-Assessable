@@ -1,0 +1,103 @@
+[
+  {
+    "subject": "islamiyat",
+    "unit": "quran-reading",
+    "section": "topic-1",
+    "sourceHash": "1dc71787d02853854c37b7ef44fe95b6d2ff444fdfac7cb8635253d4cad465f3",
+    "pashto": "عربي له ښي نه چپ ته لولو. ب ت ث وګوره. بڼې یې یو بل ته ورته دي. ټکي یې سره بېلوي. په بَ کې نښه پورته ده او په بِ کې لاندې ده. له وړ ښوونکي وغواړه چې هر غږ درته ووايي. بیا یې ته ووایه او ښوونکی دې واوري.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-reading",
+    "section": "topic-2",
+    "sourceHash": "b728a46580b7bf21237ee9f54725bc13d6bfe9a30fc5e9963ab51ecc4b445bbf",
+    "pashto": "قرآني قاعده له وړو ګامونو پیل کوي. له وړ ښوونکي سره تمرین وکړه. په هغه ځای ودرېږه چې ښوونکی یې درښيي. وروستي څلور سورتونه المسد، الاخلاص، الفلق او الناس دي. تلاوت په باوري مصحف یا قاعده کې وګوره.\n\nښوونکی د قلقلې او غنې غږونه درښيي. په قلقلې کې د ځینو تورو غږ لږ خوځېږي. په غنې کې غږ د پوزې له لارې راځي. یوه بېلګه واوره او له ښوونکي سره یې ووایه.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-meaning",
+    "section": "topic-1",
+    "sourceHash": "16a4ce66eb5bec8ef7617f2fd4e93416e63912b074d2f92442bdfafe19cfe0ed",
+    "pashto": "سورة اخلاص وايي چې الله یو دی. لومړی آیت یې قُلْ هُوَ ٱللَّهُ أَحَدٌ دی. په ساده ټکو یې مانا دا ده. ووایه چې الله یو دی. له وړ ښوونکي سره ټول سورت له باوري مصحف نه ولوله. په دې تمرین کې مانا زده کوو. تلاوت ښوونکی درته ګوري.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-meaning",
+    "section": "topic-2",
+    "sourceHash": "243c677f3d0c53af37fb2e667e933b638e3074bdb2665c35fa6e0edcdf429f72",
+    "pashto": "یوه لنډه کرښه واوره. له ښوونکي وروسته یې ووایه. بیا یې له کتلو پرته ووایه. که کوم غږ سخت وي، له ښوونکي یې بیا واوره. تر بلې کرښې مخکې ووایه چې څه پرې پوه شوې.\n\nالفاتحه د قرآن لومړنی سورت دی. په دې سورت کې د الله ستاینه کوو او لارښوونه ترې غواړو. الفاتحه او اخلاص له وړ ښوونکي سره کرښه په کرښه زده کړه. ښوونکی دې واوري چې یاد دې دي او سم یې وایې.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "daily-words",
+    "section": "topic-1",
+    "sourceHash": "924593d60f85c5b3ee18a5a9113e3bb71d450a424acfa0d5d3d251df6a73706a",
+    "pashto": "مسلمان چې ښه کار پیلوي، بسم الله وايي. لکه چې کتاب پرانیزي. مانا یې د الله په نوم ده. مسلمان د الله د ستاینې لپاره الحمد لله وايي. لکه چې د خوړو شکر کوي. د هر انځور لپاره سمه وینا وټاکه.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "dua-for-learning",
+    "section": "topic-2",
+    "sourceHash": "2e048be841ed96c60d72971813e4be84d9d9ea3e815a6cbc5802a9c096ccb45d",
+    "pashto": "الرحمن او الرحیم د الله له رحمت سره تړلي نومونه دي. رحمت د مهربانۍ مانا لري. الملک د پاچا مانا لري. د درېیو نومونو کارتونه جوړ کړه. له مشر سره یې ولوله او هر نوم له خپلې مانا سره یو ځای کړه.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "tawhid",
+    "section": "topic-1",
+    "sourceHash": "d66606952ecd01b6c79d2e3b16003a4221dd5e1173d01b46450ad6d1d12cd7e9",
+    "pashto": "توحید دا باور دی چې الله یو دی. الله د ټولو شیانو خالق او مالک دی. یو ماشوم تخم کرلی شي او اوبه ورکولای شي. په اسلام کې تخم چې لویېدای شي، دا د الله د پیدایښت برخه ده. د ماشوم د کار یوه بېلګه او د الله له پیدایښته یوه بېلګه ووایه."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "tawhid",
+    "section": "topic-2",
+    "sourceHash": "a8187b7e3c3e87236abbabe55f389189c1bd0c39c61de0a09220ae30624dad00",
+    "pashto": "اوبه، خواړه او هغه کسان چې زموږ خیال ساتي، نعمتونه دي. د اوبو شکر داسې هم کولای شو چې یوازې د اړتیا هومره اوبه واخلو او نل بند کړو. یو نعمت رسم کړه. ووایه چې څنګه یې ساتلی شې."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prayer",
+    "section": "topic-2",
+    "sourceHash": "50c9615ab5a949659dde8fa02bcd9f2c37e775b22aaea19fcf818f75d4ccab23",
+    "pashto": "هره ورځ پنځه لمونځونه دي. په وار یې نومونه فجر، ظهر، عصر، مغرب او عشا دي. فجر سهار دی. ظهر د غرمې شاوخوا دی. عصر ماسپښین دی. مغرب له لمر پرېوتو وروسته دی. عشا د شپې دی. هر نوم د اسمان له سم انځور سره یو ځای کړه. کره ځایي وخت دې مشر وګوري.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "seerah",
+    "section": "topic-2",
+    "sourceHash": "38fd2133875ac75c37b9c8d1159acf258193c8531988139640fafe46b3a87ef5",
+    "pashto": "الصادق د رښتیني مانا لري. الامین د امانتدار مانا لري. امانتدار د بل چا شي ته پام کوي او بېرته یې ورکوي. که پور اخیستی شی خراب شي، رښتیا ووایه. که د بل چا د رنګ لرګی درنه مات شي، په ښه خوله به څه ورته وایې؟",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "cleanliness",
+    "section": "topic-2",
+    "sourceHash": "e66c8f03cdaa278ca37f9187629336b71a97b67e9ceab5a24a53034ccfc609d0",
+    "pashto": "په وړو کارونو کې رښتینولي، مهرباني او انصاف ښودلای شو. که مېلمه د کېناستو ځای نه مومي، مرسته ورسره وکړه. که نور ماشومان کتاب سره شریکوي، خپل وار ته تم شه. یو کار ووایه چې ټولګی پاک او د ټولو لپاره ښه کړي."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "salam",
+    "section": "topic-1",
+    "sourceHash": "e94ac7ce2ac8d213a0d9f656fbece027970260d23131aedbc3e97c709a0116b6",
+    "pashto": "مسلمانان یو بل ته السَّلَامُ عَلَيْكُمْ وايي. مانا یې دا ده چې پر تاسو دې سلام وي. دا روغبړ هم دی او د سولې هیله هم ده. په کور کې له یوه خپل سره په روښانه او مهربان غږ سلام تمرین کړه.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "salam",
+    "section": "topic-2",
+    "sourceHash": "4bac0112f9779f09c3a5b9ce7813df632a93e40c562f39f096aacfb13b931b71",
+    "pashto": "د سلام یو عام ځواب وَعَلَيْكُمُ السَّلَامُ دی. مانا یې دا ده چې او پر تاسو دې سلام وي. له باوري مشر سره وار په وار تمرین وکړه. یو کس سلام وايي او بل ځواب ورکوي. څوک چې خبرې نه شي کولای، په دوستانه اشاره هم ادب ښودلای شي.",
+    "narrationHold": "Qualified listening required for preserved Arabic letters, quotations, titles or pronunciation guidance."
+  }
+]

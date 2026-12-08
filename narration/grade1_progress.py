@@ -7,7 +7,7 @@ import re
 import subprocess
 import time
 
-from grade1_omnivoice_review import LAB, LOCAL, WORK, load, save
+from grade1_omnivoice_review import LAB, LOCAL, ROOT, WORK, load, save
 
 
 def imported(clips):
@@ -46,23 +46,51 @@ def snapshot():
     queued = sum(s["queued"] for s in progress["subjects"].values())
     raw = load(WORK / "ps-tracks.json")
     registered, available = imported(raw)
-    save(LAB / "configuration/grade1-generation-progress.json", {
+    next_bundle = WORK / "next/editorial-verified.json"
+    editorial_queue = WORK / "next/ready-queue.json"
+    editorial = ROOT / "curriculum/grade-1-v2/peshawari"
+    written_only = sum(bool(row.get("narrationHold")) for path in editorial.glob("*-plain-language.json")
+                       for row in load(path))
+    reviewed = len(load(editorial_queue)) + written_only if next_bundle.exists() and editorial_queue.exists() else queued
+    data = {
         "updated": datetime.now(timezone.utc).isoformat(),
         "checkpoint": max((c["settings"]["review"]["GeneratedAt"] for c in clips), default=None),
         "subjects": progress["subjects"], "active": active, "failed": sorted(failures),
         "completed": len(raw), "validated": len(clips), "imported": registered, "available": available,
         "duration": duration, "bytes": sum(c["bytes"] for c in clips),
+        "vocabularyReviewed": reviewed,
         "realTimeFactor": wall / duration if duration else None,
         "queuedEtaSeconds": wall / len(clips) * max(0, queued - len(clips)) if clips else None,
-    })
+    }
+    save(LAB / "configuration/grade1-generation-progress.json", data)
+    return data
+
+
+def record_batch(data):
+    progress = ROOT / "docs/grade-1-omnivoice-integration-checkpoint.md"
+    marker = "<!-- latest batch snapshot -->"
+    current = progress.read_text().split(marker, 1)[0].rstrip()
+    queue = sum(subject["queued"] for subject in data["subjects"].values())
+    counts = (
+        f"Source-reviewed topics {data['vocabularyReviewed']}. Admitted jobs {queue}. "
+        f"Technically validated {data['validated']}. Imported {data['imported']}. "
+        f"Classroom-servable {data['available']}. Pending native listening {data['validated']}. "
+        f"Unresolved render failures {len(data['failed'])}."
+    )
+    updated = progress.with_suffix(".md.next")
+    updated.write_text(f"{current}\n\n{marker}\n\n## Latest batch snapshot\n\n{data['updated']} · {counts}\n")
+    updated.replace(progress)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--watch", action="store_true")
+    parser.add_argument("--record-batch", action="store_true")
     args = parser.parse_args()
     while True:
-        snapshot()
+        data = snapshot()
+        if args.record_batch:
+            record_batch(data)
         if not args.watch:
             break
         time.sleep(15)

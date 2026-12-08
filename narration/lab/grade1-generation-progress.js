@@ -22,7 +22,7 @@ async function refresh() {
     const stale = Date.now() - updated.getTime() > 45000
     stamp.textContent = `${stale ? 'Monitor offline. Last snapshot' : 'Last checked'} ${updated.toLocaleString()}`
     renderList('#overview', [
-      ['Eligible', eligible], ['Vocabulary staged', `${queued} / ${eligible}`],
+      ['Eligible', eligible], ['Vocabulary reviewed', `${data.vocabularyReviewed ?? queued} / ${eligible}`],
       ['Admitted to queue', queued], ['Generating', stale ? 'Unknown' : data.active.join(', ') || 'Idle'],
       ['Completed', data.completed], ['Technically validated', data.validated],
       ['Imported', format(data.imported)], ['Available in classroom with normal unit access', format(data.available)],

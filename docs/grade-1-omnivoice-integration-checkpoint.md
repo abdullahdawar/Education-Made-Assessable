@@ -92,3 +92,19 @@ GitHub rejects both the default SSH identity and an explicit attempt with the ex
 The Science and Pakistan Studies revisions have replacement PDFs checked for text extraction and visually inspected. The staged bundle passed the structural validator with zero gaps. The local normalization continuation waits for the current batch lock to clear, then validates and imports the two eligible units into the isolated review and runs the expanded 12-topic queue. For manual continuation between batches, run `bash scripts/grade1-promote-normalization.sh` followed by `bash scripts/grade1-omnivoice-batch.sh queue`. The eight Mathematics drafts remain separate from the live bundle.
 
 The short-prompt benchmark under active batch load measured 34.91 s for the CLI, 2.56 s for server readiness, 34.89 s for the first server request and 39.72 s for a subsequent warm request. All three outputs decoded and were 1.20 s long. The two server PCM checksums matched each other and differed from the CLI checksum. The sample indicates that synthesis dominates startup under these conditions. Keep the approved renderer in production. A broader idle benchmark and native listening comparison are needed before changing runtimes. The dashboard passed Chromium checks at both 390px and 1440px.
+
+## Full Grade 1 vocabulary pass
+
+The 69 remaining unflagged topics now have individual child-facing written revisions, validated against their source hashes. The breakdown is Mathematics 24, Science 19, Pakistan Studies 13 and Islamiyat 13. With the eight previously staged Mathematics revisions, the two other normalization revisions and the original ten topics, **89 of 94** have reviewed writing. The five original Islamiyat exceptions retain their original text and remain individually recorded in the normalization review. Ten additional Islamiyat revisions preserve Arabic and religious terminology in writing and hold synthesis for qualified listening. The verified next queue contains 79 jobs: Mathematics 35, Science 23, Pakistan Studies 16 and Islamiyat 5.
+
+The 36 updated Pashto note PDFs contain 57 pages with extractable text. The Mathematics notes use the original layout generators, including numeral grids, ten frames, arrays, and original SVG artwork. The protected-content comparison confirmed identical English and Urdu text, objectives, assessments, answer data, activities and homework resources versus the active bundle. The generated notes are new versioned files, and their prior assets remain on disk. Both curriculum structural validation and the isolated Go import dry run passed. Chromium course, progression, assessment and narration regression checks passed on the existing classroom at 390px and 1440px.
+
+The original 10-job batch retains ownership until it completes. The waiting local continuation imports the verified editorial bundle into the isolated profile and starts the 79-job queue. Each successful recording is reconciled, registered and made available as it finishes. The approved CLI and completed audio are reused. The dashboard shows the active queue and vocabulary count separately. The end of each updated batch writes a snapshot below. If the Mac restarts before promotion, follow the existing promotion and resume commands with the verified editorial bundle and caches intact.
+
+The original five Islamiyat cases are `daily-words/topic-2`, `dua-for-learning/topic-1`, `prophets/topic-1`, `seerah/topic-1` and `cleanliness/topic-1`. The ten additional written-only topics and the specific audio review condition are recorded in `curriculum/grade-1-v2/peshawari/islamiyat-plain-language.json`. Native listening is also pending for the technically validated recordings.
+
+<!-- latest batch snapshot -->
+
+## Latest batch snapshot
+
+2026-12-08T16:31:54.282221+00:00 · Source-reviewed topics 89. Admitted jobs 10. Technically validated 7. Imported 7. Classroom-servable 7. Pending native listening 7. Unresolved render failures 0.

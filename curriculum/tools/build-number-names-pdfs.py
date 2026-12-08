@@ -72,11 +72,14 @@ def page(language, heading, body, number, theme=""):
             f'<footer><span>{title}</span><bdi>{numeral(number, language)}</bdi></footer></main>')
 
 
-def notes_pages(language):
+def notes_pages(language, note_bodies=None):
     patterns = {"quick": [("dice", 5), ("frame", 8)], "estimate": [("scatter", 13)]}
     pages = []
     for index, lesson in enumerate(SOURCE["lessons"], 1):
-        content = f'<div class="box"><p>{escape(lesson["model"][language])}</p></div>'
+        model, prompt = lesson["model"][language], lesson["check"][language]
+        if note_bodies and index in note_bodies:
+            model, prompt = note_bodies[index].split("\n\n")
+        content = f'<div class="box"><p>{escape(model)}</p></div>'
         if lesson["id"] == "names":
             content += '<div class="name-grid">' + "".join(
                 f'<div><bdi>{numeral(i, language)}</bdi>{escape(name)}</div>'
@@ -85,7 +88,7 @@ def notes_pages(language):
         else:
             content += illustrations(language, patterns[lesson["id"]])
         check = tr(language, "Try it", "تمرین")
-        content += f'<div class="box sun"><h2>{check}</h2><p>{escape(lesson["check"][language])}</p></div>'
+        content += f'<div class="box sun"><h2>{check}</h2><p>{escape(prompt)}</p></div>'
         pages.append(page(language, lesson["title"][language], content, index))
     return pages
 

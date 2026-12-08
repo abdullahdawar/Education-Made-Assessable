@@ -25,7 +25,7 @@ figcaption { margin-top: 3mm; font-size: 13pt; }
 """
 
 
-def pages(pack, lang):
+def pages(pack, lang, note_bodies=None):
     title = escape(pack["title"][lang])
     ps = lang == "ps"
     grade = "لومړی ټولګی · ریاضي" if ps else "Grade 1 · Mathematics"
@@ -40,6 +40,9 @@ def pages(pack, lang):
     notes, practice = [], []
     for index, lesson in enumerate(pack["lessons"], 1):
         text = {key: escape(value[lang]) for key, value in lesson.items() if key not in ("code", "visual")}
+        if note_bodies and index in note_bodies:
+            explanation, example, practice_prompt = note_bodies[index].split("\n\n")
+            text.update(explain=escape(explanation), example=escape(example), check=escape(practice_prompt))
         artwork = ""
         if visual := lesson.get("visual"):
             encoded = b64encode((PACKS / "figures" / visual["file"]).read_bytes()).decode("ascii")

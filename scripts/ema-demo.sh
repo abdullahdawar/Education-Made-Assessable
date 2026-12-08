@@ -96,7 +96,7 @@ case "${1:-status}" in
     urls
     if [[ $1 == open ]]; then open "$web/grades/1" "$lab_url/peshawari-review.html"; fi ;;
   foreground) start_lab; urls; start_platform foreground ;;
-  import-omnivoice|import-omnivoice-content)
+  import-omnivoice|import-omnivoice-content|validate-omnivoice-content)
     [[ ${EMA_DEMO_MODE:-} == omnivoice ]] || { echo 'OmniVoice review profile required.' >&2; exit 2; }
     platform_health
     profile_state="$root/output/local/dev-profiles/$profile"
@@ -106,11 +106,13 @@ case "${1:-status}" in
     DB_PASSWORD=$(cat "$profile_state/database-password")
     export DB_PASSWORD EMA_ASSETS="$base"
     unset DB_ADDR
-    if [[ $1 == import-omnivoice-content ]]; then
+    if [[ $1 != import-omnivoice ]]; then
       candidate="$bundle/next/ready-import.json"
       test -s "$candidate"
       "$(dirname "$DB_SOCKET")/api" content validate "$candidate"
-      "$(dirname "$DB_SOCKET")/api" content import "$candidate"
+      if [[ $1 == import-omnivoice-content ]]; then
+        "$(dirname "$DB_SOCKET")/api" content import "$candidate"
+      fi
     else
       "$(dirname "$DB_SOCKET")/api" narration import "$bundle/ps-import.json"
     fi ;;
@@ -127,5 +129,5 @@ case "${1:-status}" in
 
   status) platform_health && echo 'Platform ready' || echo 'Platform unavailable'; lab_health && echo 'Lab ready' || echo 'Lab unavailable'; urls ;;
   logs) for log in "$state/platform.log" "$state/lab.log"; do if [[ -f $log ]]; then tail -n 35 "$log"; fi; done ;;
-  *) echo 'Usage: ema-demo.sh start|stop|restart|status|logs|health|db-check|open|foreground|import-omnivoice|import-omnivoice-content|lab-start|lab-stop' >&2; exit 2 ;;
+  *) echo 'Usage: ema-demo.sh start|stop|restart|status|logs|health|db-check|open|foreground|import-omnivoice|import-omnivoice-content|validate-omnivoice-content|lab-start|lab-stop' >&2; exit 2 ;;
 esac
