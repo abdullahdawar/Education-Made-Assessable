@@ -18,22 +18,35 @@ async function refresh() {
     const subjects = Object.entries(data.subjects)
     const eligible = subjects.reduce((total, [, subject]) => total + subject.eligible, 0)
     const queued = subjects.reduce((total, [, subject]) => total + subject.queued, 0)
+    const stateTotals = Object.values(data.inventory ?? {}).reduce((result, row) => {
+      for (const [state, count] of Object.entries(row)) result[state] = (result[state] ?? 0) + (count ?? 0)
+      return result
+    }, {})
     const updated = new Date(data.updated)
     const stale = Date.now() - updated.getTime() > 45000
     stamp.textContent = `${stale ? 'Monitor offline. Last snapshot' : 'Last checked'} ${updated.toLocaleString()}`
     renderList('#overview', [
       ['Eligible', eligible], ['Vocabulary reviewed', `${data.vocabularyReviewed ?? queued} / ${eligible}`],
-      ['Admitted to queue', queued], ['Generating', stale ? 'Unknown' : data.active.join(', ') || 'Idle'],
+      ['Admitted jobs including finished work', queued],
+      ['Waiting in active queue', stateTotals.queued ?? 0],
+      ['Prepared for import and queue admission', stateTotals.awaiting_import ?? 0],
+      ['Qualified-review holds', stateTotals.held ?? 0],
+      ['Generating', stale ? 'Unknown' : data.active.join(', ') || 'Idle'],
       ['Completed', data.completed], ['Technically validated', data.validated],
       ['Imported', format(data.imported)], ['Available in classroom with normal unit access', format(data.available)],
       ['Failures awaiting retry', data.failed.join(', ') || 'None'], ['Pending native listening', data.validated],
       ['Average CPU wall time per second of audio', data.realTimeFactor == null ? 'Unavailable' : `${data.realTimeFactor.toFixed(1)} s`],
       ['Estimated compute for outstanding queued topics', readable(data.queuedEtaSeconds)],
-      ['Unstaged topics excluded from estimate', eligible - queued],
+      ['Estimated compute for all eligible jobs outside review holds', readable(data.fullEtaSeconds)],
       ['Audio duration', readable(data.duration)], ['Validated MP3 storage', `${(data.bytes / 1048576).toFixed(2)} MiB`],
       ['Last completed recording', data.checkpoint ? new Date(data.checkpoint).toLocaleString() : 'None'],
     ])
-    renderList('#subjects', subjects.map(([name, s]) => [name.replaceAll('-', ' '), `${s.validated} validated · ${s.queued} staged · ${s.eligible} eligible`]))
+    renderList('#subjects', subjects.map(([name, s]) => {
+      const states = data.inventory?.[name]
+      const playback = states?.playable == null ? 'playback unavailable' : `${states.playable} playable`
+      const details = states ? ` · ${states.queued ?? 0} waiting · ${states.running ?? 0} running · ${states.held ?? 0} held` : ''
+      return [name.replaceAll('-', ' '), `${s.eligible} eligible · ${s.validated} validated · ${playback}${details}`]
+    }))
   } catch (error) {
     stamp.textContent = error.message
   }

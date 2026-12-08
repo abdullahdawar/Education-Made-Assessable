@@ -103,8 +103,21 @@ The original 10-job batch retains ownership until it completes. The waiting loca
 
 The original five Islamiyat cases are `daily-words/topic-2`, `dua-for-learning/topic-1`, `prophets/topic-1`, `seerah/topic-1` and `cleanliness/topic-1`. The ten additional written-only topics and the specific audio review condition are recorded in `curriculum/grade-1-v2/peshawari/islamiyat-plain-language.json`. Native listening is also pending for the technically validated recordings.
 
+## Handoff and exact inventory
+
+The active batch is left running. The waiting continuation publishes the verified content to the private classroom on port 5195 only after the current batch lock clears, then starts the 79-job queue. The Lab reconciles that queue and its 15 held topics against all 94 current lesson identities. It distinguishes jobs waiting for content import from jobs waiting for the renderer, and includes an approximate wall-time estimate for the full unheld workload. Duplicate identities and mismatched source hashes fail reconciliation. Classroom availability requires the exact database topic, current Pashto source hash, narrator configuration and recorded audio digest.
+
+The [single Islamiyat review document](grade-1-islamiyat-narration-exceptions.md) contains the exact 15 Pashto passages, EMA English teaching counterparts, citations and individual approval questions. All 15 remain outside the renderer queue. The other 79 jobs can complete independently.
+
+After the handoff, the scheduled checks cover the original classroom and playback regressions and a separate browser test for the new text and PDF bytes across the four Pashto-enabled subjects. From this worktree, the targeted check can also be rerun with:
+
+```sh
+EMA_CHROME_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' \
+  node frontend/tests/browser/grade1-pashto-publication.mjs
+```
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
 
-2026-12-08T16:31:54.282221+00:00 · Source-reviewed topics 89. Admitted jobs 10. Technically validated 7. Imported 7. Classroom-servable 7. Pending native listening 7. Unresolved render failures 0.
+2026-12-08T16:40:17.742708+00:00 · Source-reviewed topics 89. Admitted jobs 10. Technically validated 8. Imported 8. Classroom-servable 8. Pending native listening 8. Unresolved render failures 0.
