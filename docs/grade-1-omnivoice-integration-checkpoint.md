@@ -60,3 +60,5 @@ python3 narration/grade1_omnivoice_review.py --initialize-queues
 ```
 
 Archive existing queue files before rebuilding them. Preserve the segment cache and raw track manifest. GitHub SSH authentication currently returns `Permission denied (publickey)`. The branch is a local checkpoint pending authenticated review of the outgoing range.
+
+The Mathematics `maths-05/lesson-1` track also passed playback at both viewport sizes. It took 459.64 seconds to render 28.24 seconds of audio and stores 226,604 bytes. The first two imported MP3s occupy 351,640 bytes in total. The local `normalization-inventory.json` records preflight results for all 94 topics. All ten staged sources pass. Among the remaining 84, 69 pass normalization alone and 15 need explicit review. Ten contain invisible controls or presentation forms and five contain values beyond the reviewed 0–20 vocabulary. A normalization pass is separate from a vocabulary or pronunciation review.
