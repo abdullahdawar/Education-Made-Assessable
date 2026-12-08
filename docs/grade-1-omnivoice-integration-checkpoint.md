@@ -124,6 +124,21 @@ The post-import Chromium tests passed on both 390px and 1440px viewports. In all
 
 The approved CLI is still active. The rolling forecast covers the 69 outstanding jobs outside the 15 Islamiyat holds. Completed jobs continue to be checked against current note text and the isolated MySQL associations. Each technically validated topic still awaits native listening.
 
+## Unattended completion
+
+The expanded batch remains under its existing Bash owner and uses the approved CLI. The wrapper's original line-30 error occurred after the final MP3 and database import. A minimal throwaway Bash fixture reproduced a trailing command fragment after an in-place edit of a running script. The historical log and changes to the live script are consistent with the same read-offset problem. The subsequent handoff completed and reused the previous audio. Do not edit a wrapper file while Bash is reading it.
+
+If a future interruption requires an authorized resume, follow the existing PID and stale-lock checks first. To insulate the new Bash process from later edits without changing the wrapper or renderer, launch it with its script body captured at startup:
+
+```sh
+nohup bash -c "$(cat scripts/grade1-omnivoice-batch.sh)" scripts/grade1-omnivoice-batch.sh resume \
+  >>output/local/grade1-omnivoice/batch.log 2>&1 </dev/null &
+```
+
+The completion observer is independent of the renderer. It refreshes a private consolidated listening pack and progress checkpoint whenever another recording validates or imports. If the wrapper has exited with technically validated assets that still need import, the observer replays only the existing private manifest. It never starts synthesis. After the batch lock is released and exactly 79 tracks match the live classroom, it runs the final suite and writes its per-check logs, report and inventory in `output/local/grade1-omnivoice/completion`. The final delivery test checks each live Pashto lesson hash, downloads and hashes each audio file under normal progression, and confirms direct audio remains protected. Use the separate [Islamiyat exceptions review](grade-1-islamiyat-narration-exceptions.md) for the 15 held passages.
+
+To restore just the observer after a restart, run `nohup python3 narration/grade1_completion.py --watch >>output/local/grade1-omnivoice/completion-watch.log 2>&1 </dev/null &`. The single-operator observer lock prevents overlapping verification. Reuse the original batch cache and completed manifests.
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
