@@ -116,8 +116,16 @@ EMA_CHROME_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' \
   node frontend/tests/browser/grade1-pashto-publication.mjs
 ```
 
+## Verified local handoff
+
+The original ten recordings completed and were registered. Its wrapper logged a shell error after the final recording and import. The separate handoff acquired the released lock, validated and imported all 63 units, and started the 79-job queue. It reused the existing ten files by hash. No recording had to be repeated.
+
+The post-import Chromium tests passed on both 390px and 1440px viewports. In all four Pashto-enabled subjects, the UI showed the exact revised Pashto text and the downloaded note PDF matched the staged file hash. All six subjects passed the classroom, assessment and progression suite. The four bilingual courses passed Pashto playback, English switching and locked-audio checks. The original 36 revised note PDFs and 57 pages remain in the private asset store.
+
+The approved CLI is still active. The rolling forecast covers the 69 outstanding jobs outside the 15 Islamiyat holds. Completed jobs continue to be checked against current note text and the isolated MySQL associations. Each technically validated topic still awaits native listening.
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
 
-2026-12-08T16:40:17.742708+00:00 · Source-reviewed topics 89. Admitted jobs 10. Technically validated 8. Imported 8. Classroom-servable 8. Pending native listening 8. Unresolved render failures 0.
+2026-12-08T16:54:08.247417+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 10. Imported 10. Classroom-servable 10. Pending native listening 10. Unresolved render failures 0.
