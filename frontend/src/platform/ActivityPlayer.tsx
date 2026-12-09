@@ -5,6 +5,7 @@ import { gridPosition } from '../mathsTiles'
 import type { Direction } from '../mathsTiles'
 
 const specializedActivities = {
+  'place-value-workshop': lazy(() => import('../games/PlaceValueWorkshop')),
   'counting-adventure': lazy(() => import('../games/CountingAdventure').then(module => ({ default: module.CountingAdventure }))),
   'number-explorer': lazy(() => import('../games/NumberExplorer').then(module => ({ default: module.NumberExplorer }))),
   'shape-sorter': lazy(() => import('../games/ShapeSorter').then(module => ({ default: module.ShapeSorter }))),

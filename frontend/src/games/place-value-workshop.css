@@ -1,0 +1,27 @@
+.place-value-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+.place-value-board fieldset {
+  min-inline-size: 0;
+  border: 1px solid #a3b5ac;
+  border-radius: .75rem;
+  background: #f1f8f3;
+}
+.place-value-workshop button { min-height: 44px; margin: .2rem; }
+.place-value-blocks {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: .25rem;
+  min-height: 4.5rem;
+}
+.place-value-blocks span { border-radius: .15rem; border: 1px solid #315744; }
+.place-value-blocks .ten {
+  width: .7rem;
+  height: 3.8rem;
+  background: repeating-linear-gradient(#53ae87 0 8%, #315744 8% 10%);
+}
+.place-value-blocks .one { width: .72rem; height: .72rem; background: #ffc96e; }
+.place-value-actions { display: flex; flex-wrap: wrap; }

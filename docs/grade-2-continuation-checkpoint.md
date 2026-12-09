@@ -1,0 +1,41 @@
+# Grade 2 continuation checkpoint
+
+Development branch `feature/complete-grade-2-v2` starts from `f1a2795997ac2f17d734da0f43b1a1bb8a693651`. The canonical `EMA.code-workspace` includes this worktree, the Grade 1 application and the separate Narration Lab. Grade 2 uses review profile `grade2-review`, frontend 5196 and API 8196. Its JSON, PDFs, private assessments and queue are in this worktree’s ignored `output/local/grade2-*` directories. Existing Grade 1 processes and storage remain in their original worktree.
+
+## Implemented curriculum coverage
+
+| Subject and unit | Lesson | Objective and reference | Grade 1 prerequisite | Game and rounds | Homework | Assessment | Narration |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mathematics · Tens and ones | Bundles and loose pieces | Explain place value and represent two-digit numbers with bundles and loose pieces. Cambridge 0096 2Np.01–02. | Build a group of ten and count individual items. | Place Value Workshop, build a model and add a ten. | Build and label, compare digit values. | Unit slots 1–3 combine numeric and teacher-marked reasoning. | English and Pashto candidates. |
+| Mathematics · Tens and ones | Zero keeps a place | Explain what a zero in the ones place means. Cambridge 0096 2Np.01. | Read and represent zero. | Build a multiple of ten with an empty ones column. | Show seventy and explain the zero. | Unit slots 2 and 3 include number and place-value evidence. | English and Pashto candidates. |
+| Mathematics · Tens and ones | Trade without changing the total | Regroup ten ones into a ten and explain conservation. Cambridge 0096 2Np.02. | Count equal sets and compare totals. | Trade loose pieces in two different configurations. Seven rounds across the unit. | Model a trade and find equivalent representations. | Unit slots 2 and 3 include regrouping evidence. | English and Pashto candidates. |
+
+The initial unit contains three bilingual topics, one original diagram, one interactive manipulatives game, two lecture PDFs, seven distinct homework worksheets in each presentation, three private digital assessments and six source-hashed narration candidates. Pashto narration candidates require normalization review. The reader can add or remove blocks, exchange ten ones, check a construction, ask for a hint, reset and replay. The game has no influence on progression.
+
+## Source verification and outstanding curriculum
+
+- Mathematics objectives above come from the Stage 2 0096 framework, place value section. Complete the rest of the Stage 2 objective crosswalk before setting course totals or writing cumulative exams. [Cambridge Mathematics programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/mathematics/) · [Cambridge-issued framework, hosted copy](https://anancambridge.com/cam/Primary/0096%20Primary%20Mathematics%20Curriculum%20Framework%202020_tcm142-592530%20%281%29.pdf#page=24)
+- English and Science use programmes 0058 and 0097. Verify each Stage 2 objective against the framework before publishing alignments. [Cambridge Primary curriculum](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/) · [Cambridge framework access information](https://help.cambridgeinternational.org/hc/en-gb/articles/360000048198-What-are-the-Cambridge-Primary-curriculum-frameworks)
+- Urdu and Islamiyat need the individual Grade II objectives and confirmation of the applicable provincial edition. [NCC Urdu guidelines](https://ncc.gov.pk/Detail/NjIxZDc5ZjMtMmY2Yi00ZmJkLTk5MDctNTUyMzgwNmZhMTNk) · [NCC Islamiyat guidelines](https://ncc.gov.pk/Detail/ZmFmNTZhMDEtNjBjYy00ZmIyLThhYTctMTg5YmMzNWRkNjkz) · [PECTAA implementation listing](https://pectaa.edu.pk/curriculum-compliance/)
+- EMA’s Pakistan Studies course will map to the Grade 2 social-studies and citizenship portion of General Knowledge. Confirm applicability of the new World Around Us framework against the chosen provincial adoption before locking the matrix. [NCC General Knowledge Grade 2](https://ncc.gov.pk/Detail/MmFkODE1ZjEtMTMxYi00N2U1LWJlYjQtMTA0ZWQxYzVmMzRi) · [NCC World Around Us framework](https://ncc.gov.pk/SiteImage/Misc/files/WAU%20Grade%20%28I-III%29.pdf)
+
+Five subjects need authored units and the initial Mathematics unit does not complete its course. No cumulative exams or Grade 2 audio have been generated. Remaining work includes the full coverage matrix, additional units and games, educator and language review, 12 cumulative exams, and full-course progression and audio acceptance. Urdu presentation and right-to-left teaching resources need explicit implementation and testing with the existing bilingual content and assessment contracts.
+
+## Continue locally
+
+The builder needs this worktree’s private `output/local/grade2-private/mathematics.json`. Preserve it outside Git. It stops if a unit has no private assessments.
+
+```sh
+python3 curriculum/tools/build-grade-2-review.py \
+  --playwright "$PWD/../Education-Made-Assessable-platform-v2/output/local/browser-tools" \
+  --chrome '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+work="$PWD/output/local/grade2-review"
+EMA_DEV_PROFILE=grade2-review EMA_WEB_PORT=5196 EMA_API_PORT=8196 \
+  EMA_ASSETS="$work" EMA_BUNDLE="$work/import.json" bash scripts/dev.sh start
+```
+
+Use the [Grade 2 classroom](http://127.0.0.1:5196/grades/2) and [Mathematics](http://127.0.0.1:5196/courses/9). Do not run a second OmniVoice batch while the Grade 1 renderer is active.
+
+## First-unit validation
+
+The isolated Go import accepted the unit. Go tests and vet, frontend tests, lint and the production build passed. Chromium at 390px and 1440px completed all seven rounds, tested retry and hint feedback, verified replay, checked Pashto RTL and downloaded both note PDFs. The test also checked seven homework links in each language and verified that all three assessment payloads exclude private answer and rubric fields. All 16 PDFs contained extractable text on 17 pages. The representative rendered notes preserved the original place-value diagram. A second published unit is needed to exercise the complete Grade 2 unlocking path.

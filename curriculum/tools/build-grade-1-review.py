@@ -69,7 +69,7 @@ def english_topics(unit):
 
 def materialize(unit, authored, output, jobs):
     unit["resources"] = list(unit.get("resources") or [])
-    directory = Path("resources") / f'grade-1-{unit["slug"]}-review'
+    directory = Path("resources") / f'grade-{unit["grade"]}-{unit["slug"]}-review'
     (output / directory).mkdir(parents=True, exist_ok=True)
 
     def asset(kind, key, label, name, lang=None):

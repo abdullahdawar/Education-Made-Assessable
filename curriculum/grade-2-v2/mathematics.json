@@ -1,0 +1,118 @@
+{
+  "units": [
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "place-value-workshop",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Tens and ones to ninety-nine",
+        "ps": "تر نهه نوي پورې لسګونه او یوګونه"
+      },
+      "description": {
+        "en": "Build two-digit numbers, explain each digit, and exchange ten ones for one ten.",
+        "ps": "دوه عددي شمېرې جوړې کړئ. د هر عدد ارزښت ووایئ. لس یوګونه په یوه لسګون بدل کړئ."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain the value of each digit, including zero in the ones place.",
+            "ps": "د هر عدد ارزښت ووایئ. د یوګونو په ځای د صفر مانا هم ووایئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Np.01"
+        },
+        {
+          "label": {
+            "en": "Build and regroup two-digit numbers using tens and ones.",
+            "ps": "شمېرې له لسګونو او یوګونو جوړې کړئ. بیا یې ډلې بدلې کړئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Np.02"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "bundles",
+          "label": {
+            "en": "Bundles and loose pieces",
+            "ps": "د لسو ډلې او جلا دانې"
+          },
+          "body": {
+            "en": "You already know how to make a group of ten. A shopkeeper can tie ten pencils into one bundle. Three bundles and four loose pencils make thirty-four. The three in thirty-four stands for thirty because it is in the tens place. The four stands for four ones.\n\nBuild two bundles and six loose pencils with marks on paper. Say the number and explain what each digit is worth.",
+            "ps": "تاسو د لسو دانو ډله جوړولی شئ. دوکاندار لس پنسلونه سره تړي. درې ډلې او څلور جلا پنسلونه څلور دېرش کېږي. درې د لسګونو په ځای کې دی او دېرش ښيي. څلور د څلورو یوګونو مانا لري.\n\nپر کاغذ دوه ډلې او شپږ جلا پنسلونه رسم کړئ. شمېر ووایئ. بیا ووایئ چې هر عدد څه ښيي."
+          }
+        },
+        {
+          "id": "zero",
+          "label": {
+            "en": "Zero keeps a place",
+            "ps": "صفر ځای ساتي"
+          },
+          "body": {
+            "en": "Five bundles and no loose pencils make fifty. The five records five tens. The zero tells you there are no loose ones. If we remove it and write five, we record just five ones.\n\nDraw six bundles and no loose pencils. Write the number and explain why its last digit is zero.",
+            "ps": "پنځه ډلې چې جلا پنسل ورسره نه وي، پنځوس کېږي. پنځه د پنځو لسګونو مانا لري. صفر وايي چې یوګونه نشته. که صفر لرې کړو او یوازې پنځه ولیکو، یوازې پنځه یوګونه ښیو.\n\nشپږ ډلې رسم کړئ او جلا پنسل مه رسموئ. شمېر ولیکئ. ووایئ چې وروستی عدد ولې صفر دی."
+          }
+        },
+        {
+          "id": "trade",
+          "label": {
+            "en": "Trade without changing the total",
+            "ps": "ډلې بدلې کړئ، ټول شمېر هماغه دی"
+          },
+          "body": {
+            "en": "Start with four bundles and thirteen loose pencils. Tie ten loose pencils into a new bundle. Now there are five bundles and three loose pencils. Both displays show fifty-three. No pencil was added or taken away.\n\nTry it with seven bundles and twelve loose pencils. Draw before and after the trade. Explain why both pictures show the same number.",
+            "ps": "له څلورو ډلو او دیارلسو جلا پنسلونو پیل وکړئ. لس جلا پنسلونه سره وتړئ. اوس پنځه ډلې او درې جلا پنسلونه دي. دواړه بڼې درې پنځوس ښيي. هېڅ پنسل مو زیات یا کم نه کړ.\n\nله اوو ډلو او دولسو جلا پنسلونو سره تمرین وکړئ. د بدلولو مخکې او وروسته انځور رسم کړئ. ووایئ چې ولې دواړه انځورونه هماغه شمېر ښيي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "build-bundles",
+          "type": "specialized",
+          "component": "place-value-workshop",
+          "title": {
+            "en": "Place Value Workshop",
+            "ps": "د لسګونو کارځای"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three bundles of ten and four loose pieces",
+          "ps": "درې د لسو ډلې او څلور جلا دانې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\"><rect width=\"300\" height=\"130\" rx=\"10\" fill=\"#eff8ef\"/><rect x=\"25\" y=\"15\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"25\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"35\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"45\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"55\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"65\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"75\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"85\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"95\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"25\" y=\"105\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"15\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"25\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"35\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"45\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"65\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"75\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"85\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"95\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"48\" y=\"105\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"15\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"25\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"35\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"45\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"55\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"65\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"75\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"85\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"95\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"71\" y=\"105\" width=\"16\" height=\"9\" rx=\"2\" fill=\"#379874\"/><rect x=\"175\" y=\"60\" width=\"19\" height=\"19\" rx=\"3\" fill=\"#d78519\"/><rect x=\"201\" y=\"60\" width=\"19\" height=\"19\" rx=\"3\" fill=\"#d78519\"/><rect x=\"227\" y=\"60\" width=\"19\" height=\"19\" rx=\"3\" fill=\"#d78519\"/><rect x=\"253\" y=\"60\" width=\"19\" height=\"19\" rx=\"3\" fill=\"#d78519\"/><path d=\"M140 15v100\" stroke=\"#577264\" stroke-dasharray=\"4 3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw five bundles and six loose pencils. Write the number and point to its tens digit.",
+          "ps": "پنځه ډلې او شپږ جلا پنسلونه رسم کړئ. شمېر ولیکئ او د لسګونو عدد وښیئ."
+        },
+        {
+          "en": "Show seventy with bundles. Explain why it needs a zero.",
+          "ps": "اویا په ډلو وښیئ. ووایئ چې ولې صفر پکار دی."
+        },
+        {
+          "en": "Show sixty-three in a place value chart. Write the value of each digit.",
+          "ps": "درې شپېته د لسګونو او یوګونو په جدول کې وښیئ. د هر عدد ارزښت ولیکئ."
+        },
+        {
+          "en": "Draw eighty-six and sixty-eight. Explain how moving a digit changes its value.",
+          "ps": "شپږ اتیا او اته شپېته رسم کړئ. ووایئ چې د عدد ځای بدل شي، ارزښت یې څنګه بدلېږي."
+        },
+        {
+          "en": "A bag has two bundles and fourteen loose pencils. Draw the bag before and after making another bundle.",
+          "ps": "په کڅوړه کې دوه ډلې او څوارلس جلا پنسلونه دي. د بلې ډلې جوړولو مخکې او وروسته یې رسم کړئ."
+        },
+        {
+          "en": "Find two different ways to show ninety-one with bundles and loose pencils. Explain why the total stays the same.",
+          "ps": "یو نوي په ډلو او جلا پنسلونو په دوو لارو وښیئ. ووایئ چې ټول شمېر ولې هماغه وي."
+        },
+        {
+          "en": "Make a puzzle for a friend. Give the value of the tens digit and a clue about the ones. Draw a model to check the answer.",
+          "ps": "ملګري ته یوه معما جوړه کړئ. د لسګونو ارزښت او د یوګونو اشاره ورکړئ. د ځواب د کتلو لپاره انځور رسم کړئ."
+        }
+      ]
+    }
+  ]
+}
