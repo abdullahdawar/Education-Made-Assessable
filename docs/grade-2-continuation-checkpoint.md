@@ -61,3 +61,24 @@ Unit 2 is [Order, position and rounding](http://127.0.0.1:5196/units/2#lessons).
 Chromium at 390px and 1440px confirmed the initial lock, protected direct text and PDF URLs, draft and abandonment behavior, and that repeating a finalized assessment does not count twice. Two distinct submissions unlock Unit 2. The third test and all games and homework are optional for the unlock. Both completed and newly unlocked units remain accessible. The browser run checked all seven Number Trail rounds, touch and keyboard operation, retry, hints, replay, RTL and the protected assessment payload. Thirty-two PDFs contain 35 extractable pages, with representative note pages inspected. Frontend tests, lint and production build passed, as did Go tests and vet.
 
 Continue with Unit 3, Number patterns to one hundred, and implement the remaining ten units after it. The cumulative examinations and educator and language reviews remain open. Full objective-level verification for the other five subjects remains open.
+
+## Number patterns and operations expansion
+
+Grade 2 Mathematics now has four authored units. The existing units and their PDFs were preserved. Unit 3, [Number Patterns to One Hundred](http://127.0.0.1:5196/units/3#lessons), adds 2Nc.01–06 and 2Ni.01. Its Number Explorer supports visual dot recognition, estimates checked against the exact count, pair construction and forward and backward patterns. Unit 4, [Addition and Subtraction](http://127.0.0.1:5196/units/4#lessons), adds 2Ni.02–04. Its Part–Whole Lab builds and compares bars, reverses joining by subtraction and separates an estimate from an exact difference. Both games have seven rounds.
+
+| Current inventory | Total |
+| --- | ---: |
+| Published review units | 4 of 13 |
+| Stage 2 content objectives with coursework | 15 of 48 |
+| Bilingual topics | 13 |
+| Original diagrams | 4 |
+| Games and configurations | 4 games, 28 rounds |
+| Lecture note PDFs | 8 |
+| Homework PDFs | 56, 28 per language |
+| Private unit assessments | 12 |
+| Source-hashed narration candidates | 26 |
+| Cumulative examinations | 0 of 2 |
+
+The Grade 2 isolated import accepted all four units. Browser regression exercises the seven rounds on mobile and desktop, feedback, hints, replay, touch, keyboard and Pashto RTL, and checks that Unit 3 and Unit 4 text and resources begin locked. The tests use normal final submissions to unlock each unit and verify protected assessment payloads. Frontend tests, lint, build, Go tests, vet and disposable MySQL tests passed. All 13 Pashto scripts passed the existing speech-text preflight. Native language and educator review remain pending. No Grade 2 audio was rendered.
+
+The next unit is Arrays, Groups and Sharing. Verify its three objectives against the mapped framework before authoring arrays, two distinct division models and multiplication facts. Nine units and the two cumulative exams remain outstanding. Keep education and language approval separate from technical review.

@@ -234,6 +234,287 @@
           "ps": "دوه بېلې شمېرې ولیکئ چې شپېتو ته نږدې کېږي. په وار یې ولیکئ او واټنونه پر کرښه وښیئ."
         }
       ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "number-patterns",
+      "position": 3,
+      "state": "published",
+      "label": {
+        "en": "Number patterns to one hundred",
+        "ps": "تر سلو پورې د شمیرو بڼې"
+      },
+      "description": {
+        "en": "Count collections, check an estimate, find pairs and explain a repeating number step.",
+        "ps": "دانې وشمېرئ، اټکل وګورئ، جوړې جوړې کړئ او د شمیرو ګام ووایئ."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Count a collection up to one hundred.",
+            "ps": "تر سلو پورې دانې وشمېرئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.01"
+        },
+        {
+          "label": {
+            "en": "Recognise small groups of up to ten in unfamiliar arrangements.",
+            "ps": "تر لسو پورې وړې ډلې په نااشنا بڼو کې وپېژنئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.02"
+        },
+        {
+          "label": {
+            "en": "Estimate a collection up to one hundred.",
+            "ps": "تر سلو پورې د دانو اټکل وکړئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.03"
+        },
+        {
+          "label": {
+            "en": "Count forwards or backwards by ones, twos, fives and tens within zero to one hundred.",
+            "ps": "له صفره تر سلو یو یو، دوه دوه، پنځه پنځه او لس لس مخکې او شاته وشمېرئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.04"
+        },
+        {
+          "label": {
+            "en": "Recognise odd and even numbers up to one hundred.",
+            "ps": "تر سلو پورې جفت او طاق شمېرې وپېژنئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.05"
+        },
+        {
+          "label": {
+            "en": "Describe and extend number sequences within zero to one hundred.",
+            "ps": "له صفره تر سلو پورې د شمیرو بڼه ووایئ او وغځوئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nc.06"
+        },
+        {
+          "label": {
+            "en": "Say, read and write the numbers and number names from zero to one hundred.",
+            "ps": "له صفره تر سلو پورې شمېرې ووایئ، ولولئ او ویې لیکئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.01"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "count-and-name",
+          "label": {
+            "en": "Count and name a collection",
+            "ps": "دانې وشمېرئ او شمېر ووایئ"
+          },
+          "body": {
+            "en": "Counting tells us how many objects there are. Move each object once or mark it as you count so none is counted twice. Put forty-seven counters into four bundles of ten and seven loose counters. Say forty-seven. Write the digits four and seven in that order. An empty tray has zero counters. Ten bundles give one hundred.\n\nCount eighty-four counters by making groups of ten. Tell a partner how many bundles and loose counters you made. Read the number aloud and write both the digits and the name.",
+            "ps": "شمېرل ښيي چې څو دانې دي. هره دانه یو ځل وخوځوئ یا نښه پرې وکړئ. یوه دانه دوه ځله مه شمېرئ. اووه څلوېښت دانې په څلورو د لسو ډلو او اوو جلا دانو ووېشئ. اووه څلوېښت ووایئ. لومړی څلور او ورپسې اووه ولیکئ. په تش لوښي کې صفر دانې دي. لس ډلې سل دانې کېږي.\n\nڅلور اتیا دانې په لس لس ډلو وشمېرئ. ملګري ته ووایئ چې څو ډلې او څو جلا دانې دي. شمېره په لوړ غږ ولولئ او په عددونو او ټکو یې ولیکئ."
+          }
+        },
+        {
+          "id": "see-and-estimate",
+          "label": {
+            "en": "See small groups and estimate",
+            "ps": "وړې ډلې وګورئ او اټکل وکړئ"
+          },
+          "body": {
+            "en": "Look at the diagram. You may see three, two and three dots without counting them one by one. Three and two make five, and three more make eight. For a larger collection, an estimate is a sensible guess. If about ten seeds fit in one scoop and you see about four scoops, there may be about forty seeds. Count afterward to check the estimate.\n\nSpread a handful of counters on paper. Estimate first, then count. If your estimate is far away, explain how you can choose a better reference group next time.",
+            "ps": "انځور ته وګورئ. کېدای شي درې، دوه او درې ټکي بې له یو یو شمېرلو ووینئ. درې او دوه پنځه دي، درې نور اته کېږي. د ډېرو دانو لپاره اټکل یو نږدې شمېر دی. که په یوه کاچوغه کې شاوخوا لس دانې وي او شاوخوا څلور کاچوغې وینئ، کېدای شي شاوخوا څلوېښت دانې وي. وروسته یې وشمېرئ او اټکل وګورئ.\n\nپر کاغذ یو موټی دانې خورې کړئ. لومړی اټکل وکړئ، بیا یې وشمېرئ. که اټکل مو ډېر لرې وي، ووایئ چې بل ځل د اټکل لپاره کومه ډله ښه ده."
+          }
+        },
+        {
+          "id": "count-in-steps",
+          "label": {
+            "en": "Step forward and backward",
+            "ps": "په ګامونو مخکې او شاته لاړ شئ"
+          },
+          "body": {
+            "en": "Start at any number. Step forward to get a larger number, or step back to get a smaller one. Keep the step the same. From fifty-nine, one step forward by one gives sixty. From forty-two, one step back by two gives forty. From thirty-six, one step forward by five gives forty-one. From ninety-five, one step back by ten gives eighty-five.\n\nChoose any starting number from thirty to sixty. Try steps of one, two, five and ten in both directions. Keep every number between zero and one hundred.",
+            "ps": "له هرې شمېرې پیل کولای شئ. مخکې لاړ شئ چې شمېره غټه شي. شاته لاړ شئ چې وړه شي. هر ځل هماغه ګام واخلئ. له نهه پنځوس نه یو ګام مخکې شپېته دي. له دوه څلوېښت نه دوه ګامه شاته څلوېښت دي. له شپږ دېرش نه پنځه ګامه مخکې یو څلوېښت دي. له پنځه نوي نه لس ګامه شاته پنځه اتیا دي.\n\nله دېرشو تر شپېتو یوه شمېره وټاکئ. په دواړو لورو یو یو، دوه دوه، پنځه پنځه او لس لس ګامونه واخلئ. ټولې شمېرې له صفره تر سلو وساتئ."
+          }
+        },
+        {
+          "id": "pairs-and-rules",
+          "label": {
+            "en": "Find pairs and describe the rule",
+            "ps": "جوړې جوړې کړئ او قاعده ووایئ"
+          },
+          "body": {
+            "en": "Make groups of two. Twenty-four counters make twelve pairs with nothing left over. Twenty-five counters leave one unpaired counter. Twenty-four is even and twenty-five is odd. In the pattern fifty-four, forty-nine, forty-four, each step goes back five. The next number is thirty-nine.\n\nPredict whether seventy-three is odd or even. Show pairs or use the ones digit to explain your decision. Make a new pattern and ask a friend to describe its step and next number.",
+            "ps": "دوه دوه دانې یو ځای کړئ. له څلور ویشتو دانو دولس جوړې کېږي او هېڅ دانه نه پاتې کېږي. له پنځه ویشتو دانو یوه دانه بې جوړې پاتې کېږي. څلور ویشت جفت دي او پنځه ویشت طاق دي. په څلور پنځوس، نهه څلوېښت او څلور څلوېښت کې هر ګام پنځه شاته ځي. بله شمېره نهه دېرش ده.\n\nاټکل وکړئ چې درې اویا جفت دي که طاق. جوړې وښیئ یا د یوګونو عدد په مرسته خبره تشریح کړئ. یوه نوې بڼه جوړه کړئ. ملګري ته ووایئ چې ګام او بله شمېره پیدا کړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "explore-patterns",
+          "type": "specialized",
+          "component": "stage-two-number-explorer",
+          "title": {
+            "en": "Number Explorer",
+            "ps": "شمېرې راوسپړئ"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "An unfamiliar dot arrangement with three, two and three dots",
+          "ps": "د ټکو نااشنا بڼه، درې، دوه او درې ټکي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 115\"><rect width=\"300\" height=\"115\" rx=\"12\" fill=\"#edf8ef\"/><circle cx=\"37\" cy=\"39\" r=\"8\" fill=\"#317957\"/><circle cx=\"56\" cy=\"66\" r=\"8\" fill=\"#317957\"/><circle cx=\"71\" cy=\"47\" r=\"8\" fill=\"#317957\"/><circle cx=\"134\" cy=\"44\" r=\"8\" fill=\"#317957\"/><circle cx=\"157\" cy=\"69\" r=\"8\" fill=\"#317957\"/><circle cx=\"220\" cy=\"67\" r=\"8\" fill=\"#317957\"/><circle cx=\"245\" cy=\"37\" r=\"8\" fill=\"#317957\"/><circle cx=\"259\" cy=\"64\" r=\"8\" fill=\"#317957\"/><path d=\"M103 18v78m84 -78v78\" stroke=\"#648473\" stroke-dasharray=\"3 4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw sixty-two dots in bundles and loose groups. Label the digits and the number name.",
+          "ps": "دوه شپېته ټکي په ډلو او جلا دانو کې رسم کړئ. شمېره په عددونو او ټکو ولیکئ."
+        },
+        {
+          "en": "Make a drawing of nine dots using three different small groups. Ask an adult to recognise the total before counting.",
+          "ps": "نهه ټکي په درېیو بېلو وړو ډلو کې رسم کړئ. له مشر نه وغواړئ چې له شمېرلو مخکې ټول شمېر وپېژني."
+        },
+        {
+          "en": "Estimate how many pieces are in a collection under one hundred. Then count and compare both numbers. Show what helped your estimate.",
+          "ps": "تر سلو لاندې د دانو د یوې ډلې اټکل وکړئ. بیا یې وشمېرئ او دواړه شمېرې پرتله کړئ. ووایئ چې په اټکل کې څه مرسته وکړه."
+        },
+        {
+          "en": "Start at thirty-seven. Write three more numbers by stepping forward in fives. From the last number step backward by ones twice.",
+          "ps": "له اووه دېرشو پیل وکړئ. پنځه پنځه مخکې ګام واخلئ او درې نورې شمېرې ولیکئ. له وروستۍ شمېرې دوه ځله یو یو ګام شاته راشئ."
+        },
+        {
+          "en": "Show ninety by making pairs. Add one counter, then explain what changes from even to odd.",
+          "ps": "نوي دانې په جوړو وښیئ. یوه دانه ورزیاته کړئ. ووایئ چې جفت څنګه طاق شي."
+        },
+        {
+          "en": "Write the next two terms after eighty-eight, seventy-eight, sixty-eight. Give the rule. Then make another pattern stepping backwards by twos.",
+          "ps": "له اته اتیا، اته اویا او اته شپېته وروسته دوه شمېرې ولیکئ. قاعده ووایئ. بیا یوه بڼه جوړه کړئ چې دوه دوه شاته ځي."
+        },
+        {
+          "en": "Write zero and one hundred in words and digits. Pick a number between them and write a clue about its parity and the next number when counting by tens.",
+          "ps": "صفر او سل په ټکو او عددونو ولیکئ. تر منځ یې یوه شمېره وټاکئ. ووایئ چې جفت ده که طاق، او لس ګامه مخکې کومه شمېره ده."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "addition-subtraction",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Addition and subtraction",
+        "ps": "جمع او کمول"
+      },
+      "description": {
+        "en": "Use part–whole models, find missing complements, and calculate and estimate without regrouping.",
+        "ps": "برخې او ټول شمېر وښیئ، ورکه برخه پیدا کړئ او له بدلولو پرته اټکل او حساب وکړئ."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain how addition and subtraction are related.",
+            "ps": "ووایئ چې جمع او کمول څنګه یو له بل سره تړلي دي."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.02"
+        },
+        {
+          "label": {
+            "en": "Find complements of twenty and multiples of ten to one hundred.",
+            "ps": "شل او تر سلو پورې پوره لسګونه په دوو برخو پوره کړئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.03"
+        },
+        {
+          "label": {
+            "en": "Estimate and calculate addition and subtraction with up to two digits and no regrouping.",
+            "ps": "تر دوو عددونو پورې له بدلولو پرته جمع او کمول اټکل او حساب کړئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.04"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "inverse",
+          "label": {
+            "en": "Join and undo",
+            "ps": "یو ځای کول او بېرته بېلول"
+          },
+          "body": {
+            "en": "Addition joins parts to make a whole. Subtraction can undo that joining. In the diagram, twenty-three and fourteen make thirty-seven. Take fourteen away from thirty-seven and twenty-three remains. Take twenty-three away instead and fourteen remains. All three facts use the same two parts and whole.\n\nDraw a bar for twenty-one and sixteen. Write the addition fact and two subtraction facts. Check each fact against your drawing.",
+            "ps": "جمع برخې سره یو ځای کوي او ټول شمېر جوړوي. په کمولو یې بېرته بېلولای شو. په انځور کې درې ویشت او څوارلس اووه دېرش جوړوي. له اووه دېرشو څوارلس کم کړئ، درې ویشت پاتې کېږي. که درې ویشت کم کړئ، څوارلس پاتې کېږي. په ټولو کې هماغه دوه برخې او ټول شمېر دي.\n\nد یو ویشتو او شپاړسو لپاره د برخو کرښه رسم کړئ. یوه جمع او دوه د کمولو حسابونه ولیکئ. هر حساب له خپل انځور سره وګورئ."
+          }
+        },
+        {
+          "id": "complements",
+          "label": {
+            "en": "Find the missing part",
+            "ps": "ورکه برخه پیدا کړئ"
+          },
+          "body": {
+            "en": "A complement is the amount still needed to reach a chosen whole. From thirteen, seven more reaches twenty. To reach fifty from thirty-six, go up four to forty, then ten more to fifty. Four and ten make fourteen, the missing part. Check by finding the total of thirty-six and fourteen.\n\nFind what you need to reach sixty from forty-seven. Draw jumps to the next ten and onward to sixty. Use the total of your jumps to check.",
+            "ps": "ورکه برخه هغه ده چې ټاکلي ټول شمېر ته د رسېدو لپاره پکار وي. له دیارلسو اووه مخکې لاړ شئ، شل کېږي. له شپږ دېرشو نه لومړی څلور مخکې لاړ شئ چې څلوېښت شي. بیا لس مخکې لاړ شئ چې پنځوس شي. څلور او لس څوارلس دي. دا ورکه برخه ده. شپږ دېرش او څوارلس سره جمع کړئ چې ځواب وګورئ.\n\nله اووه څلوېښتو نه تر شپېتو پورې ورکه برخه پیدا کړئ. تر بل لسګون او بیا تر شپېتو ګامونه رسم کړئ. د ټولو ګامونو په شمېر ځواب وګورئ."
+          }
+        },
+        {
+          "id": "estimate-and-check",
+          "label": {
+            "en": "Estimate, then calculate",
+            "ps": "لومړی اټکل، بیا حساب"
+          },
+          "body": {
+            "en": "Estimate by rounding to tens first. To find the difference between sixty-seven and twenty-four, use seventy and twenty for an estimate of fifty. For the exact difference, compare tens with tens and ones with ones. Six tens take away two tens leaves four tens. Seven ones take away four ones leaves three ones. The exact difference is forty-three. For a sum, twenty-four and thirty-two give two tens plus three tens and four ones plus two ones. That makes fifty-six.\n\nTry forty-six plus twenty-three, then seventy-four take away twenty-one. Estimate first. Show both exact calculations using tens and ones. Explain why the estimate can be different.",
+            "ps": "د اټکل لپاره لومړی شمېرې نږدې لسګون ته یوسئ. د اووه شپېتو او څلور ویشتو د توپیر لپاره اویا او شل وکاروئ. اټکل پنځوس دی. د کره توپیر لپاره لسګونه له لسګونو او یوګونه له یوګونو کم کړئ. له شپږو لسګونو دوه کم کړئ، څلور پاتې دي. له اوو یوګونو څلور کم کړئ، درې پاتې دي. کره توپیر درې څلوېښت دی. د جمع لپاره څلور ویشت او دوه دېرش واخلئ. دوه او درې لسګونه پنځه دي. څلور او دوه یوګونه شپږ دي. ټول شپږ پنځوس دي.\n\nشپږ څلوېښت او درې ویشت جمع کړئ. بیا له څلور اویا نه یو ویشت کم کړئ. لومړی اټکل وکړئ. دواړه کره حسابونه په لسګونو او یوګونو وښیئ. ووایئ چې اټکل ولې بېل کېدای شي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "build-the-bar",
+          "type": "specialized",
+          "component": "part-whole-lab",
+          "title": {
+            "en": "Part–Whole Lab",
+            "ps": "د برخو او ټول شمېر لوبه"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A whole of thirty-seven has parts of twenty-three and fourteen.",
+          "ps": "اووه دېرش دوه برخې لري، درې ویشت او څوارلس."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 120\"><rect x=\"26\" y=\"12\" width=\"268\" height=\"35\" rx=\"5\" fill=\"#edf8ef\" stroke=\"#315744\"/><rect x=\"26\" y=\"58\" width=\"167\" height=\"35\" rx=\"4\" fill=\"#77bea0\"/><rect x=\"193\" y=\"58\" width=\"101\" height=\"35\" rx=\"4\" fill=\"#ffd481\"/><g fill=\"#20362a\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\"><text x=\"160\" y=\"37\">37</text><text x=\"109\" y=\"83\">23</text><text x=\"244\" y=\"83\">14</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw parts of twelve and twenty-six. Name the whole and write the two related subtraction facts.",
+          "ps": "د دولسو او شپږ ویشتو برخې رسم کړئ. ټول شمېر او د کمولو دوه حسابونه ولیکئ."
+        },
+        {
+          "en": "Find how much is needed to get from sixteen to twenty. Draw your part–whole model.",
+          "ps": "له شپاړسو نه تر شلو څو پکار دي؟ د برخو او ټول شمېر انځور رسم کړئ."
+        },
+        {
+          "en": "Find the missing part from sixty-three to eighty. Show your jumps and check by adding.",
+          "ps": "له درې شپېته نه تر اتیا ورکه برخه پیدا کړئ. ګامونه وښیئ او بیا په جمع ځواب وګورئ."
+        },
+        {
+          "en": "Estimate fifty-three plus twenty-four to the nearest tens, then find the exact total using columns.",
+          "ps": "درې پنځوس او څلور ویشت نږدې لسګون ته یوسئ او جمع یې اټکل کړئ. بیا کره ټول شمېر په کتارونو کې پیدا کړئ."
+        },
+        {
+          "en": "Estimate the difference between eighty-eight and thirty-two. Find the exact difference and compare.",
+          "ps": "د اته اتیا او دوه دېرشو توپیر اټکل کړئ. بیا کره توپیر پیدا او دواړه پرتله کړئ."
+        },
+        {
+          "en": "A box starts with seventy-seven beads. Twenty-five are used. Compare two ways to check what remains.",
+          "ps": "په بکس کې اووه اویا دانې دي. پنځه ویشت کارېږي. د پاتې دانو د کتلو دوه لارې پرتله کړئ."
+        },
+        {
+          "en": "Write an addition story and a related subtraction story using the same two parts. Draw a bar and label it.",
+          "ps": "د هماغو دوو برخو لپاره د جمع او کمولو دوې کیسې ولیکئ. د برخو کرښه رسم او نښې پرې ولیکئ."
+        }
+      ]
     }
   ]
 }
