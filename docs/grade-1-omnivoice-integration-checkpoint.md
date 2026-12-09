@@ -151,4 +151,4 @@ Revalidated 36 revised Pashto PDFs with 57 extractable pages, the 63-unit curric
 
 ## Latest batch snapshot
 
-2026-12-09T11:04:47.338771+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 19. Imported 19. Classroom-servable 19. Pending native listening 19. Unresolved render failures 0.
+2026-12-09T11:09:33.963817+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 20. Imported 20. Classroom-servable 20. Pending native listening 20. Unresolved render failures 0.
