@@ -149,6 +149,10 @@ Revalidated 36 revised Pashto PDFs with 57 extractable pages, the 63-unit curric
 
 The [native-listening checklist](grade-1-omnivoice-native-listening.md) documents the five per-recording checks, flag export, and isolated single-track re-render procedure. The active renderer and completion observer retain their original processes.
 
+### GitHub SSH recovery
+
+GitHub accepted the existing public key. Apple SSH authenticated using the saved Keychain passphrase after enabling `UseKeychain=yes` in this repository’s Git SSH command. Repository read access was verified before auditing the outgoing source range.
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
