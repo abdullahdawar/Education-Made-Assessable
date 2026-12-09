@@ -739,6 +739,891 @@
           "ps": "ملګري ته د پرتله کولو لپاره دوې کڅوړې جوړې کړئ. په یوه کې ډېرې ټوټې خو کم ارزښت کېږدئ. خپله لاره تشریح کړئ."
         }
       ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "fractions",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Fractions",
+        "ps": "برخې"
+      },
+      "description": {
+        "en": "Four equal parts",
+        "ps": "څلور برابرې برخې"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.01",
+          "label": {
+            "en": "Distinguish equal and unequal fourths.",
+            "ps": "برابرې او نابرابرې برخې سره بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.02",
+          "label": {
+            "en": "Find a quarter of a set.",
+            "ps": "د یوې ډلې څلورمه برخه پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.03",
+          "label": {
+            "en": "Relate halving and quartering to division.",
+            "ps": "نیمایي او څلورمه برخه په وېش پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.04",
+          "label": {
+            "en": "Find a half, quarter or three quarters of a quantity.",
+            "ps": "نیمایي، یوه څلورمه او درې څلورمې برخې پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.05",
+          "label": {
+            "en": "Compare fractions and recognise equal values.",
+            "ps": "برخې پرتله او برابر ارزښتونه پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nf.06",
+          "label": {
+            "en": "Combine wholes, halves and quarters.",
+            "ps": "پوره شمېر، نیمایي او څلورمې برخې یو ځای کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Four equal parts",
+            "ps": "څلور برابرې برخې"
+          },
+          "body": {
+            "en": "A quarter is one of four equal parts of the same whole. Fold a strip in half, then in half again. Open it and check that every part has the same length. Four unequal pieces are four pieces, but they are not quarters.\n\nDraw two strips. Give one strip four equal parts and the other four unequal parts. Explain which strip shows quarters.",
+            "ps": "څلورمه برخه د یوه بشپړ شي له څلورو برابرو برخو یوه ده. پټه نیمه کړئ، بیا یې نیمه کړئ. چې خلاصه یې کړئ، څلور برابرې برخې وینئ. څلور نابرابرې ټوټې څلورمې برخې نه دي.\n\nدوې پټې رسم کړئ. یوه په څلورو برابرو او بله په څلورو نابرابرو برخو ووېشئ. ووایئ چې کومه پټه څلورمې برخې ښيي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Divide a set",
+            "ps": "دانې ووېشئ"
+          },
+          "body": {
+            "en": "Share twelve counters between four groups. Each group gets three. A quarter of twelve is three. Three quarters of twelve means three of those groups, so it is nine. To find half, share twelve between two groups. Each half has six.\n\nUse eight counters. Make two equal shares, then four equal shares. Say how many counters are in one half and in three quarters.",
+            "ps": "دولس دانې په څلورو برابرو ډلو ووېشئ. هرې ډلې ته درې دانې رسېږي. د دولسو یوه څلورمه برخه درې ده. درې څلورمې برخې درې ډلې دي، نو نهه دانې دي. د نیمایي لپاره دولس په دوو برابرو ډلو ووېشئ. هره نیمایي شپږ دانې لري.\n\nاته دانې واخلئ. لومړی دوې برابرې ډلې او بیا څلور جوړې کړئ. د نیمایي او درې څلورمو برخو شمېر ووایئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Compare and combine",
+            "ps": "برخې پرتله او یو ځای کړئ"
+          },
+          "body": {
+            "en": "Compare strips of the same length. One quarter covers less than one half. Two quarters cover the same amount as one half. Three quarters cover more than half, but less than a whole. Two halves and four quarters each make a whole. A whole strip and one quarter of another make one whole and one quarter.\n\nBuild one and a half in two ways using whole, half and quarter pieces.",
+            "ps": "د یو شان اوږدوالي پټې پرتله کړئ. یوه څلورمه برخه له نیمایي کمه ده. دوې څلورمې برخې له نیمایي سره برابرې دي. درې څلورمې برخې تر نیمایي ډېرې او تر بشپړې کمې دي. دوې نیمایي یا څلور څلورمې برخې یو بشپړ جوړوي. یوه بشپړه پټه او د بلې پټې څلورمه برخه، یو بشپړ او یوه څلورمه برخه کېږي.\n\nیو بشپړ او نیم په دوو لارو جوړ کړئ. بشپړې، نیمې او څلورمې برخې وکاروئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a rectangle and show one quarter.",
+          "ps": "مستطیل رسم کړئ او یوه څلورمه برخه وښیئ."
+        },
+        {
+          "en": "Make four unequal parts and explain why they are not quarters.",
+          "ps": "څلور نابرابرې برخې جوړې کړئ او ووایئ چې ولې څلورمې برخې نه دي."
+        },
+        {
+          "en": "Share sixteen counters into four equal groups. Circle one group.",
+          "ps": "شپاړس دانې په څلورو برابرو ډلو ووېشئ. یوه ډله راچاپېره کړئ."
+        },
+        {
+          "en": "Find half of fourteen and show the two shares.",
+          "ps": "د څوارلسو نیمایي پیدا کړئ او دواړه برخې وښیئ."
+        },
+        {
+          "en": "Show three quarters of twenty using equal groups.",
+          "ps": "د شلو درې څلورمې برخې په برابرو ډلو وښیئ."
+        },
+        {
+          "en": "Draw equal-length strips showing one half and two quarters.",
+          "ps": "یو شان اوږدې پټې رسم کړئ. یوه نیمایي او دوې څلورمې برخې وښیئ."
+        },
+        {
+          "en": "Use a whole strip and small pieces to show one whole and three quarters.",
+          "ps": "له یوې بشپړې پټې او وړو برخو یو بشپړ او درې څلورمې برخې جوړې کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "fraction-workshop",
+          "type": "specialized",
+          "component": "fraction-workshop",
+          "title": {
+            "en": "Fractions",
+            "ps": "برخې"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Fractions",
+          "ps": "د برخې انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><rect x=\"28\" y=\"25\" width=\"61\" height=\"24\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"89\" y=\"25\" width=\"61\" height=\"24\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"150\" y=\"25\" width=\"61\" height=\"24\" rx=\"3\" fill=\"#e3eee8\" stroke=\"#315744\"/><rect x=\"211\" y=\"25\" width=\"61\" height=\"24\" rx=\"3\" fill=\"#e3eee8\" stroke=\"#315744\"/><rect x=\"28\" y=\"67\" width=\"122\" height=\"24\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"150\" y=\"67\" width=\"122\" height=\"24\" rx=\"3\" fill=\"#e3eee8\" stroke=\"#315744\"/></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "time-calendars",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Time and calendars",
+        "ps": "وخت او جنتري"
+      },
+      "description": {
+        "en": "Short and long times",
+        "ps": "لنډ او اوږد وخت"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gt.01",
+          "label": {
+            "en": "Order and compare time units.",
+            "ps": "د وخت برخې په وار پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gt.02",
+          "label": {
+            "en": "Read and record analogue and digital time in steps of five minutes.",
+            "ps": "په ستنو او عددونو وخت پنځه پنځه دقیقې ولولئ او ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gt.03",
+          "label": {
+            "en": "Use and interpret calendar information.",
+            "ps": "جنتري ولولئ او نېټې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Short and long times",
+            "ps": "لنډ او اوږد وخت"
+          },
+          "body": {
+            "en": "Seconds suit very short actions. Minutes suit a short activity. Hours suit a longer visit. Days, weeks, months and years describe longer spans. A week contains seven days. Calendar months can have different numbers of days.\n\nCompare the time to clap, eat a meal and visit a relative. Choose a time unit for each and explain why.",
+            "ps": "ثانیې ډېر لنډ کار ښيي. دقیقې لنډ کار او ساعتونه اوږده لیدنه ښيي. ورځې، اونۍ، میاشتې او کلونه اوږد وخت ښيي. یوه اونۍ اووه ورځې لري. د جنتري میاشتې د ورځو بېل شمېر لرلای شي.\n\nچکچکې، ډوډۍ خوړل او د خپلوانو لیدنه پرتله کړئ. د هر کار لپاره د وخت سمه برخه وټاکئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Five-minute clock",
+            "ps": "پنځه پنځه دقیقې"
+          },
+          "body": {
+            "en": "Starting at twelve, count five minutes for each large clock mark. When the minute hand points to three, fifteen minutes have passed. When it points to seven, thirty-five have passed. The hour hand moves gradually between hours. At two thirty-five it is between two and three. Digital notation writes the hour first, then the minutes.\n\nSet a clock to four ten, then move it five minutes ahead. Write the new digital time and describe both hands.",
+            "ps": "له دولسو پیل وکړئ. د ساعت هره غټه نښه پنځه دقیقې ده. چې اوږده ستنه په درې وي، پنځلس دقیقې تېرې دي. چې په اووه وي، پنځه دېرش دقیقې تېرې دي. لنډه ستنه ورو ورو د ساعتونو تر منځ ځي. په دوو بجو او پنځه دېرش دقیقو کې لنډه ستنه د دوو او درېیو تر منځ ده. په عددونو لومړی ساعت او بیا دقیقې لیکو.\n\nساعت څلور بجې او لس دقیقو ته برابر کړئ. پنځه دقیقې مخکې لاړ شئ. نوی وخت ولیکئ او دواړه ستنې ووایئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Find a date",
+            "ps": "نېټه پیدا کړئ"
+          },
+          "body": {
+            "en": "Read the month and year first. Find the date number, then follow its column to see the weekday. A calendar row usually shows seven days. If a date is Tuesday, the day after is Wednesday. Move seven days ahead to land on Tuesday again. At the end of the month, continue in the next month.\n\nOn a paper calendar, mark a date near the end of a month. Find the next date and one week later.",
+            "ps": "لومړی میاشت او کال ولولئ. د ورځې شمېره پیدا کړئ. د هماغې ستنې سر ته وګورئ چې د اونۍ ورځ معلومه شي. د جنتري په یوه کتار کې عموما اووه ورځې وي. له سه شنبې وروسته چهارشنبه ده. اووه ورځې مخکې بیا سه شنبه وي. چې میاشت ختمه شي، بلې میاشتې ته لاړ شئ.\n\nپه جنتري کې د میاشتې پای ته نږدې یوه نېټه نښه کړئ. بله ورځ او یوه اونۍ وروسته ورځ پیدا کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Order minute, day, second and hour from shortest to longest.",
+          "ps": "دقیقه، ورځ، ثانیه او ساعت له لنډ نه تر اوږد په وار ولیکئ."
+        },
+        {
+          "en": "Draw hands for three twenty. Write the digital time.",
+          "ps": "د درې بجو او شلو دقیقو ستنې رسم کړئ. وخت په عددونو ولیکئ."
+        },
+        {
+          "en": "Start at six fifty-five. Show the time five minutes later.",
+          "ps": "له شپږو بجو او پنځه پنځوس دقیقو پیل وکړئ. پنځه دقیقې وروسته وخت وښیئ."
+        },
+        {
+          "en": "Show two forty and explain where the short hand points.",
+          "ps": "دوه بجې او څلوېښت دقیقې وښیئ. ووایئ لنډه ستنه چېرته ده."
+        },
+        {
+          "en": "Choose a calendar date and tell its weekday and the next day.",
+          "ps": "په جنتري کې یوه نېټه وټاکئ. د اونۍ ورځ او ورپسې ورځ ووایئ."
+        },
+        {
+          "en": "Find the last day of a month and the first day of the next month.",
+          "ps": "د یوې میاشتې وروستۍ او د بلې میاشتې لومړۍ ورځ پیدا کړئ."
+        },
+        {
+          "en": "Plan three events on a calendar one week apart and read each date.",
+          "ps": "درې کارونه په جنتري کې یوه اونۍ یوه اونۍ جلا وټاکئ او نېټې ولولئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "clock-calendar",
+          "type": "specialized",
+          "component": "clock-calendar",
+          "title": {
+            "en": "Time and calendars",
+            "ps": "وخت او جنتري"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Time and calendars",
+          "ps": "د وخت او جنتري انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><circle cx=\"150\" cy=\"60\" r=\"47\" fill=\"#fff\" stroke=\"#315744\" stroke-width=\"3\"/><path d=\"M150 60l28 -8M150 60v38\" stroke=\"#317957\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"60\" r=\"3\" fill=\"#315744\"/><g font-family=\"sans-serif\" fill=\"#20362a\" text-anchor=\"middle\"><text x=\"150\" y=\"27\">12</text><text x=\"186\" y=\"65\">3</text><text x=\"150\" y=\"105\">6</text><text x=\"114\" y=\"65\">9</text></g></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "shapes-world",
+      "position": 9,
+      "state": "published",
+      "label": {
+        "en": "Shapes in the world",
+        "ps": "زموږ شاوخوا شکلونه"
+      },
+      "description": {
+        "en": "Flat shapes",
+        "ps": "هوار شکلونه"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.01",
+          "label": {
+            "en": "Describe and build flat shapes by their properties.",
+            "ps": "هوار شکلونه په خپلو ځانګړنو وپېژنئ او جوړ یې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.02",
+          "label": {
+            "en": "Explain equal distances from a circle centre.",
+            "ps": "د دایرې له منځه برابر واټنونه وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.05",
+          "label": {
+            "en": "Describe solids using faces, edges and vertices.",
+            "ps": "کلک شکلونه په مخونو، څنډو او څوکو تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.08",
+          "label": {
+            "en": "Find flat and solid shapes in familiar objects.",
+            "ps": "په اشنا شیانو کې هوار او کلک شکلونه وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Flat shapes",
+            "ps": "هوار شکلونه"
+          },
+          "body": {
+            "en": "Count straight sides and their meeting points, called vertices. A triangle has three of each. A square has four equal sides and four square corners. Regular polygons have equal sides and equal angles. Turning a shape cannot change these properties.\n\nSketch a triangle on its side. Draw a regular example and an irregular example and name the properties they share.",
+            "ps": "نېغې غاړې وشمېرئ. چې غاړې سره یو ځای شي، هغه ځای څوکه ده. مثلث درې غاړې او درې څوکې لري. مربع څلور برابرې غاړې او څلور د کتاب د ګوټ په شان ګوټونه لري. په منظم شکل کې غاړې او زاویې برابرې وي. په تاوولو دا ځانګړنې نه بدلېږي.\n\nیو مثلث په اړخ رسم کړئ. یو منظم او یو نامنظم مثال رسم کړئ او ګډې ځانګړنې یې ووایئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "The circle and its centre",
+            "ps": "دایره او منځ یې"
+          },
+          "body": {
+            "en": "All points on a circle edge are the same distance from the centre. A string of fixed length can show this. Keep one end at the centre and move the other end around. A rectangular box has flat faces, but the flat circle drawn around a container lid is the outline of a face.\n\nUse paper circles and lids to compare outlines. Mark a centre and check three distances.",
+            "ps": "د دایرې د څنډې ټول ټکي له منځه برابر واټن لري. یوه رسۍ وکاروئ چې اوږدوالی یې نه بدلېږي. یو سر په منځ کې ونیسئ او بل سر شاوخوا وڅرخوئ. بکس هوار مخونه لري. د ګرد سر شاوخوا کرښه یوه هواره دایره ده.\n\nکاغذي دایرې او سرپوښونه پرتله کړئ. منځ نښه کړئ او درې واټنونه وګورئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Look at solids",
+            "ps": "کلک شکلونه وګورئ"
+          },
+          "body": {
+            "en": "A cube has six square faces, twelve edges and eight vertices. An edge is where faces meet and a vertex is a corner. A triangular prism has two triangle ends joined by three rectangular faces. It has nine edges and six vertices. Check hidden parts by turning a model.\n\nFind a cube-shaped box or a prism-shaped package. Draw one face and describe the solid.",
+            "ps": "مکعب شپږ مربع مخونه، دولس څنډې او اته څوکې لري. چې مخونه سره ولګېږي، څنډه جوړېږي. څوکه ګوټ دی. د مثلثي منشور دوه سرونه مثلثونه دي. درې مستطیل مخونه یې سره نښلوي. نهه څنډې او شپږ څوکې لري. بڼه وڅرخوئ او پټې برخې هم وګورئ.\n\nد مکعب یا منشور په شان بکس پیدا کړئ. یو مخ رسم کړئ او ټول شکل ووایئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a regular and an irregular quadrilateral. Mark both sets of vertices.",
+          "ps": "منظم او نامنظم څلورګوټي رسم کړئ او څوکې یې نښه کړئ."
+        },
+        {
+          "en": "Draw the same triangle in two orientations. Explain what stays the same.",
+          "ps": "هماغه مثلث په دوو لورو رسم کړئ او ووایئ چې څه یو شان دي."
+        },
+        {
+          "en": "Mark a circle centre and three points equally far away.",
+          "ps": "د دایرې منځ او درې ټکي په برابر واټن نښه کړئ."
+        },
+        {
+          "en": "Find a circular outline on a solid object. Draw both.",
+          "ps": "په یوه کلک شي کې ګرده څنډه پیدا کړئ. دواړه رسم کړئ."
+        },
+        {
+          "en": "Count faces, edges and vertices on a cube-shaped package.",
+          "ps": "پر مکعب بکس مخونه، څنډې او څوکې وشمېرئ."
+        },
+        {
+          "en": "Sketch a triangular prism and label two different face shapes.",
+          "ps": "مثلثي منشور رسم کړئ او د دوو بېلو مخونو شکلونه ولیکئ."
+        },
+        {
+          "en": "Sort four objects by their solid shape and sketch an example face for each.",
+          "ps": "څلور شیان د کلک شکل له مخې ډلې کړئ. د هر یوه یو مخ رسم کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "shape-explorer-stage-two",
+          "type": "specialized",
+          "component": "shape-explorer-stage-two",
+          "title": {
+            "en": "Shapes in the world",
+            "ps": "زموږ شاوخوا شکلونه"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Shapes in the world",
+          "ps": "د زموږ شاوخوا شکلونه انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><polygon points=\"50,20 20,91 94,91\" fill=\"#77bea0\" stroke=\"#315744\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"57\" r=\"36\" fill=\"none\" stroke=\"#315744\" stroke-width=\"3\"/><path d=\"M150 57h36M150 57V21\" stroke=\"#b35b1c\" stroke-width=\"3\"/><path d=\"M216 38l26-15 29 15v37l-29 17-26-17zM216 38l26 15 29-15m-29 15v39\" fill=\"#77bea0\" stroke=\"#315744\" stroke-width=\"3\"/></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "measurements",
+      "position": 10,
+      "state": "published",
+      "label": {
+        "en": "Meaningful measurements",
+        "ps": "ګټورې اندازې"
+      },
+      "description": {
+        "en": "Length from any start",
+        "ps": "اوږدوالی له هر ځایه"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.03",
+          "label": {
+            "en": "Estimate and measure fixed lengths.",
+            "ps": "د اوږدوالي اټکل او اندازه وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.04",
+          "label": {
+            "en": "Draw and measure lines in standard units.",
+            "ps": "کرښې په ټاکلو اندازو رسم او اندازه کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.06",
+          "label": {
+            "en": "Explain, estimate and measure mass.",
+            "ps": "کتله تشریح، اټکل او اندازه کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.07",
+          "label": {
+            "en": "Explain, estimate and measure capacity.",
+            "ps": "د لوښي د نیولو اندازه تشریح او اندازه کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.12",
+          "label": {
+            "en": "Interpret values between labelled scale marks.",
+            "ps": "د اندازې د نښو تر منځ ارزښت ولولئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Length from any start",
+            "ps": "اوږدوالی له هر ځایه"
+          },
+          "body": {
+            "en": "Length is the fixed distance between an object’s ends. On a ruler, start at zero if you can. If a line starts at two and ends at eight, its length is six centimetres. Subtract the start reading from the end. A gap between labelled numbers has a value too. Between zero and ten, the middle mark is five.\n\nDraw a seven-centimetre line from the one mark, and check the end mark.",
+            "ps": "اوږدوالی د شي د دواړو سرونو تر منځ واټن دی. که شونې وي خطکش له صفره پیل کړئ. که کرښه له دوو پیل او پر اتو ختمه شي، اوږدوالی یې شپږ سانتي متره دی. د پیل شمېره له پای نه کمه کړئ. د نښو تر منځ ځای هم ارزښت لري. د صفر او لسو منځنۍ نښه پنځه ده.\n\nد یوه له نښې اووه سانتي متره کرښه رسم کړئ. د پای نښه وګورئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Compare mass",
+            "ps": "کتله پرتله کړئ"
+          },
+          "body": {
+            "en": "Mass tells how much matter an object has. On a balance, the heavier side goes down. Put an object on one side and add equal testing weights to the other side until both sides balance. If it balances with four cubes, the object has the mass of four matching cubes. Grams are a standard unit.\n\nEstimate which of two classroom objects has greater mass. Use a balance to check and explain the result.",
+            "ps": "کتله ښيي چې په شي کې څومره ماده ده. د تلې درنه خوا ښکته ځي. یو شی یوې خوا ته کېږدئ. بلې خوا ته برابر وزنونه کېږدئ تر څو تله برابره شي. که له څلورو برابر مکعبونو سره برابره شي، د شي کتله د څلورو مکعبونو هومره ده. ګرام یوه ټاکلې اندازه ده.\n\nد ټولګي له دوو شیانو اټکل وکړئ چې کوم یې ډېر دروند دی. په تله یې وګورئ او پایله ووایئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "How much fits?",
+            "ps": "څومره پکې ځایېږي؟"
+          },
+          "body": {
+            "en": "Capacity is the largest amount a container can hold. Measure it by filling the container with scoops of the same size. If one takes four scoops and another six, the second has greater capacity. Millilitres and litres are standard units for liquids. A scale between one and two litres still shows amounts, such as one and a half litres at the midpoint.\n\nWith an adult, estimate and compare two containers using the same small cup. Record what you find.",
+            "ps": "د لوښي ظرفیت هغه تر ټولو ډېره اندازه ده چې پکې ځایېږي. د یوه شان کاچوغې په مرسته لوښی ډک او اندازه کړئ. که یو لوښی څلور او بل شپږ کاچوغې نیسي، دویم ډېر ځای لري. ملي لیټر او لیټر د مایعاتو ټاکلې اندازې دي. د یوه او دوو لیټرو په منځ کې یو نیم لیټر وي.\n\nله مشر سره دوه لوښي په هماغې پیالې اندازه کړئ. لومړی اټکل وکړئ او بیا پایله ولیکئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Estimate a pencil length and check in centimetres.",
+          "ps": "د پنسل اوږدوالی اټکل کړئ او په سانتي متر یې وګورئ."
+        },
+        {
+          "en": "Draw a six-centimetre line starting at the three mark.",
+          "ps": "له درې نښې شپږ سانتي متره کرښه رسم کړئ."
+        },
+        {
+          "en": "Show four equal spaces between zero and eight. Label all marks.",
+          "ps": "د صفر او اتو تر منځ څلور برابر ځایونه وښیئ. ټولې نښې ولیکئ."
+        },
+        {
+          "en": "Estimate whether a small book or an eraser has greater mass. Check with an adult.",
+          "ps": "اټکل وکړئ کتاب دروند دی که پاکوونکی. له مشر سره یې وګورئ."
+        },
+        {
+          "en": "Record how many equal objects balance one classroom item.",
+          "ps": "ولیکئ چې څو برابر شیان د ټولګي یو شی په تله کې برابروي."
+        },
+        {
+          "en": "Compare two cups with one small scoop. Record the filled amount in each.",
+          "ps": "دوې پیالې په یوه وړې کاچوغې پرتله کړئ. د هرې ډکې پیالې اندازه ولیکئ."
+        },
+        {
+          "en": "Choose a tool for length, mass and capacity and explain each choice.",
+          "ps": "د اوږدوالي، کتلې او ظرفیت د اندازې وسیلې وټاکئ او لامل یې ووایئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "measurement-lab",
+          "type": "specialized",
+          "component": "measurement-lab",
+          "title": {
+            "en": "Meaningful measurements",
+            "ps": "ګټورې اندازې"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Meaningful measurements",
+          "ps": "د ګټورې اندازې انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><path d=\"M24 66h250\" stroke=\"#315744\" stroke-width=\"4\"/><path d=\"M24 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M49 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M74 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M99 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M124 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M149 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M174 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M199 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M224 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M249 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><path d=\"M274 66v-16\" stroke=\"#315744\" stroke-width=\"2\"/><rect x=\"74\" y=\"34\" width=\"150\" height=\"8\" rx=\"3\" fill=\"#d78519\"/><g font-family=\"sans-serif\" fill=\"#20362a\" text-anchor=\"middle\"><text x=\"24\" y=\"94\">0</text><text x=\"74\" y=\"94\">2</text><text x=\"224\" y=\"94\">8</text><text x=\"274\" y=\"94\">10</text></g></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "turns-mirrors",
+      "position": 11,
+      "state": "published",
+      "label": {
+        "en": "Turns and mirrors",
+        "ps": "تاو او هنداره"
+      },
+      "description": {
+        "en": "Fold and reflect",
+        "ps": "قات او انعکاس"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.09",
+          "label": {
+            "en": "Recognise horizontal and vertical lines of symmetry.",
+            "ps": "د برابرۍ ولاړې او هوارې کرښې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.10",
+          "label": {
+            "en": "Check matches in a full rotation.",
+            "ps": "په پوره تاو کې برابرې بڼې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gg.11",
+          "label": {
+            "en": "Describe turns in both directions.",
+            "ps": "تاو په دواړو لورو تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gp.01",
+          "label": {
+            "en": "Describe movement using position and direction.",
+            "ps": "حرکت په ځای او لوري تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Gp.02",
+          "label": {
+            "en": "Draw a vertical reflection including a shape touching its mirror line.",
+            "ps": "د ولاړې هندارې انعکاس رسم کړئ، که شکل له کرښې سره لګېدلی هم وي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Fold and reflect",
+            "ps": "قات او انعکاس"
+          },
+          "body": {
+            "en": "A symmetry line divides a design so that folding on the line makes both sides match. A square can have a horizontal or a vertical symmetry line. A vertical mirror line reflects each point into the same row at the same distance on the opposite side. A point on the line stays on the line.\n\nShade three squares beside a vertical line. Copy each square the same distance across the line. Try a square that touches the line.",
+            "ps": "د برابرۍ پر کرښه کاغذ قات کړئ. دواړه خواوې سره برابرېږي. مربع هواره او ولاړه د برابرۍ کرښه لري. له ولاړې هندارې سره هر ټکی بل لوري ته په هماغه کتار او واټن کې ښکاري. پر کرښه ټکی هماغلته پاتې کېږي.\n\nد ولاړې کرښې څنګ ته درې خانې رنګ کړئ. په بل لوري کې په برابر واټن هماغسې خانې رنګ کړئ. یوه خانه له کرښې سره ولګوئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Turns and matches",
+            "ps": "تاو او برابرې بڼې"
+          },
+          "body": {
+            "en": "A full turn returns an arrow to where it started. A half turn points it in the opposite direction. A quarter turn is one of four equal parts of a full turn. Clockwise follows clock hands. Anticlockwise goes the other way. A square fits its starting outline after each quarter turn. A non-square rectangle fits after half a turn and a full turn.\n\nTrace one square and one long rectangle. Predict their matches during a full turn, then rotate and check.",
+            "ps": "په پوره تاو کې غشی خپل پیل ته راګرځي. په نیم تاو کې بل لوري ته اوړي. څلورمه برخه تاو د پوره تاو له څلورو برابرو برخو یوه ده. د ساعت لوری د ساعت د ستنې لوری دی. پر خلاف یې بل لوری دی. مربع له هرې څلورمې برخې تاو وروسته له پخوانۍ کرښې سره برابره ده. اوږد مستطیل له نیم او پوره تاو وروسته برابرېږي.\n\nد مربع او اوږده مستطیل شاوخوا کرښه تېره کړئ. د پوره تاو برابرې بڼې اټکل، تاو او وګورئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Give a route",
+            "ps": "لاره ووایئ"
+          },
+          "body": {
+            "en": "Agree on a starting point and direction, then describe each move using left, right, up and down. On a grid, a move goes to the next square. A clear route might say two squares up, then one square right. Read the route back and see whether you reach the intended place.\n\nDraw a start and a target. Write a route and ask a friend to follow it. Improve any unclear step.",
+            "ps": "د پیل ځای او لوری وټاکئ. بیا هر ګام په کیڼ، ښي، پورته او ښکته ووایئ. په جال کې هر ګام بلې خانې ته ځي. لاره داسې ویلی شئ، دوې خانې پورته او یوه ښي ته. لاره بیا ولولئ او وګورئ چې سم ځای ته ورسېدئ.\n\nپیل او موخه رسم کړئ. لاره ولیکئ او ملګري ته ووایئ چې لاړ شي. که کوم ګام روښانه نه وي، سم یې کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw one vertical and one horizontal symmetry line.",
+          "ps": "یوه ولاړه او یوه هواره د برابرۍ کرښه رسم کړئ."
+        },
+        {
+          "en": "Reflect two squares away from a vertical mirror line.",
+          "ps": "د ولاړې هندارې بل لوري ته د دوو خانو انعکاس رسم کړئ."
+        },
+        {
+          "en": "Reflect a square whose edge lies on the mirror.",
+          "ps": "له هندارې سره نښتې مربع په بل لوري کې انعکاس کړئ."
+        },
+        {
+          "en": "Draw an arrow before and after a half turn.",
+          "ps": "غشی د نیم تاو مخکې او وروسته رسم کړئ."
+        },
+        {
+          "en": "Show a quarter turn clockwise and a quarter turn anticlockwise.",
+          "ps": "څلورمه برخه تاو د ساعت په لوري او پر خلاف وښیئ."
+        },
+        {
+          "en": "Predict and count how many matches a square makes in a full turn.",
+          "ps": "اټکل وکړئ چې مربع په پوره تاو کې څو ځله برابرېږي. بیا یې وشمېرئ."
+        },
+        {
+          "en": "Give a four-step route that avoids a marked square.",
+          "ps": "څلور ګامه لاره ولیکئ چې له نښه شوې خانې تېر نه شي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "turns-and-mirrors",
+          "type": "specialized",
+          "component": "turns-and-mirrors",
+          "title": {
+            "en": "Turns and mirrors",
+            "ps": "تاو او هنداره"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Turns and mirrors",
+          "ps": "د تاو او هنداره انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><path d=\"M150 12v96\" stroke=\"#315744\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><rect x=\"65\" y=\"23\" width=\"35\" height=\"30\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"100\" y=\"54\" width=\"35\" height=\"30\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"200\" y=\"23\" width=\"35\" height=\"30\" rx=\"3\" fill=\"#ffd481\" stroke=\"#315744\"/><rect x=\"165\" y=\"54\" width=\"35\" height=\"30\" rx=\"3\" fill=\"#ffd481\" stroke=\"#315744\"/></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "classroom-data",
+      "position": 12,
+      "state": "published",
+      "label": {
+        "en": "Classroom data",
+        "ps": "د ټولګي معلومات"
+      },
+      "description": {
+        "en": "Ask and collect",
+        "ps": "پوښتنه او معلومات راټولول"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ss.01",
+          "label": {
+            "en": "Investigate categorical questions with fixed and variable answers.",
+            "ps": "د ډلو داسې پوښتنې وڅېړئ چې ځوابونه یې ثابت یا بدلېدونکي وي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ss.02",
+          "label": {
+            "en": "Organise and represent data, and justify a display.",
+            "ps": "معلومات په مناسبه بڼه برابر کړئ او د ټاکنې لامل ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ss.03",
+          "label": {
+            "en": "Interpret similarities, differences and variation in categorical data.",
+            "ps": "په معلوماتو کې یو شان والی، توپیر او بدلون ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Ask and collect",
+            "ps": "پوښتنه او معلومات راټولول"
+          },
+          "body": {
+            "en": "How many red pencils are in this tray has one fixed answer. Which colour does each child prefer can have different answers. Ask the same question once per person. Record each answer as a tally mark. Put a stroke across four marks to make a group of five. Then copy the totals into a table.\n\nAsk six classmates which of two playground activities they prefer. Use one tally per answer.",
+            "ps": "په دې لوښي کې څو سره پنسلونه دي، یو ثابت ځواب لري. د هر ماشوم کوم رنګ خوښ دی، بېل ځوابونه لرلای شي. له هر کس هماغه پوښتنه یو ځل وکړئ. د هر ځواب لپاره یوه نښه ولیکئ. په څلورو نښو پنځمه کرښه وباسئ. بیا ټولې شمېرې په جدول کې ولیکئ.\n\nله شپږو ملګرو وپوښتئ چې له دوو لوبو کومه خوښوي. هر ځواب ته یوه نښه ورکړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Choose a display",
+            "ps": "د ښودلو بڼه وټاکئ"
+          },
+          "body": {
+            "en": "Use a table to read precise counts. In a pictogram, choose one picture for each vote and supply a key. In a block graph, use equal blocks and start both rows at the same line. Four circle votes and two triangle votes make two rows with lengths four and two. A pictogram and a block graph can show the same data.\n\nUse your tallies to draw both displays. Explain which display makes the difference easiest for you to see.",
+            "ps": "د کره شمېر لپاره جدول وکاروئ. په انځوریز ګراف کې د هرې رایې لپاره یو انځور وکاروئ او مانا یې ولیکئ. د خانو په ګراف کې خانې برابرې او دواړه کتارونه له هماغې کرښې پیل کړئ. د دایرې څلور رایې او د مثلث دوې رایې څلور او دوې خانې جوړوي. دواړه ګرافونه هماغه معلومات ښيي.\n\nله خپلو نښو دواړه ګرافونه رسم کړئ. ووایئ کوم یو توپیر ژر ښيي."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Sort by two properties",
+            "ps": "په دوو ځانګړنو ډلې کړئ"
+          },
+          "body": {
+            "en": "A Venn diagram can show two overlapping groups. A green circle belongs in the overlap of green objects and circles. A Carroll table checks each rule with a yes or no. Put the same green circle in the green row and circle column. An orange triangle goes outside the Venn circles and in the not-green, not-circle cell.\n\nSort paper shapes using both displays. Ask whether the number in each category would stay the same if a friend picked a different set.",
+            "ps": "د وېن په انځور کې دوې ډلې په یوه ځای کې سره ګډېږي. شنه دایره د شنو شیانو او دایرو په ګډ ځای کې ځي. د کارول جدول هره قاعده په هو یا نه ګوري. شنه دایره د شین رنګ په کتار او د دایرې په ستنه کې کېږدئ. نارنجي مثلث د وېن له کړیو بهر او په جدول کې د نه شین او نه دایرې په خانه کې ځي.\n\nکاغذي شکلونه په دواړو بڼو ډلې کړئ. پوښتنه وکړئ چې که ملګری بله ډله واخلي، ایا شمېرې هماغسې پاتې کېږي؟"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write one fixed-answer question and one question whose answers can vary.",
+          "ps": "یوه ثابته او یوه بدلېدونکې پوښتنه ولیکئ."
+        },
+        {
+          "en": "Collect six votes for two types of fruit and record tally marks.",
+          "ps": "د دوو مېوو لپاره شپږ رایې واخلئ او نښې ولیکئ."
+        },
+        {
+          "en": "Write your counts in a labelled table.",
+          "ps": "شمېرې په نوم لرونکي جدول کې ولیکئ."
+        },
+        {
+          "en": "Use one picture per vote and add a key.",
+          "ps": "هرې رایې ته یو انځور ورکړئ او د انځور مانا ولیکئ."
+        },
+        {
+          "en": "Make a block graph and compare the two lengths.",
+          "ps": "د خانو ګراف جوړ کړئ او دواړه اوږدوالی پرتله کړئ."
+        },
+        {
+          "en": "Sort four shapes in a Venn diagram and then a Carroll table.",
+          "ps": "څلور شکلونه لومړی د وېن او بیا د کارول په جدول کې واچوئ."
+        },
+        {
+          "en": "Compare two days of class counts and write one similarity and one difference.",
+          "ps": "د دوو ورځو شمېرې پرتله کړئ. یو شان والی او یو توپیر ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "data-explorer",
+          "type": "specialized",
+          "component": "data-explorer",
+          "title": {
+            "en": "Classroom data",
+            "ps": "د ټولګي معلومات"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Classroom data",
+          "ps": "د د ټولګي معلومات انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><rect x=\"33\" y=\"25\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"60\" y=\"25\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"87\" y=\"25\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"114\" y=\"25\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#77bea0\" stroke=\"#315744\"/><rect x=\"33\" y=\"62\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#ffd481\" stroke=\"#315744\"/><rect x=\"60\" y=\"62\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#ffd481\" stroke=\"#315744\"/><path d=\"M29 17v77\" stroke=\"#315744\" stroke-width=\"3\"/></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "patterns-chance",
+      "position": 13,
+      "state": "published",
+      "label": {
+        "en": "Patterns and chance",
+        "ps": "بڼې او چانس"
+      },
+      "description": {
+        "en": "A repeating rule",
+        "ps": "تکرارېدونکې قاعده"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Sp.01",
+          "label": {
+            "en": "Distinguish regular and random patterns in familiar language.",
+            "ps": "تکراري او په چانس جوړې شوې بڼې سره بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Sp.02",
+          "label": {
+            "en": "Conduct and describe two-outcome chance experiments.",
+            "ps": "د دوو پایلو د چانس ازموینې وکړئ او پایلې ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "A repeating rule",
+            "ps": "تکرارېدونکې قاعده"
+          },
+          "body": {
+            "en": "A regular pattern follows a rule. If a circle and a triangle repeat in that order, a circle must come after a triangle. The rule is what lets you predict the next shape. A chance result is different. A fair coin can land on either face, even after several results on the same face.\n\nBuild a repeating pattern with one triangle and two circles. Compare your rule with the record from a few coin tosses.",
+            "ps": "تکراري بڼه یوه قاعده لري. که دایره او مثلث په وار بیا بیا راځي، له مثلث وروسته دایره راځي. قاعده راتلونکی شکل ښيي. په چانس کې بله خبره ده. سکه پر هر مخ لوېدای شي، که څو ځله هم په یوه مخ لوېدلې وي.\n\nله یوه مثلث او دوو دایرو تکراري بڼه جوړه کړئ. خپله قاعده د سکې له څو ازموینو سره پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Run and record trials",
+            "ps": "ازموینه او ثبت"
+          },
+          "body": {
+            "en": "Toss a coin or draw one of two matching-size counters from a bag, then replace it before the next draw. Record the result after each trial. Count both outcomes and check that the two counts add to the total trials. In six trials, four circles and two triangles is one possible result. A second experiment can have different totals.\n\nRun eight trials with an adult or the game. Describe which result came up more often, or say if they tied. Explain why the next result is still uncertain.",
+            "ps": "سکه وغورځوئ، یا له کڅوړې د دوو یو شان غټو دانو یوه راوباسئ. د بل ځل مخکې دانه بېرته کېږدئ. هره پایله ولیکئ. دواړه پایلې وشمېرئ. دواړه شمېرې باید د ټولو ازموینو له شمېر سره برابرې وي. په شپږو ازموینو کې څلور دایرې او دوه مثلثونه راتلای شي. بله ازموینه بېله پایله لرلای شي.\n\nله مشر یا لوبې سره اته ازموینې وکړئ. ووایئ چې کومه پایله ډېره وه یا دواړه برابرې وې. ووایئ چې بله پایله ولې په ډاډ نه معلومېږي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a repeating circle, square, square pattern and add its next three shapes.",
+          "ps": "دایره، مربع، مربع په تکرار رسم کړئ. بل درې شکلونه ورزیات کړئ."
+        },
+        {
+          "en": "Compare a fixed alternation with a list of coin results. Identify the rule in the alternation.",
+          "ps": "یو په وار ترتیب د سکې له پایلو سره پرتله کړئ. د ترتیب قاعده ووایئ."
+        },
+        {
+          "en": "List the two outcomes of one coin toss.",
+          "ps": "د سکې د یوه غورځولو دواړه پایلې ولیکئ."
+        },
+        {
+          "en": "Record four tosses and tally both sides.",
+          "ps": "څلور ځله سکه وغورځوئ او دواړه مخونه وشمېرئ."
+        },
+        {
+          "en": "Repeat the experiment and compare both tallies.",
+          "ps": "ازموینه بیا وکړئ او شمېرې پرتله کړئ."
+        },
+        {
+          "en": "Draw simple bars for two results whose counts add to eight.",
+          "ps": "د دوو پایلو ګراف رسم کړئ چې ټول شمېر یې اته وي."
+        },
+        {
+          "en": "Explain why three heads do not make tails certain next time.",
+          "ps": "ووایئ چې د سکې درې ځله یو مخ راتلل ولې بل مخ په ډاډ نه راولي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "pattern-chance-lab",
+          "type": "specialized",
+          "component": "pattern-chance-lab",
+          "title": {
+            "en": "Patterns and chance",
+            "ps": "بڼې او چانس"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked visual model for Patterns and chance",
+          "ps": "د بڼې او چانس انځور"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 120\"><rect width=\"300\" height=\"120\" rx=\"12\" fill=\"#edf8ef\"/><circle cx=\"26\" cy=\"36\" r=\"10\" fill=\"#77bea0\"/><path d=\"M56 26l10 20h-20z\" fill=\"#ffd481\"/><circle cx=\"94\" cy=\"36\" r=\"10\" fill=\"#77bea0\"/><path d=\"M124 26l10 20h-20z\" fill=\"#ffd481\"/><circle cx=\"162\" cy=\"36\" r=\"10\" fill=\"#77bea0\"/><path d=\"M192 26l10 20h-20z\" fill=\"#ffd481\"/><circle cx=\"230\" cy=\"36\" r=\"10\" fill=\"#77bea0\"/><path d=\"M260 26l10 20h-20z\" fill=\"#ffd481\"/><path d=\"M32 83l11 21H21z M64 83l11 21H53z M203 83l11 21H192z\" fill=\"#ffd481\"/><circle cx=\"106\" cy=\"94\" r=\"10\" fill=\"#77bea0\"/><circle cx=\"145\" cy=\"94\" r=\"10\" fill=\"#77bea0\"/><circle cx=\"251\" cy=\"94\" r=\"10\" fill=\"#77bea0\"/></svg>"
+      }
     }
   ]
 }

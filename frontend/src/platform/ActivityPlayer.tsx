@@ -5,6 +5,13 @@ import { gridPosition } from '../mathsTiles'
 import type { Direction } from '../mathsTiles'
 
 const specializedActivities = {
+  'fraction-workshop': lazy(() => import('../games/stage-two/FractionWorkshop')),
+  'clock-calendar': lazy(() => import('../games/stage-two/ClockCalendar')),
+  'shape-explorer-stage-two': lazy(() => import('../games/stage-two/ShapeExplorer')),
+  'measurement-lab': lazy(() => import('../games/stage-two/MeasurementLab')),
+  'turns-and-mirrors': lazy(() => import('../games/stage-two/TurnsMirrors')),
+  'data-explorer': lazy(() => import('../games/stage-two/DataExplorer')),
+  'pattern-chance-lab': lazy(() => import('../games/stage-two/PatternChanceLab')),
   'rupee-purses': lazy(() => import('../games/RupeePurses')),
   'array-foundry': lazy(() => import('../games/ArrayFoundry')),
   'part-whole-lab': lazy(() => import('../games/PartWholeLab')),

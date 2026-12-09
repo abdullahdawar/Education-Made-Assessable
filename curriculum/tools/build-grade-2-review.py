@@ -18,6 +18,8 @@ def main():
     parser.add_argument("--playwright", type=Path, required=True)
     parser.add_argument("--chrome", type=Path, required=True)
     parser.add_argument("--preserve-generated", action="store_true", help="Keep unchanged PDFs already verified for this review.")
+    parser.add_argument("--reprint", action="append", default=[], metavar="UNIT_SLUG",
+                        help="Reprint an updated unit while preserving the other generated PDFs.")
     args = parser.parse_args()
     output = ROOT / "output/local/grade2-review"
     output.mkdir(parents=True, exist_ok=True)
@@ -25,6 +27,8 @@ def main():
     for source in sorted((ROOT / "curriculum/grade-2-v2").glob("*.json")):
         private = ROOT / "output/local/grade2-private" / source.name
         assessments = printing.load(private) if private.is_file() else {}
+        exams_path = private.with_name(private.stem + "-examinations.json")
+        exams = printing.load(exams_path) if exams_path.is_file() else None
         for authored in printing.load(source)["units"]:
             unit = {key: value for key, value in authored.items() if key not in ("homework", "illustration")}
             assert unit["grade"] == 2
@@ -33,6 +37,8 @@ def main():
                 unit["assessments"] = assessments[unit["slug"]]
             else:
                 raise ValueError(f"Missing private assessments for {unit['slug']}")
+            if exams and unit["position"] == 1:
+                unit["examinations"] = exams
             units.append(unit)
             for topic in unit["lessons"]:
                 for language, body in topic["body"].items():
@@ -44,7 +50,8 @@ def main():
     with tempfile.TemporaryDirectory() as scratch:
         files = []
         for target, markup in jobs:
-            if args.preserve_generated and target.is_file():
+            revised = any(target.parent.name == f"grade-2-{slug}-review" for slug in args.reprint)
+            if args.preserve_generated and target.is_file() and not revised:
                 continue
             path = Path(scratch) / str(len(files))
             path = path.with_suffix(".html")

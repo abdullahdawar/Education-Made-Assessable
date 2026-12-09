@@ -103,3 +103,31 @@ Unit 5, [Arrays, Groups and Sharing](http://127.0.0.1:5196/units/5#lessons), cov
 New games passed Chromium at 390px and 1440px for all seven rounds, feedback, hints, replay, touch, keyboard and Pashto RTL. The route and resource checks enforce the initial lock and unlock using two distinct finalized assessments per preceding unit. Frontend tests, lint, build, Go tests and vet, and disposable MySQL passed. All 18 Pashto topics passed speech text preflight. No Grade 2 audio was generated. The existing units were kept in the isolated review and their already printed PDFs reused.
 
 Continue with Unit 7 Fractions, then Units 8–13, both course examinations, and full-course acceptance. Coverage of the eight thinking characteristics across the complete course awaits educator review. The five other subject maps remain preparatory.
+
+## Full Mathematics build
+
+Units 7–13 now have authored lessons, original print diagrams, seven homework sheets per language, three private unit assessments, and seven functioning game configurations per unit. The new mechanics cover selecting equal shares, moving linked clock hands and navigating dates, constructing flat shapes and comparing solids, measuring and reading scales, moving and reflecting on a grid, collecting and transforming categorical data, and tallying a genuine two-outcome random simulation. Earlier unit definitions and their reviewed PDF bytes were reused.
+
+| Full Mathematics inventory | Total |
+| --- | ---: |
+| Published isolated-review units | 13 |
+| Distinct Cambridge content objectives mapped to coursework | 48 |
+| Thinking and Working Mathematically characteristics mapped to evidence | 8 |
+| Bilingual topics | 38 |
+| Original illustrations | 13 |
+| Games and rounds | 13 games, 91 rounds |
+| Lecture PDFs | 26 |
+| Homework PDFs | 182, 91 per language |
+| Private unit assessments | 39 |
+| Private cumulative forms | 2, with 13 teacher-marked questions each |
+| Narration candidates | 76 |
+
+The local private pack is `output/local/grade2-private/mathematics.json`, with cumulative definitions in `output/local/grade2-private/mathematics-examinations.json`. Keep both files and their backups outside Git. The review builder reads those files and includes the exams on the first unit through the existing separate exam slots. No duplicate prompts passed the collision audit. Keep the existing profile and ports. Use the existing rebuild command with `--preserve-generated` when adding resources without changing earlier source. For any revised resource remove only its outdated generated file or regenerate the reviewed pack. The private SQL import uses the Grade 2 profile only.
+
+Technical acceptance includes 208 PDFs contributing 229 pages with extractable text, visual checks of representative new notes, 76 source hashes matched against current text, and the existing Pashto text preflight. No Grade 2 audio was generated. The [educator and Pashto review checklist](grade-2-mathematics-educator-review.md) records open approvals. Rehearse teacher scoring and time required for the long-answer examinations before classroom acceptance beyond the isolated review.
+
+## Full-course technical acceptance
+
+Chromium passed all 13 games at 390px and 1440px using touch and keyboard interactions, replay and RTL. The thirteen-unit API run checked twelve unlock transitions, direct protected notes, seven worksheet links per language per unit, and that assessment and exam payloads exclude answer keys and rubrics. It submitted both cumulative exams before Unit 1 tests and verified that neither counted toward progression. Frontend tests, lint, build, Go tests, vet and disposable MySQL tests passed. The continuation logs are under the ignored review directory, including `final-first-six.log` and `final-browser-complete.log`.
+
+Run `curriculum/tools/validate-grade-2-mathematics.py output/local/grade2-review` with the existing PDF-check Python environment to validate the full inventory, source hashes and collisions. Run `frontend/tests/browser/grade2-mathematics-final.mjs` with Node and the existing `EMA_CHROME_PATH` for progression and Units 7–13. Tests respect the assessment retry window. Use the existing four browser scripts for Units 1–6. Reprint one updated unit with `--preserve-generated --reprint UNIT_SLUG`.
