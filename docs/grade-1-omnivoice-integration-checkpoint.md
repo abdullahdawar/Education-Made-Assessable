@@ -139,8 +139,16 @@ The completion observer is independent of the renderer. It refreshes a private c
 
 To restore just the observer after a restart, run `nohup python3 narration/grade1_completion.py --watch >>output/local/grade1-omnivoice/completion-watch.log 2>&1 </dev/null &`. The single-operator observer lock prevents overlapping verification. Reuse the original batch cache and completed manifests.
 
+## 9 December local recovery
+
+The Mac booted at 23:14 PKT on 8 December. Nineteen completed tracks and their source hashes survived. The old renderer and loopback services were absent and both owner locks were stale. The stale lock directories were archived in local ignored storage. The isolated MySQL profile performed crash recovery, and the existing React, Go and Lab services were restored on ports 5195, 8195 and 8766. The captured-wrapper resume verified the 19 cached recordings before proceeding to Mathematics `maths-04/lesson-1`. The completion observer and live monitor were restored independently.
+
+The existing canonical `EMA.code-workspace` already includes this V2 worktree and the independent Narration Lab. The Lab review page now groups tracks by subject, unit and topic. Review decisions are stored in browser-local storage by recording revision and can be exported as JSON. These decisions do not change distribution rights or classroom status. Install the checked-in review page on another local copy by copying `narration/lab/grade1-omnivoice-review.html` and `narration/lab/grade1-omnivoice-review.js` into the independent Narration Lab.
+
+Revalidated 36 revised Pashto PDFs with 57 extractable pages, the 63-unit curriculum and protected audio decoding. Chromium checks passed for the six-subject classroom and four-subject revised notes and PDF delivery. The final 79-track suite remains gated on completion. SSH authentication still rejects the education identity. No remote write occurred.
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
 
-2026-12-08T16:54:08.247417+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 10. Imported 10. Classroom-servable 10. Pending native listening 10. Unresolved render failures 0.
+2026-12-09T11:04:47.338771+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 19. Imported 19. Classroom-servable 19. Pending native listening 19. Unresolved render failures 0.

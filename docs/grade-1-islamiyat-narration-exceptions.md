@@ -4,6 +4,18 @@ All 15 entries below are held from automated narration. The passages are the exa
 
 For each item, record the reviewer, approved wording, pronunciation guidance, treatment of quoted Arabic and approval date. Clearance of a topic is independent of model approval.
 
+## Review by issue
+
+A passage can appear in more than one row. Use the individual entries below to record a decision.
+
+| Issue | Passages |
+| --- | --- |
+| Arabic pronunciation | `quran-reading/topic-1`, `quran-reading/topic-2`, `quran-meaning/topic-2`, `daily-words/topic-1`, `daily-words/topic-2`, `dua-for-learning/topic-2`, `prayer/topic-2`, `seerah/topic-1`, `seerah/topic-2`, `salam/topic-1`, `salam/topic-2` |
+| Quranic quotations | `quran-meaning/topic-1`, `dua-for-learning/topic-1` |
+| Religious honorifics | `daily-words/topic-2`, `prophets/topic-1`, `seerah/topic-1` |
+| Citation verification | `quran-meaning/topic-1`, `dua-for-learning/topic-1`, `seerah/topic-1`, `cleanliness/topic-1` |
+| Pashto vocabulary and teaching glosses | `quran-reading/topic-2`, `quran-meaning/topic-1`, `dua-for-learning/topic-1`, `dua-for-learning/topic-2`, `prayer/topic-2`, `seerah/topic-2`, `cleanliness/topic-1`, `salam/topic-1`, `salam/topic-2` |
+
 ## Letters, marks and sounds · `quran-reading/topic-1`
 
 Status · Revised writing, audio held.
