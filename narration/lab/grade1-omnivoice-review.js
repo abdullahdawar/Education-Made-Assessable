@@ -16,6 +16,13 @@ function textPanel(caption, copy) {
 
 const storageKey = 'ema.grade1.omnivoice.nativeReview.v1'
 const decisions = ['Pending', 'Approved by reviewer', 'Pronunciation issue', 'Vocabulary issue', 'Other issue']
+const criteria = {
+  pronunciation: 'Pronunciation — words, numbers and subject terms are pronounced correctly.',
+  intelligibility: 'Intelligibility — a Grade 1 child can follow the pace, pauses and articulation.',
+  accent: 'Peshawari accent — rhythm, stress and vowel sounds are natural for Pakistani Peshawari Pashto.',
+  vocabulary: 'Vocabulary simplicity — wording is familiar and difficult terms are explained clearly.',
+  accuracy: 'Narration accuracy — audio preserves the written meaning without omissions, repeats or added words.',
+}
 
 function savedReviews() {
   try { return JSON.parse(localStorage.getItem(storageKey) || '{}') }
@@ -35,15 +42,31 @@ function reviewForm(row) {
   const notes = node('textarea')
   notes.value = saved?.notes || ''
   label.append(notes)
+  const checklist = node('fieldset')
+  checklist.append(node('legend', 'Listening checklist'))
+  const checks = Object.entries(criteria).map(([id, copy]) => {
+    const item = node('label', ' ' + copy)
+    const checkbox = node('input')
+    checkbox.type = 'checkbox'
+    checkbox.checked = saved?.checks?.[id] === true
+    item.prepend(checkbox)
+    checklist.append(item, node('br'))
+    return [id, checkbox]
+  })
   const save = node('button', 'Save review')
   const result = node('p', saved ? `Saved locally · ${saved.decision}` : 'Pending native listening')
   result.setAttribute('role', 'status')
-  form.append(status, node('br'), label, node('br'), save, result)
+  form.append(checklist, status, node('br'), label, node('br'), save, result)
   form.addEventListener('submit', event => {
     event.preventDefault()
+    const checklistDecisions = Object.fromEntries(checks.map(([id, input]) => [id, input.checked]))
+    if (picker.value === 'Approved by reviewer' && !Object.values(checklistDecisions).every(Boolean)) {
+      result.textContent = 'Confirm all five listening checks before approving.'
+      return
+    }
     const reviews = savedReviews()
     reviews[key] = {subject: row.subject, unit: row.unit, topic: row.section,
-      decision: picker.value, notes: notes.value.trim(), updated: new Date().toISOString()}
+      decision: picker.value, checks: checklistDecisions, notes: notes.value.trim(), updated: new Date().toISOString()}
     try {
       localStorage.setItem(storageKey, JSON.stringify(reviews))
       result.textContent = `Saved locally · ${picker.value}`

@@ -147,8 +147,10 @@ The existing canonical `EMA.code-workspace` already includes this V2 worktree an
 
 Revalidated 36 revised Pashto PDFs with 57 extractable pages, the 63-unit curriculum and protected audio decoding. Chromium checks passed for the six-subject classroom and four-subject revised notes and PDF delivery. The final 79-track suite remains gated on completion. SSH authentication still rejects the education identity. No remote write occurred.
 
+The [native-listening checklist](grade-1-omnivoice-native-listening.md) documents the five per-recording checks, flag export, and isolated single-track re-render procedure. The active renderer and completion observer retain their original processes.
+
 <!-- latest batch snapshot -->
 
 ## Latest batch snapshot
 
-2026-12-09T11:09:33.963817+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 20. Imported 20. Classroom-servable 20. Pending native listening 20. Unresolved render failures 0.
+2026-12-09T11:11:31.402670+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 20. Imported 20. Classroom-servable 20. Pending native listening 20. Unresolved render failures 0.
