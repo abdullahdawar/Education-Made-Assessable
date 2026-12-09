@@ -39,3 +39,25 @@ Use the [Grade 2 classroom](http://127.0.0.1:5196/grades/2) and [Mathematics](ht
 ## First-unit validation
 
 The isolated Go import accepted the unit. Go tests and vet, frontend tests, lint and the production build passed. Chromium at 390px and 1440px completed all seven rounds, tested retry and hint feedback, verified replay, checked Pashto RTL and downloaded both note PDFs. The test also checked seven homework links in each language and verified that all three assessment payloads exclude private answer and rubric fields. All 16 PDFs contained extractable text on 17 pages. The representative rendered notes preserved the original place-value diagram. A second published unit is needed to exercise the complete Grade 2 unlocking path.
+
+## Mathematics expansion checkpoint
+
+The [Stage 2 Mathematics coverage matrix](grade-2-mathematics-coverage.md) assigns all 48 content objectives to 13 EMA units and maps all eight Thinking and Working Mathematically characteristics. The framework does not prescribe a fixed number of units. Source objective meanings are paraphrased, with exact wording available in the linked framework. Five objective codes, 2Np.01–05, now have authored and tested materials. The [other-subject preparation notes](grade-2-subject-preparation.md) record source leads, proposed clusters and game designs without asserting complete crosswalks.
+
+| Scope | Implemented |
+| --- | --- |
+| Mathematics units | 2 of 13 |
+| Bilingual topics | 6 |
+| Illustrations | 2 |
+| Interactive games | 2, seven configurations each |
+| Lecture note PDFs | 4 |
+| Homework PDFs | 28, fourteen per language |
+| Unit assessments | 6, private backend definitions |
+| Cumulative Mathematics examinations | 0 of 2 |
+| Narration candidates | 12 source hashes, no Grade 2 audio |
+
+Unit 2 is [Order, position and rounding](http://127.0.0.1:5196/units/2#lessons). Its Number Trail game uses card sequencing, ordinal position and distance on a number line. The first unit’s existing PDF files and authored content were preserved. The private pack now contains both units. Use `--preserve-generated` when adding new units to an existing reviewed pack with unchanged PDFs. Omit it when replacing changed resources.
+
+Chromium at 390px and 1440px confirmed the initial lock, protected direct text and PDF URLs, draft and abandonment behavior, and that repeating a finalized assessment does not count twice. Two distinct submissions unlock Unit 2. The third test and all games and homework are optional for the unlock. Both completed and newly unlocked units remain accessible. The browser run checked all seven Number Trail rounds, touch and keyboard operation, retry, hints, replay, RTL and the protected assessment payload. Thirty-two PDFs contain 35 extractable pages, with representative note pages inspected. Frontend tests, lint and production build passed, as did Go tests and vet.
+
+Continue with Unit 3, Number patterns to one hundred, and implement the remaining ten units after it. The cumulative examinations and educator and language reviews remain open. Full objective-level verification for the other five subjects remains open.

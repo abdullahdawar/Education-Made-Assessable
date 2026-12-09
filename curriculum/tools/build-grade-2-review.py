@@ -17,6 +17,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--playwright", type=Path, required=True)
     parser.add_argument("--chrome", type=Path, required=True)
+    parser.add_argument("--preserve-generated", action="store_true", help="Keep unchanged PDFs already verified for this review.")
     args = parser.parse_args()
     output = ROOT / "output/local/grade2-review"
     output.mkdir(parents=True, exist_ok=True)
@@ -38,9 +39,13 @@ def main():
                     queue.append(dict(grade=2, subject=unit["subject"], unit=unit["slug"], topic=topic["id"],
                                       language=language, sourceHash=hashlib.sha256(body.encode()).hexdigest(),
                                       status="awaiting-generation" if language == "en" else "normalization-review"))
+    if findings := printing.collisions(units):
+        raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
     with tempfile.TemporaryDirectory() as scratch:
         files = []
         for target, markup in jobs:
+            if args.preserve_generated and target.is_file():
+                continue
             path = Path(scratch) / str(len(files))
             path = path.with_suffix(".html")
             markup = markup.replace('src="illustration.svg"', f'src="{(target.parent / "illustration.svg").as_uri()}"')
@@ -52,7 +57,7 @@ def main():
                         args.playwright, args.chrome], check=True)
     printing.write(output / "import.json", {"units": units})
     printing.write(output / "narration-queue.json", queue)
-    print(f"{len(units)} units · {len(jobs)} PDFs · {len(queue)} narration candidates")
+    print(f"{len(units)} units · {len(jobs)} PDFs ({len(files)} rendered) · {len(queue)} narration candidates")
 
 
 if __name__ == "__main__":

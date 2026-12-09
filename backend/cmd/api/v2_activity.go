@@ -50,7 +50,7 @@ func validateV2Activities(activities []v2Activity, resources map[string]string) 
 		switch activity.Type {
 		case "specialized":
 			switch activity.Component {
-			case "counting-adventure", "number-explorer", "shape-sorter", "place-value-workshop":
+			case "counting-adventure", "number-explorer", "shape-sorter", "place-value-workshop", "number-trail":
 			default:
 				return fmt.Errorf("unregistered activity component %q", activity.Component)
 			}

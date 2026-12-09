@@ -113,6 +113,127 @@
           "ps": "ملګري ته یوه معما جوړه کړئ. د لسګونو ارزښت او د یوګونو اشاره ورکړئ. د ځواب د کتلو لپاره انځور رسم کړئ."
         }
       ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "number-trail",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Order, position and rounding",
+        "ps": "ترتیب، ځای او نږدې لسګون"
+      },
+      "description": {
+        "en": "Compare two-digit numbers, describe positions in a line, and round to the nearest ten.",
+        "ps": "دوه عددي شمېرې سره پرتله کړئ. په کتار کې ځای ووایئ. هرې شمېرې ته نږدې لسګون پیدا کړئ."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Compare and order two-digit numbers using place value.",
+            "ps": "دوه عددي شمېرې د لسګونو او یوګونو له مخې پرتله او په وار کړئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Np.03"
+        },
+        {
+          "label": {
+            "en": "Describe positions in a line using ordinal numbers.",
+            "ps": "په کتار کې لومړی، دویم او نور ځایونه ووایئ."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Np.04"
+        },
+        {
+          "label": {
+            "en": "Round two-digit numbers to the nearest ten.",
+            "ps": "هره دوه عددي شمېره نږدې لسګون ته ورسوی."
+          },
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Np.05"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "compare",
+          "label": {
+            "en": "Compare tens and ones",
+            "ps": "لسګونه او یوګونه پرتله کړئ"
+          },
+          "body": {
+            "en": "Look at the tens first. Forty-two is greater than thirty-eight because four tens are more than three tens. When the tens match, look at the ones. Sixty-seven is greater than sixty-four because seven ones are more than four ones.\n\nPut fifty-nine, forty-eight and fifty-two from smallest to largest. Explain your first decision.",
+            "ps": "لومړی لسګونه وګورئ. دوه څلوېښت تر اته دېرش ډېر دي. څلور لسګونه تر درېیو لسګونو ډېر دي. که لسګونه برابر وي، یوګونه وګورئ. اووه شپېته تر څلور شپېته ډېر دي، ځکه اووه یوګونه تر څلورو ډېر دي.\n\nنهه پنځوس، اته څلوېښت او دوه پنځوس له وړوکي نه تر غټ پورې په وار کړئ. لومړۍ پرېکړه تشریح کړئ."
+          }
+        },
+        {
+          "id": "position",
+          "label": {
+            "en": "Find a place in a line",
+            "ps": "په کتار کې ځای پیدا کړئ"
+          },
+          "body": {
+            "en": "A number such as five tells how many. Fifth tells a place. Start at the marked end and count the places in order. In a line of apple, pear, mango and peach, the mango is third from the apple end. From the peach end it is second. Nothing moved. Only the starting end changed.\n\nLine up six pencils. Mark the starting end. Point to the second and fifth pencils. Now start at the other end and describe the same pencils.",
+            "ps": "پنځه وايي چې څو شیان دي. پنځم وايي چې شی په کوم ځای کې دی. له نښه شوي سره پیل وکړئ او ځایونه په وار وشمېرئ. مڼه، ناک، ام او شفتالو په کتار کې کېږدئ. له مڼې نه ام درېیم دی. له شفتالو نه ام دویم دی. شیان پر خپل ځای دي، یوازې د پیل ځای بدل شو.\n\nشپږ پنسلونه په کتار کې کېږدئ. د پیل ځای نښه کړئ. دویم او پنځم پنسل وښیئ. له بل سره پیل وکړئ او د هماغو پنسلونو ځایونه ووایئ."
+          }
+        },
+        {
+          "id": "round",
+          "label": {
+            "en": "Round using distance",
+            "ps": "نږدې لسګون پیدا کړئ"
+          },
+          "body": {
+            "en": "Put forty-three between forty and fifty on a number line. It is three steps from forty and seven steps from fifty, so forty is nearer. Forty-five is halfway. When a number is halfway, choose the greater ten. So forty-five rounds to fifty. An exact ten stays the same. A number near the upper end, such as ninety-eight, can round to one hundred.\n\nDraw a line from seventy to eighty. Mark seventy-two and seventy-seven. Explain which ten each is nearer to.",
+            "ps": "درې څلوېښت د شمیرو پر کرښه د څلوېښت او پنځوس تر منځ کېږدئ. له څلوېښت نه درې ګامه او له پنځوس نه اووه ګامه لرې دی. څلوېښت ورته نږدې دی. پنځه څلوېښت په منځ کې دی. که شمېره په منځ کې وي، غټ لسګون وټاکئ. نو پنځه څلوېښت پنځوس کېږي. پوره لسګون هماغه پاتې کېږي. اته نوي سل ته نږدې دی.\n\nله اویا نه تر اتیا پورې کرښه رسم کړئ. دوه اویا او اووه اویا پکې نښه کړئ. ووایئ چې هره شمېره کوم لسګون ته نږدې ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "arrange-and-round",
+          "type": "specialized",
+          "component": "number-trail",
+          "title": {
+            "en": "Number Trail",
+            "ps": "د شمیرو لاره"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Forty-five is halfway between forty and fifty. The arrow shows the upward tie rule.",
+          "ps": "پنځه څلوېښت د څلوېښت او پنځوس په منځ کې دی. غشی لوی لسګون ښيي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 100\"><rect width=\"330\" height=\"100\" rx=\"12\" fill=\"#edf8ef\"/><path d=\"M35 57H295 M35 47v20 M165 47v20 M295 47v20\" stroke=\"#315744\" stroke-width=\"3\"/><circle cx=\"165\" cy=\"57\" r=\"7\" fill=\"#db8525\"/><g text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"19\" fill=\"#20362a\"><text x=\"35\" y=\"88\">40</text><text x=\"165\" y=\"88\">45</text><text x=\"295\" y=\"88\">50</text></g><path d=\"M175 28h100l-10 -8m10 8l-10 8\" fill=\"none\" stroke=\"#315744\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Order twenty-seven, fifty-three and forty-six from smallest to largest. Explain which tens digit helped you.",
+          "ps": "اووه ویشت، درې پنځوس او شپږ څلوېښت له وړوکي نه تر غټ پورې په وار کړئ. ووایئ چې کوم لسګون مرسته درسره وکړه."
+        },
+        {
+          "en": "Order seventy-one, seventy-nine, seventy-four and seventy-six from largest to smallest. Show the ones digits you compared.",
+          "ps": "یو اویا، نهه اویا، څلور اویا او شپږ اویا له غټ نه تر وړوکي پورې ولیکئ. هغه یوګونه وښیئ چې پرتله مو کړل."
+        },
+        {
+          "en": "Draw five books in a line. Circle the fourth from the left and the second from the right. Did you circle the same book?",
+          "ps": "پنځه کتابونه په کتار کې رسم کړئ. له کیڼ نه څلورم او له ښي نه دویم راچاپېر کړئ. هماغه یو کتاب مو راچاپېر کړ؟"
+        },
+        {
+          "en": "Draw a number line from ten to twenty. Mark fourteen and eighteen. Show the nearer end for each.",
+          "ps": "له لسو تر شلو د شمیرو کرښه رسم کړئ. څوارلس او اتلس پکې نښه کړئ. د هرې شمېرې نږدې سر وښیئ."
+        },
+        {
+          "en": "Show why thirty-five rounds up. Find a number just below it that rounds the other way.",
+          "ps": "وښیئ چې پنځه دېرش ولې پورته نږدې کېږي. ترې لږه وړه شمېره پیدا کړئ چې ښکته نږدې شي."
+        },
+        {
+          "en": "A box contains ninety-six cubes. Give the nearest ten and draw a line to defend your answer.",
+          "ps": "په بکس کې شپږ نوي مکعبونه دي. نږدې لسګون ووایئ او د خپل ځواب لپاره کرښه رسم کړئ."
+        },
+        {
+          "en": "Write two different numbers that round to sixty. Order them and explain each distance on a line.",
+          "ps": "دوه بېلې شمېرې ولیکئ چې شپېتو ته نږدې کېږي. په وار یې ولیکئ او واټنونه پر کرښه وښیئ."
+        }
+      ]
     }
   ]
 }
