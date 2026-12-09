@@ -515,6 +515,230 @@
           "ps": "د هماغو دوو برخو لپاره د جمع او کمولو دوې کیسې ولیکئ. د برخو کرښه رسم او نښې پرې ولیکئ."
         }
       ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "arrays-groups-sharing",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Arrays, groups and sharing",
+        "ps": "کتارونه، ډلې او وېش"
+      },
+      "description": {
+        "en": "Build equal rows and distinguish the two ways to divide a collection.",
+        "ps": "برابر کتارونه جوړ کړئ. په دوو لارو دانې ووېشئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.05",
+          "label": {
+            "en": "Model multiplication using repeated addition and arrays.",
+            "ps": "ضرب په بیا بیا جمع کولو او برابرو کتارونو وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.06",
+          "label": {
+            "en": "Model division by sharing equally and by making groups of a fixed size.",
+            "ps": "دانې په برابرو ډلو ووېشئ، او بیا د ټاکلي شمېر ډلې ترې جوړې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Ni.07",
+          "label": {
+            "en": "Recall multiplication facts for one, two, five and ten.",
+            "ps": "د یو، دوه، پنځه او لس د ضرب جدولونه ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "arrays",
+          "label": {
+            "en": "Build equal rows",
+            "ps": "برابر کتارونه جوړ کړئ"
+          },
+          "body": {
+            "en": "An array has equal rows lined up in columns. The picture has three rows of four. Four and four and four make twelve. We can say three times four is twelve. Three tells how many rows, and four tells how many are in each row.\n\nBuild five rows of two with counters. Say the repeated addition and write the matching multiplication fact.",
+            "ps": "په انځور کې کتارونه برابر دي او ستنې یې سمې دي. درې کتارونه دي. په هر کتار کې څلور دانې دي. څلور، څلور او څلور دولس کېږي. ویلی شو چې درې ځله څلور دولس دي. درې د کتارونو شمېر دی او څلور په هر کتار کې د دانو شمېر دی.\n\nد دوو دانو پنځه کتارونه جوړ کړئ. ووایئ چې کومه شمېره بیا بیا جمع کوئ. بیا د ضرب حساب ولیکئ."
+          }
+        },
+        {
+          "id": "divide",
+          "label": {
+            "en": "Share or make groups",
+            "ps": "برابرې برخې یا ټاکلې ډلې"
+          },
+          "body": {
+            "en": "Share twelve counters among three plates. Give each plate one counter at a time until all counters are used. There are four on each plate. Now start again with twelve counters. Put three in each box. You fill four boxes. The first question asks how many are in each group. The second asks how many groups you can make.\n\nUse twenty counters. Share them between four plates, then start again and pack four per box. Explain what each answer counts.",
+            "ps": "دولس دانې په درېیو قابونو ووېشئ. په هر قاب کې وار په وار یوه دانه کېږدئ. چې دانې ختمې شي، په هر قاب کې څلور دي. بیا له دولسو دانو پیل وکړئ. په هر بکس کې درې دانې کېږدئ. څلور بکسونه ډکېږي. لومړۍ پوښتنه وايي چې په هره ډله کې څو دي. دویمه وايي چې څو ډلې جوړېږي.\n\nشل دانې واخلئ. په څلورو قابونو یې ووېشئ. بیا له سره پیل وکړئ، په هر بکس کې څلور دانې کېږدئ. ووایئ چې په هر ځواب کې څه شمېرئ."
+          }
+        },
+        {
+          "id": "facts",
+          "label": {
+            "en": "Use familiar multiplication facts",
+            "ps": "اشنا ضرب وکاروئ"
+          },
+          "body": {
+            "en": "One group gives the number in that group. Two equal groups make a double. Five groups of five make twenty-five. Four groups of ten make forty. You can count in steps or use a known fact. For four groups of five, start with three groups of five, which is fifteen, and add one more group. That makes twenty.\n\nMake a small reference chart for the one, two, five and ten times tables up to ten groups. Cover four facts and use a drawing or a known neighbour to recover them.",
+            "ps": "یوه ډله هماغومره دانې لري چې پکې دي. دوه برابرې ډلې دوه چنده جوړوي. د پنځو دانو پنځه ډلې پنځه ویشت دي. د لسو دانو څلور ډلې څلوېښت دي. په ګامونو شمېرلای شئ یا اشنا ضرب کارولای شئ. د پنځو دانو د څلورو ډلو لپاره، درې ډلې پنځلس دي. یوه بله د پنځو ډله زیاته کړئ. شل کېږي.\n\nد یو، دوه، پنځه او لس د ضرب جدول تر لسو ډلو جوړ کړئ. څلور حسابونه پټ کړئ. په انځور یا نږدې اشنا حساب یې بیا پیدا کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "array-foundry",
+          "type": "specialized",
+          "component": "array-foundry",
+          "title": {
+            "en": "Array Foundry",
+            "ps": "د دانو د ډلو لوبه"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three rows of four counters",
+          "ps": "د څلورو دانو درې کتارونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 128\"><rect x=\"10\" y=\"8\" width=\"230\" height=\"112\" rx=\"12\" fill=\"#e9f6ec\"/><circle cx=\"45\" cy=\"32\" r=\"9\" fill=\"#317957\"/><circle cx=\"45\" cy=\"64\" r=\"9\" fill=\"#317957\"/><circle cx=\"45\" cy=\"96\" r=\"9\" fill=\"#317957\"/><circle cx=\"97\" cy=\"32\" r=\"9\" fill=\"#317957\"/><circle cx=\"97\" cy=\"64\" r=\"9\" fill=\"#317957\"/><circle cx=\"97\" cy=\"96\" r=\"9\" fill=\"#317957\"/><circle cx=\"149\" cy=\"32\" r=\"9\" fill=\"#317957\"/><circle cx=\"149\" cy=\"64\" r=\"9\" fill=\"#317957\"/><circle cx=\"149\" cy=\"96\" r=\"9\" fill=\"#317957\"/><circle cx=\"201\" cy=\"32\" r=\"9\" fill=\"#317957\"/><circle cx=\"201\" cy=\"64\" r=\"9\" fill=\"#317957\"/><circle cx=\"201\" cy=\"96\" r=\"9\" fill=\"#317957\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw four rows of five. Write the repeated addition and the multiplication fact.",
+          "ps": "د پنځو دانو څلور کتارونه رسم کړئ. بیا بیا جمع او ضرب ولیکئ."
+        },
+        {
+          "en": "Draw two arrays with a total of ten. Label the rows and the number in each row.",
+          "ps": "د لسو دانو دوه بېل انځورونه په کتارونو کې جوړ کړئ. د کتارونو او د هر کتار شمېر ولیکئ."
+        },
+        {
+          "en": "Share fifteen counters among five plates. Draw each plate and describe the answer.",
+          "ps": "پنځلس دانې په پنځو قابونو ووېشئ. هر قاب رسم کړئ او ځواب ووایئ."
+        },
+        {
+          "en": "Put twenty-four pencils into groups of two. Explain whether the answer counts pencils per group or groups.",
+          "ps": "څلور ویشت پنسلونه دوه دوه ډلې کړئ. ووایئ چې ځواب د هرې ډلې پنسلونه ښيي که د ډلو شمېر."
+        },
+        {
+          "en": "Use a known double to find two times nine. Then use a known five fact to find six times five.",
+          "ps": "د دوه چنده په مرسته دوه ځله نهه پیدا کړئ. بیا له اشنا ضرب نه شپږ ځله پنځه پیدا کړئ."
+        },
+        {
+          "en": "Make and solve one sharing story and one fixed-group story for thirty counters. Draw both.",
+          "ps": "د دېرشو دانو لپاره د برابر وېش او ټاکلو ډلو دوې کیسې جوړې او حل کړئ. دواړه رسم کړئ."
+        },
+        {
+          "en": "Mix the one, two, five and ten tables. Write four facts and hide one factor in each. Challenge a partner to explain each missing factor.",
+          "ps": "د یو، دوه، پنځه او لس له جدولونو څلور حسابونه ولیکئ. په هر حساب کې یوه شمېره پټه کړئ. ملګري ته ووایئ چې ورکه شمېره تشریح کړي."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "mathematics",
+      "slug": "money",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Money",
+        "ps": "روپۍ"
+      },
+      "description": {
+        "en": "Read rupee values and compare collections of coins and notes.",
+        "ps": "د روپیو ارزښت ولولئ او د سکو او نوټونو ډلې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nm.01",
+          "label": {
+            "en": "Read values and notation for Pakistani rupees.",
+            "ps": "د پاکستاني روپیو نښه او ارزښت ولولئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 2, 2Nm.02",
+          "label": {
+            "en": "Compare the value of different coin and note combinations.",
+            "ps": "د سکو او نوټونو د بېلو ډلو ارزښت پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-values",
+          "label": {
+            "en": "Read rupee labels",
+            "ps": "د روپیو نښې ولولئ"
+          },
+          "body": {
+            "en": "Rs means rupees. Read the number by the sign to find the value. In the practice picture, the round tokens stand for coins and the rectangular token stands for a banknote. A coin worth ten rupees and a banknote worth ten rupees have equal value. The shape helps you tell them apart. The number tells you their value.\n\nDraw and label practice coins worth one, two, five and ten rupees and practice notes worth ten and twenty rupees. Read the labels to a partner.",
+            "ps": "د آر اېس نښه د روپیو مانا لري. له نښې سره لیکلې شمېره ارزښت ښيي. په تمریني انځور کې ګردې نښې سکې او څلورګوټه نښه نوټ ښيي. د لسو روپیو سکه او د لسو روپیو نوټ یو شان ارزښت لري. بڼه یې سره بېلوي او شمېره یې ارزښت ښيي.\n\nد یوې، دوو، پنځو او لسو روپیو تمریني سکې رسم کړئ او نښې پرې ولیکئ. د لسو او شلو روپیو تمریني نوټونه هم رسم کړئ. نښې ملګري ته ولولئ."
+          }
+        },
+        {
+          "id": "compare",
+          "label": {
+            "en": "Compare two purses",
+            "ps": "دوې کڅوړې پرتله کړئ"
+          },
+          "body": {
+            "en": "Count the value in each purse, rather than counting the pieces alone. A ten-rupee note and a five-rupee coin total fifteen rupees. Three five-rupee coins also total fifteen rupees. The purses contain different pieces but have equal value. A purse with one twenty-rupee note is worth more than either purse with fifteen rupees.\n\nDraw a purse worth thirteen rupees. Make another with the same value and different pieces. Then draw a purse with fewer pieces but a greater value. Explain each comparison.",
+            "ps": "په هره کڅوړه کې د روپیو ارزښت وشمېرئ. یوازې سکې او نوټونه مه شمېرئ. د لسو روپیو نوټ او د پنځو روپیو سکه ټولې پنځلس روپۍ دي. د پنځو روپیو درې سکې هم ټولې پنځلس روپۍ دي. په کڅوړو کې بېلې سکې او نوټونه دي، خو ارزښت یې برابر دی. د شلو روپیو یو نوټ تر پنځلسو روپیو ډېر ارزښت لري.\n\nد دیارلسو روپیو کڅوړه رسم کړئ. بله کڅوړه په بېلو سکو یا نوټونو د هماغه ارزښت جوړه کړئ. بیا داسې کڅوړه رسم کړئ چې ټوټې یې کمې خو ارزښت یې ډېر وي. هره پرتله تشریح کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "rupee-purses",
+          "type": "specialized",
+          "component": "rupee-purses",
+          "title": {
+            "en": "Rupee Purses",
+            "ps": "د روپیو کڅوړې"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A ten-rupee practice note and coins worth five, two and one rupee.",
+          "ps": "د لسو روپیو تمریني نوټ او د پنځو، دوو او یوې روپۍ سکې."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 110\"><rect x=\"14\" y=\"21\" width=\"105\" height=\"67\" rx=\"9\" fill=\"#a5dcba\"/><circle cx=\"162\" cy=\"55\" r=\"27\" fill=\"#ffd481\"/><circle cx=\"226\" cy=\"55\" r=\"25\" fill=\"#ffd481\"/><circle cx=\"290\" cy=\"55\" r=\"23\" fill=\"#ffd481\"/><g text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" fill=\"#20362a\"><text x=\"66\" y=\"62\">Rs 10</text><text x=\"162\" y=\"62\">5</text><text x=\"226\" y=\"62\">2</text><text x=\"290\" y=\"62\">1</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Label a drawing for coins worth one, two, five and ten rupees. Read the labels aloud.",
+          "ps": "د یوې، دوو، پنځو او لسو روپیو سکې رسم کړئ او ارزښتونه پرې ولیکئ. نښې په لوړ غږ ولولئ."
+        },
+        {
+          "en": "Draw a ten-rupee coin and a ten-rupee note using different shapes. Explain what stays the same.",
+          "ps": "د لسو روپیو سکه او نوټ په بېلو بڼو رسم کړئ. ووایئ چې څه یو شان دي."
+        },
+        {
+          "en": "Show twelve rupees using two different groups of practice tokens. Add each total.",
+          "ps": "دولس روپۍ په دوو بېلو ډلو کې وښیئ. د هرې ډلې ټولې روپۍ جمع کړئ."
+        },
+        {
+          "en": "Compare a twenty-rupee note with three five-rupee coins. Which purse has greater value?",
+          "ps": "د شلو روپیو نوټ د پنځو روپیو له درېیو سکو سره پرتله کړئ. کومه کڅوړه ډېر ارزښت لري؟"
+        },
+        {
+          "en": "Draw a purse with three tokens worth twenty-five rupees. Build one with more pieces and the same value.",
+          "ps": "پنځه ویشت روپۍ په درېیو سکو یا نوټونو کې رسم کړئ. بیا هماغه ارزښت په ډېرو سکو یا نوټونو جوړ کړئ."
+        },
+        {
+          "en": "Choose two notes and two coins. Write the value of each and order them by value.",
+          "ps": "دوه نوټونه او دوه سکې وټاکئ. د هر یوه ارزښت ولیکئ. له کم ارزښت نه تر ډېر پورې یې په وار کړئ."
+        },
+        {
+          "en": "Make two purses for a partner to compare. Give one purse more pieces but less value. Explain how your plan works.",
+          "ps": "ملګري ته د پرتله کولو لپاره دوې کڅوړې جوړې کړئ. په یوه کې ډېرې ټوټې خو کم ارزښت کېږدئ. خپله لاره تشریح کړئ."
+        }
+      ]
     }
   ]
 }

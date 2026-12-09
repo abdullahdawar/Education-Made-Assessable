@@ -6,8 +6,10 @@ const root = process.env.EMA_PLAYWRIGHT_ROOT || '../Education-Made-Assessable-pl
 const {chromium} = createRequire(resolve(root, 'package.json'))('playwright')
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5196'
 const slug = process.argv[2] || 'number-patterns'
-assert.ok(['number-patterns', 'addition-subtraction'].includes(slug))
+assert.ok(['number-patterns', 'addition-subtraction', 'arrays-groups-sharing', 'money'].includes(slug))
 const addition = slug === 'addition-subtraction'
+const arrays = slug === 'arrays-groups-sharing'
+const money = slug === 'money'
 const browser = await chromium.launch({executablePath: process.env.EMA_CHROME_PATH})
 try {
   for (const width of [390, 1440]) {
@@ -23,7 +25,7 @@ try {
       const course='/courses/'+subjects.find(s=>s.slug==='mathematics').id
       const {units}=await api(course)
       const target=units.findIndex(u=>u.slug===slug)
-      assert.equal(target,addition?3:2)
+      assert.equal(target,money?5:arrays?4:addition?3:2)
       const unit=units[target]
       await api('/units/'+unit.id,'GET',undefined,403)
       await api('/units/'+unit.id+'/resources/review-notes-ps','GET',undefined,403)
@@ -37,8 +39,8 @@ try {
       }
       assert.equal((await api(course)).units[target].availability,'available')
       const payload=await api('/units/'+unit.id)
-      assert.equal(payload.lessons.length,addition?3:4)
-      assert.equal(payload.objectives.length,addition?3:7)
+      assert.equal(payload.lessons.length,money?2:(arrays||addition)?3:4)
+      assert.equal(payload.objectives.length,money?2:(arrays||addition)?3:7)
       assert.equal((await api('/units/'+unit.id+'/assessments')).length,3)
       for (const lang of ['en','ps']) {
         assert.equal(payload.resources.filter(r=>r.kind==='homework'&&r.language===lang).length,7)
@@ -47,13 +49,38 @@ try {
       }
       const page=await context.newPage()
       await page.goto(origin+'/units/'+unit.id+'#activities')
-      const game=page.locator(addition?'.part-whole-lab':'.stage-two-number-explorer')
+      const game=page.locator(money?'.rupee-purses':arrays?'.array-foundry':addition?'.part-whole-lab':'.stage-two-number-explorer')
       const press=async name=>{
         const button=game.getByRole('button',{name,exact:true})
         if(width===390) await button.tap()
         else await button.press('Space')
       }
-      if (addition) {
+      if (money) {
+        await press('Add Rs 1')
+        await press('Compare purses')
+        await game.getByRole('status').getByText(/Add the values/).waitFor()
+        await press('Hint')
+        await press('Remove Rs 1')
+        await press('Reset round')
+        for(const set of [[2,2,2,1],[10],[10,2,1,1],[20],[20],[20,20],[50,10,2,2,2,2]]) {
+          for(const n of set) await press('Add Rs '+n)
+          await press('Compare purses')
+          await game.getByRole('status').getByText(/Correct/).waitFor()
+          await press('Continue')
+        }
+      } else if (arrays) {
+        await press('Check the groups')
+        await game.getByRole('status').getByText(/Check the number of rows/).waitFor()
+        await press('Hint')
+        await press('Reset round')
+        for(const [i, [groups,each]] of [[2,5],[4,2],[1,6],[3,4],[5,2],[4,5],[3,10]].entries()) {
+          if(i<3||i>4) for(let j=1;j<groups;j++) await press('Add a group')
+          if(i<5) for(let j=1;j<each;j++) await press('One more in each')
+          await press('Check the groups')
+          await game.getByRole('status').getByText(/Correct/).waitFor()
+          await press('Continue')
+        }
+      } else if (addition) {
         await press('Check the bar')
         await game.getByRole('status').getByText(/Subtract the known part/).waitFor()
         await press('Hint')
@@ -100,7 +127,7 @@ try {
       await game.getByRole('status').getByText(/all seven rounds/).waitFor()
       await press('Play again')
       await page.getByRole('button',{name:'پښتو',exact:true}).click()
-      await game.getByRole('heading',{name:addition?'د برخو او ټول شمېر لوبه':'شمېرې راوسپړئ'}).waitFor()
+      await game.getByRole('heading',{name:money?'د روپیو کڅوړې':arrays?'د دانو د ډلو لوبه':addition?'د برخو او ټول شمېر لوبه':'شمېرې راوسپړئ'}).waitFor()
       assert.equal(await page.locator('html').getAttribute('dir'),'rtl')
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
       console.log(`PASS ${width}px · seven rounds, retry, hint, replay, RTL and progression`)

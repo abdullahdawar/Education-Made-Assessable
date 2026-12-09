@@ -82,3 +82,24 @@ Grade 2 Mathematics now has four authored units. The existing units and their PD
 The Grade 2 isolated import accepted all four units. Browser regression exercises the seven rounds on mobile and desktop, feedback, hints, replay, touch, keyboard and Pashto RTL, and checks that Unit 3 and Unit 4 text and resources begin locked. The tests use normal final submissions to unlock each unit and verify protected assessment payloads. Frontend tests, lint, build, Go tests, vet and disposable MySQL tests passed. All 13 Pashto scripts passed the existing speech-text preflight. Native language and educator review remain pending. No Grade 2 audio was rendered.
 
 The next unit is Arrays, Groups and Sharing. Verify its three objectives against the mapped framework before authoring arrays, two distinct division models and multiplication facts. Nine units and the two cumulative exams remain outstanding. Keep education and language approval separate from technical review.
+
+## Arrays and money expansion
+
+Unit 5, [Arrays, Groups and Sharing](http://127.0.0.1:5196/units/5#lessons), covers 2Ni.05–07 through equal rows, fixed group counts and fixed group sizes. The reviewed lesson examples connect repeated addition and arrays, sharing and grouping, and facts for the one, two, five and ten times tables. Unit 6, [Money](http://127.0.0.1:5196/units/6#lessons), covers 2Nm.01–02 through labelled practice denominations and comparisons between different token sets. The illustrations are original diagram tokens. Verify future denomination updates against the [State Bank of Pakistan](https://www.sbp.org.pk/our-operations/rupay-ko-pehchano).
+
+| Current inventory | Total |
+| --- | ---: |
+| Mathematics units in private review | 6 of 13 |
+| Stage 2 content objectives with coursework | 20 of 48 |
+| Bilingual topics | 18 |
+| Original diagrams | 6 |
+| Games and rounds | 6 games, 42 rounds |
+| Lecture PDFs | 12 |
+| Homework PDFs | 84, 42 per language |
+| Private digital unit assessments | 18 |
+| Narration candidates | 36, all current source hashes |
+| Cumulative exams | 0 of 2 |
+
+New games passed Chromium at 390px and 1440px for all seven rounds, feedback, hints, replay, touch, keyboard and Pashto RTL. The route and resource checks enforce the initial lock and unlock using two distinct finalized assessments per preceding unit. Frontend tests, lint, build, Go tests and vet, and disposable MySQL passed. All 18 Pashto topics passed speech text preflight. No Grade 2 audio was generated. The existing units were kept in the isolated review and their already printed PDFs reused.
+
+Continue with Unit 7 Fractions, then Units 8–13, both course examinations, and full-course acceptance. Coverage of the eight thinking characteristics across the complete course awaits educator review. The five other subject maps remain preparatory.

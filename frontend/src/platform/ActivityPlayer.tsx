@@ -5,6 +5,8 @@ import { gridPosition } from '../mathsTiles'
 import type { Direction } from '../mathsTiles'
 
 const specializedActivities = {
+  'rupee-purses': lazy(() => import('../games/RupeePurses')),
+  'array-foundry': lazy(() => import('../games/ArrayFoundry')),
   'part-whole-lab': lazy(() => import('../games/PartWholeLab')),
   'stage-two-number-explorer': lazy(() => import('../games/StageTwoNumberExplorer')),
   'number-trail': lazy(() => import('../games/NumberTrail')),
