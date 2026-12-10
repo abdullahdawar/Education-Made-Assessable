@@ -43,9 +43,12 @@ def main():
             units.append(unit)
             for topic in unit["lessons"]:
                 for language, body in topic["body"].items():
+                    status = {"en": "awaiting-generation", "ur": "experimental-voice-hold"}.get(language, "normalization-review")
+                    if unit["subject"] == "islamiyat":
+                        status = "qualified-recitation-hold" if language == "ar" else "religious-wording-review"
                     queue.append(dict(grade=2, subject=unit["subject"], unit=unit["slug"], topic=topic["id"],
                                       language=language, sourceHash=hashlib.sha256(body.encode()).hexdigest(),
-                                      status={"en": "awaiting-generation", "ur": "experimental-voice-hold"}.get(language, "normalization-review")))
+                                      status=status))
     if findings := printing.collisions(units):
         raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
     english_note_targets = {
@@ -63,8 +66,10 @@ def main():
             path = path.with_suffix(".html")
             markup = markup.replace('src="illustration.svg"', f'src="{(target.parent / "illustration.svg").as_uri()}"')
             print_style = "h2{break-after:avoid}"
-            if target in english_note_targets:
+            if target in english_note_targets or '<blockquote lang="ar"' in markup:
                 print_style += "img{max-height:34mm;margin:4mm auto}h2{margin-top:5mm}p{margin:0 0 3mm}"
+            if '<blockquote lang="ar"' in markup:
+                print_style += 'blockquote[lang="ar"]{break-inside:avoid;margin-block:3mm;line-height:1.7}'
             path.write_text(markup.replace("</style>", f"{print_style}</style>"), encoding="utf-8")
             files.append([str(path), str(target)])
         manifest = Path(scratch) / "jobs.json"

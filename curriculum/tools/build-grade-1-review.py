@@ -69,6 +69,13 @@ def english_topics(unit):
                        for id_,label,start,stop in topics]
 
 
+def print_lesson(topic, lang):
+    body = topic["body"]
+    arabic = body.get("ar")
+    quotation = f'<blockquote lang="ar" dir="rtl" style="white-space:pre-line">{html.escape(arabic)}</blockquote>' if arabic else ""
+    return f'<h2>{html.escape(topic["label"][lang])}</h2>{story_paragraphs(body[lang])}{quotation}'
+
+
 def materialize(unit, authored, output, jobs, languages=("en", "ps")):
     unit["resources"] = list(unit.get("resources") or [])
     directory = Path("resources") / f'grade-{unit["grade"]}-{unit["slug"]}-review'
@@ -94,7 +101,7 @@ def materialize(unit, authored, output, jobs, languages=("en", "ps")):
         if not any(r["kind"] == "notes" and r.get("language") == lang for r in unit["resources"]):
             label = {"ur": "درسی نوٹس"} if lang == "ur" else {"en":"Lecture notes", "ps":"درسي یادښتونه"}
             body = diagram + "".join(
-                f'<h2>{html.escape(topic["label"][lang])}</h2>{story_paragraphs(topic["body"][lang])}'
+                print_lesson(topic, lang)
                 for topic in unit["lessons"]
             )
             name = f"lecture-{lang}.pdf"

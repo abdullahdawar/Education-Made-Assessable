@@ -21,7 +21,7 @@ def digest(data):
 
 baseline = load("before-urdu.json")
 units = load("import.json")["units"]
-existing = [unit for unit in units if unit["subject"] != "urdu"]
+existing = [unit for unit in units if unit["subject"] in {"mathematics", "english", "science"}]
 assert existing == baseline["units"] and len(existing) == 35
 assert sum(len(unit["activities"]) for unit in existing) == 35
 assert sum(len(unit["assessments"]) + len(unit.get("examinations", ())) for unit in existing) == 111
@@ -29,7 +29,7 @@ assert sum(p.endswith(".pdf") for p in baseline["resourceHashes"]) == 464
 for path, expected in baseline["resourceHashes"].items():
     assert digest((review / path).read_bytes()) == expected, path
 queue = load("narration-queue.json")
-assert [job for job in queue if job["subject"] != "urdu"] == baseline["queue"]
+assert [job for job in queue if job["subject"] in {"mathematics", "english", "science"}] == baseline["queue"]
 assert len(baseline["queue"]) == 160
 
 urdu = [unit for unit in units if unit["subject"] == "urdu"]

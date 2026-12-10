@@ -62,10 +62,12 @@ export default function UnitViewer({ unitId, language, navigate }: {
         {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} allowed={data.narrationLanguages ?? []} guidedRecitation={data.guidedRecitation} />}
         {sections.map(section => {
           const body = typeof section.body === 'string' ? section.body : section.body?.[contentLanguage]
+          const arabic = typeof section.body === 'object' ? section.body.ar : undefined
           return <article className="lesson" key={section.id} {...contentText}>
             {text(section.label, language) && <h3>{text(section.label, language)}</h3>}
             {body ? body.split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)
               : <p>{tr('Lesson notes are unavailable in this language.', 'درسي یادښتونه په دې ژبه کې نشته.')}</p>}
+            {arabic && !body?.includes(arabic) && <blockquote className="lesson-quotation" lang="ar" dir="rtl">{arabic}</blockquote>}
           </article>
         })}
         {!!photos.length && <div className="illustration-grid">
