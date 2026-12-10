@@ -1,0 +1,535 @@
+{
+  "units": [
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 1,
+      "state": "published",
+      "slug": "animal-features",
+      "label": {
+        "en": "Animal features",
+        "ps": "د ژوو د بدن برخې"
+      },
+      "description": {
+        "en": "Name familiar body parts, then observe, compare and group animals using evidence.",
+        "ps": "لومړی د بدن پېژندل شوې برخې ونوموئ. بیا ژوو ته په ځیر وګورئ او د خپلو لیدلو شیانو له مخې یې پرتله او په ډلو ووېشئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bs.01",
+          "label": {
+            "en": "Compare body parts and outer coverings of animals, including people.",
+            "ps": "د انسانانو او نورو ژوو د بدن بهرني برخې او پوښونه پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSm.03",
+          "label": {
+            "en": "Explain what a labelled diagram shows compared with a picture.",
+            "ps": "ووایئ چې د نومونو شکل له انځور سره څه توپیر لري."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSp.01",
+          "label": {
+            "en": "Ask a question and suggest how to find evidence.",
+            "ps": "پوښتنه وکړئ او ووایئ چې ځواب څنګه پیدا کولی شئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSp.02",
+          "label": {
+            "en": "Predict a result before checking pictures.",
+            "ps": "له کتلو مخکې د پایلې اندازه ولګوئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.01",
+          "label": {
+            "en": "Group animals using an observable rule.",
+            "ps": "ژوي د لیدلو نښو له مخې په ډلو ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.04",
+          "label": {
+            "en": "Follow the safety instructions for picture-card work.",
+            "ps": "د انځورونو د کار د خوندیتوب لارښوونې تعقیب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.06",
+          "label": {
+            "en": "Label a diagram and record observations in a table.",
+            "ps": "د شکل برخې ونوموئ او لیدلي شیان په جدول کې ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSa.01",
+          "label": {
+            "en": "Describe the outcome and compare it with the prediction.",
+            "ps": "پایله ووایئ او له خپلې لومړۍ اندازې سره یې پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look closely at bodies",
+            "ps": "د بدن برخو ته ځیر شئ"
+          },
+          "body": {
+            "en": "People are animals too. A person and a hen both have two eyes and two legs. A person has hands. A hen has wings and a beak. Look at the outside of the body. A hen has feathers, a goat has hair and a person has skin with hair on parts of it. A fish such as a carp has scales. Many animals have skin under the covering we see. Look at the features, such as wings or fins, as well as the covering.\n\nWorked example: The hen and the carp both have eyes, but the hen has legs and the carp has fins. On the diagram, 1 points to the hen’s beak, 2 to its wing, 3 to the carp’s fin and 4 to its scales. A picture shows what an animal looks like. A diagram uses simple lines and labels to show the parts we want to study. Point to two features and tell a partner what each number shows.",
+            "ps": "انسانان هم ژوي دي. انسان او چرګه دواړه دوه سترګې او دوه پښې لري. انسان لاسونه لري. چرګه وزرونه او مښوکه لري. د بدن بهرنیو برخو ته وګورئ. چرګه بڼکې لري، وزه وېښته لري، او د انسان د پوستکي په ځینو برخو وېښته وي. د کارپ په شان کب فلسونه لري. د ډېرو ژوو د بڼکو، وېښتو یا فلسونو لاندې پوستکی وي. د بدن پوښ او برخې، لکه وزرونه او د کب د لامبو پَرونه، دواړه وګورئ.\n\nبېلګه: چرګه او کارپ دواړه سترګې لري. چرګه پښې لري او کارپ د لامبو پَرونه لري. په شکل کې ۱ د چرګې مښوکه، ۲ یې وزر، ۳ د کارپ د لامبو پَر او ۴ یې فلسونه ښيي. انځور ښيي چې ژوی څنګه ښکاري. په شکل کې ساده کرښې او نومونه هغه برخې ښيي چې زده کوو یې. دوو برخو ته ګوته ونیسئ او خپل ملګري ته ووایئ چې هره شمېره څه ښيي."
+          }
+        },
+        {
+          "id": "compare",
+          "label": {
+            "en": "Compare and record",
+            "ps": "پرتله وکړئ او ولیکئ"
+          },
+          "body": {
+            "en": "An observation is something you notice, such as “I can see feathers.” A group has a rule you can check by looking. A hen and a pigeon go together if the rule is “has feathers.” A goat and a carp stay outside that group. If the rule changes to “has two eyes,” all four belong. The same animal can fit different rules.\n\nCollect evidence: Draw a table with Animal and Covering at the top. Write “Hen | feathers” and “Carp | scales” on separate lines. Add a third animal from a clear picture. If you cannot see a feature, write “not clear in this picture.” Ask: Which animals have the same covering? Which look alike in another way? Draw a simple animal diagram with two labels.",
+            "ps": "هغه څه چې په ځیر کتلو سره یې وینئ، مشاهده ده. لکه: زه بڼکې وینم. د یوې ډلې لپاره داسې قاعده وټاکئ چې په کتلو یې معلومولی شئ. که قاعده دا وي چې بڼکې لري، نو چرګه او کوتره په یوه ډله کې راځي. وزه او کارپ په دې ډله کې نه راځي. که قاعده دا شي چې دوه سترګې لري، نو څلور واړه په ډله کې راځي. یو ژوی په بېلابېلو ډلو کې راتللی شي.\n\nخپل لیدلي شیان ولیکئ. یو جدول جوړ کړئ. د یوه کالم نوم ژوی او د بل نوم د بدن پوښ کېږدئ. په جلا کرښو کې چرګه او بڼکې، او کارپ او فلسونه ولیکئ. د یو روښانه انځور نه درېیم ژوی ورزیات کړئ. که کومه برخه نه ښکاري، ولیکئ چې په دې انځور کې ښه نه ښکاري. د کومو ژوو پوښ یو شان دی؟ په بله کومه برخه کې سره ورته دي؟ د یوه ژوي ساده شکل جوړ کړئ او د دوو برخو نومونه ولیکئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Picture-card investigation",
+            "ps": "د انځورونو پلټنه"
+          },
+          "body": {
+            "en": "Materials: adult-provided pictures of a hen, pigeon, goat, carp and person, paper and a pencil. Work with an adult. Use pictures only. Do not handle live animals, feathers or other animal materials. An adult prepares any cut-out cards.\n\n1. Ask: Which of these five animals have feathers? Predict which cards will belong in the feathers group.\n2. Look closely at the body covering on each card. Put each card under Feathers, Other covering or Unclear. Ask the adult for a clearer picture if you are unsure.\n3. Record the name and covering in your table. Count the animals in each group.\n4. Check the result against your prediction. Say or write what matched and what changed, and name a card you used as evidence.\n\nTry on your own: Change the rule to “has wings.” Record what stays the same in this set. Can you use these five pictures to say that all wings have feathers? Explain why you would need more evidence.",
+            "ps": "سامان: د چرګې، کوترې، وزې، کارپ او انسان انځورونه، کاغذ او پنسل. له یو مشر سره دا کار وکړئ. یوازې انځورونه وکاروئ. ژوندي ژوي، بڼکې او د ژوو نور شیان په لاس مه اخلئ. که کارتونه پرې کول غواړي، مشر به یې پرې کړي.\n\n۱. پوښتنه وکړئ: په دې پنځو ژوو کې کوم ژوي بڼکې لري؟ له کتلو مخکې ووایئ چې ستاسو په خیال کوم کارتونه د بڼکو په ډله کې راځي.\n۲. په هر انځور کې د بدن پوښ ته ځیر شئ. هر کارت په یوه ډله کې کېږدئ: بڼکې، بل پوښ، یا ښه نه ښکاري. که پوره نه پوهېږئ، له مشر نه بل روښانه انځور وغواړئ.\n۳. په جدول کې د هر ژوي نوم او پوښ ولیکئ. د هرې ډلې ژوي وشمېرئ.\n۴. خپلې پایلې له خپلې لومړۍ اندازې سره پرتله کړئ. ووایئ یا ولیکئ چې څه سم وو او څه بدل شول. د هغه کارت نوم واخلئ چې دا خبره پرې ثابتوئ.\n\nاوس په خپله قاعده بدله کړئ: وزرونه لري. په همدې کارتونو کې څه یو شان پاتې شول؟ ایا په دې پنځو انځورونو ویلی شئ چې ټول وزرونه بڼکې لري؟ ووایئ چې ولې نورو بېلګو ته اړتیا ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "animal-feature-evidence",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Animal Features Explorer",
+            "ps": "د ژوو د بدن برخې وپلټئ"
+          },
+          "instructions": {
+            "en": "Use the diagram and clues. Select or drag the evidence cards in the order requested, then check your response.",
+            "ps": "شکل او نښې وګورئ. کارتونه په ورکړل شوي ترتیب وټاکئ یا یې راکش کړئ. بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place the animal with the numbered wing, then its covering.",
+                "ps": "لومړی هغه ژوی وټاکئ چې وزر یې په شمېره ښودل شوی. بیا یې پوښ وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "scales",
+                  "label": {
+                    "en": "Scales",
+                    "ps": "فلسونه"
+                  }
+                },
+                {
+                  "id": "hen",
+                  "label": {
+                    "en": "Hen",
+                    "ps": "چرګه"
+                  }
+                },
+                {
+                  "id": "carp",
+                  "label": {
+                    "en": "Carp",
+                    "ps": "کارپ کب"
+                  }
+                },
+                {
+                  "id": "feathers",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                }
+              ],
+              "answer": [
+                "hen",
+                "feathers"
+              ],
+              "hint": {
+                "en": "Look at label 2.",
+                "ps": "۲ شمېرې ته وګورئ."
+              },
+              "explanation": {
+                "en": "The hen has a wing and feathers.",
+                "ps": "چرګه وزر او بڼکې لري."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Place the animal with the numbered swimming fin, then its covering.",
+                "ps": "لومړی هغه ژوی وټاکئ چې د لامبو پَر یې په شمېره ښودل شوی. بیا یې پوښ وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "carp",
+                  "label": {
+                    "en": "Carp",
+                    "ps": "کارپ کب"
+                  }
+                },
+                {
+                  "id": "feathers",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                },
+                {
+                  "id": "scales",
+                  "label": {
+                    "en": "Scales",
+                    "ps": "فلسونه"
+                  }
+                },
+                {
+                  "id": "goat",
+                  "label": {
+                    "en": "Goat",
+                    "ps": "وزه"
+                  }
+                }
+              ],
+              "answer": [
+                "carp",
+                "scales"
+              ],
+              "hint": {
+                "en": "Follow the line from label 3.",
+                "ps": "د ۳ شمېرې کرښه وګورئ."
+              },
+              "explanation": {
+                "en": "The carp has a swimming fin and scales.",
+                "ps": "کارپ د لامبو پَر او فلسونه لري."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Group the two birds by their covering. Put the hen first, then the other bird, then the covering they share.",
+                "ps": "د بدن د پوښ له مخې دواړه مرغان په یوه ډله کې کېږدئ. لومړی چرګه، بیا بل مرغی او بیا د دواړو یو شان پوښ وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "pigeon",
+                  "label": {
+                    "en": "Pigeon",
+                    "ps": "کوتره"
+                  }
+                },
+                {
+                  "id": "goat",
+                  "label": {
+                    "en": "Goat",
+                    "ps": "وزه"
+                  }
+                },
+                {
+                  "id": "feathers",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                },
+                {
+                  "id": "hen",
+                  "label": {
+                    "en": "Hen",
+                    "ps": "چرګه"
+                  }
+                },
+                {
+                  "id": "hair",
+                  "label": {
+                    "en": "Hair",
+                    "ps": "وېښته"
+                  }
+                }
+              ],
+              "answer": [
+                "hen",
+                "pigeon",
+                "feathers"
+              ],
+              "hint": {
+                "en": "Which animal in the set besides the hen is a bird?",
+                "ps": "له چرګې پرته په دې ډله کې بل مرغی کوم دی؟"
+              },
+              "explanation": {
+                "en": "The hen and pigeon both have feathers.",
+                "ps": "چرګه او کوتره دواړه بڼکې لري."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Compare the hen with a person. Put their shared feature first, then a feature only the hen has in this pair.",
+                "ps": "چرګه له انسان سره پرتله کړئ. لومړی د دواړو ګډه برخه او بیا هغه برخه وټاکئ چې په دوی کې یوازې چرګه یې لري."
+              },
+              "choices": [
+                {
+                  "id": "fin",
+                  "label": {
+                    "en": "Swimming fin",
+                    "ps": "د لامبو پَر"
+                  }
+                },
+                {
+                  "id": "beak",
+                  "label": {
+                    "en": "Beak",
+                    "ps": "مښوکه"
+                  }
+                },
+                {
+                  "id": "eyes",
+                  "label": {
+                    "en": "Eyes",
+                    "ps": "سترګې"
+                  }
+                }
+              ],
+              "answer": [
+                "eyes",
+                "beak"
+              ],
+              "hint": {
+                "en": "Check the head of each animal.",
+                "ps": "د هر ژوي سر ته وګورئ."
+              },
+              "explanation": {
+                "en": "Both have eyes. The hen has a beak.",
+                "ps": "دواړه سترګې لري. چرګه مښوکه لري."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build two table rows. Record the goat and its covering, then the carp and its covering.",
+                "ps": "د جدول دوې کرښې جوړې کړئ. لومړی وزه او پوښ یې ولیکئ. بیا کارپ او پوښ یې ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "scales",
+                  "label": {
+                    "en": "Scales",
+                    "ps": "فلسونه"
+                  }
+                },
+                {
+                  "id": "goat",
+                  "label": {
+                    "en": "Goat",
+                    "ps": "وزه"
+                  }
+                },
+                {
+                  "id": "feathers",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                },
+                {
+                  "id": "carp",
+                  "label": {
+                    "en": "Carp",
+                    "ps": "کارپ کب"
+                  }
+                },
+                {
+                  "id": "hair",
+                  "label": {
+                    "en": "Hair",
+                    "ps": "وېښته"
+                  }
+                }
+              ],
+              "answer": [
+                "goat",
+                "hair",
+                "carp",
+                "scales"
+              ],
+              "hint": {
+                "en": "Make an animal–covering pair for each row.",
+                "ps": "په هره کرښه کې لومړی ژوی او بیا یې پوښ کېږدئ."
+              },
+              "explanation": {
+                "en": "Goat pairs with hair, and carp pairs with scales.",
+                "ps": "وزه وېښته لري او کارپ فلسونه لري."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build the investigation in order, from your first guess to checking it.",
+                "ps": "پلټنه په ترتیب جوړه کړئ. له لومړۍ اندازې یې پیل کړئ او د هغې په کتلو یې ختمه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "look",
+                  "label": {
+                    "en": "Look at the pictures",
+                    "ps": "انځورونو ته وګورئ"
+                  }
+                },
+                {
+                  "id": "record",
+                  "label": {
+                    "en": "Record the evidence",
+                    "ps": "خپل لیدلي شیان ولیکئ"
+                  }
+                },
+                {
+                  "id": "compare",
+                  "label": {
+                    "en": "Compare with the prediction",
+                    "ps": "له خپلې لومړۍ اندازې سره یې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "before",
+                  "label": {
+                    "en": "Make a prediction",
+                    "ps": "اندازه ولګوئ"
+                  }
+                }
+              ],
+              "answer": [
+                "before",
+                "look",
+                "record",
+                "compare"
+              ],
+              "hint": {
+                "en": "Think about what to do before looking at any pictures.",
+                "ps": "فکر وکړئ چې انځورونو ته له کتلو مخکې څه کوئ."
+              },
+              "explanation": {
+                "en": "Predict, observe, record, then compare the evidence with the prediction.",
+                "ps": "لومړی اندازه ولګوئ، بیا وګورئ، خپل لیدلي شیان ولیکئ او له خپلې اندازې سره یې پرتله کړئ."
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "You predicted the fish would have feathers. Build the evidence that changes your prediction: animal, numbered feature 3, then observed covering.",
+                "ps": "ستاسو په خیال کب بڼکې لرلې. اوس خپل لیدلي شیان په ترتیب کېږدئ: ژوی، په ۳ شمېره ښودل شوې برخه او هغه پوښ چې وینئ."
+              },
+              "choices": [
+                {
+                  "id": "scales",
+                  "label": {
+                    "en": "Scales",
+                    "ps": "فلسونه"
+                  }
+                },
+                {
+                  "id": "fin",
+                  "label": {
+                    "en": "Swimming fin",
+                    "ps": "د لامبو پَر"
+                  }
+                },
+                {
+                  "id": "pigeon",
+                  "label": {
+                    "en": "Pigeon",
+                    "ps": "کوتره"
+                  }
+                },
+                {
+                  "id": "feathers",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                },
+                {
+                  "id": "carp",
+                  "label": {
+                    "en": "Carp",
+                    "ps": "کارپ کب"
+                  }
+                }
+              ],
+              "answer": [
+                "carp",
+                "fin",
+                "scales"
+              ],
+              "hint": {
+                "en": "Use labels 3 and 4 as evidence.",
+                "ps": "په شکل کې ۳ او ۴ شمېرو ته وګورئ."
+              },
+              "explanation": {
+                "en": "The observed fin and scales go with the carp. The scale evidence changes your prediction about its covering.",
+                "ps": "کارپ د لامبو پَر او فلسونه لري. فلسونه مو ولیدل، نو د بدن د پوښ لومړۍ اندازه مو بدله شوه."
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Hen and carp diagram. Label 1 is beak, 2 is wing, 3 is fin, and 4 is scales.",
+          "ps": "د چرګې او کارپ شکل. ۱ مښوکه، ۲ وزر، ۳ د لامبو پَر، او ۴ فلسونه دي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 185\" role=\"img\">\n<rect width=\"550\" height=\"185\" rx=\"14\" fill=\"#edf4ed\"/>\n<g fill=\"#e9aa56\" stroke=\"#423426\" stroke-width=\"4\" stroke-linejoin=\"round\"><path d=\"M116 78L67 38L81 103Q98 146 151 132Q190 125 196 92Q203 60 188 48Q163 37 153 70Z\"/><path d=\"M192 58L218 65L194 77Z\" fill=\"#edcd52\"/><path d=\"M107 89Q140 62 167 91Q146 118 111 106Z\" fill=\"#bc7732\"/><circle cx=\"182\" cy=\"58\" r=\"3\" fill=\"#423426\"/><path d=\"M137 135l-3 20h-15m40-23l-2 22h15\" fill=\"none\"/></g>\n<g fill=\"#78bfd0\" stroke=\"#244958\" stroke-width=\"4\" stroke-linejoin=\"round\"><path d=\"M334 94Q380 35 451 71L502 47L490 94L503 137L451 114Q380 150 334 94Z\"/><path d=\"M404 83l38 34l-43 -6Z\" fill=\"#4c99af\"/><circle cx=\"364\" cy=\"85\" r=\"4\" fill=\"#244958\"/><path d=\"M388 67q10 8 0 16m18-19q10 8 0 16m19-11q10 8 0 16m-43 3q10 8 0 16\" fill=\"none\" stroke-width=\"2\"/></g>\n<g fill=\"none\" stroke=\"#244958\" stroke-width=\"2\"><path d=\"M234 35l-24 27m-147 94l53 -52m327 50l-18 -38m-28 -83l6 34\"/></g>\n<g font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#173642\" text-anchor=\"middle\"><text x=\"238\" y=\"32\">1</text><text x=\"57\" y=\"167\">2</text><text x=\"446\" y=\"171\">3</text><text x=\"397\" y=\"29\">4</text></g>\n</svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch a hen and a person. Circle one part both have. Put a box around a part only the hen has. Explain your choices.",
+          "ps": "چرګه او انسان رسم کړئ. د دواړو له یوې ګډې برخې نه ګرد چاپېر کرښه راوباسئ. د یوې داسې برخې نه څلور ګوټیز چوکاټ راوباسئ چې یوازې چرګه یې لري. خپل ځواب ووایئ."
+        },
+        {
+          "en": "Look at label 4 in the diagram. Draw the carp and add your own arrow for this part. Write its name and name another part you can see.",
+          "ps": "په شکل کې ۴ شمېرې ته وګورئ. کارپ رسم کړئ او هغې برخې ته غشی ورواچوئ. نوم یې ولیکئ. د یوې بلې برخې نوم هم ولیکئ چې وینئ یې."
+        },
+        {
+          "en": "Use a clear picture of a goat and a hen. Make two table rows with the animal name and covering. Add a heading above each column.",
+          "ps": "د وزې او چرګې روښانه انځورونه وکاروئ. د دوو کرښو جدول جوړ کړئ او د هر ژوي نوم او د بدن پوښ پکې ولیکئ. د هر کالم نوم په سر کې ولیکئ."
+        },
+        {
+          "en": "Sort a hen, a pigeon and a goat using the rule “has feathers.” Draw both groups. Choose a new rule and explain where one animal now belongs.",
+          "ps": "چرګه، کوتره او وزه د بڼکو له مخې په ډلو ووېشئ. دواړه ډلې رسم کړئ. بیا نوې قاعده وټاکئ او ووایئ چې اوس یو ژوی په کومه ډله کې راځي."
+        },
+        {
+          "en": "Make a prediction about which of two adult-provided pictures shows scales. Observe each one and describe whether your first idea matched what you saw.",
+          "ps": "مشر دې دوه انځورونه درکړي. اټکل وکړئ چې په کوم انځور کې فلسونه ښکاري. دواړه په ځیر وګورئ او ووایئ چې ستاسو لومړۍ اندازه سمه وه که نه."
+        },
+        {
+          "en": "Draw a picture and a labelled diagram of the same animal. Tell a partner what the diagram makes easier to find.",
+          "ps": "د یوه ژوي انځور او بیا یې د نومونو سره ساده شکل جوړ کړئ. ملګري ته ووایئ چې په شکل کې د کومې برخې پیدا کول اسانه دي."
+        },
+        {
+          "en": "A classmate says every animal with wings has feathers. Use your observations to say what the animal cards show. Explain what other picture you would ask an adult to find.",
+          "ps": "یو ټولګیوال وايي هر وزر لرونکی ژوی بڼکې لري. ووایئ چې ستاسو کارتونه څه ښيي. له مشر نه د کوم بل ژوي انځور غواړئ؟ ووایئ چې ولې."
+        }
+      ]
+    }
+  ]
+}

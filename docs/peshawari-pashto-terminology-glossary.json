@@ -927,6 +927,78 @@
       ],
       "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
       "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "beak",
+      "existingPashtoTranslation": "مښوکه",
+      "preferredPeshawariPashto": "مښوکه",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "چرګه مښوکه لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "feathers",
+      "existingPashtoTranslation": "بڼکې",
+      "preferredPeshawariPashto": "بڼکې",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "چرګه او کوتره دواړه بڼکې لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "fish scales",
+      "existingPashtoTranslation": "فلسونه",
+      "preferredPeshawariPashto": "فلسونه",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "کارپ فلسونه لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "swimming fin",
+      "existingPashtoTranslation": "د لامبو پَر",
+      "preferredPeshawariPashto": "د لامبو پَر",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "په شکل کې ۳ د کارپ د لامبو پَر ښيي.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "body covering",
+      "existingPashtoTranslation": "د بدن پوښ",
+      "preferredPeshawariPashto": "د بدن پوښ",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "په هر انځور کې د بدن پوښ ته ځیر شئ.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "observation",
+      "existingPashtoTranslation": "مشاهده",
+      "preferredPeshawariPashto": "مشاهده",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "هغه څه چې په ځیر کتلو سره یې وینئ، مشاهده ده.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
     }
   ],
   "editorialStatus": {
