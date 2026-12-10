@@ -131,3 +131,25 @@ Technical acceptance includes 208 PDFs contributing 229 pages with extractable t
 Chromium passed all 13 games at 390px and 1440px using touch and keyboard interactions, replay and RTL. The thirteen-unit API run checked twelve unlock transitions, direct protected notes, seven worksheet links per language per unit, and that assessment and exam payloads exclude answer keys and rubrics. It submitted both cumulative exams before Unit 1 tests and verified that neither counted toward progression. Frontend tests, lint, build, Go tests, vet and disposable MySQL tests passed. The continuation logs are under the ignored review directory, including `final-first-six.log` and `final-browser-complete.log`.
 
 Run `curriculum/tools/validate-grade-2-mathematics.py output/local/grade2-review` with the existing PDF-check Python environment to validate the full inventory, source hashes and collisions. Run `frontend/tests/browser/grade2-mathematics-final.mjs` with Node and the existing `EMA_CHROME_PATH` for progression and Units 7–13. Tests respect the assessment retry window. Use the existing four browser scripts for Units 1–6. Reprint one updated unit with `--preserve-generated --reprint UNIT_SLUG`.
+
+## Stage 2 English isolated review
+
+| English inventory | Total |
+| --- | ---: |
+| Published units and Stage 2 objectives mapped | 12 units, 99 codes |
+| English lesson topics and original diagrams | 24 topics, 12 diagrams |
+| Games and playable rounds | 12 games, 84 rounds |
+| Downloadable PDFs | 12 lecture notes, 84 homework worksheets |
+| Private digital assessments | 36 unit forms |
+| Private cumulative examinations | 2 forms, 12 teacher-marked questions and 48 possible marks each |
+| English narration candidates | 24 current hashes, zero generated recordings |
+
+See the [English coverage matrix](grade-2-english-coverage.md) and [educator review checklist](grade-2-english-educator-review.md). Hold educational approval pending the classroom pilot, oral review and rubric calibration. The games use the existing accessible tile interaction, with word construction, sequencing, classification by pairing, and drag-enabled repair. Subjective answers are recorded for teacher review. The English lessons, print resources, assessment prompts and narration candidates use English. The application retains its Pashto interface.
+
+The isolated Grade 2 classroom uses [English](http://127.0.0.1:5196/courses/7) and [Mathematics](http://127.0.0.1:5196/courses/9). Keep English assessment definitions in ignored `output/local/grade2-private/english.json` and `output/local/grade2-private/english-examinations.json`. An isolated import requires both local assessment packs. Run the shared review builder with `--preserve-generated` so existing Mathematics PDFs are reused. Before importing new materials, record the current Mathematics units and resource SHA-256 values in the ignored `mathematics-before-english.json` baseline. Run `curriculum/tools/validate-grade-2-english.py output/local/grade2-review` with the PDF-check Python environment. Run `frontend/tests/browser/grade2-english.mjs` against port 5196 with the existing Chrome and Playwright settings. It uses an isolated review learner.
+
+Mathematics retains 13 units and games, 208 byte-identical PDFs, 41 unchanged assessment definitions and 76 narration candidates. English used the existing progression service and separate exam slots. Grade 1’s saved Dec 9 checkpoint records 79 validated and imported recordings and 15 held Islamiyat passages. Grade 1 services were offline when checked after host restart, and this work left that environment untouched.
+
+For the next Grade 2 milestone, start from the verified Science entries in [subject preparation](grade-2-subject-preparation.md). Verify Stage 2 science knowledge, enquiry and context codes against the 0097 framework before creating the coverage map and first observation-based unit. No Science coursework was added in the English milestone.
+
+English acceptance passed frontend tests (30), lint, build, Go tests and vet, and import into both the isolated review database and a disposable database. Chromium passed all 84 rounds at 390px with touch and 1440px with keyboard, with mouse controls also checked. All 11 transitions required two distinct finalized unit submissions. Repeat submissions, abandoned attempts and both cumulative exams left the next unit locked. Direct locked note links returned 403. The 96 PDFs yielded 96 extractable pages, and representative notes and worksheets passed visual checks. The English classroom reports an empty narration inventory and retains the reading path. Use the [approved Kokoro configuration](narration-integration-report.md) for future Bella and Adam renders.

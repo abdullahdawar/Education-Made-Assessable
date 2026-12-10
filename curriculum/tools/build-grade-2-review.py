@@ -32,7 +32,8 @@ def main():
         for authored in printing.load(source)["units"]:
             unit = {key: value for key, value in authored.items() if key not in ("homework", "illustration")}
             assert unit["grade"] == 2
-            printing.materialize(unit, authored, output, jobs)
+            printing.materialize(unit, authored, output, jobs,
+                                 languages=("en",) if unit["subject"] == "english" else ("en", "ps"))
             if unit["slug"] in assessments:
                 unit["assessments"] = assessments[unit["slug"]]
             else:
@@ -47,6 +48,11 @@ def main():
                                       status="awaiting-generation" if language == "en" else "normalization-review"))
     if findings := printing.collisions(units):
         raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
+    english_note_targets = {
+        output / resource["path"]
+        for unit in units if unit["subject"] == "english"
+        for resource in unit["resources"] if resource["kind"] == "notes"
+    }
     with tempfile.TemporaryDirectory() as scratch:
         files = []
         for target, markup in jobs:
@@ -56,7 +62,10 @@ def main():
             path = Path(scratch) / str(len(files))
             path = path.with_suffix(".html")
             markup = markup.replace('src="illustration.svg"', f'src="{(target.parent / "illustration.svg").as_uri()}"')
-            path.write_text(markup.replace("</style>", "h2{break-after:avoid}</style>"), encoding="utf-8")
+            print_style = "h2{break-after:avoid}"
+            if target in english_note_targets:
+                print_style += "img{max-height:34mm;margin:4mm auto}h2{margin-top:5mm}p{margin:0 0 3mm}"
+            path.write_text(markup.replace("</style>", f"{print_style}</style>"), encoding="utf-8")
             files.append([str(path), str(target)])
         manifest = Path(scratch) / "jobs.json"
         printing.write(manifest, files)

@@ -1,0 +1,4369 @@
+{
+  "units": [
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 1,
+      "state": "published",
+      "slug": "sound-spelling",
+      "label": {
+        "en": "Sound and spelling workshop"
+      },
+      "description": {
+        "en": "Build words from movable sound chunks."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.01",
+          "label": {
+            "en": "contrast sounds for the same grapheme"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.02",
+          "label": {
+            "en": "read split digraphs"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.04",
+          "label": {
+            "en": "read familiar words rapidly and accurately"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.05",
+          "label": {
+            "en": "decode unfamiliar words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.06",
+          "label": {
+            "en": "segment long and compound words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.01",
+          "label": {
+            "en": "spell common sounds with different graphemes"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.02",
+          "label": {
+            "en": "spell split digraph words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.08",
+          "label": {
+            "en": "spell common regular words using sound patterns"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.09",
+          "label": {
+            "en": "spell common exceptions"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.10",
+          "label": {
+            "en": "ask for help and keep a spelling log"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Listen for the change"
+          },
+          "body": {
+            "en": "Read: The cave gate was wide. A bat swept past the stone. Read gate and stone in parts. The final e works with the earlier vowel in these words. In now and snow, the letters ow are the same but the vowel sounds differ. Read made, rain and play. They share a vowel sound with different spellings."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Break, blend and check"
+          },
+          "body": {
+            "en": "Break sunbeam into sun and beam. Say each part, then blend them and read the whole word. Try backpack, then rabbit by syllables. Familiar words such as said and were may need a spelling log. Say, copy, cover, write and check them, and ask an adult about a word you cannot resolve.\n\nPractise: reread the cave sentence quietly and then aloud without stopping at each familiar word. Find one unfamiliar word in a new text. Split it, try a sound, and check that the result makes sense."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "sound-spelling-game",
+          "type": "word-construction",
+          "title": {
+            "en": "Sound Tile Studio"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Make the word for a stream: join the two parts of river."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "er"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "riv"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Hear two syllables."
+              },
+              "explanation": {
+                "en": "riv → er. Hear two syllables."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build the word that means light from the sun."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "beam"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "sun"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Join the two short words."
+              },
+              "explanation": {
+                "en": "sun → beam. Join the two short words."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build the word in “I made a den.”"
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "a"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "d"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "m"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Keep the e at the end."
+              },
+              "explanation": {
+                "en": "m → a → d → e. Keep the e at the end."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build the word for white flakes in winter."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ow"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "sn"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "This ow sounds like the vowel in low."
+              },
+              "explanation": {
+                "en": "sn → ow. This ow sounds like the vowel in low."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build the word for water falling from clouds."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ai"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "n"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "r"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Two letters carry the long vowel."
+              },
+              "explanation": {
+                "en": "r → ai → n. Two letters carry the long vowel."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Make the word that means to take part in a game."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ay"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "pl"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "The ay sound is usually here at the end."
+              },
+              "explanation": {
+                "en": "pl → ay. The ay sound is usually here at the end."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build the common word that introduces reported words: Sam said it."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ai"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "d"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "s"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "This familiar word has an unusual vowel sound."
+              },
+              "explanation": {
+                "en": "s → ai → d. This familiar word has an unusual vowel sound."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: sound, chunk, blend"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">sound</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">chunk</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">blend</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Underline the two working-together vowels in cake and line. Write another example.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Say how and slow. Sort two more ow words by their sounds.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Read play, rain and name. Record the three spellings of their shared sound.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Write and draw two compound words. Mark each part.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Clap the parts in picnic and sunset and write both words.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Make a spelling-log entry for one difficult word. Cover it, write it and check.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        },
+        {
+          "en": "Read a short paragraph twice. Mark one new word and explain how you decoded it.\n\nCheck your work: Circle one spelling, sound or word part you want to remember and give one more example."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 2,
+      "state": "published",
+      "slug": "word-families",
+      "label": {
+        "en": "Word families and meaning"
+      },
+      "description": {
+        "en": "Assemble affixes and order dictionary entries."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.03",
+          "label": {
+            "en": "read common affixes"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rw.07",
+          "label": {
+            "en": "recognise sight words including similar-sounding words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.03",
+          "label": {
+            "en": "relate rhyme to spellings"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.04",
+          "label": {
+            "en": "use irregular plurals"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.05",
+          "label": {
+            "en": "use unchanged-root verb endings and explain their meaning"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.06",
+          "label": {
+            "en": "spell words with common affixes"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ww.07",
+          "label": {
+            "en": "choose homophones by meaning"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rv.01",
+          "label": {
+            "en": "infer possible unfamiliar word meanings"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rv.03",
+          "label": {
+            "en": "alphabetise by first letter and find a glossary entry"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Change a word"
+          },
+          "body": {
+            "en": "In “Nia will repaint the sign”, re means again. In unfair and dislike, un and dis change meaning. Helpful describes someone who helps. Quickly describes how something happens. A taller plant is compared with another plant. The tallest is highest in the whole group."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Choose by meaning"
+          },
+          "body": {
+            "en": "In “Tie the ribbon to the rail”, to shows where. In “Take two ribbons”, two is a number. A tale is a story and a tail is part of an animal. One mouse becomes mice, while one sheep and many sheep use the same form. Walk, walks, walked and walking share a root.\n\nA fluttering paper flag moved in quick little shakes. Use that clue to explain fluttering. Open a glossary at f before looking for the word. Record it in your word log."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "word-families-game",
+          "type": "word-construction",
+          "title": {
+            "en": "Word Builder Bench"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build a word meaning paint again."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "paint"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "re"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "The prefix comes first."
+              },
+              "explanation": {
+                "en": "re → paint. The prefix comes first."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build the opposite of kind."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "kind"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "un"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Use the negative prefix."
+              },
+              "explanation": {
+                "en": "un → kind. Use the negative prefix."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build an adjective meaning full of care."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ful"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "care"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "This ending follows the root."
+              },
+              "explanation": {
+                "en": "care → ful. This ending follows the root."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build the verb for an action already finished."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ed"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "jump"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Use an ending that shows past time."
+              },
+              "explanation": {
+                "en": "jump → ed. Use an ending that shows past time."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build the verb for an action happening now."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "ing"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "walk"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Use the ending for an action going on."
+              },
+              "explanation": {
+                "en": "walk → ing. Use the ending for an action going on."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build the word for the quickest of several runners."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "est"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "fast"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "This ending compares the whole group."
+              },
+              "explanation": {
+                "en": "fast → est. This ending compares the whole group."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Arrange these entries by their first letters."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "leaf"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "seed"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "ant"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Read the first letter of each entry."
+              },
+              "explanation": {
+                "en": "ant → leaf → seed. Read the first letter of each entry."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: re, paint, again"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">re</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">paint</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">again</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write sentences with rewash and unhappy. Explain what changed.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Make a rhyme chain for goat and note. Compare their spellings.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Draw one mouse and several mice. Add sheep labels.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Write three captions using plays, played and playing.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Write separate sentences using sea and see. Underline the meaning clue.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Make a glossary page with bud, path and root in order.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        },
+        {
+          "en": "Use this clue to explain rustled: dry leaves rustled and made a soft sound.\n\nCheck your work: Show two words from your work in short sentences and underline the part that changes the meaning."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 3,
+      "state": "published",
+      "slug": "sentence-editing",
+      "label": {
+        "en": "Sentences that work"
+      },
+      "description": {
+        "en": "Repair sentence strips using editing tokens."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.02",
+          "label": {
+            "en": "compare statements and questions"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.03",
+          "label": {
+            "en": "notice conjunctions in text"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.04",
+          "label": {
+            "en": "recognise command and question grammar"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.05",
+          "label": {
+            "en": "examine noun phrases with adjectives or quantifiers"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.06",
+          "label": {
+            "en": "notice pronoun and verb agreement"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.01",
+          "label": {
+            "en": "use capitals, stops and question marks"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.02",
+          "label": {
+            "en": "use commas in lists"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.04",
+          "label": {
+            "en": "write statements, commands and questions"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.05",
+          "label": {
+            "en": "join clauses with and, but or or"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.06",
+          "label": {
+            "en": "link clauses with because, if and when"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.07",
+          "label": {
+            "en": "use present and past verb endings"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.08",
+          "label": {
+            "en": "use quantifiers"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.09",
+          "label": {
+            "en": "apply pronoun and verb agreement"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Read the marks"
+          },
+          "body": {
+            "en": "Read: The gate is open. Is the gate open? Open the gate. A statement tells, a question asks, and a command tells someone what to do. Start each with a capital. Use the right end mark. In We packed a cup, a rope and a map, commas separate list items."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Join and agree"
+          },
+          "body": {
+            "en": "Read: Some small birds hop by the pond. They hop because they are hunting for food. Some tells how many and small describes birds. They takes the place of the birds. She hops but they hop. Use or for choices, but for contrast, and because for a reason. Start an idea with If or When when it depends on something else.\n\nRepair “they waits at the old gate” and add a question about why they wait."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "sentence-editing-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Sentence Repair Shop"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build a question."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "is the gate"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Where"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "A question asks and ends with a question mark."
+              },
+              "explanation": {
+                "en": "Where → is the gate → ?. A question asks and ends with a question mark."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a direct instruction."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "."
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "the window"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Close"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "A command can start with an action."
+              },
+              "explanation": {
+                "en": "Close → the window → .. A command can start with an action."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Join two actions."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "and"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "we folded the mat."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "We packed the tent"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "And adds a related idea."
+              },
+              "explanation": {
+                "en": "We packed the tent → and → we folded the mat.. And adds a related idea."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show the contrast."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "the yard felt cold."
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "but"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "The sun was high"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "But joins contrasting ideas."
+              },
+              "explanation": {
+                "en": "The sun was high → but → the yard felt cold.. But joins contrasting ideas."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Give the reason after the event."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "because"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "the ground was wet."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "The game stopped"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Because introduces the reason."
+              },
+              "explanation": {
+                "en": "The game stopped → because → the ground was wet.. Because introduces the reason."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Start with the condition."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "we will line up."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "If the bell rings,"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "The dependent idea comes first."
+              },
+              "explanation": {
+                "en": "If the bell rings, → we will line up.. The dependent idea comes first."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Write the list with commas."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "a cup,"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "a plate"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "and a spoon."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I packed"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Keep the comma after an early list item."
+              },
+              "explanation": {
+                "en": "I packed → a cup, → a plate → and a spoon.. Keep the comma after an early list item."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: capital, words, end mark"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">capital</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">words</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">end mark</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write a statement, a command and a question about a pond.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "Rewrite “where is the blue bucket” with suitable marks.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "List three things for a trip in a sentence with commas.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "Describe some shells and all the pebbles using quantifiers.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "Change “the girls skips” to make the verb agree.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "Write one sentence with or and a different sentence with when.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        },
+        {
+          "en": "Write now and yesterday captions about a team planting seeds.\n\nCheck your work: Read a sentence aloud, then copy an improved version and circle the change you made."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 4,
+      "state": "published",
+      "slug": "story-evidence",
+      "label": {
+        "en": "Read stories and find evidence"
+      },
+      "description": {
+        "en": "Reconstruct a story and attach evidence to inferences."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rs.01",
+          "label": {
+            "en": "sequence events and ideas"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.01",
+          "label": {
+            "en": "distinguish fiction and non-fiction"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.02",
+          "label": {
+            "en": "explore stories and poems and their visuals"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.03",
+          "label": {
+            "en": "identify story features"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.06",
+          "label": {
+            "en": "find explicit meaning"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.07",
+          "label": {
+            "en": "retell key events orally"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.08",
+          "label": {
+            "en": "describe settings and characters"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.10",
+          "label": {
+            "en": "explore implicit meaning"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.11",
+          "label": {
+            "en": "predict endings"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.12",
+          "label": {
+            "en": "infer from actions and words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.13",
+          "label": {
+            "en": "answer questions about short texts"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.15",
+          "label": {
+            "en": "explain reasoning about a text"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "A wet pawprint"
+          },
+          "body": {
+            "en": "Mina carried a paper boat to the stream. She kept it under her coat. When she reached the bank, she saw a wet pawprint beside her bag. “Pip!” she called. A little dog shook drops all over her shoes. Mina laughed and put the boat on the water.\n\nThe stream is the setting. Mina is the main character. The story tells us the print is wet. It does not say who made it. Pip is a good guess because he is nearby and wet. A guess supported by clues is an inference."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Reread the ending. Find the action that shows how Mina feels. Explain why she might have put the paper boat under her coat. Then imagine another ending and explain which story details help it fit. Ask a partner to retell the first, middle and last events. Compare a retelling with a prediction.\n\nCompare the made-up story with this fact: A dog can shake water out of its coat. A fact can be checked. A fiction writer invents characters and events, even when real animals appear. Sketch the stream scene and tell a partner which details you drew from the text."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "story-evidence-game",
+          "type": "sorting",
+          "title": {
+            "en": "Story Clue Trail"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place a setting before its detail."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "wet stones"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "stream bank"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "A setting tells where the action happens."
+              },
+              "explanation": {
+                "en": "stream bank → wet stones. A setting tells where the action happens."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Place a character before her action."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "launches a boat"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Mina"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Look for a person in the story."
+              },
+              "explanation": {
+                "en": "Mina → launches a boat. Look for a person in the story."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Place a clue before the inference it supports."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Pip was wet"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Pip shook drops"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Start with words the story tells you."
+              },
+              "explanation": {
+                "en": "Pip shook drops → Pip was wet. Start with words the story tells you."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build the order in which Mina arrived and reacted."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "called Pip"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "saw pawprint"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "reached bank"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Check the order of the verbs."
+              },
+              "explanation": {
+                "en": "reached bank → saw pawprint → called Pip. Check the order of the verbs."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Pair a quote with the feeling it suggests."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Mina was amused"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Mina laughed"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Which part is written in the story?"
+              },
+              "explanation": {
+                "en": "Mina laughed → Mina was amused. Which part is written in the story?"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Pair the clue with the likely purpose."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "keep the boat dry"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "coat over paper boat"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Think about what happens to wet paper."
+              },
+              "explanation": {
+                "en": "coat over paper boat → keep the boat dry. Think about what happens to wet paper."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a continuation with a problem and a reasonable response."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Mina found a stick"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "she pulled the boat back"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "boat drifted away"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Put the problem first."
+              },
+              "explanation": {
+                "en": "boat drifted away → Mina found a stick → she pulled the boat back. Put the problem first."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: story clue, what I infer, why it fits"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">story clue</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">what I infer</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">why it fits</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and label the setting and one clue.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Make three panels showing the story order.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Explain why the print probably belonged to Pip.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Find a verb that helps you picture an action and explain it.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Predict what Mina might do when the boat catches on a reed.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Read another short story and match an inference to a quote.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        },
+        {
+          "en": "Retell both versions and explain which ending you prefer.\n\nCheck your work: Write one sentence that begins “I think” and support it with a clue from a text or picture."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 5,
+      "state": "published",
+      "slug": "poetry",
+      "label": {
+        "en": "Poems and reading choices"
+      },
+      "description": {
+        "en": "Arrange repeating lines and mark phrasing."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rs.02",
+          "label": {
+            "en": "recognise structures across fiction, non-fiction and poems"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rv.04",
+          "label": {
+            "en": "discuss textual sounds and words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.16",
+          "label": {
+            "en": "discuss rhyme and repetition"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ra.01",
+          "label": {
+            "en": "engage with varied text types"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ra.02",
+          "label": {
+            "en": "read silently and aloud"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ra.03",
+          "label": {
+            "en": "explain responses to reading"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ra.04",
+          "label": {
+            "en": "choose books for enjoyment"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ra.05",
+          "label": {
+            "en": "recognise stories from different settings and eras"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLp.01",
+          "label": {
+            "en": "read familiar literature aloud with fluency and expression"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Rain on the roof"
+          },
+          "body": {
+            "en": "Tap on the roof, tap on the pane,\nLittle bright feet of the running rain.\nDrip from the leaf, drop into my shoe,\nI hop to a place where the sky shines blue.\n\nPane and rain rhyme. Tap and drip imitate sounds. Little bright feet makes the rain seem alive. The rhythm changes when the speaker starts to hop. Read the poem twice and listen for the repeated starting sounds."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Try saying the second line slowly and then quickly. Which suits light rain? Underline the words that make a sound in your mind. With a partner, add two lines about wind, using one repeated sound. Write your own two-line animal poem. Read it aloud or mark how you would pause.\n\nCompare the four short lines with the sentences in the pond guide later in this course. A guide organises facts with headings. A poem can use line breaks and repeats to influence how we hear it. Choose a story, poem or fact book from the class collection. Tell a partner why you chose it. Find a clue to where or when a story happens, then compare it with a story from another place or an earlier time."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "poetry-game",
+          "type": "word-construction",
+          "title": {
+            "en": "Poetry Beat Bench"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Find the rhyming end of “Rain on the pane.”"
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "pane"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "rain"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Compare the sounds at the ends."
+              },
+              "explanation": {
+                "en": "rain → pane. Compare the sounds at the ends."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Move from a soft sound towards a loud sound."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "crash"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "tap"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "drip"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Listen as you say the words."
+              },
+              "explanation": {
+                "en": "drip → tap → crash. Listen as you say the words."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a repeated sound phrase for light rain."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "tap"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "tip-tap"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "tip"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "The combined sound comes last."
+              },
+              "explanation": {
+                "en": "tip → tap → tip-tap. The combined sound comes last."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build a line with a matching sound at the end of each phrase."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "and rang a bell"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I found a shell"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Listen to shell and bell."
+              },
+              "explanation": {
+                "en": "I found a shell → and rang a bell. Listen to shell and bell."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Connect the sound to the image it could suggest."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "wind in leaves"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "whoosh"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Try saying the sound in one breath."
+              },
+              "explanation": {
+                "en": "whoosh → wind in leaves. Try saying the sound in one breath."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Make a line from a small action to a big one."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "I leapt"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "I stepped"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I crept"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Use the meaning as well as the sounds."
+              },
+              "explanation": {
+                "en": "I crept → I stepped → I leapt. Use the meaning as well as the sounds."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two poem lines with a pause before the last image."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "the wind goes still"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "a star peeps out"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Clouds slip by"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Let the middle piece slow the reader."
+              },
+              "explanation": {
+                "en": "Clouds slip by → the wind goes still → a star peeps out. Let the middle piece slow the reader."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: hear, picture, perform"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">hear</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">picture</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">perform</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Circle the rhymes and write one more word for each.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Read the poem and mark two pauses.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Write three words for sounds in your home.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Draw the image you imagine from bright feet of rain.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Make two lines with repeated starting sounds.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Compare the sound of a windy line and a rainy line.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        },
+        {
+          "en": "Write and rehearse a short weather poem.\n\nCheck your work: Choose one line to perform or mark with pauses. Explain one reading choice."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 6,
+      "state": "published",
+      "slug": "descriptive-planning",
+      "label": {
+        "en": "Describe and plan a story"
+      },
+      "description": {
+        "en": "Construct a scene from precise details and time markers."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rv.02",
+          "label": {
+            "en": "collect significant words for writing"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rv.05",
+          "label": {
+            "en": "examine sentence openings"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wv.01",
+          "label": {
+            "en": "use topic language"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wv.02",
+          "label": {
+            "en": "describe characters and settings with adjectives"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wv.03",
+          "label": {
+            "en": "vary openings including time phrases"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wv.04",
+          "label": {
+            "en": "choose interesting descriptive words"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wv.05",
+          "label": {
+            "en": "reuse personal word lists"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.10",
+          "label": {
+            "en": "use adjectives and their comparison forms"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wc.02",
+          "label": {
+            "en": "plan a story orally"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wc.03",
+          "label": {
+            "en": "describe settings and characters in a story"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Inside the seed shop"
+          },
+          "body": {
+            "en": "The shop smelled of mint. On a low shelf stood round glass jars. Red beans clicked as Sami poured them into a bag. In the corner, a brass bell rang.\n\nFirst choose the place. Then collect details you can see, hear or smell. Choose details that belong together. A precise noun such as bell gives a clearer picture than thing. An adjective such as brass adds detail."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Plan a description of a bus stop. Use a quick sketch or notes for three senses. Model: “A blue bus hissed at the kerb.” Blue tells what it looked like and hissed helps us hear it. Write four linked sentences about a familiar place. Trade descriptions with a partner and ask what they pictured.\n\nTell a partner your story plan before writing it. Picture a taller shopkeeper beside the tallest shelf. Taller compares two heights. Tallest names the highest in the group. Open one sentence with “Before school” and another with “On the busy corner”. Start a personal word list with hissed and clicked, then borrow a word from it in your next draft."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "descriptive-planning-game",
+          "type": "word-construction",
+          "title": {
+            "en": "Detail Builder"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Join colour to an object."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "tin"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "green"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Put the adjective first."
+              },
+              "explanation": {
+                "en": "green → tin. Put the adjective first."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Put the place before what happened there."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "a bell rang"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "by the door"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Set the scene first."
+              },
+              "explanation": {
+                "en": "by the door → a bell rang. Set the scene first."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a phrase with its position last."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "jars"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "on a low shelf"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "round"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Start by describing the jars."
+              },
+              "explanation": {
+                "en": "round → jars → on a low shelf. Start by describing the jars."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Join the action to a suitable sound."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "with a click"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "the beans fell"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Start with what happened."
+              },
+              "explanation": {
+                "en": "the beans fell → with a click. Start with what happened."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build a phrase that zooms in from a place to a detail."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "by the counter"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "one tiny seed"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "in the shop"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Move closer each time."
+              },
+              "explanation": {
+                "en": "in the shop → by the counter → one tiny seed. Move closer each time."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a description from a broad view to a close view."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "A green leaf stuck out."
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "At one stall were baskets."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "The market was busy."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Begin with the whole place."
+              },
+              "explanation": {
+                "en": "The market was busy. → At one stall were baskets. → A green leaf stuck out.. Begin with the whole place."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build notes for a single scene before drafting."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "a cold rail"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "voices carry"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "school gate"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Choose the place, touch and sound in that order."
+              },
+              "explanation": {
+                "en": "school gate → a cold rail → voices carry. Choose the place, touch and sound in that order."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: notice, choose, write"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">notice</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">choose</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">write</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch a place and label three useful details.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Replace thing in two sentences with precise nouns.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Write a sentence for each of three senses.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Describe a familiar object so someone can guess it.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Order three descriptions from far away to close up.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Draft a paragraph about a familiar shop.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        },
+        {
+          "en": "Ask someone to sketch your scene from your paragraph and revise one detail.\n\nCheck your work: Underline two precise words and replace one vague word with a detail that helps the reader picture the scene."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 7,
+      "state": "published",
+      "slug": "compose-edit",
+      "label": {
+        "en": "Compose and edit stories"
+      },
+      "description": {
+        "en": "Construct a beginning, middle and end, then repair one panel."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ws.01",
+          "label": {
+            "en": "sequence a story with beginning, middle and end"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wc.01",
+          "label": {
+            "en": "write simple stories and poems using familiar structures"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.01",
+          "label": {
+            "en": "form and space handwriting consistently"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.02",
+          "label": {
+            "en": "make appropriate joins"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.05",
+          "label": {
+            "en": "read writing aloud and discuss revisions"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.06",
+          "label": {
+            "en": "proofread by rereading aloud"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "The missing button"
+          },
+          "body": {
+            "en": "On Monday, I found a loose button by the door. At school, I saw a hole in my coat. After lunch, my friend gave me a needle and thread to take home. That evening, Dad helped me sew the button back on.\n\nA story can start with a clue. The middle makes the problem clear. The ending shows how things change. Time words can connect events. In a diary, I tells who experienced the events."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Plan a tale about an object that turns up in the wrong place. Draft the beginning, problem, action and ending. Read it to yourself, checking whether a reader can follow the time and the person who is speaking. Model revision: change “I got it back” to “I found my red glove under the bench.” Then check punctuation and write a clear final copy.\n\nCopy “a small red button” slowly. Keep the letters a similar height and show the spaces between the words. Follow your teacher’s handwriting model for which letters to join. Try turning one line of the story into a short repeated line of a poem. Ask a partner which version reminds them most clearly of an action."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "compose-edit-game",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Story Workshop"
+          },
+          "instructions": {
+            "en": "Select or drag the pieces into order. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Set the scene before showing the problem."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "My scarf slipped off."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "We walked to school."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Give the reader a place to start."
+              },
+              "explanation": {
+                "en": "We walked to school. → My scarf slipped off.. Give the reader a place to start."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a beginning, middle and end."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "mended the pot"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "asked for help"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "saw a crack"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "One event causes the next."
+              },
+              "explanation": {
+                "en": "saw a crack → asked for help → mended the pot. One event causes the next."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a diary opening."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "I sat by the window."
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "I heard a tap."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Tuesday"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Start with a date label."
+              },
+              "explanation": {
+                "en": "Tuesday → I sat by the window. → I heard a tap.. Start with a date label."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Put a vague draft before its clearer revision."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "I saw my hat on the peg."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I saw it."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Which is more exact?"
+              },
+              "explanation": {
+                "en": "I saw it. → I saw my hat on the peg.. Which is more exact?"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Put events from morning to night."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "shared it at noon"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "washed the box before bed"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "packed a snack"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Time clues tell the order."
+              },
+              "explanation": {
+                "en": "packed a snack → shared it at noon → washed the box before bed. Time clues tell the order."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Rebuild the resolution after the discovery."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "sewed it on"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "found a patch"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "saw the hole"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "What must be found before it is used?"
+              },
+              "explanation": {
+                "en": "saw the hole → found a patch → sewed it on. What must be found before it is used?"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order the writing process from first ideas to final copy."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "draft"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "read and edit"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "publish"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "plan"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check and improve the draft before sharing."
+              },
+              "explanation": {
+                "en": "plan → draft → read and edit → publish. Check and improve the draft before sharing."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: beginning, problem, ending"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">beginning</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">problem</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">ending</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a story mountain plan for a missing sock.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Draft the start and finish of a playground story.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Write a diary entry with three time markers.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Swap a vague pronoun for a clearer phrase in two lines.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Find and repair two unclear spots in yesterday’s paragraph.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Copy four revised sentences neatly with even spaces.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        },
+        {
+          "en": "Read your best paragraph to someone and record one piece of feedback.\n\nCheck your work: Mark a change you made and explain how it helps a reader follow your writing."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 8,
+      "state": "published",
+      "slug": "find-information",
+      "label": {
+        "en": "Find information"
+      },
+      "description": {
+        "en": "Navigate a contents list, then build labels and a glossary."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rs.03",
+          "label": {
+            "en": "use headings and labels"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.04",
+          "label": {
+            "en": "explore several non-fiction forms"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.05",
+          "label": {
+            "en": "connect non-fiction forms and purposes"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.09",
+          "label": {
+            "en": "read tables and diagrams"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ri.14",
+          "label": {
+            "en": "use contents and other navigation"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.03",
+          "label": {
+            "en": "record key information"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Small pond guide"
+          },
+          "body": {
+            "en": "Pond life\nPlants: Duckweed floats on still water. Its tiny roots hang below it.\nAnimals: A pond snail crawls on plants and stones. It carries a shell.\nGlossary: float means stay on top of a liquid.\n\nThe title tells the main topic. A heading points to a group of facts. A glossary explains unfamiliar words. A contents list tells where a section starts, and a picture caption tells what to notice."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Suppose you need to know where a pond snail moves. Look under Animals first, then check the sentence for the exact answer. Keep an answer and its source together. Make a tiny guide to the school garden with two headings, two facts, a caption and one glossary entry.\n\nRead this tiny observation record. Morning: 2 snails on stones. Afternoon: 3 snails on plants. Each time is a row. Point to the row for the afternoon and copy its number and place into your notebook. Compare the observation record with the guide: one records what someone counted, and the other introduces pond plants and animals."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "find-information-game",
+          "type": "classification",
+          "title": {
+            "en": "Page Finder"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair a question with the heading that will help."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Animals"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Which creatures crawl?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Creature is another word for animal."
+              },
+              "explanation": {
+                "en": "Which creatures crawl? → Animals. Creature is another word for animal."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair an unfamiliar word with the best section."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Glossary"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "float"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "The glossary tells you what words mean."
+              },
+              "explanation": {
+                "en": "float → Glossary. The glossary tells you what words mean."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Match the place to look with its information."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Duckweed floats."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Plants"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Duckweed is a plant."
+              },
+              "explanation": {
+                "en": "Plants → Duckweed floats.. Duckweed is a plant."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Match a picture label to what it explains."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "what the picture shows"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Caption: snail on a stone"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "A caption is near a picture."
+              },
+              "explanation": {
+                "en": "Caption: snail on a stone → what the picture shows. A caption is near a picture."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange your search from question to evidence."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Animals"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "a snail carries a shell"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "what has a shell?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Use a heading as the middle step."
+              },
+              "explanation": {
+                "en": "what has a shell? → Animals → a snail carries a shell. Use a heading as the middle step."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Pair a tool with the information it gives."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "page numbers"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "contents"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "A contents list is often near the front."
+              },
+              "explanation": {
+                "en": "contents → page numbers. A contents list is often near the front."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a short page in reading order."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Beetles"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "A beetle has six legs."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Garden insects"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Title, heading, then fact."
+              },
+              "explanation": {
+                "en": "Garden insects → Beetles → A beetle has six legs.. Title, heading, then fact."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: ask, find, check"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">ask</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">find</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">check</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write a question the pond guide answers and name its heading.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Create a contents list for a book with four pages.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Add a caption to a picture of a leaf.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Write a two-entry glossary for the garden.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Sort five facts under Plants and Animals.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Check one fact in a book and note the page.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        },
+        {
+          "en": "Make a field-guide page and ask someone to locate a fact.\n\nCheck your work: Record exactly where you found an answer. Name a heading, page, label or glossary entry."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 9,
+      "state": "published",
+      "slug": "explain",
+      "label": {
+        "en": "Explain how and why"
+      },
+      "description": {
+        "en": "Build an explanation from steps, labels and reasons."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ws.02",
+          "label": {
+            "en": "group related sentences"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Ws.03",
+          "label": {
+            "en": "organise text using features such as headings and diagrams"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wc.04",
+          "label": {
+            "en": "write for a purpose and use appropriate features"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wc.05",
+          "label": {
+            "en": "add relevant information to a non-fiction idea"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wp.04",
+          "label": {
+            "en": "present writing in different formats"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Make a paper spring"
+          },
+          "body": {
+            "en": "Cut two long strips of paper. Place one across the end of the other to make a corner. Fold the lower strip over the upper strip. Keep taking turns until the paper is short. Press the folds to make them neat.\n\nAn instruction starts with a clear action word. The order matters. The words first, next and finally guide the reader. An explanation tells why: each fold changes the shape, so the paper can stretch and close like a spring."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Try giving instructions for making a picture frame from paper. Put materials before the steps. Read the directions to a partner and ask where they got stuck. Add one missing detail. Then explain why the corners must meet.\n\nTry two formats. Use a short materials list and numbered steps on a card for a person making the spring. On another page, put the explanation under “How it works” beside a drawing of two alternating folds. A reader who just wants to know why can go straight to that heading."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "explain-game",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Instruction Repair Shop"
+          },
+          "instructions": {
+            "en": "Select or drag the pieces into order. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put the tools before the action."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "make a corner"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "two strips"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Collect what you need first."
+              },
+              "explanation": {
+                "en": "two strips → make a corner. Collect what you need first."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Put the first fold before the repeated action."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "fold alternate strips"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "fold lower strip"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Repeat after showing the first fold."
+              },
+              "explanation": {
+                "en": "fold lower strip → fold alternate strips. Repeat after showing the first fold."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build an instructional phrase."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "the lower strip"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "over the upper strip"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Fold"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Begin with an action word."
+              },
+              "explanation": {
+                "en": "Fold → the lower strip → over the upper strip. Begin with an action word."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build steps for preparing a picture label."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "place below the picture"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "write the name"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "cut a card"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Think where a label will be read."
+              },
+              "explanation": {
+                "en": "cut a card → write the name → place below the picture. Think where a label will be read."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Put a cause before an effect."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "paper can open and close"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "repeated folds"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "The cause explains why."
+              },
+              "explanation": {
+                "en": "repeated folds → paper can open and close. The cause explains why."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Repair the order for planting a seed."
+              },
+              "choices": [
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "cover with soil"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "put in the seed"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "make a hole"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "fill a pot"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "You need soil before making a hole."
+              },
+              "explanation": {
+                "en": "fill a pot → make a hole → put in the seed → cover with soil. You need soil before making a hole."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Choose the sequence of sections in a short instruction sheet."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "what to do"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "how it works"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "what you need"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "The explanation follows the steps."
+              },
+              "explanation": {
+                "en": "what you need → what to do → how it works. The explanation follows the steps."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: materials, steps, why"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">materials</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">steps</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">why</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw two stages of the paper spring and label them.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Find four action verbs in instructions.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Write steps for setting out a board game.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Add missing time words to your own steps.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Ask someone to follow your directions and note one confusion.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Write a reason why folding the same side every time changes the result.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        },
+        {
+          "en": "Write a final illustrated instruction sheet for a paper craft.\n\nCheck your work: Add a label, time word or short reason that will help someone follow your work."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 10,
+      "state": "published",
+      "slug": "dialogue",
+      "label": {
+        "en": "Dialogue and role-play"
+      },
+      "description": {
+        "en": "Assemble alternating turns and mark stage cues."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Rg.01",
+          "label": {
+            "en": "reread with awareness of speech marks and grammar"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2Wg.03",
+          "label": {
+            "en": "start a new line for every speaker"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLp.02",
+          "label": {
+            "en": "read speech-marked text appropriately"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLp.03",
+          "label": {
+            "en": "extend situations using role-play"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLr.03",
+          "label": {
+            "en": "compare spoken and non-verbal messages"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "At the lost-property table"
+          },
+          "body": {
+            "en": "“Did you find a blue cap?” asks Yasmin.\n“I found one under the bench,” says Ray.\n“Does it have a yellow star?”\n“Yes. Here you are.”\n\nA question invites a reply. Quotation marks show the words someone says. A new line helps the reader notice a new speaker. An actor can use a questioning voice or a pause to show meaning."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "With a partner, act out asking for a missing lunch box. Start with a greeting, ask for useful details, reply and end politely. If you prefer, write a script and mark a pause or a gesture. Listen or read while your partner responds, then add a follow-up question. Use a question that relates to what they said.\n\nSay “Here it is” while pointing at a chair, then take away the gesture. Explain what meaning the pointing added. Try the same line with a smile and then with a frown. Keep the words the same and discuss what changes."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "dialogue-game",
+          "type": "word-construction",
+          "title": {
+            "en": "Conversation Switchboard"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place the question before the reply."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Yes, it is."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Is this your coat?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Which speaker asks for information?"
+              },
+              "explanation": {
+                "en": "Is this your coat? → Yes, it is.. Which speaker asks for information?"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a short polite exchange."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Yes, I can."
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Can you help me?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Good morning."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Greet before asking."
+              },
+              "explanation": {
+                "en": "Good morning. → Can you help me? → Yes, I can.. Greet before asking."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Arrange a reply and a follow-up."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "What colour is it?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I lost a bag."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Use a question that helps locate it."
+              },
+              "explanation": {
+                "en": "I lost a bag. → What colour is it?. Use a question that helps locate it."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Put a spoken part before the speaker tag."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "said Ana."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "“Here it is,”"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Quotation marks hold the spoken words."
+              },
+              "explanation": {
+                "en": "“Here it is,” → said Ana.. Quotation marks hold the spoken words."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build an exchange where a speaker checks a detail."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Was it red?"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "It was blue."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I saw a kite."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "The colour is checked after the object."
+              },
+              "explanation": {
+                "en": "I saw a kite. → Was it red? → It was blue.. The colour is checked after the object."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Arrange a conversation that repairs a misunderstanding."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Thanks for telling me."
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "I said two."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Did you say ten?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Resolve the misunderstanding before ending."
+              },
+              "explanation": {
+                "en": "Did you say ten? → I said two. → Thanks for telling me.. Resolve the misunderstanding before ending."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a short closing exchange."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Thank you for finding it."
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "You are welcome."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Here is your hat."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Each line replies to the last one."
+              },
+              "explanation": {
+                "en": "Here is your hat. → Thank you for finding it. → You are welcome.. Each line replies to the last one."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: ask, listen, reply"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">ask</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">listen</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">reply</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Underline who speaks in the lost-cap dialogue.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Add speaker names and new lines to your own two-person dialogue.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Write three follow-up questions about a missing item.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Mark a pause in a question and practise it.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Role-play asking for directions, or write the script.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Write how a character could show surprise without words.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        },
+        {
+          "en": "Revise a dialogue so both speakers get a turn.\n\nCheck your work: Mark where a second speaker begins or write how a listener might respond."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 11,
+      "state": "published",
+      "slug": "listening",
+      "label": {
+        "en": "Listen and discuss"
+      },
+      "description": {
+        "en": "Arrange relevant turns for a group problem."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLs.01",
+          "label": {
+            "en": "recall main points and respond"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLs.02",
+          "label": {
+            "en": "ask clarifying questions"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLg.01",
+          "label": {
+            "en": "work with a group"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLg.02",
+          "label": {
+            "en": "show understanding of others’ views"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLg.03",
+          "label": {
+            "en": "stay on topic"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLg.04",
+          "label": {
+            "en": "take turns and add information"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "A message for the class"
+          },
+          "body": {
+            "en": "Ask a partner to read this once: “Meet by the big tree after lunch. Bring a pencil and a small notebook. We will look for leaf shapes.” If you prefer to read it, read once, cover it, and recall the details.\n\nNotice where, when and what to bring. Repeat the important details in your own words. If you miss one, ask a short, precise question. A class discussion works best when everyone takes a turn and responds to the last speaker."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Model: “I heard that we will meet after lunch. Which tree should we go to?” Then say or write a message giving a place, time and task. Have a partner paraphrase it. Compare what they recalled with the original and repair one omission.\n\nDiscuss which two objects to bring in pairs or groups. Let a partner finish a turn, repeat their idea briefly, then add one reason. If the discussion moves away from the task, say “Let’s go back to what we need to bring.” Write the group’s decision or say it together."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "listening-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Listen, Check and Recall"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair a question with its detail."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "by the big tree"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "Where?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Where asks for a place."
+              },
+              "explanation": {
+                "en": "Where? → by the big tree. Where asks for a place."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair a question and time."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "after lunch"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "When?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "When asks for a time."
+              },
+              "explanation": {
+                "en": "When? → after lunch. When asks for a time."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Recall the action and the tools."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "pencil and notebook"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "look for leaf shapes"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Tools help carry out the action."
+              },
+              "explanation": {
+                "en": "look for leaf shapes → pencil and notebook. Tools help carry out the action."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build a complete reminder in place, time, task order."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "look for leaves"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "after lunch"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "by the tree"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Use the where, when and what pattern."
+              },
+              "explanation": {
+                "en": "by the tree → after lunch → look for leaves. Use the where, when and what pattern."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Put a missing detail before a question that checks it."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "When should we come?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I missed the time."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Ask about the part you missed."
+              },
+              "explanation": {
+                "en": "I missed the time. → When should we come?. Ask about the part you missed."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a listening check in three steps."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "compare with the original"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "say it in your own words"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "hear the message"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "You can only compare after saying it."
+              },
+              "explanation": {
+                "en": "hear the message → say it in your own words → compare with the original. You can only compare after saying it."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a group response that acknowledges another speaker."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "I can bring a pencil."
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "What will you bring?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "I heard your idea."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Respond first and then invite another turn."
+              },
+              "explanation": {
+                "en": "I heard your idea. → I can bring a pencil. → What will you bring?. Respond first and then invite another turn."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: listen, recall, check"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">listen</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">recall</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">check</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Recall two details after hearing or reading the tree message.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Write a clear question about a detail you missed.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Ask someone to give three instructions and repeat them in order.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Write the most important information from a classroom notice.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Write a short message that names a place, time and task.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Compare two classmates’ ideas and explain where they agree.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        },
+        {
+          "en": "Make a written or spoken reminder for a class activity.\n\nCheck your work: Write what you heard or read in one short sentence. Underline an important detail."
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "english",
+      "position": 12,
+      "state": "published",
+      "slug": "presenting",
+      "label": {
+        "en": "Present and reflect"
+      },
+      "description": {
+        "en": "Assemble a presentation and test a change of audience."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLm.01",
+          "label": {
+            "en": "speak clearly with familiar audiences"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLm.02",
+          "label": {
+            "en": "include relevant detail"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLm.03",
+          "label": {
+            "en": "describe events and feelings precisely"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLm.04",
+          "label": {
+            "en": "use non-verbal communication"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLm.05",
+          "label": {
+            "en": "respond to listeners and vary manner"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLp.04",
+          "label": {
+            "en": "give a short presentation"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLr.01",
+          "label": {
+            "en": "explain choices"
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058 Stage 2 2SLr.02",
+          "label": {
+            "en": "respond to peers’ presentations with reasons"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "One object and one idea"
+          },
+          "body": {
+            "en": "“This is our class rain gauge. A rain gauge helps us measure how much rain fell. These marks show the height of the water. Yesterday the water reached this line. Please ask me a question.”\n\nA short talk has an opening, an explanation and an ending. Pointing to a picture or an object can make an idea clear. Speak slowly enough for listeners to follow. Choose words your audience knows or explain a new word."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Try it yourself"
+          },
+          "body": {
+            "en": "Make three cue cards for a talk about something used at school. Practise to a partner or use a written storyboard showing pauses and where you point. In the rain gauge example, the speaker can point to the water line as they say this line. Ask which part was easiest to follow and revise one card.\n\nPractise the same opening for a classmate and for a younger child. Change one word or example for the younger listener. Say what happened when the rain first filled the gauge and how you felt. Listen to a partner’s talk and give one specific reason their picture or spoken example helped you understand."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "presenting-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Show-and-Tell Studio"
+          },
+          "instructions": {
+            "en": "Build the answer with the pieces. Undo a selection to try again."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put the opening before a fact."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "It measures rain."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "This is a rain gauge."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Name the object first."
+              },
+              "explanation": {
+                "en": "This is a rain gauge. → It measures rain.. Name the object first."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Match a phrase to an action."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "point at the mark"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "the mark on this side"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Point while the listener needs the detail."
+              },
+              "explanation": {
+                "en": "the mark on this side → point at the mark. Point while the listener needs the detail."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build three cue cards in audience order."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "show how it works"
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "invite questions"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "name the object"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Start with what the audience is looking at."
+              },
+              "explanation": {
+                "en": "name the object → show how it works → invite questions. Start with what the audience is looking at."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Place the difficult word before its explanation."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "find out how much"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "measure"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Explain a word when it first appears."
+              },
+              "explanation": {
+                "en": "measure → find out how much. Explain a word when it first appears."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Place a question from the audience before an answer."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "It shows the water’s height."
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "What is the line for?"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1"
+              ],
+              "hint": {
+                "en": "Answer just what was asked."
+              },
+              "explanation": {
+                "en": "What is the line for? → It shows the water’s height.. Answer just what was asked."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a sequence for improving your talk."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "change a cue card"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "listen to feedback"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "practise"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Use the feedback after you hear it."
+              },
+              "explanation": {
+                "en": "practise → listen to feedback → change a cue card. Use the feedback after you hear it."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a closing that leaves the audience a clear message."
+              },
+              "choices": [
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "That is why we use it."
+                  }
+                },
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Does anyone have a question?"
+                  }
+                },
+                {
+                  "id": "tile-0",
+                  "label": {
+                    "en": "One more fact."
+                  }
+                }
+              ],
+              "answer": [
+                "tile-0",
+                "tile-1",
+                "tile-2"
+              ],
+              "hint": {
+                "en": "Close after the final idea."
+              },
+              "explanation": {
+                "en": "One more fact. → That is why we use it. → Does anyone have a question?. Close after the final idea."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Worked diagram: open, explain, close"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 100\"><rect width=\"340\" height=\"100\" rx=\"10\" fill=\"#e8f2e9\"/><rect x=\"12\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#9bd4b5\"/><text x=\"59\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">open</text><rect x=\"123\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#ffd384\"/><text x=\"170\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">explain</text><rect x=\"234\" y=\"25\" rx=\"5\" width=\"94\" height=\"50\" fill=\"#badced\"/><text x=\"281\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#20362a\">close</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make three cue cards for showing a pencil case.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "Add a drawing to explain how a ruler works.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "Write a one-sentence explanation of a new word.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "Mark two places to pause in a short script.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "List two questions the audience might ask.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "Practise a talk or share a storyboard and record feedback.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        },
+        {
+          "en": "Improve one cue card and present your revised talk.\n\nCheck your work: Give a reason for one word, picture, pause or gesture you chose."
+        }
+      ]
+    }
+  ]
+}

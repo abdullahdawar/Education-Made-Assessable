@@ -67,7 +67,7 @@ def english_topics(unit):
                        for id_,label,start,stop in topics]
 
 
-def materialize(unit, authored, output, jobs):
+def materialize(unit, authored, output, jobs, languages=("en", "ps")):
     unit["resources"] = list(unit.get("resources") or [])
     directory = Path("resources") / f'grade-{unit["grade"]}-{unit["slug"]}-review'
     (output / directory).mkdir(parents=True, exist_ok=True)
@@ -87,7 +87,7 @@ def materialize(unit, authored, output, jobs):
         (output / directory / "illustration.svg").write_text(svg, encoding="utf-8")
         asset("illustration", "review-illustration", illustration["label"], "illustration.svg")
         diagram = '<img src="illustration.svg" alt="">'
-    for lang in ("en", "ps"):
+    for lang in languages:
         title = unit["label"][lang]
         if not any(r["kind"] == "notes" and r.get("language") == lang for r in unit["resources"]):
             label = {"en":"Lecture notes", "ps":"درسي یادښتونه"}
