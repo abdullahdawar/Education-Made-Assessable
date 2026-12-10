@@ -161,3 +161,19 @@ The [Science coverage matrix](grade-2-science-coverage.md) maps all 44 verified 
 All 16 PDFs had extractable text. Both lecture notes and representative worksheets passed visual inspection. Browser checks passed seven rounds at 390px in Pashto RTL with touch and at 1440px in English with keyboard and mouse drag. PDF delivery, abandonment and repeat-assessment counts, two distinct submissions, answer privacy and pending marks passed. Frontend tests, lint, build, Go tests, vet and isolated and disposable imports passed. A Science unit-to-unit unlock check requires a published second unit. The [Science educator review](grade-2-science-educator-review.md) records open approvals.
 
 The ignored `output/local/grade2-review/before-science.json` baseline records the prior Grade 2 assets, definitions and queue. Running `curriculum/tools/validate-grade-2-science.py output/local/grade2-review` with the PDF-check Python verifies the 304 existing PDFs, 79 existing forms, 25 games and 100 narration entries. Keep the private Science pack at `output/local/grade2-private/science.json`. Rebuild with `--preserve-generated` and import into `grade2-review` only. Run `frontend/tests/browser/grade2-science-first.mjs` with the existing Playwright and Chrome settings. Continue with Unit 2, Teeth and Healthy Habits. The matrix reserves Units 2–10 and both cumulative exams for later implementation.
+
+## Stage 2 Science · complete course
+
+The isolated [Grade 2 Science classroom](http://127.0.0.1:5196/courses/11) publishes all ten units. The first transition, [Animal Features](http://127.0.0.1:5196/units/26) to [Teeth and Healthy Habits](http://127.0.0.1:5196/units/27), passed separately before the later units were imported. Unit 1 authored content and its printed PDFs were retained.
+
+| Science review inventory | Count |
+| --- | ---: |
+| Units, objectives, bilingual topics and illustrations | 10 units, 44 objectives, 30 topics, 10 illustrations |
+| Games and configurations | 10 games, 70 rounds |
+| PDFs | 20 lecture notes, 140 homework worksheets |
+| Private assessments | 30 unit forms, 2 cumulative exams with 12 teacher-reviewed prompts each |
+| Narration | 60 current source hashes, zero generated tracks |
+
+All nine transitions passed with two distinct finalized submissions. Repeat and abandoned attempts and both exams did not unlock the next unit. Protected note URLs returned 403 before unlocking. All seventy game configurations passed at 390px in Pashto RTL with touch and at 1440px in English with keyboard and mouse drag. All 160 PDFs yielded text; representative English and Pashto notes and worksheets were visually inspected. Frontend tests, lint, TypeScript production build, Go tests, vet, disposable MySQL and the 35-unit isolated import passed. The before-Science baseline still matches 25 English and Mathematics units, 304 PDF files, 79 forms, 25 games and 100 narration candidates.
+
+Run `frontend/tests/browser/grade2-science-final.mjs` for full-course browser acceptance and `curriculum/tools/validate-grade-2-science.py output/local/grade2-review` for content verification. Both private files, `output/local/grade2-private/science.json` and `output/local/grade2-private/science-examinations.json`, stay outside Git. The full builder uses the existing isolated Grade 2 profile and `--preserve-generated`. Educational, Pashto and practical review remains open. Grade 2 narration generation remains unscheduled.

@@ -530,6 +530,4513 @@
           "ps": "یو ټولګیوال وايي هر وزر لرونکی ژوی بڼکې لري. ووایئ چې ستاسو کارتونه څه ښيي. له مشر نه د کوم بل ژوي انځور غواړئ؟ ووایئ چې ولې."
         }
       ]
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 2,
+      "state": "published",
+      "slug": "teeth-and-healthy-habits",
+      "label": {
+        "en": "Teeth and Healthy Habits",
+        "ps": "غاښونه او روغ عادتونه"
+      },
+      "description": {
+        "en": "Front teeth cut food. Pointed canine teeth help tear it. Broad back teeth crush and grind it. The shape helps each tooth do its job.",
+        "ps": "مخکیني غاښونه خواړه پرې کوي. تېره غاښونه خواړه شکوي. پلن شاتني غاښونه خواړه میده کوي. د هر غاښ شکل له خپل کار سره برابر دی."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bs.02",
+          "label": {
+            "en": "Identify human tooth types, relate shape to job and explain care",
+            "ps": "د غاښونو ډولونه، کارونه او پاک ساتل یې وښایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bp.01",
+          "label": {
+            "en": "Connect food choices, cleanliness and regular movement with health",
+            "ps": "د روغ پاتې کېدو لپاره خواړه، پاکي او حرکت تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bp.02",
+          "label": {
+            "en": "Explain illness and describe common signs",
+            "ps": "ناروغي او عامې نښې یې ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSm.01",
+          "label": {
+            "en": "Recognise that a model represents something or an idea",
+            "ps": "ووایئ چې نمونه د څه شي استازیتوب کوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSm.02",
+          "label": {
+            "en": "Construct and use a physical model of something familiar",
+            "ps": "یوه نمونه په لاس جوړه او وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2SIC.03",
+          "label": {
+            "en": "Recognise science in everyday actions and people's jobs",
+            "ps": "ووایئ چې خلک په خپلو کارونو کې ساینس څنګه کاروي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "Front teeth cut food. Pointed canine teeth help tear it. Broad back teeth crush and grind it. The shape helps each tooth do its job. Diagram labels: 1 cutting tooth, 2 pointed tearing tooth, 3 broad grinding tooth.",
+            "ps": "مخکیني غاښونه خواړه پرې کوي. تېره غاښونه خواړه شکوي. پلن شاتني غاښونه خواړه میده کوي. د هر غاښ شکل له خپل کار سره برابر دی. د شکل نښې: ۱ پرې کوونکی غاښ، ۲ تېره غاښ، ۳ پلن میده کوونکی غاښ."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "Choose varied foods, drink water, move regularly, wash your hands and brush your teeth morning and night with fluoride toothpaste and adult guidance. Feeling unusually hot, tired or sore can be a sign of illness. Tell a trusted adult; one sign does not tell us which illness it is. Dental workers use mirrors to observe teeth.",
+            "ps": "بېلابېل خواړه وخورئ، اوبه وڅښئ، په وار وار حرکت وکړئ، لاسونه ووینځئ او سهار او ماښام د مشر په مرسته غاښونه په فلورایډ لرونکي کریم پاک کړئ. غیر معمولي ګرمي، ستړیا یا درد د ناروغۍ نښه کېدای شي. یو باوري مشر خبر کړئ. یوه نښه د ناروغۍ نوم نه شي ښودلی. د غاښونو ډاکټران غاښونه په هنداره ګوري."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Use paper, pencil and an adult's help to make three tooth shapes. Predict which shape has the broadest chewing surface. Arrange your shapes in a model mouth, label each shape and record its job. Explain one way your model differs from real teeth. Keep the model out of your mouth.",
+            "ps": "کاغذ او پنسل واخلئ او د مشر په مرسته د غاښونو درې شکلونه جوړ کړئ. اندازه ولګوئ چې د کوم غاښ د ژولو برخه پلنه ده. شکلونه د خولې په نمونه کې کېږدئ، نومونه او کارونه یې ولیکئ. د نمونې او رښتینو غاښونو یو توپیر ووایئ. نمونه خولې ته مه وړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Match the front tooth to its job.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "مخکینی غاښ له خپل کار سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Match the pointed tooth to its job.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "تېره غاښ له خپل کار سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Match the broad back tooth to its job.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "پلن شاتنی غاښ له خپل کار سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the teeth food first meets when biting an apple and their action.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د مڼې د چیچلو غاښ او کار یې وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the back tooth and what it does to a piece of carrot.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "شاتنی غاښ او د ګازرې د ټوټې سره یې کار وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build a routine: after outdoor play, then before bed.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "له لوبې وروسته او له ویده کېدو مخکې عادتونه ترتیب کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Choose who can help if you have a sore tooth, then a daily care action.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د غاښ د درد په وخت څوک مرسته کولی شي؟ بیا یو ورځنی عادت وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "teeth-and-healthy-habits-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Healthy Teeth Laboratory",
+            "ps": "د روغو غاښونو کارځای"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Match the front tooth to its job.",
+                "ps": "مخکینی غاښ له خپل کار سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "back teeth",
+                    "ps": "شاتني غاښونه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "tear",
+                    "ps": "شکول"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "cut",
+                    "ps": "پرې کول"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front teeth",
+                    "ps": "مخکیني غاښونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "front teeth → cut",
+                "ps": "مخکیني غاښونه → پرې کول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Match the pointed tooth to its job.",
+                "ps": "تېره غاښ له خپل کار سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grind",
+                    "ps": "میده کول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "back teeth",
+                    "ps": "شاتني غاښونه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "tear",
+                    "ps": "شکول"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "pointed teeth",
+                    "ps": "تېره غاښونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "pointed teeth → tear",
+                "ps": "تېره غاښونه → شکول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Match the broad back tooth to its job.",
+                "ps": "پلن شاتنی غاښ له خپل کار سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "wash hands",
+                    "ps": "لاسونه وینځل"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "tear",
+                    "ps": "شکول"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grind",
+                    "ps": "میده کول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "back teeth",
+                    "ps": "شاتني غاښونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "back teeth → grind",
+                "ps": "شاتني غاښونه → میده کول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show the teeth food first meets when biting an apple and their action.",
+                "ps": "د مڼې د چیچلو غاښ او کار یې وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "brush teeth",
+                    "ps": "غاښونه پاکول"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "wash hands",
+                    "ps": "لاسونه وینځل"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "cut",
+                    "ps": "پرې کول"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front teeth",
+                    "ps": "مخکیني غاښونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "front teeth → cut",
+                "ps": "مخکیني غاښونه → پرې کول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Show the back tooth and what it does to a piece of carrot.",
+                "ps": "شاتنی غاښ او د ګازرې د ټوټې سره یې کار وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "trusted adult",
+                    "ps": "باوري مشر"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "brush teeth",
+                    "ps": "غاښونه پاکول"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grind",
+                    "ps": "میده کول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "back teeth",
+                    "ps": "شاتني غاښونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "back teeth → grind",
+                "ps": "شاتني غاښونه → میده کول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a routine: after outdoor play, then before bed.",
+                "ps": "له لوبې وروسته او له ویده کېدو مخکې عادتونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front teeth",
+                    "ps": "مخکیني غاښونه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "trusted adult",
+                    "ps": "باوري مشر"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "brush teeth",
+                    "ps": "غاښونه پاکول"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "wash hands",
+                    "ps": "لاسونه وینځل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "wash hands → brush teeth",
+                "ps": "لاسونه وینځل → غاښونه پاکول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Choose who can help if you have a sore tooth, then a daily care action.",
+                "ps": "د غاښ د درد په وخت څوک مرسته کولی شي؟ بیا یو ورځنی عادت وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "cut",
+                    "ps": "پرې کول"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front teeth",
+                    "ps": "مخکیني غاښونه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "brush teeth",
+                    "ps": "غاښونه پاکول"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "trusted adult",
+                    "ps": "باوري مشر"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "trusted adult → brush teeth",
+                "ps": "باوري مشر → غاښونه پاکول"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Front tooth, 2 pointed tooth, 3 broad back tooth.",
+          "ps": "۱ مخکینی غاښ، ۲ تېره غاښ، ۳ پلن شاتنی غاښ."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 115\"><rect width=\"440\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M36 26L86 26L83 58Q83 92 74 91L59 68L49 91Q40 92 40 57Z\" fill=\"white\" stroke=\"#265951\" stroke-width=\"3\"/><text x=\"105\" y=\"62\" font-size=\"16\" fill=\"#295950\">1</text><path d=\"M161 46L183 24L205 46L201 68L184 92L165 65Z\" fill=\"white\" stroke=\"#265951\" stroke-width=\"3\"/><text x=\"235\" y=\"62\" font-size=\"16\" fill=\"#295950\">2</text><path d=\"M285 28Q304 20 319 31Q336 20 357 29L354 67L342 95L325 70L308 95L291 69Z\" fill=\"white\" stroke=\"#265951\" stroke-width=\"3\"/><text x=\"365\" y=\"62\" font-size=\"16\" fill=\"#295950\">3</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 3,
+      "state": "published",
+      "slug": "growing-family-features",
+      "label": {
+        "en": "Growing and Family Features",
+        "ps": "وده او کورنۍ نښې"
+      },
+      "description": {
+        "en": "Young animals change as they get older. A chick grows larger and its soft down gives way to adult feathers. A baby becomes taller and learns new movements. Compare the same individual at two ages before describing a change.",
+        "ps": "واړه ژوي غټېږي او بدلېږي. چرګوړی غټېږي او نرمې بڼکې یې د لوی چرګ په بڼکو بدلېږي. ماشوم لوړېږي او نوي حرکتونه زده کوي. هماغه ژوی په دوو عمرونو کې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bp.03",
+          "label": {
+            "en": "Describe how young animals, including humans, change with age",
+            "ps": "ووایئ چې واړه ژوي له عمر سره څنګه بدلېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Bp.04",
+          "label": {
+            "en": "Recognise that young animals inherit a combination of features from parents",
+            "ps": "ووایئ چې واړه ژوي د مور او پلار دواړو نښې لري."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "Young animals change as they get older. A chick grows larger and its soft down gives way to adult feathers. A baby becomes taller and learns new movements. Compare the same individual at two ages before describing a change. Diagram: 1 Chick, 2 older hen. The adult outline is bigger.",
+            "ps": "واړه ژوي غټېږي او بدلېږي. چرګوړی غټېږي او نرمې بڼکې یې د لوی چرګ په بڼکو بدلېږي. ماشوم لوړېږي او نوي حرکتونه زده کوي. هماغه ژوی په دوو عمرونو کې پرتله کړئ. شکل: ۱ چرګوړی، ۲ لویه چرګه. د لویې چرګې شکل غټ دی."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "Young animals have features from both parents. One kitten can have markings like one parent and a coat colour like the other. Other kittens may look different. Practised skills, such as riding a bicycle, are learned.",
+            "ps": "واړه ژوي د مور او پلار دواړو ځینې نښې لري. د پیشو بچی د یوه مور یا پلار په شان داغونه او د بل په شان رنګ لرلی شي. نور بچي ورنه بېل ښکاري. د بایسکل چلول په تمرین زده کېږي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Use adult-provided pictures of the same animal at two ages and fictional kitten family cards. Predict a change and record age, size and covering. Compare the recorded changes with your prediction. Use paper pictures only; keep family photographs private.",
+            "ps": "له مشر نه د یوه ژوي د دوو عمرونو انځورونه او د پیشو د یوې خیالي کورنۍ کارتونه واخلئ. د یوه بدلون اندازه ولګوئ. عمر، غټوالی او د بدن پوښ ولیکئ. پایله له اندازې سره پرتله کړئ. یوازې کاغذي انځورونه وکاروئ او کورني انځورونه شخصي وساتئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Put the same bird at two ages in order.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د هماغه مرغۍ دوه عمرونه په ترتیب کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the change in the bird's covering.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د مرغۍ د پوښ بدلون وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build a record from young animal to covering.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی وړوکی ژوی، بیا یې پوښ ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build a record from adult animal to covering.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی لوی ژوی، بیا یې پوښ ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Choose the parent that shares a stripe pattern, then the kitten.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی هغه مور یا پلار چې کرښې لري، بیا بچی وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show both parent features followed by the kitten with both. Start with the stripes.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی کرښې، بیا خړ رنګ او بیا د دواړو نښو بچی وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Classify coat markings and bicycle riding in that order.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی د بدن داغونه او بیا بایسکل چلول په ډلو ووېشئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "growing-family-features-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Growth Explorer",
+            "ps": "وده وپلټئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put the same bird at two ages in order.",
+                "ps": "د هماغه مرغۍ دوه عمرونه په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "striped parent",
+                    "ps": "کرښې لرونکی مور یا پلار"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "adult feathers",
+                    "ps": "د لوی چرګ بڼکې"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "adult hen",
+                    "ps": "لویه چرګه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "chick",
+                    "ps": "چرګوړی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "chick → adult hen",
+                "ps": "چرګوړی → لویه چرګه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Show the change in the bird's covering.",
+                "ps": "د مرغۍ د پوښ بدلون وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grey parent",
+                    "ps": "خړ مور یا پلار"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "striped parent",
+                    "ps": "کرښې لرونکی مور یا پلار"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "adult feathers",
+                    "ps": "د لوی چرګ بڼکې"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "soft down",
+                    "ps": "نرمې بڼکې"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "soft down → adult feathers",
+                "ps": "نرمې بڼکې → د لوی چرګ بڼکې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a record from young animal to covering.",
+                "ps": "لومړی وړوکی ژوی، بیا یې پوښ ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "striped grey kitten",
+                    "ps": "خړ بچی له کرښو سره"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grey parent",
+                    "ps": "خړ مور یا پلار"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "soft down",
+                    "ps": "نرمې بڼکې"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "chick",
+                    "ps": "چرګوړی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "chick → soft down",
+                "ps": "چرګوړی → نرمې بڼکې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build a record from adult animal to covering.",
+                "ps": "لومړی لوی ژوی، بیا یې پوښ ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "learned skill",
+                    "ps": "زده شوی کار"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "striped grey kitten",
+                    "ps": "خړ بچی له کرښو سره"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "adult feathers",
+                    "ps": "د لوی چرګ بڼکې"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "adult hen",
+                    "ps": "لویه چرګه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "adult hen → adult feathers",
+                "ps": "لویه چرګه → د لوی چرګ بڼکې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the parent that shares a stripe pattern, then the kitten.",
+                "ps": "لومړی هغه مور یا پلار چې کرښې لري، بیا بچی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "inherited feature",
+                    "ps": "له مور یا پلار پاتې نښه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "learned skill",
+                    "ps": "زده شوی کار"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "striped grey kitten",
+                    "ps": "خړ بچی له کرښو سره"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "striped parent",
+                    "ps": "کرښې لرونکی مور یا پلار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "striped parent → striped grey kitten",
+                "ps": "کرښې لرونکی مور یا پلار → خړ بچی له کرښو سره"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Show both parent features followed by the kitten with both. Start with the stripes.",
+                "ps": "لومړی کرښې، بیا خړ رنګ او بیا د دواړو نښو بچی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "adult hen",
+                    "ps": "لویه چرګه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "chick",
+                    "ps": "چرګوړی"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "striped grey kitten",
+                    "ps": "خړ بچی له کرښو سره"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "grey parent",
+                    "ps": "خړ مور یا پلار"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "striped parent",
+                    "ps": "کرښې لرونکی مور یا پلار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "striped parent → grey parent → striped grey kitten",
+                "ps": "کرښې لرونکی مور یا پلار → خړ مور یا پلار → خړ بچی له کرښو سره"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Classify coat markings and bicycle riding in that order.",
+                "ps": "لومړی د بدن داغونه او بیا بایسکل چلول په ډلو ووېشئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "adult hen",
+                    "ps": "لویه چرګه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "chick",
+                    "ps": "چرګوړی"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "learned skill",
+                    "ps": "زده شوی کار"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "inherited feature",
+                    "ps": "له مور یا پلار پاتې نښه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "inherited feature → learned skill",
+                "ps": "له مور یا پلار پاتې نښه → زده شوی کار"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Chick, 2 older hen. The adult outline is bigger.",
+          "ps": "۱ چرګوړی، ۲ لویه چرګه. د لویې چرګې شکل غټ دی."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><circle cx=\"70\" cy=\"65\" r=\"14\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"210\" cy=\"62\" r=\"26\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><path d=\"M87 61l14 4-14 6 M226 48l16 7-16 7 M131 63h34m-9-7 9 7-9 7\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M64 78v11m145-1v15\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 4,
+      "state": "published",
+      "slug": "habitats-nearby",
+      "label": {
+        "en": "Habitats Nearby",
+        "ps": "نږدې استوګنځایونه"
+      },
+      "description": {
+        "en": "A habitat is the natural home of a plant or animal. A pond and a dry wall have different conditions. A pond may have water plants and snails; dry cracks in a wall can shelter small insects. Compare warmth, moisture and the number of plants or animals you see.",
+        "ps": "استوګنځای د بوټي یا ژوي خپل طبیعي کور دی. ډنډ او وچ دېوال یو شان نه دي. په ډنډ کې د اوبو بوټي او حلزون وي. د دېوال په وچو درزونو کې واړه حشرات پټېدای شي. ګرمي، لندوالی او د لیدلو بوټو او ژوو شمېر پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Be.01",
+          "label": {
+            "en": "Understand habitat as the natural home of a plant or animal",
+            "ps": "استوګنځای د ژوي یا بوټي طبیعي کور وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Be.02",
+          "label": {
+            "en": "Recognise that habitats support different organisms",
+            "ps": "په بېلابېلو استوګنځایونو کې بېلابېل ژوي او بوټي وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Be.03",
+          "label": {
+            "en": "Compare local places by temperature, moisture and relative abundance of plants and animals",
+            "ps": "نږدې ځایونه په ګرمي، لندوالي او د ژوو او بوټو په شمېر پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.05",
+          "label": {
+            "en": "Use a supplied secondary source to answer a question",
+            "ps": "د ورکړل شوي لارښود نه د پوښتنې ځواب پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSa.03",
+          "label": {
+            "en": "Display and interpret results in tables and block graphs",
+            "ps": "پایلې په جدول او د خانو په ګراف کې وښایئ او تشریح یې کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "A habitat is the natural home of a plant or animal. A pond and a dry wall have different conditions. A pond may have water plants and snails; dry cracks in a wall can shelter small insects. Compare warmth, moisture and the number of plants or animals you see. Diagram: 1 Wet pond, 2 dry wall.",
+            "ps": "استوګنځای د بوټي یا ژوي خپل طبیعي کور دی. ډنډ او وچ دېوال یو شان نه دي. په ډنډ کې د اوبو بوټي او حلزون وي. د دېوال په وچو درزونو کې واړه حشرات پټېدای شي. ګرمي، لندوالی او د لیدلو بوټو او ژوو شمېر پرتله کړئ. شکل: ۱ لوند ډنډ، ۲ وچ دېوال."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "A guide can help you check a name: our sample field card says duckweed is a small plant that floats on still water. Use a table to record sightings. If the wet plot has three plant kinds and the dry plot has one, draw three blocks for wet and one for dry. Use the same size block for each kind.",
+            "ps": "لارښود د نوم په معلومولو کې مرسته کوي. په بېلګه کارت کې دي چې د اوبو وړوکی بوټی په ولاړو اوبو لامبي. لیدلي شیان په جدول کې ولیکئ. که په لنده برخه کې درې ډوله بوټي او په وچه کې یو ډول وي، لندې برخې ته درې خانې او وچې ته یوه خانه رسم کړئ. هره خانه د یو ډول لپاره ده."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "With a teacher use pencil and paper at two safe plots, or use two pictures. Predict which place has more kinds of plants. Look without touching plants or animals. Record shade, moisture and plant kinds; use equal sized plots and the same observation time. Draw a block graph and explain whether the results matched your prediction. Stay away from pond edges.",
+            "ps": "له ښوونکي، پنسل او کاغذ سره دوه خوندي ځایونه یا دوه انځورونه وګورئ. اندازه ولګوئ چې کوم ځای کې ډېر ډول بوټي شته. بوټي او ژوي مه لمس کوئ. سیوری، لندوالی او د بوټو ډولونه ولیکئ. د ځایونو اندازه او د کتلو وخت یو شان وساتئ. د خانو ګراف رسم کړئ او ووایئ چې پایله له اندازې سره برابره وه که نه. د ډنډ غاړې ته مه نږدې کېږئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Pair the pond with its moisture condition.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "ډنډ له خپل لندوالي سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair the wall cracks with their condition.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د دېوال درزونه له خپل حالت سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Choose the source to check a plant name, then the plant listed there.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی لارښود او بیا پکې لیکل شوی بوټی وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build the pond sighting row using the animal in the lesson.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د درس ژوی د ډنډ په کرښه کې ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Graph the wet plot's three plant kinds.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د لندې برخې درې ډوله بوټي په ګراف کې وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Graph the dry plot's one plant kind.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د وچې برخې یو ډول بوټی په ګراف کې وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the counts from fewer plant kinds to more.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "شمېر له لږو ډولونو نه ډېرو ته وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "habitats-nearby-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Habitat Investigator",
+            "ps": "استوګنځای وپلټئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair the pond with its moisture condition.",
+                "ps": "ډنډ له خپل لندوالي سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "duckweed",
+                    "ps": "د اوبو وړوکی بوټی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "dry",
+                    "ps": "وچ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "wet",
+                    "ps": "لوند"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "pond",
+                    "ps": "ډنډ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "pond → wet",
+                "ps": "ډنډ → لوند"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair the wall cracks with their condition.",
+                "ps": "د دېوال درزونه له خپل حالت سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "snail",
+                    "ps": "حلزون"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "duckweed",
+                    "ps": "د اوبو وړوکی بوټی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "dry",
+                    "ps": "وچ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "dry wall",
+                    "ps": "وچ دېوال"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "dry wall → dry",
+                "ps": "وچ دېوال → وچ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Choose the source to check a plant name, then the plant listed there.",
+                "ps": "لومړی لارښود او بیا پکې لیکل شوی بوټی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "snail",
+                    "ps": "حلزون"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "dry",
+                    "ps": "وچ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "duckweed",
+                    "ps": "د اوبو وړوکی بوټی"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "field guide",
+                    "ps": "د ژوو او بوټو لارښود"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "field guide → duckweed",
+                "ps": "د ژوو او بوټو لارښود → د اوبو وړوکی بوټی"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build the pond sighting row using the animal in the lesson.",
+                "ps": "د درس ژوی د ډنډ په کرښه کې ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "one block",
+                    "ps": "یوه خانه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "three blocks",
+                    "ps": "درې خانې"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "snail",
+                    "ps": "حلزون"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "pond",
+                    "ps": "ډنډ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "pond → snail",
+                "ps": "ډنډ → حلزون"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Graph the wet plot's three plant kinds.",
+                "ps": "د لندې برخې درې ډوله بوټي په ګراف کې وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "field guide",
+                    "ps": "د ژوو او بوټو لارښود"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "one block",
+                    "ps": "یوه خانه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "three blocks",
+                    "ps": "درې خانې"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "wet",
+                    "ps": "لوند"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "wet → three blocks",
+                "ps": "لوند → درې خانې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Graph the dry plot's one plant kind.",
+                "ps": "د وچې برخې یو ډول بوټی په ګراف کې وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "pond",
+                    "ps": "ډنډ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "field guide",
+                    "ps": "د ژوو او بوټو لارښود"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "one block",
+                    "ps": "یوه خانه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "dry",
+                    "ps": "وچ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-3",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "dry → one block",
+                "ps": "وچ → یوه خانه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show the counts from fewer plant kinds to more.",
+                "ps": "شمېر له لږو ډولونو نه ډېرو ته وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "dry wall",
+                    "ps": "وچ دېوال"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "pond",
+                    "ps": "ډنډ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "three blocks",
+                    "ps": "درې خانې"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "one block",
+                    "ps": "یوه خانه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "one block → three blocks",
+                "ps": "یوه خانه → درې خانې"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Wet pond, 2 dry wall.",
+          "ps": "۱ لوند ډنډ، ۲ وچ دېوال."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M16 72q55-47 117 0q-56 39-117 0z\" fill=\"#8cd3e1\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M49 69v-22m-8 15 8 6 8-6 M79 85v-24m-9 15 9 5 9-5\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M173 48h102v43H173z\" fill=\"#e9bf8c\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M173 63h102m-102 14h102m-66-29v15m18 0v14m-23 0v14\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 5,
+      "state": "published",
+      "slug": "materials-and-uses",
+      "label": {
+        "en": "Materials and Their Uses",
+        "ps": "مواد او کارونه یې"
+      },
+      "description": {
+        "en": "Wood occurs in nature. People manufacture paper from plant fibres. A property is a feature of a material: a paper towel can be soft, flexible and absorbent. Plastic film can be flexible too but does not absorb water like a towel.",
+        "ps": "لرګی په طبیعت کې پیدا کېږي. خلک د بوټو له تارونو کاغذ جوړوي. ځانګړنه د موادو یوه نښه ده. کاغذي دستمال نرم وي، تاوېږي او اوبه ځان ته راکاږي. نری پلاستیک هم تاوېږي خو د دستمال په شان اوبه نه راکاږي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Cm.01",
+          "label": {
+            "en": "Distinguish materials found in nature from those made by people",
+            "ps": "طبیعي او د خلکو جوړ مواد بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Cp.01",
+          "label": {
+            "en": "Describe properties and recognise that one material can have several",
+            "ps": "د یوه موادو څو ځانګړنې ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Cp.02",
+          "label": {
+            "en": "Explain why properties make materials suitable for uses",
+            "ps": "ووایئ چې د ځانګړنو له مخې مواد د څه لپاره غوره دي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Cp.03",
+          "label": {
+            "en": "Recognise that tests reveal properties",
+            "ps": "د موادو ځانګړنه په ازموینه کې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Cc.01",
+          "label": {
+            "en": "Recognise that some changes produce a different material",
+            "ps": "وښایئ چې ځینې بدلونونه بل مواد جوړوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.02",
+          "label": {
+            "en": "Use supplied equipment appropriately",
+            "ps": "ورکړل شوي سامان په سمه توګه وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "Wood occurs in nature. People manufacture paper from plant fibres. A property is a feature of a material: a paper towel can be soft, flexible and absorbent. Plastic film can be flexible too but does not absorb water like a towel. Diagram: 1 Water soaks into paper, 2 water beads on film.",
+            "ps": "لرګی په طبیعت کې پیدا کېږي. خلک د بوټو له تارونو کاغذ جوړوي. ځانګړنه د موادو یوه نښه ده. کاغذي دستمال نرم وي، تاوېږي او اوبه ځان ته راکاږي. نری پلاستیک هم تاوېږي خو د دستمال په شان اوبه نه راکاږي. شکل: ۱ اوبه کاغذ راکاږي، ۲ په پلاستیک څاڅکی پاتې کېږي."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "Choose materials for their properties. A towel absorbs spills; a rain cover should keep water out. Folding paper changes its shape. In contrast, iron exposed to air and water can form rust, a different material. Use teacher-provided photographs to observe rust, and do not touch rusty metal.",
+            "ps": "مواد د ځانګړنو له مخې وټاکئ. دستمال تویې اوبه راکاږي. د باران پوښ اوبه دننه نه پرېږدي. د کاغذ په تاوولو یې شکل بدلېږي. اوسپنه له هوا او اوبو سره زنګ نیولی شي. زنګ بل مواد دی. د زنګ انځور له ښوونکي واخلئ او زنګ وهلې اوسپنه مه لمس کوئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Use a dropper, water, tray and equal pieces of paper towel and plastic film. With a teacher predict which absorbs more. Put three drops on each piece from the same height. Record whether drops stay visible or soak in after the same wait. Wipe spills and keep water away from electrical equipment. Explain the choice for drying a spill.",
+            "ps": "څاڅکي اچوونکی، اوبه، پتنوس او د دستمال او پلاستیک برابرې ټوټې واخلئ. له ښوونکي سره اندازه ولګوئ چې کوم یو ډېرې اوبه راکاږي. له یو شان لوړوالي درې څاڅکي په هره ټوټه واچوئ. یو شان تم شئ. ولیکئ چې څاڅکي ښکاري او که موادو ځان ته راکاږلي دي. تویې اوبه پاکې کړئ او له برېښنا یې لرې وساتئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Pair wood with its origin.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لرګی له خپل اصل سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair paper with its origin.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "کاغذ له خپل اصل سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record what the towel does in the drop test.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د څاڅکو په ازموینه کې د دستمال کار ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record what you can still see on the plastic.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "په پلاستیک کوم شی لا ښکاري؟ ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Choose a spill cleaner and give its tested property.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د تویو اوبو پاکوونکی او ځانګړنه یې وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Choose a cover and the evidence that water did not soak in.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "پوښ او هغه نښه وټاکئ چې اوبه پکې ننوتې نه دي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build a before and after record for rusty iron.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د اوسپنې او زنګ مخکې او وروسته حالت وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "materials-and-uses-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Materials Laboratory",
+            "ps": "مواد وازمویئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair wood with its origin.",
+                "ps": "لرګی له خپل اصل سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "paper towel",
+                    "ps": "کاغذي دستمال"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "made by people",
+                    "ps": "خلکو جوړ کړی"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "natural",
+                    "ps": "طبیعي"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "wood → natural",
+                "ps": "لرګی → طبیعي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair paper with its origin.",
+                "ps": "کاغذ له خپل اصل سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "plastic film",
+                    "ps": "نری پلاستیک"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "paper towel",
+                    "ps": "کاغذي دستمال"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "made by people",
+                    "ps": "خلکو جوړ کړی"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "paper",
+                    "ps": "کاغذ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "paper → made by people",
+                "ps": "کاغذ → خلکو جوړ کړی"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Record what the towel does in the drop test.",
+                "ps": "د څاڅکو په ازموینه کې د دستمال کار ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "plastic film",
+                    "ps": "نری پلاستیک"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "made by people",
+                    "ps": "خلکو جوړ کړی"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "absorbs water",
+                    "ps": "اوبه راکاږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "paper towel",
+                    "ps": "کاغذي دستمال"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "paper towel → absorbs water",
+                "ps": "کاغذي دستمال → اوبه راکاږي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Record what you can still see on the plastic.",
+                "ps": "په پلاستیک کوم شی لا ښکاري؟ ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "absorbs water",
+                    "ps": "اوبه راکاږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "paper towel",
+                    "ps": "کاغذي دستمال"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "water stays visible",
+                    "ps": "اوبه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "plastic film",
+                    "ps": "نری پلاستیک"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "plastic film → water stays visible",
+                "ps": "نری پلاستیک → اوبه ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose a spill cleaner and give its tested property.",
+                "ps": "د تویو اوبو پاکوونکی او ځانګړنه یې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "rust",
+                    "ps": "زنګ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "water stays visible",
+                    "ps": "اوبه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "absorbs water",
+                    "ps": "اوبه راکاږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "paper towel",
+                    "ps": "کاغذي دستمال"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "paper towel → absorbs water",
+                "ps": "کاغذي دستمال → اوبه راکاږي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Choose a cover and the evidence that water did not soak in.",
+                "ps": "پوښ او هغه نښه وټاکئ چې اوبه پکې ننوتې نه دي."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "iron",
+                    "ps": "اوسپنه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "rust",
+                    "ps": "زنګ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "water stays visible",
+                    "ps": "اوبه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "plastic film",
+                    "ps": "نری پلاستیک"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "plastic film → water stays visible",
+                "ps": "نری پلاستیک → اوبه ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a before and after record for rusty iron.",
+                "ps": "د اوسپنې او زنګ مخکې او وروسته حالت وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "water stays visible",
+                    "ps": "اوبه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "rust",
+                    "ps": "زنګ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "iron",
+                    "ps": "اوسپنه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-9",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "iron → rust",
+                "ps": "اوسپنه → زنګ"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Water soaks into paper, 2 water beads on film.",
+          "ps": "۱ اوبه کاغذ راکاږي، ۲ په پلاستیک څاڅکی پاتې کېږي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M26 73h100v19H26z\" fill=\"#f5efd0\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80 42q-17 20 0 24q17-4 0-24z\" fill=\"#77c9e4\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M197 73h100v19H197z\" fill=\"#c6dfdd\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M251 45q-18 20 0 25q18-5 0-25z\" fill=\"#77c9e4\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 6,
+      "state": "published",
+      "slug": "forces-and-movement",
+      "label": {
+        "en": "Pushes, Pulls and Shape",
+        "ps": "ټېل، راکښل او شکل"
+      },
+      "description": {
+        "en": "A push or a pull is a force. A push can start a resting toy rolling. A side push can change the direction. A soft barrier can slow or stop it. These changes have a cause: something acts on the toy.",
+        "ps": "ټېل وهل او راکښل زور دی. ټېل ولاړ نانځکه روانولی شي. د څنګ ټېل یې لوری بدلولی شي. نرم خنډ یې ورو کوي یا دروي. دا بدلونونه سبب لري، یو شی په نانځکه زور کوي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pf.01",
+          "label": {
+            "en": "Explain that a force can change movement",
+            "ps": "وښایئ چې زور حرکت بدلوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pf.02",
+          "label": {
+            "en": "Explain that a force can change shape",
+            "ps": "وښایئ چې زور شکل بدلوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pf.03",
+          "label": {
+            "en": "Recognise that a change of speed or direction has a cause",
+            "ps": "د حرکت د چټکتیا یا لوري بدلون ته سبب ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSc.03",
+          "label": {
+            "en": "Measure using informal units",
+            "ps": "په برابرو وړو ټوټو اندازه واخلئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2TWSa.02",
+          "label": {
+            "en": "Identify a simple trend in results",
+            "ps": "په پایلو کې ساده بدلون پیدا کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "A push or a pull is a force. A push can start a resting toy rolling. A side push can change the direction. A soft barrier can slow or stop it. These changes have a cause: something acts on the toy. Diagram: 1 A push starts a toy, 2 pressing flattens clay.",
+            "ps": "ټېل وهل او راکښل زور دی. ټېل ولاړ نانځکه روانولی شي. د څنګ ټېل یې لوری بدلولی شي. نرم خنډ یې ورو کوي یا دروي. دا بدلونونه سبب لري، یو شی په نانځکه زور کوي. شکل: ۱ ټېل نانځکه روانوي، ۲ زور خټه پلنوي."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "A force can also change shape. When you press soft clay it becomes flatter; when you pull it gently it can stretch. Worked example: if a toy goes past three equal blocks on the first try and five on the second, the second distance is greater.",
+            "ps": "زور شکل هم بدلولی شي. نرمه خټه چې ټینګه کړئ پلنېږي، او چې ورو یې راکاږئ اوږدېدای شي. بېلګه: که نانځکه لومړی د دریو برابرو ټوټو او بیا د پنځو ټوټو هومره لاړه شي، دویم واټن زیات دی."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "With an adult, use a rolling toy, equal paper squares, a folded towel and modelling clay. On a clear flat floor predict what a gentle push will do. Mark the start and measure the run with equal squares placed edge to edge. Repeat with a stronger push. Record each trial and look for a pattern. Keep fingers clear of moving wheels. Try pressing clay separately; record its shape before and after.",
+            "ps": "له مشر سره څرخ لرونکې نانځکه، برابر کاغذي مربعونه، قات شوی تولیه او نرمه خټه واخلئ. په صفا هوار ځای کې اټکل وکړئ چې نرم ټېل به څه وکړي. د پیل ځای په نښه کړئ او واټن د یو بل سره ایښودل شوو برابرو مربعونو په شمېر معلوم کړئ. په کلک ټېل بیا یې وکړئ. دواړه پایلې ولیکئ. ګوتې له څرخونو لرې وساتئ. خټه بېله کېکاږئ او مخکې او وروسته شکل یې ولیکئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Show what starts the toy moving.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "وښایئ چې نانځکه څه شی روانوي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show a cause and effect when a rolling toy turns.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "وښایئ چې د روانې نانځکې لوری ولې بدلېږي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show how the soft barrier affects speed.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د نرم خنډ اثر په چټکتیا وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show how pressing changes clay.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "وښایئ چې خټه په کېکاږلو څنګه بدلېږي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Place the two example distances from shorter to longer.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د بېلګې واټنونه له لنډ نه اوږده ته کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "A toy begins rolling and then meets a towel. Show the change at each step.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "نانځکه روانه شي او له تولیې سره ولګېږي. هر بدلون وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build evidence of a movement change followed by a shape change.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی د حرکت بدلون او بیا د شکل بدلون وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "forces-and-movement-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Forces and Movement Laboratory",
+            "ps": "حرکت او زور وازمویئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Show what starts the toy moving.",
+                "ps": "وښایئ چې نانځکه څه شی روانوي."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "towel barrier",
+                    "ps": "د تولیې خنډ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "changes direction",
+                    "ps": "لوری بدلوي"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "starts moving",
+                    "ps": "روانېږي"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front push",
+                    "ps": "مخامخ ټېل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "front push → starts moving",
+                "ps": "مخامخ ټېل → روانېږي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Show a cause and effect when a rolling toy turns.",
+                "ps": "وښایئ چې د روانې نانځکې لوری ولې بدلېږي."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "slows down",
+                    "ps": "ورو کېږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "towel barrier",
+                    "ps": "د تولیې خنډ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "changes direction",
+                    "ps": "لوری بدلوي"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "side push",
+                    "ps": "د څنګ ټېل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "side push → changes direction",
+                "ps": "د څنګ ټېل → لوری بدلوي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Show how the soft barrier affects speed.",
+                "ps": "د نرم خنډ اثر په چټکتیا وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "press clay",
+                    "ps": "خټه کېکاږئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "changes direction",
+                    "ps": "لوری بدلوي"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "slows down",
+                    "ps": "ورو کېږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "towel barrier",
+                    "ps": "د تولیې خنډ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "towel barrier → slows down",
+                "ps": "د تولیې خنډ → ورو کېږي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show how pressing changes clay.",
+                "ps": "وښایئ چې خټه په کېکاږلو څنګه بدلېږي."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "slows down",
+                    "ps": "ورو کېږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "towel barrier",
+                    "ps": "د تولیې خنډ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "flatter",
+                    "ps": "ډېره پلنه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "press clay",
+                    "ps": "خټه کېکاږئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "press clay → flatter",
+                "ps": "خټه کېکاږئ → ډېره پلنه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Place the two example distances from shorter to longer.",
+                "ps": "د بېلګې واټنونه له لنډ نه اوږده ته کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "press clay",
+                    "ps": "خټه کېکاږئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "slows down",
+                    "ps": "ورو کېږي"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "five squares",
+                    "ps": "پنځه مربعونه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "three squares",
+                    "ps": "درې مربعونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "three squares → five squares",
+                "ps": "درې مربعونه → پنځه مربعونه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A toy begins rolling and then meets a towel. Show the change at each step.",
+                "ps": "نانځکه روانه شي او له تولیې سره ولګېږي. هر بدلون وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "changes direction",
+                    "ps": "لوری بدلوي"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "side push",
+                    "ps": "د څنګ ټېل"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "slows down",
+                    "ps": "ورو کېږي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "towel barrier",
+                    "ps": "د تولیې خنډ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "starts moving",
+                    "ps": "روانېږي"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front push",
+                    "ps": "مخامخ ټېل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "front push → starts moving → towel barrier → slows down",
+                "ps": "مخامخ ټېل → روانېږي → د تولیې خنډ → ورو کېږي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build evidence of a movement change followed by a shape change.",
+                "ps": "لومړی د حرکت بدلون او بیا د شکل بدلون وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "starts moving",
+                    "ps": "روانېږي"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "front push",
+                    "ps": "مخامخ ټېل"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "flatter",
+                    "ps": "ډېره پلنه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "press clay",
+                    "ps": "خټه کېکاږئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "changes direction",
+                    "ps": "لوری بدلوي"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "side push",
+                    "ps": "د څنګ ټېل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3",
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "side push → changes direction → press clay → flatter",
+                "ps": "د څنګ ټېل → لوری بدلوي → خټه کېکاږئ → ډېره پلنه"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 A push starts a toy, 2 pressing flattens clay.",
+          "ps": "۱ ټېل نانځکه روانوي، ۲ زور خټه پلنوي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M22 57h42m-11-9 11 9-11 9M90 50h60v26H90z\" fill=\"#c6dfdd\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"103\" cy=\"81\" r=\"8\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"81\" r=\"8\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><path d=\"M196 87q15-46 46 0z\" fill=\"#e9bf8c\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M252 73h30m-8-8 8 8-8 8 M296 87q20-14 62 0z\" fill=\"#e9bf8c\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 7,
+      "state": "published",
+      "slug": "light-and-darkness",
+      "label": {
+        "en": "Light and Darkness",
+        "ps": "رڼا او تیاره"
+      },
+      "description": {
+        "en": "The Sun, a switched-on lamp and a working torch give out light. They are light sources. A book does not give out light. We see a book when light reaches it and comes back towards our eyes.",
+        "ps": "لمر، بله څراغ او لګېدلې لاسي بتي رڼا ورکوي. دا د رڼا سرچینې دي. کتاب رڼا نه ورکوي. کتاب هغه وخت وینو چې رڼا پرې ولګېږي او سترګو ته راشي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Ps.01",
+          "label": {
+            "en": "Recognise many light sources, including the Sun",
+            "ps": "لمر او نورې د رڼا سرچینې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Ps.02",
+          "label": {
+            "en": "Understand darkness as absence of light",
+            "ps": "وپېژنئ چې تیاره د رڼا نشتوالی دی."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2SIC.02",
+          "label": {
+            "en": "Explain familiar objects using science",
+            "ps": "د ساینس په مرسته د پېژندل شوي شي کار تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "The Sun, a switched-on lamp and a working torch give out light. They are light sources. A book does not give out light. We see a book when light reaches it and comes back towards our eyes. Diagram: 1 Torch gives out light, 2 card is lit.",
+            "ps": "لمر، بله څراغ او لګېدلې لاسي بتي رڼا ورکوي. دا د رڼا سرچینې دي. کتاب رڼا نه ورکوي. کتاب هغه وخت وینو چې رڼا پرې ولګېږي او سترګو ته راشي. شکل: ۱ لاسي بتي رڼا ورکوي، ۲ کارت روښانېږي."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "Darkness is the absence of light. With a torch off inside a closed box, there may be too little light to see a card. With the torch on you can see it. A bright-looking surface can send back light without making light of its own.",
+            "ps": "تیاره د رڼا نشتوالی دی. چې لاسي بتي په بند بکس کې مړه وي، ښايي کارت ونه وینو. چې بتي بله شي، کارت وینو. ځلېدونکی شی رڼا بېرته لېږلی شي خو خپله رڼا نه جوړوي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Ask an adult for a tabletop box with a viewing hole, a card and a torch. Predict what you will see when the torch is off. Keep the torch pointed into the box, never at anyone's eyes. Observe with it off and on and record two rows: torch condition and card visibility. Keep the room light unchanged. Never look at the Sun.",
+            "ps": "له مشر نه د کتلو سوري لرونکی بکس، کارت او لاسي بتي واخلئ. اټکل وکړئ چې بتي مړه وي څه به وینئ. بتي بکس ته ونیسئ، د چا سترګو ته یې مه نیسئ. د بتي په مړ او بل حالت کې وګورئ. دوه کرښې ولیکئ: د بتي حالت او کارت ښکاري که نه. د کوټې رڼا مه بدلوئ. لمر ته هېڅکله مه ګورئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Classify the Sun.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لمر په ډله کې کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair a lit book with its role.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "روښانه شوی کتاب له خپل حالت سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record the box result with the torch off.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "په مړې بتي کې د بکس پایله ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record the result with the torch on.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "په بلې بتي کې د بکس پایله ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show a source followed by an object it lights.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی سرچینه او بیا هغه شی وښایئ چې رڼا پرې لګېږي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build two records, torch on first, torch off second.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "دوه کرښې جوړې کړئ، لومړی بله او بیا مړه بتي.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the change that lets you see the card.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "هغه بدلون وښایئ چې کارت ورسره لیدلی شئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "light-and-darkness-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Light Explorer",
+            "ps": "رڼا وپلټئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Classify the Sun.",
+                "ps": "لمر په ډله کې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "book",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "torch off",
+                    "ps": "مړه بتي"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "light source",
+                    "ps": "د رڼا سرچینه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Sun",
+                    "ps": "لمر"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "Sun → light source",
+                "ps": "لمر → د رڼا سرچینه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair a lit book with its role.",
+                "ps": "روښانه شوی کتاب له خپل حالت سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "light source",
+                    "ps": "د رڼا سرچینه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "torch off",
+                    "ps": "مړه بتي"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "lit object",
+                    "ps": "روښانه شوی شی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "book",
+                    "ps": "کتاب"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "book → lit object",
+                "ps": "کتاب → روښانه شوی شی"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Record the box result with the torch off.",
+                "ps": "په مړې بتي کې د بکس پایله ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "lit object",
+                    "ps": "روښانه شوی شی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "book",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "card hard to see",
+                    "ps": "کارت ښه نه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "torch off",
+                    "ps": "مړه بتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "torch off → card hard to see",
+                "ps": "مړه بتي → کارت ښه نه ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Record the result with the torch on.",
+                "ps": "په بلې بتي کې د بکس پایله ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "card hard to see",
+                    "ps": "کارت ښه نه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "lit object",
+                    "ps": "روښانه شوی شی"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "card visible",
+                    "ps": "کارت ښکاري"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "torch on",
+                    "ps": "بله بتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "torch on → card visible",
+                "ps": "بله بتي → کارت ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Show a source followed by an object it lights.",
+                "ps": "لومړی سرچینه او بیا هغه شی وښایئ چې رڼا پرې لګېږي."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Sun",
+                    "ps": "لمر"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "card hard to see",
+                    "ps": "کارت ښه نه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "book",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "torch on",
+                    "ps": "بله بتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "torch on → book",
+                "ps": "بله بتي → کتاب"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build two records, torch on first, torch off second.",
+                "ps": "دوه کرښې جوړې کړئ، لومړی بله او بیا مړه بتي."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "light source",
+                    "ps": "د رڼا سرچینه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Sun",
+                    "ps": "لمر"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "card hard to see",
+                    "ps": "کارت ښه نه ښکاري"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "torch off",
+                    "ps": "مړه بتي"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "card visible",
+                    "ps": "کارت ښکاري"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "torch on",
+                    "ps": "بله بتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-6",
+                "card-2",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "torch on → card visible → torch off → card hard to see",
+                "ps": "بله بتي → کارت ښکاري → مړه بتي → کارت ښه نه ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show the change that lets you see the card.",
+                "ps": "هغه بدلون وښایئ چې کارت ورسره لیدلی شئ."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "light source",
+                    "ps": "د رڼا سرچینه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Sun",
+                    "ps": "لمر"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "card visible",
+                    "ps": "کارت ښکاري"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "torch on",
+                    "ps": "بله بتي"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "torch off",
+                    "ps": "مړه بتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-1",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "torch off → torch on → card visible",
+                "ps": "مړه بتي → بله بتي → کارت ښکاري"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Torch gives out light, 2 card is lit.",
+          "ps": "۱ لاسي بتي رڼا ورکوي، ۲ کارت روښانېږي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M35 54h59v25H35z\" fill=\"#8cd3e1\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M94 56l118-25v74L94 78z\" fill=\"#fff2a8\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M212 40h71v57h-71z\" fill=\"white\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 8,
+      "state": "published",
+      "slug": "electricity-and-circuits",
+      "label": {
+        "en": "Electricity and Simple Circuits",
+        "ps": "برېښنا او ساده مدارونه"
+      },
+      "description": {
+        "en": "Electricity helps a torch light up and many familiar devices work. Never put objects in a socket, touch damaged leads or use electrical devices near water. Tell an adult if a cable is damaged.",
+        "ps": "برېښنا لاسي بتي بلوي او ډېر وسایل پرې کار کوي. د برېښنا سوري ته هېڅ شی مه ورننباسئ. خراب تار مه لمس کوئ او له اوبو سره برېښنايي سامان مه کاروئ. خراب تار مشر ته وښایئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pe.01",
+          "label": {
+            "en": "Describe electricity uses and safe behaviour",
+            "ps": "د برېښنا کارونه او خوندي چلند ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pe.02",
+          "label": {
+            "en": "Identify cells, wires and lamps in a basic circuit",
+            "ps": "حجره، تار او څراغ په مدار کې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2Pe.03",
+          "label": {
+            "en": "Explore building simple series circuits with those components",
+            "ps": "د یوې لارې ساده مدار جوړ او وازمویئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "Electricity helps a torch light up and many familiar devices work. Never put objects in a socket, touch damaged leads or use electrical devices near water. Tell an adult if a cable is damaged. Diagram: 1 Lamp, 2 cell and connected path.",
+            "ps": "برېښنا لاسي بتي بلوي او ډېر وسایل پرې کار کوي. د برېښنا سوري ته هېڅ شی مه ورننباسئ. خراب تار مه لمس کوئ او له اوبو سره برېښنايي سامان مه کاروئ. خراب تار مشر ته وښایئ. شکل: ۱ څراغ، ۲ حجره او نښتې لاره."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "A simple lamp circuit has a cell, connecting wires and a lamp. The lamp can light when there is a complete path from one cell end through the lamp and back to the other cell end. A gap breaks the path. A diagram shows this path using simple marks.",
+            "ps": "د څراغ ساده مدار یوه حجره، تارونه او څراغ لري. چې د حجرې له یوه سر نه د څراغ له لارې تر بل سر پورې لاره پوره وي، څراغ بلېدای شي. تش ځای لاره پرې کوي. شکل دا لاره په ساده نښو ښيي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Use a teacher's low-voltage classroom kit with matched parts, never mains electricity or loose button cells. Keep hands dry. The teacher checks the connections before use. Predict whether the lamp lights with one wire disconnected. Compare an open path and a complete path, then record path and lamp state. Do not connect the cell ends directly together. Disconnect the kit after the trial under teacher supervision.",
+            "ps": "یوازې د ښوونکي د لږ ولتاژ د ښوونځي سامان وکاروئ. د کور برېښنا او وړې ګردې بېټرۍ مه کاروئ. لاسونه وچ وساتئ. ښوونکی دې لومړی تارونه وګوري. اټکل وکړئ چې له یو بېل تار سره څراغ بلېږي که نه. خلاصه او پوره لاره پرتله کړئ او د څراغ حالت ولیکئ. د حجرې دواړه سرونه نېغ مه نښلوئ. کار چې خلاص شي، د ښوونکي په مرسته تارونه بېل کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Start at a cell and build the circuit path through the lamp and back.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د حجرې نه پیل وکړئ، د څراغ له لارې بېرته راتلونکې لاره جوړه کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record what follows when there is a gap.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د تش ځای پایله ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record what follows when the path is complete and the parts work.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د پوره لارې او سمو برخو پایله ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show the unsafe observation followed by the safe action.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی خطر او بیا خوندي کار وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Place the lamp between both connecting wires.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "څراغ د دواړو تارونو منځ کې کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Order the results from open to closed.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "پایلې له خلاصې نه تر پوره لارې په ترتیب کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "The lamp did not light. Show the gap and the outcome, then the safe response if the lead is damaged.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "څراغ بل نه شو. تش ځای، پایله او د خراب تار خوندي کار وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "electricity-and-circuits-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Circuit Builder",
+            "ps": "مدار جوړ کړئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Start at a cell and build the circuit path through the lamp and back.",
+                "ps": "د حجرې نه پیل وکړئ، د څراغ له لارې بېرته راتلونکې لاره جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "lamp on",
+                    "ps": "بل څراغ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "closed path",
+                    "ps": "پوره لاره"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return wire",
+                    "ps": "بېرته تلونکی تار"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "lamp",
+                    "ps": "څراغ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "first wire",
+                    "ps": "لومړی تار"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "cell",
+                    "ps": "حجره"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "cell → first wire → lamp → return wire",
+                "ps": "حجره → لومړی تار → څراغ → بېرته تلونکی تار"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Record what follows when there is a gap.",
+                "ps": "د تش ځای پایله ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return wire",
+                    "ps": "بېرته تلونکی تار"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "lamp",
+                    "ps": "څراغ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "lamp off",
+                    "ps": "مړ څراغ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "gap",
+                    "ps": "تش ځای"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "gap → lamp off",
+                "ps": "تش ځای → مړ څراغ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Record what follows when the path is complete and the parts work.",
+                "ps": "د پوره لارې او سمو برخو پایله ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "gap",
+                    "ps": "تش ځای"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return wire",
+                    "ps": "بېرته تلونکی تار"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "lamp on",
+                    "ps": "بل څراغ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "closed path",
+                    "ps": "پوره لاره"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "closed path → lamp on",
+                "ps": "پوره لاره → بل څراغ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show the unsafe observation followed by the safe action.",
+                "ps": "لومړی خطر او بیا خوندي کار وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "closed path",
+                    "ps": "پوره لاره"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "gap",
+                    "ps": "تش ځای"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "tell an adult",
+                    "ps": "مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "damaged lead",
+                    "ps": "خراب تار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "damaged lead → tell an adult",
+                "ps": "خراب تار → مشر خبر کړئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Place the lamp between both connecting wires.",
+                "ps": "څراغ د دواړو تارونو منځ کې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "tell an adult",
+                    "ps": "مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "damaged lead",
+                    "ps": "خراب تار"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return wire",
+                    "ps": "بېرته تلونکی تار"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "lamp",
+                    "ps": "څراغ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "first wire",
+                    "ps": "لومړی تار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "first wire → lamp → return wire",
+                "ps": "لومړی تار → څراغ → بېرته تلونکی تار"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order the results from open to closed.",
+                "ps": "پایلې له خلاصې نه تر پوره لارې په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "first wire",
+                    "ps": "لومړی تار"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "cell",
+                    "ps": "حجره"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "lamp on",
+                    "ps": "بل څراغ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "closed path",
+                    "ps": "پوره لاره"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "lamp off",
+                    "ps": "مړ څراغ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "gap",
+                    "ps": "تش ځای"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-7",
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "gap → lamp off → closed path → lamp on",
+                "ps": "تش ځای → مړ څراغ → پوره لاره → بل څراغ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "The lamp did not light. Show the gap and the outcome, then the safe response if the lead is damaged.",
+                "ps": "څراغ بل نه شو. تش ځای، پایله او د خراب تار خوندي کار وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "first wire",
+                    "ps": "لومړی تار"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "cell",
+                    "ps": "حجره"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "tell an adult",
+                    "ps": "مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "lamp off",
+                    "ps": "مړ څراغ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "gap",
+                    "ps": "تش ځای"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-7",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "gap → lamp off → tell an adult",
+                "ps": "تش ځای → مړ څراغ → مشر خبر کړئ"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Lamp, 2 cell and connected path.",
+          "ps": "۱ څراغ، ۲ حجره او نښتې لاره."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M74 78V27h86m24 0h94v51H192m-30 0H74\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"27\" r=\"12\" fill=\"#fff2a8\" stroke=\"#315854\" stroke-width=\"3\"/><path d=\"M164 19l16 16m0-16-16 16M162 64v28m26-23v19\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"158\" y=\"18\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"205\" y=\"103\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 9,
+      "state": "published",
+      "slug": "rocks-and-origins",
+      "label": {
+        "en": "Rocks and Their Origins",
+        "ps": "کاڼي او د پیدا کېدو ځایونه"
+      },
+      "description": {
+        "en": "Rocks can differ in colour, grain and texture. Granite often has different visible grains. A river pebble may feel smooth and look rounded. Pebble describes shape and size rather than which rock it is. Use several observations before grouping samples.",
+        "ps": "کاڼي په رنګ، دانو او د مخ په جوړښت کې توپیر لري. په ګرانیټ کې ډېر وخت بېلابېلې دانې ښکاري. د سیند وړوکی کاڼی ښوی او ګرد کېدای شي. وړوکی ګرد کاڼی شکل او اندازه ښيي، د کاڼي ډول نه ښيي. د کاڼو د ډلو لپاره څو نښې وګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2ESp.01",
+          "label": {
+            "en": "Describe and compare rocks",
+            "ps": "بېلابېل کاڼي تشریح او پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2ESp.02",
+          "label": {
+            "en": "Recognise extraction routes including quarrying, mining and collection from riverbeds",
+            "ps": "وپېژنئ چې کاڼي له کندې، کان او د سیند له تل نه ایستل کېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2ESp.03",
+          "label": {
+            "en": "Explain that human activity can affect the environment",
+            "ps": "ووایئ چې د خلکو کارونه چاپېریال څنګه بدلولی شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2SIC.04",
+          "label": {
+            "en": "Explain how scientific evidence reveals effects people have on surroundings",
+            "ps": "ووایئ چې د ساینس نښې د خلکو اثرونه څنګه ښيي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "Rocks can differ in colour, grain and texture. Granite often has different visible grains. A river pebble may feel smooth and look rounded. Pebble describes shape and size rather than which rock it is. Use several observations before grouping samples. Diagram: 1 Angular grainy sample, 2 rounded pebble.",
+            "ps": "کاڼي په رنګ، دانو او د مخ په جوړښت کې توپیر لري. په ګرانیټ کې ډېر وخت بېلابېلې دانې ښکاري. د سیند وړوکی کاڼی ښوی او ګرد کېدای شي. وړوکی ګرد کاڼی شکل او اندازه ښيي، د کاڼي ډول نه ښيي. د کاڼو د ډلو لپاره څو نښې وګورئ. شکل: ۱ زاویه او دانې لرونکی کاڼی، ۲ وړوکی ګرد کاڼی."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "People can extract rock from an open quarry, from a mine or from a riverbed under controlled conditions. Removing rocks and soil can change habitats and cause dust. A before-and-after record, made from the same place, can help people investigate what changed.",
+            "ps": "خلک کاڼي له خلاصې کندې، کان یا د سیند له تل نه په ټاکلو طریقو راوباسي. د کاڼو او خاورې لرې کول د ژوو کورونه بدلولی شي او دوړه جوړوي. د هماغه ځای مخکې او وروسته انځورونه ښيي چې څه بدلون راغلی دی."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "Use teacher-provided clean rock samples, a magnifier and a paper table. Predict which will look grainier. Observe colour, visible grains and surface; sketch and label each. Compare with your prediction. Do not taste, break or scratch samples. Use pictures for extraction sites; never visit mines, cliffs or riverbeds for this task.",
+            "ps": "له ښوونکي صفا کاڼي، غټوونکې ښیښه او کاغذي جدول واخلئ. اټکل وکړئ چې د کوم کاڼي دانې به ډېرې ښکاري. رنګ، دانې او د مخ جوړښت وګورئ. رسم او نومونه ولیکئ. له اندازې سره یې پرتله کړئ. کاڼي مه څکئ، مه یې ماتوئ او مه یې توږئ. د کان او سیند انځورونه وکاروئ. د دې کار لپاره کان، ګړنګ یا د سیند تل ته مه ورځئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Pair granite with the feature described in the lesson.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "ګرانیټ د درس له نښې سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair the river pebble with its surface description.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "وړوکی ګرد کاڼی د مخ له جوړښت سره یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Find where an open extraction site fits, then an underground one.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی خلاص ځای، بیا تر ځمکې لاندې ځای وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Find a place under moving water where stones are found, then an example shape.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی تر روانو اوبو لاندې ځای، بیا د کاڼي یو شکل وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build the before-and-after record for a cleared site.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د پاک کړل شوي ځای مخکې او وروسته حالت وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Arrange a rock and evidence about its grains before an example of a different observation.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی کاڼی او دانې یې او بیا بله لیدلې نښه وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Show a possible sequence at an open extraction site: plants before, site type, ground after.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "په خلاص ځای کې مخکې بوټي، د ځای ډول او وروسته ځمکه په ترتیب وښایئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "rocks-and-origins-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Rock Investigator",
+            "ps": "کاڼي وپلټئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair granite with the feature described in the lesson.",
+                "ps": "ګرانیټ د درس له نښې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quarry",
+                    "ps": "خلاصه کنده"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "smooth surface",
+                    "ps": "ښوی مخ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "visible grains",
+                    "ps": "ښکاره دانې"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "granite",
+                    "ps": "ګرانیټ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "granite → visible grains",
+                "ps": "ګرانیټ → ښکاره دانې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair the river pebble with its surface description.",
+                "ps": "وړوکی ګرد کاڼی د مخ له جوړښت سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mine",
+                    "ps": "کان"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quarry",
+                    "ps": "خلاصه کنده"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "smooth surface",
+                    "ps": "ښوی مخ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "rounded pebble",
+                    "ps": "وړوکی ګرد کاڼی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "rounded pebble → smooth surface",
+                "ps": "وړوکی ګرد کاڼی → ښوی مخ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Find where an open extraction site fits, then an underground one.",
+                "ps": "لومړی خلاص ځای، بیا تر ځمکې لاندې ځای وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "riverbed",
+                    "ps": "د سیند تل"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "smooth surface",
+                    "ps": "ښوی مخ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mine",
+                    "ps": "کان"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quarry",
+                    "ps": "خلاصه کنده"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "quarry → mine",
+                "ps": "خلاصه کنده → کان"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find a place under moving water where stones are found, then an example shape.",
+                "ps": "لومړی تر روانو اوبو لاندې ځای، بیا د کاڼي یو شکل وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "plants before",
+                    "ps": "مخکې بوټي"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mine",
+                    "ps": "کان"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "rounded pebble",
+                    "ps": "وړوکی ګرد کاڼی"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "riverbed",
+                    "ps": "د سیند تل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "riverbed → rounded pebble",
+                "ps": "د سیند تل → وړوکی ګرد کاڼی"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build the before-and-after record for a cleared site.",
+                "ps": "د پاک کړل شوي ځای مخکې او وروسته حالت وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "riverbed",
+                    "ps": "د سیند تل"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mine",
+                    "ps": "کان"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "bare ground after",
+                    "ps": "وروسته سپېره ځمکه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "plants before",
+                    "ps": "مخکې بوټي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "plants before → bare ground after",
+                "ps": "مخکې بوټي → وروسته سپېره ځمکه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Arrange a rock and evidence about its grains before an example of a different observation.",
+                "ps": "لومړی کاڼی او دانې یې او بیا بله لیدلې نښه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quarry",
+                    "ps": "خلاصه کنده"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "rounded pebble",
+                    "ps": "وړوکی ګرد کاڼی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "smooth surface",
+                    "ps": "ښوی مخ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "visible grains",
+                    "ps": "ښکاره دانې"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "granite",
+                    "ps": "ګرانیټ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "granite → visible grains → smooth surface",
+                "ps": "ګرانیټ → ښکاره دانې → ښوی مخ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show a possible sequence at an open extraction site: plants before, site type, ground after.",
+                "ps": "په خلاص ځای کې مخکې بوټي، د ځای ډول او وروسته ځمکه په ترتیب وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "visible grains",
+                    "ps": "ښکاره دانې"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "granite",
+                    "ps": "ګرانیټ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "bare ground after",
+                    "ps": "وروسته سپېره ځمکه"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quarry",
+                    "ps": "خلاصه کنده"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "plants before",
+                    "ps": "مخکې بوټي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-4",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "plants before → quarry → bare ground after",
+                "ps": "مخکې بوټي → خلاصه کنده → وروسته سپېره ځمکه"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Angular grainy sample, 2 rounded pebble.",
+          "ps": "۱ زاویه او دانې لرونکی کاڼی، ۲ وړوکی ګرد کاڼی."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M20 92l21-52 51-9 62 62z\" fill=\"#ccb5a2\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"63\" cy=\"61\" r=\"4\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"83\" cy=\"69\" r=\"5\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"52\" r=\"6\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><path d=\"M186 89q7-55 71-44q58 35-9 50z\" fill=\"#b4cbc8\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"203\" y=\"30\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text></svg>"
+      }
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "position": 10,
+      "state": "published",
+      "slug": "sun-across-day",
+      "label": {
+        "en": "The Sun Across the Day",
+        "ps": "لمر د ورځې په اوږدو کې"
+      },
+      "description": {
+        "en": "The Sun seems to move across our sky. It is generally low in the morning, higher near the middle of the day, and low again in the evening. The Earth rotates. Our changing view makes the Sun appear to move. Never look directly at the Sun.",
+        "ps": "لمر راته داسې ښکاري لکه په اسمان کې چې روان وي. سهار عموماً ټیټ وي، د ورځې په منځ کې لوړ وي او ماښام بیا ټیټ وي. ځمکه تاوېږي. زموږ لید بدلېږي نو لمر راته روان ښکاري. نېغ لمر ته هېڅکله مه ګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2ESs.01",
+          "label": {
+            "en": "Describe how the Sun appears to move across the sky during a day",
+            "ps": "ووایئ چې لمر د ورځې په اوږدو کې څنګه روان ښکاري."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 2 2SIC.01",
+          "label": {
+            "en": "Discuss how scientific ideas have changed over time",
+            "ps": "د پخواني او اوسني ساینسي نظر توپیر ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "observe",
+          "label": {
+            "en": "Look and explain",
+            "ps": "وګورئ او تشریح یې کړئ"
+          },
+          "body": {
+            "en": "The Sun seems to move across our sky. It is generally low in the morning, higher near the middle of the day, and low again in the evening. The Earth rotates. Our changing view makes the Sun appear to move. Never look directly at the Sun. Diagram: 1 Morning, 2 around midday, 3 late afternoon. Apparent positions, not to scale.",
+            "ps": "لمر راته داسې ښکاري لکه په اسمان کې چې روان وي. سهار عموماً ټیټ وي، د ورځې په منځ کې لوړ وي او ماښام بیا ټیټ وي. ځمکه تاوېږي. زموږ لید بدلېږي نو لمر راته روان ښکاري. نېغ لمر ته هېڅکله مه ګورئ. شکل: ۱ سهار، ۲ غرمه، ۳ مازیګر. د لمر ښکاره ځایونه."
+          }
+        },
+        {
+          "id": "explain",
+          "label": {
+            "en": "Compare and apply",
+            "ps": "پرتله وکړئ او ویې کاروئ"
+          },
+          "body": {
+            "en": "Looking from Earth, it was once natural to think the sky moved around us. Today we model this daily change by rotating the Earth. A teacher can turn a globe while keeping a lamp still to show why a place moves into and out of the light. A model helps explain a pattern and is not a record of that day's sky.",
+            "ps": "له ځمکې په کتلو پخوا خلکو ته داسې ښکارېده چې اسمان زموږ چاپېر تاوېږي. نن دا ورځنی بدلون د ځمکې په تاوېدو ښیو. ښوونکی یوه ګرده کره تاووي او څراغ په خپل ځای پرېږدي. یو ځای رڼا ته راځي او ترې وځي. نمونه د بدلون سبب ښيي خو د هماغې ورځې لیدلی حال نه دی."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Supervised investigation",
+            "ps": "د مشر په مرسته پلټنه"
+          },
+          "body": {
+            "en": "With an adult use a safe flat sunny area, a fixed upright stick, chalk and paper. Stay cool and never look at the Sun. Predict whether the shadow tip will stay in the same place. At three agreed times an adult marks the tip safely. Record time and tip position. If clouds hide the shadow, record that observation or use a supplied record. Describe one change and compare with your prediction.",
+            "ps": "له مشر سره په خوندي هوار ځای کې ولاړ ثابت ډنډکی، تباشیر او کاغذ وکاروئ. په ګرمۍ کې ځان وساتئ او لمر ته مه ګورئ. اټکل وکړئ چې د سیوري څوکه به په یو ځای پاتې شي که نه. په درې ټاکلو وختونو کې مشر دې د څوکې ځای په نښه کړي. وخت او ځای یې ولیکئ. که ورېځ سیوری پټ کړي، هغه ولیکئ یا ورکړل شوی جدول وګورئ. بدلون او خپله لومړۍ اندازه پرتله کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Order the observation times.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د کتلو وختونه په ترتیب کېږدئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair the morning with the Sun's typical apparent height.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "سهار او د لمر ښکاره لوړوالی یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Pair midday with the typical change in apparent height.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "غرمه او د لمر ښکاره لوړوالی یو ځای کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Build a safe observation record: mark the tip, then note the time.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "د سیوري څوکه په نښه کړئ او بیا وخت ولیکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Arrange the stationary light source and the object the teacher rotates.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی ولاړه رڼا او بیا تاوېدونکی شی وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Record the first time, the observation action and the time entry.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "لومړی وخت، د کتلو کار او د وخت لیکل وټاکئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        },
+        {
+          "en": "Compare the Sun's apparent height from morning to midday.\n\nDraw or write your reasoning. Label any parts you used to decide.",
+          "ps": "له سهار نه تر غرمې د لمر ښکاره لوړوالی پرتله کړئ.\n\nخپل دلیل ولیکئ یا یې رسم کړئ. د هغو برخو نومونه ولیکئ چې مرسته یې درسره وکړه."
+        }
+      ],
+      "activities": [
+        {
+          "id": "sun-across-day-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Sun Observation Explorer",
+            "ps": "د ورځې لمر وپلټئ"
+          },
+          "instructions": {
+            "en": "Build your evidence in order. Select or drag the cards, then check your response.",
+            "ps": "دلیل په ترتیب جوړ کړئ. کارتونه وټاکئ یا راکش کړئ، بیا خپل ځواب وګورئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the observation times.",
+                "ps": "د کتلو وختونه په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Sun appears higher",
+                    "ps": "لمر لوړ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "late afternoon",
+                    "ps": "مازیګر"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "midday",
+                    "ps": "غرمه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "morning",
+                    "ps": "سهار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "morning → midday → late afternoon",
+                "ps": "سهار → غرمه → مازیګر"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair the morning with the Sun's typical apparent height.",
+                "ps": "سهار او د لمر ښکاره لوړوالی یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Sun appears higher",
+                    "ps": "لمر لوړ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Sun appears low",
+                    "ps": "لمر ټیټ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "morning",
+                    "ps": "سهار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "morning → Sun appears low",
+                "ps": "سهار → لمر ټیټ ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Pair midday with the typical change in apparent height.",
+                "ps": "غرمه او د لمر ښکاره لوړوالی یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "record time",
+                    "ps": "وخت ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Sun appears higher",
+                    "ps": "لمر لوړ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "midday",
+                    "ps": "غرمه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "midday → Sun appears higher",
+                "ps": "غرمه → لمر لوړ ښکاري"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build a safe observation record: mark the tip, then note the time.",
+                "ps": "د سیوري څوکه په نښه کړئ او بیا وخت ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "rotating Earth model",
+                    "ps": "د تاوېدونکې ځمکې نمونه"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Sun appears higher",
+                    "ps": "لمر لوړ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "record time",
+                    "ps": "وخت ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "mark shadow tip → record time",
+                "ps": "د سیوري څوکه په نښه کړئ → وخت ولیکئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange the stationary light source and the object the teacher rotates.",
+                "ps": "لومړی ولاړه رڼا او بیا تاوېدونکی شی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "record time",
+                    "ps": "وخت ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "rotating Earth model",
+                    "ps": "د تاوېدونکې ځمکې نمونه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "adult keeps lamp still",
+                    "ps": "مشر څراغ په یوه ځای کې ساتي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "adult keeps lamp still → rotating Earth model",
+                "ps": "مشر څراغ په یوه ځای کې ساتي → د تاوېدونکې ځمکې نمونه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Record the first time, the observation action and the time entry.",
+                "ps": "لومړی وخت، د کتلو کار او د وخت لیکل وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "late afternoon",
+                    "ps": "مازیګر"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "midday",
+                    "ps": "غرمه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "record time",
+                    "ps": "وخت ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "morning",
+                    "ps": "سهار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "morning → mark shadow tip → record time",
+                "ps": "سهار → د سیوري څوکه په نښه کړئ → وخت ولیکئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Compare the Sun's apparent height from morning to midday.",
+                "ps": "له سهار نه تر غرمې د لمر ښکاره لوړوالی پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "mark shadow tip",
+                    "ps": "د سیوري څوکه په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "late afternoon",
+                    "ps": "مازیګر"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Sun appears higher",
+                    "ps": "لمر لوړ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "midday",
+                    "ps": "غرمه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Sun appears low",
+                    "ps": "لمر ټیټ ښکاري"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "morning",
+                    "ps": "سهار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-3",
+                "card-1",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the worked example and the observations in the notes.",
+                "ps": "د درس بېلګه او هغه څه وګورئ چې لیدلي مو دي."
+              },
+              "explanation": {
+                "en": "morning → Sun appears low → midday → Sun appears higher",
+                "ps": "سهار → لمر ټیټ ښکاري → غرمه → لمر لوړ ښکاري"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 Morning, 2 around midday, 3 late afternoon. Apparent positions, not to scale.",
+          "ps": "۱ سهار، ۲ غرمه، ۳ مازیګر. د لمر ښکاره ځایونه."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 115\"><rect width=\"375\" height=\"115\" rx=\"10\" fill=\"#eaf4ec\"/><path d=\"M23 85q140-130 280 0M20 91h288\" fill=\"none\" stroke=\"#315854\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"71\" r=\"10\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"166\" cy=\"30\" r=\"10\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><circle cx=\"278\" cy=\"68\" r=\"10\" fill=\"#e6b85d\" stroke=\"#315854\" stroke-width=\"3\"/><text x=\"28\" y=\"55\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">1</text><text x=\"155\" y=\"17\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">2</text><text x=\"295\" y=\"57\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#20433e\">3</text></svg>"
+      }
     }
   ]
 }
