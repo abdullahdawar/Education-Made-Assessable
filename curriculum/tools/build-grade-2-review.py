@@ -32,8 +32,8 @@ def main():
         for authored in printing.load(source)["units"]:
             unit = {key: value for key, value in authored.items() if key not in ("homework", "illustration")}
             assert unit["grade"] == 2
-            printing.materialize(unit, authored, output, jobs,
-                                 languages=("en",) if unit["subject"] == "english" else ("en", "ps"))
+            languages = {"english": ("en",), "urdu": ("ur",)}.get(unit["subject"], ("en", "ps"))
+            printing.materialize(unit, authored, output, jobs, languages=languages)
             if unit["slug"] in assessments:
                 unit["assessments"] = assessments[unit["slug"]]
             else:
@@ -45,7 +45,7 @@ def main():
                 for language, body in topic["body"].items():
                     queue.append(dict(grade=2, subject=unit["subject"], unit=unit["slug"], topic=topic["id"],
                                       language=language, sourceHash=hashlib.sha256(body.encode()).hexdigest(),
-                                      status="awaiting-generation" if language == "en" else "normalization-review"))
+                                      status={"en": "awaiting-generation", "ur": "experimental-voice-hold"}.get(language, "normalization-review")))
     if findings := printing.collisions(units):
         raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
     english_note_targets = {

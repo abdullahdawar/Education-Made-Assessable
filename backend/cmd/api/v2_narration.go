@@ -54,7 +54,7 @@ func validateNarrationLessons(lessons []v2Lesson) error {
 			return errors.New("invalid or duplicate lesson")
 		}
 		seen[id] = true
-		if len(lesson.Sections) > 0 && (lesson.Body.En != "" || lesson.Body.Ps != "") {
+		if len(lesson.Sections) > 0 && (lesson.Body.En != "" || lesson.Body.Ps != "" || lesson.Body.Ur != "" || lesson.Body.Ar != "") {
 			return errors.New("structured lessons must put their text in sections")
 		}
 		for _, section := range lesson.Sections {

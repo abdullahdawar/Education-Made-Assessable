@@ -59,11 +59,11 @@ type v2AssessmentDefinition struct {
 var v2QuestionID = regexp.MustCompile(`^[a-zA-Z0-9_-]{1,64}$`)
 
 func v2ValidText(text v2Localized, required bool) bool {
-	if required && strings.TrimSpace(text["en"]) == "" {
+	if required && strings.TrimSpace(text["en"]) == "" && strings.TrimSpace(text["ur"]) == "" {
 		return false
 	}
 	for lang, item := range text {
-		if (lang != "en" && lang != "ps") || strings.TrimSpace(item) == "" || len(item) > 16000 {
+		if (lang != "en" && lang != "ps" && lang != "ur") || strings.TrimSpace(item) == "" || len(item) > 16000 {
 			return false
 		}
 	}

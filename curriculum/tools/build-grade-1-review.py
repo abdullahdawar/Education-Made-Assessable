@@ -33,7 +33,9 @@ def story_paragraphs(text):
 
 
 def page(title, label, lang, body):
-    direction = "rtl" if lang == "ps" else "ltr"
+    direction = "rtl" if lang in ("ps", "ur") else "ltr"
+    urdu_type = 'body{font-family:"Noto Nastaliq Urdu","Geeza Pro","Noto Sans Arabic",sans-serif;line-height:1.85}' if lang == "ur" else ""
+
     return f"""<!doctype html><html lang="{lang}" dir="{direction}"><meta charset="utf-8">
 <title>{html.escape(title)}</title><style>
  @page {{size:A4;margin:17mm}} *{{box-sizing:border-box}}
@@ -43,7 +45,7 @@ def page(title, label, lang, body):
  p{{white-space:pre-wrap;orphans:2;widows:2}} .line{{height:12mm;border-bottom:1px solid #96a29a}}
  .workbox{{margin-top:6mm;height:46mm;border:1px solid #96a29a;border-radius:3mm}}
  img{{display:block;max-width:100%;max-height:69mm;margin:6mm auto;object-fit:contain}}
- </style><header>{html.escape(label)}</header><h1>{html.escape(title)}</h1>{body}</html>"""
+ {urdu_type}</style><header>{html.escape(label)}</header><h1>{html.escape(title)}</h1>{body}</html>"""
 
 
 def english_topics(unit):
@@ -90,7 +92,7 @@ def materialize(unit, authored, output, jobs, languages=("en", "ps")):
     for lang in languages:
         title = unit["label"][lang]
         if not any(r["kind"] == "notes" and r.get("language") == lang for r in unit["resources"]):
-            label = {"en":"Lecture notes", "ps":"درسي یادښتونه"}
+            label = {"ur": "درسی نوٹس"} if lang == "ur" else {"en":"Lecture notes", "ps":"درسي یادښتونه"}
             body = diagram + "".join(
                 f'<h2>{html.escape(topic["label"][lang])}</h2>{story_paragraphs(topic["body"][lang])}'
                 for topic in unit["lessons"]
@@ -104,9 +106,9 @@ def materialize(unit, authored, output, jobs, languages=("en", "ps")):
             if len(worksheets) != 7 or len({item[lang] for item in worksheets}) != 7:
                 raise ValueError(f"{unit['slug']}: seven distinct {lang} worksheet prompts required")
             for i, worksheet in enumerate(worksheets, 1):
-                label = {"en":f"Homework {i}", "ps":f"کورنی کار {i}"}
+                label = {"ur": f"گھر کا کام {i}"} if lang == "ur" else {"en":f"Homework {i}", "ps":f"کورنی کار {i}"}
                 name = f"homework-{lang}-{i}.pdf"
-                name_label = "Name" if lang=="en" else "نوم"
+                name_label = {"en":"Name", "ps":"نوم", "ur":"نام"}[lang]
                 body = f"<p>{name_label} ____________________________</p>" + diagram
                 body += story_paragraphs(worksheet[lang]) + '<div class="workbox"></div>' + '<div class="line"></div>' * 2
                 asset("homework", f"review-homework-{lang}-{i}", label, name, lang)

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { pick, protectedResourceURL, request, text } from './api'
+import { pick, protectedResourceURL, request, text, urduOnly } from './api'
 import type { AssessmentSummary, Attempt, Language, Question } from './api'
 import { useRequest } from './useRequest'
 
@@ -50,7 +50,7 @@ export function AssessmentList({ unitId, courseId, language, navigate }: {
         const finished = attempts.filter(attempt => attempt.state === 'submitted')
         return <article className="platform-panel assessment-card" key={test.id}>
           <span className="platform-tag">{exams ? tr('Exam', 'ټولیزه ازموینه') : tr('Test', 'ازموینه')} {exams ? test.slot - 3 : test.slot}</span>
-          <h3>{text(test.title, language)}</h3>
+          <h3 lang={urduOnly(test.title) ? 'ur' : undefined} dir="auto">{text(test.title, language)}</h3>
           {finished.length > 0 && <p>{tr('Completed', 'بشپړ')}</p>}
           <button className="platform-primary" disabled={starting} onClick={() => {
             if (inProgress) navigate(`/units/${encodeURIComponent(destination)}/attempts/${encodeURIComponent(inProgress.id)}`)
@@ -162,10 +162,12 @@ function AttemptForm({ initial, unitId, language }: { initial: Attempt; unitId: 
     }
   }
 
+  const urdu = urduOnly(attempt.title)
+  const contentText = urdu ? { lang: 'ur', dir: 'rtl' as const } : {}
   if (attempt.state === 'submitted') return <section className="platform-panel assessment-result">
     <span className="platform-tag">{tr('Submitted', 'وسپارل شوه')}</span>
     <h1 ref={heading} tabIndex={-1}>{tr('Assessment results', 'د ازموینې پایلې')}</h1>
-    <p>{text(attempt.title, language)}</p>
+    <p {...contentText}>{text(attempt.title, language)}</p>
     <dl className="score-summary">
       <div><dt>{tr('Marks awarded', 'ترلاسه شوې نمرې')}</dt><dd>{attempt.earnedMarks}</dd></div>
       <div><dt>{tr('Total marks', 'ټولې نمرې')}</dt><dd>{attempt.possibleMarks}</dd></div>
@@ -176,8 +178,8 @@ function AttemptForm({ initial, unitId, language }: { initial: Attempt; unitId: 
 
   return <section className="assessment-form">
     <a href={unitHref}>{tr('Back to unit', 'واحد ته بېرته لاړ شئ')}</a>
-    <h1>{text(attempt.title, language)}</h1>
-    <p>{text(attempt.instructions, language)}</p>
+    <h1 {...contentText}>{text(attempt.title, language)}</h1>
+    <p {...contentText}>{text(attempt.instructions, language)}</p>
     <p>{tr('Total marks', 'ټولې نمرې')}: {attempt.possibleMarks}</p>
     {Number.isFinite(deadline) && <p>{expired ? tr('Time has ended.', 'وخت پای ته ورسېد.') : `${tr('Time left', 'پاتې وخت')}: ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`}</p>}
     <div className="platform-progress">
@@ -190,7 +192,7 @@ function AttemptForm({ initial, unitId, language }: { initial: Attempt; unitId: 
         aria-label={`${tr('Question', 'پوښتنه')} ${i + 1} · ${responses[question.id]?.trim() ? tr('answered', 'ځواب شوې') : tr('unanswered', 'بې ځوابه')}`}
         onClick={() => setIndex(i)}>{i + 1}{responses[question.id]?.trim() ? ' ✓' : ''}</button>)}
     </nav>
-    {active && <div className="platform-panel question-panel">
+    {active && <div className="platform-panel question-panel" {...contentText}>
       <h2 ref={heading} tabIndex={-1}>{index + 1}. {text(active.prompt, language)}</h2>
       <p>{active.marks} {tr('marks', 'نمرې')}</p>
       {image && <img src={image} alt={tr('Question illustration', 'د پوښتنې انځور')} />}

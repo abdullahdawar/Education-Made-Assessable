@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from 'react'
-import { pick, protectedResourceURL, text } from './api'
+import { pick, protectedResourceURL, text, urduOnly } from './api'
 import type { Activity, Language } from './api'
 import { gridPosition } from '../mathsTiles'
 import type { Direction } from '../mathsTiles'
@@ -33,6 +33,24 @@ export default function ActivityPlayer({ activity, language }: { activity: Activ
   return <ConfigurableActivity activity={activity} language={language} />
 }
 
+const urduControls: Record<string, string> = {
+  'Activity progress': 'سرگرمی کی پیش رفت',
+  'This activity has no published rounds yet.': 'اس سرگرمی کے مرحلے ابھی دستیاب نہیں۔',
+  'Select items in order': 'حصے ترتیب سے چنیں',
+  'Choose an answer': 'جواب چنیں',
+  'Select or drag items to build your answer.': 'جواب بنانے کے لیے حصے چنیں یا کھینچیں۔',
+  'Undo selection': 'پچھلا انتخاب واپس لیں',
+  'Your response': 'آپ کا جواب',
+  Hint: 'اشارہ',
+  'Correct!': 'درست!',
+  'Try again.': 'دوبارہ کوشش کریں۔',
+  'Response recorded for this activity.': 'آپ کا جواب درج ہو گیا۔',
+  Continue: 'آگے بڑھیں',
+  'Check response': 'جواب جانچیں',
+  'Activity complete.': 'سرگرمی مکمل۔',
+  'Play again': 'پھر کھیلیں',
+}
+
 function ConfigurableActivity({ activity, language }: { activity: Activity; language: Language }) {
   const [roundIndex, setRoundIndex] = useState(0)
   const [response, setResponse] = useState<string[]>([])
@@ -40,7 +58,8 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
   const [hintVisible, setHintVisible] = useState(false)
   const rounds = activity.rounds ?? []
   const round = rounds[roundIndex]
-  const tr = (en: string, ps: string) => pick(language, en, ps)
+  const urdu = urduOnly(activity.title)
+  const tr = (en: string, ps: string) => urdu ? urduControls[en] ?? en : pick(language, en, ps)
 
   function advance(next: number) {
     setRoundIndex(next)
@@ -55,6 +74,7 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
   ] : [])
   const sequence = ['sorting', 'sequencing', 'matching', 'classification', 'drag-and-drop', 'word-construction'].includes(activity.type) && Array.isArray(round?.answer)
   const closed = feedback === 'correct' || feedback === 'recorded'
+  const joinLetters = urdu && activity.type === 'word-construction'
   const dragAndDrop = activity.type === 'drag-and-drop' && sequence
   const imageURL = protectedResourceURL(round?.image?.url)
   const directions: Direction[] = ['up', 'down', 'left', 'right']
@@ -82,7 +102,7 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
     setFeedback(matches ? 'correct' : 'retry')
   }
 
-  return <article className="platform-panel activity-panel">
+  return <article className="platform-panel activity-panel" lang={urdu ? 'ur' : undefined} dir={urdu ? 'rtl' : undefined}>
     <h3>{text(activity.title, language)}</h3>
     {activity.instructions && <p>{text(activity.instructions, language)}</p>}
     {!rounds.length ? <p>{tr('This activity has no published rounds yet.', 'د دې فعالیت پړاوونه لا نه دي خپاره شوي.')}</p> : round ? <>
@@ -118,7 +138,7 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
             if (choices.some(choice => choice.id === id)) choose(id)
           } : undefined}>
           <output>{response.length
-            ? response.map(id => text(choices.find(choice => choice.id === id)?.label, language)).join(' → ')
+            ? response.map(id => text(choices.find(choice => choice.id === id)?.label, language)).join(joinLetters ? '' : urdu ? ' ۔ ' : ' → ')
             : tr('Select or drag items to build your answer.', 'توکي وټاکئ یا یې راکش کړئ.')}</output>
           <button type="button" className="platform-secondary" onClick={() => setResponse(response.slice(0, -1))} disabled={!response.length}>
             {tr('Undo selection', 'وروستی ټاکنه بېرته واخلئ')}

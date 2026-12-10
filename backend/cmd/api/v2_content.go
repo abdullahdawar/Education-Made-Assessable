@@ -23,7 +23,7 @@ type v2Text struct {
 }
 
 func (t v2Text) valid() bool {
-	return strings.TrimSpace(t.En) != "" && len(t.En) <= 100_000 && len(t.Ps) <= 100_000 && len(t.Ur) <= 100_000 && len(t.Ar) <= 100_000
+	return (strings.TrimSpace(t.En) != "" || strings.TrimSpace(t.Ur) != "") && len(t.En) <= 100_000 && len(t.Ps) <= 100_000 && len(t.Ur) <= 100_000 && len(t.Ar) <= 100_000
 }
 
 type v2Objective struct {
@@ -111,7 +111,7 @@ func validateV2Unit(unit v2UnitImport, assets *os.Root) error {
 		return errors.New("invalid publication state")
 	}
 	if !unit.Label.valid() || !unit.Description.valid() {
-		return errors.New("label and description require English text")
+		return errors.New("label and description require English or Urdu text")
 	}
 	for _, item := range unit.Objectives {
 		if !item.Label.valid() || strings.TrimSpace(item.Reference) == "" || len(item.Reference) > 512 {
@@ -128,7 +128,7 @@ func validateV2Unit(unit v2UnitImport, assets *os.Root) error {
 			return fmt.Errorf("invalid or duplicate resource %q", item.ID)
 		}
 		seen[item.ID] = item.Kind
-		if item.Language != "en" && item.Language != "ps" && !(item.Kind == "illustration" && item.Language == "") {
+		if item.Language != "en" && item.Language != "ps" && !(unit.Subject == "urdu" && item.Language == "ur") && !(item.Kind == "illustration" && item.Language == "") {
 			return fmt.Errorf("invalid resource language for %q", item.ID)
 		}
 		if item.Kind == "homework" {

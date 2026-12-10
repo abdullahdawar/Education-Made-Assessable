@@ -3,7 +3,11 @@ export type Language = 'en' | 'ps'
 export type Localized = { en?: string; ps?: string; ur?: string; ar?: string } | string
 
 export function text(value: Localized | undefined, language: Language): string {
-  return typeof value === 'string' ? value : value?.[language] || value?.en || value?.ps || ''
+  return typeof value === 'string' ? value : value?.[language] || value?.en || value?.ps || value?.ur || ''
+}
+
+export function urduOnly(value: Localized | undefined): boolean {
+  return typeof value === 'object' && !!value?.ur && !value.en && !value.ps
 }
 
 export const pick = (language: Language, english: string, pashto: string) => language === 'ps' ? pashto : english
@@ -77,7 +81,7 @@ export interface Resource {
   id: string | number
   label: Localized
   kind: string
-  language?: Language
+  language?: NarrationLanguage
   url?: string
   mimeType?: string
 }

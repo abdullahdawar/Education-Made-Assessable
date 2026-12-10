@@ -21,7 +21,7 @@ def digest(data):
 
 baseline = load("before-science.json")
 units = load("import.json")["units"]
-previous = [u for u in units if u["subject"] != "science"]
+previous = [u for u in units if u["subject"] in {"mathematics", "english"}]
 assert previous == baseline["units"] and len(previous) == 25
 forms = sum(len(u["assessments"]) + len(u.get("examinations", [])) for u in previous)
 assert forms == 79 and sum(len(u["activities"]) for u in previous) == 25
@@ -29,7 +29,7 @@ for path, expected in baseline["resourceHashes"].items():
     assert digest((review / path).read_bytes()) == expected, path
 assert sum(p.endswith(".pdf") for p in baseline["resourceHashes"]) == 304
 queue = load("narration-queue.json")
-assert [job for job in queue if job["subject"] != "science"] == baseline["queue"]
+assert [job for job in queue if job["subject"] in {"mathematics", "english"}] == baseline["queue"]
 assert len(baseline["queue"]) == 100
 
 matrix = (root / "docs/grade-2-science-coverage.md").read_text(encoding="utf-8")

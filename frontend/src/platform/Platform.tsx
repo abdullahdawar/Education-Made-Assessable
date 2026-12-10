@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import type { MouseEvent, ReactNode } from 'react'
 import mascot from '../assets/learning-mascot.webp'
 import mobileMascot from '../assets/learning-mascot-mobile.webp'
-import { ApiError, pick, text } from './api'
+import { ApiError, pick, text, urduOnly } from './api'
 import type { Course, Grade, Language, Unit } from './api'
 import { useRequest } from './useRequest'
 import './platform.css'
@@ -205,14 +205,16 @@ function CourseJourney({ courseId, language, navigate }: { courseId: string; lan
 
 function JourneyItem({ unit, language }: { unit: Unit; language: Language }) {
   const tr: Translate = (en, ps) => pick(language, en, ps)
+  const urdu = urduOnly(unit.label)
+  const contentText = urdu ? { lang: 'ur', dir: 'rtl' as const } : {}
   const locked = unit.availability === 'locked'
   const incomplete = unit.availability === 'incomplete'
   const label = unit.availability === 'completed' ? tr('Completed', 'بشپړ') : locked ? tr('Locked', 'تړل شوی') :
     incomplete ? tr('Unpublished', 'لا نه دی خپور شوی') : tr('Available', 'چمتو')
   return <li className="platform-panel journey-item">
     <div>
-      <h2>{text(unit.label, language)}</h2>
-      {unit.description && <p>{text(unit.description, language)}</p>}
+      <h2 {...contentText}>{text(unit.label, language)}</h2>
+      {unit.description && <p {...contentText}>{text(unit.description, language)}</p>}
       <p>{unit.completedCount ?? 0} / 3 {tr('tests completed', 'بشپړې شوې ازموینې')}</p>
       {locked && <p>{tr('Complete two different tests in the previous unit to open this unit.', 'دا واحد د پخواني واحد له دوو بېلابېلو ازموینو وروسته پرانیستل کېږي.')}</p>}
     </div>

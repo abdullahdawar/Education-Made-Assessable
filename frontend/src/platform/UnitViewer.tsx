@@ -3,7 +3,7 @@ import NarrationPlayer from './NarrationPlayer'
 import './narration.css'
 import { AssessmentList } from './Assessment'
 import { FetchStatus } from './Platform'
-import { pick, protectedResourceURL, text } from './api'
+import { pick, protectedResourceURL, text, urduOnly } from './api'
 import type { Language, Resource, Unit } from './api'
 import { useRequest } from './useRequest'
 import { youtubeVideoId } from '../youtube'
@@ -15,6 +15,9 @@ export default function UnitViewer({ unitId, language, navigate }: {
 }) {
   const { data, error } = useRequest<Unit>(`/units/${encodeURIComponent(unitId)}`)
   const tr = (en: string, ps: string) => pick(language, en, ps)
+  const urdu = urduOnly(data?.label)
+  const contentLanguage = urdu ? 'ur' : language
+  const contentText = urdu ? { lang: 'ur', dir: 'rtl' as const } : {}
   const resources = data?.resources ?? []
   const lessons = data?.lessons ?? []
   const sections = lessons.flatMap((lesson, index) => {
@@ -37,8 +40,8 @@ export default function UnitViewer({ unitId, language, navigate }: {
     <FetchStatus data={data} error={error} language={language} />
     {data && <>
       <header className="platform-page-heading unit-heading">
-        <h1>{text(data.label, language)}</h1>
-        {description && <p>{description}</p>}
+        <h1 {...contentText}>{text(data.label, language)}</h1>
+        {description && <p {...contentText}>{description}</p>}
         <p>{tr('Complete two different tests to open the next unit.', 'د بل واحد د پرانیستلو لپاره دوه بېلابېلې ازموینې بشپړې کړئ.')}</p>
       </header>
       <nav className="unit-links" aria-label={tr('Unit sections', 'د واحد برخې')}>
@@ -49,7 +52,7 @@ export default function UnitViewer({ unitId, language, navigate }: {
       </nav>
       {!!data.objectives?.length && <section className="platform-panel unit-section">
         <h2>{tr('Learning objectives', 'د زده کړې موخې')}</h2>
-        <ul>{data.objectives.map((objective, index) => <li key={index}>
+        <ul {...contentText}>{data.objectives.map((objective, index) => <li key={index}>
           {text(objective.label, language)}{objective.reference && <small> · {objective.reference}</small>}
         </li>)}</ul>
       </section>}
@@ -58,19 +61,19 @@ export default function UnitViewer({ unitId, language, navigate }: {
         {!lessons.length && <p>{tr('Lesson content is being prepared.', 'د درس منځپانګه چمتو کېږي.')}</p>}
         {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} allowed={data.narrationLanguages ?? []} guidedRecitation={data.guidedRecitation} />}
         {sections.map(section => {
-          const body = typeof section.body === 'string' ? section.body : section.body?.[language]
-          return <article className="lesson" key={section.id}>
+          const body = typeof section.body === 'string' ? section.body : section.body?.[contentLanguage]
+          return <article className="lesson" key={section.id} {...contentText}>
             {text(section.label, language) && <h3>{text(section.label, language)}</h3>}
             {body ? body.split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)
               : <p>{tr('Lesson notes are unavailable in this language.', 'درسي یادښتونه په دې ژبه کې نشته.')}</p>}
           </article>
         })}
         {!!photos.length && <div className="illustration-grid">
-          {photos.filter(resource => !resource.language || resource.language === language).map(resource => {
+          {photos.filter(resource => !resource.language || resource.language === contentLanguage).map(resource => {
             const src = protectedResourceURL(resource.url)
             return src ? <figure key={resource.id}>
               <img src={src} alt={text(resource.label, language)} loading="lazy" />
-              <figcaption>{text(resource.label, language)}</figcaption>
+              <figcaption {...contentText}>{text(resource.label, language)}</figcaption>
             </figure> : null
           })}
         </div>}
@@ -85,9 +88,9 @@ export default function UnitViewer({ unitId, language, navigate }: {
       <section id="homework" className="platform-panel unit-section">
         <h2>{tr('Homework and teaching notes', 'کورنی کار او درسي یادښتونه')}</h2>
         <h3>{tr('Teaching notes', 'درسي یادښتونه')}</h3>
-        <Downloads resources={notes} language={language} />
+        <Downloads resources={notes} language={language} contentLanguage={contentLanguage} />
         <h3>{tr('Homework worksheets', 'د کورني کار پاڼې')}</h3>
-        <Downloads resources={worksheets} language={language} />
+        <Downloads resources={worksheets} language={language} contentLanguage={contentLanguage} />
       </section>
       <section id="activities" className="unit-section">
         <h2>{tr('Interactive activities', 'تعاملي فعالیتونه')}</h2>
@@ -104,13 +107,13 @@ export default function UnitViewer({ unitId, language, navigate }: {
   </>
 }
 
-function Downloads({ resources, language }: { resources: Resource[]; language: Language }) {
-  const matching = resources.filter(resource => !resource.language || resource.language === language).flatMap(resource => {
+function Downloads({ resources, language, contentLanguage }: { resources: Resource[]; language: Language; contentLanguage: Language | 'ur' }) {
+  const matching = resources.filter(resource => !resource.language || resource.language === contentLanguage).flatMap(resource => {
     const href = protectedResourceURL(resource.url)
     return href ? [{ resource, href }] : []
   })
   return matching.length ? <ul className="download-list">
-    {matching.map(({ resource, href }) => <li key={resource.id}>
+    {matching.map(({ resource, href }) => <li key={resource.id} lang={contentLanguage === 'ur' ? 'ur' : undefined} dir={contentLanguage === 'ur' ? 'rtl' : undefined}>
       <a href={href} target="_blank" rel="noreferrer">{text(resource.label, language)} <small>PDF ↗</small></a>
     </li>)}
   </ul> : <p>{pick(language, 'No published downloads in this language yet.', 'په دې ژبه کې لا د ښکته کولو فایلونه نشته.')}</p>
