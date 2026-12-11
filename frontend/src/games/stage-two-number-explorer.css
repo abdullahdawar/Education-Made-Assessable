@@ -1,0 +1,13 @@
+.stage-two-number-explorer button { min-width:44px; min-height:44px; margin:.2rem; }
+.stage-two-number-explorer input { inline-size:5rem; min-height:44px; }
+.explorer-clusters { display:flex; flex-wrap:wrap; gap:.65rem; margin:.6rem 0; }
+.explorer-cluster {
+  display:grid; grid-template-columns:repeat(3, 1fr); align-content:center;
+  gap:.24rem; padding:.45rem; background:#f2f8f3; border-radius:.4rem;
+}
+.explorer-cluster span { inline-size:.65rem; block-size:.65rem; border-radius:50%; background:#317957; }
+.explorer-cluster.checked { outline:1px solid #317957; }
+.explorer-cluster small { grid-column:1/-1; text-align:center; }
+.explorer-pattern, .explorer-actions { display:flex; flex-wrap:wrap; gap:.4rem; }
+.explorer-pattern { list-style:none; padding:0; }
+.explorer-pattern li { border-radius:.4rem; padding:.5rem; background:#f2f8f3; }

@@ -1,0 +1,4 @@
+.rupee-purses button { min-width:44px; min-height:44px; margin:.2rem; }
+.rupee-purses fieldset { min-inline-size:0; border:1px solid #a3b5ac; border-radius:.5rem; }
+.rupee-display { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; margin:.6rem 0; }
+.rupee-display span { padding:.35rem .5rem; border:1px solid #49715a; border-radius:.4rem; background:#edf8ef; }

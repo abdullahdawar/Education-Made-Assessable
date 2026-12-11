@@ -1,0 +1,1662 @@
+[
+  {
+    "subject": "english",
+    "unit": "english-01",
+    "section": "lesson-1",
+    "title": "Letters, sounds and handwriting",
+    "sourceHash": "262c93809541622824b58a72170bb128c81ed0dc359bee3795398c517ea520ab",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-02",
+    "section": "concept",
+    "title": "Sound teams, blends and rhymes",
+    "sourceHash": "06a578f20bb85346c7903846bf2b0c0ea7ba6041cf3eee77c50138b1cb365fdf",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-02",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "cceb4a175884bbc75b939595b048175abfc3b49e05fd4d207b0a50e56585730e",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-02",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "5a5cd4b00836fcbfd67dc9e1b9fa7c926e2485fd2480ad454fd0129f49f96226",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-02",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "5a174355c6cc936959c94a0978d4f6155b7a24059a1ee2c5b22e9527de577fa8",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-03",
+    "section": "concept",
+    "title": "Common words, verbs and plurals",
+    "sourceHash": "8955ed32106c2fcc5c170599e882494132fc03b91714f683cc6192ca4363aefa",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-03",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "310290492a5c241c932f844216443fe51f01d9111dac4a9dbf58ca765ee8cf74",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-03",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "bd61fcc896db95928dc1aed322a355a405b5e963cfc71ebdb74bd18c5a53d992",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-03",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "5880ae3b145e4a8312bad0257f2e44696080d8c3190416fff835c2fb91dd2f15",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-04",
+    "section": "concept",
+    "title": "Picture clues and describing words",
+    "sourceHash": "74f987354177dad217f87b2c3955991e64d35dd99076995105234c1a373a92fd",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-04",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "bc799fada89f5e7d01ad3508caf7575a55b85dee94feb9d37300a0496dcaf75b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-04",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "7d81558bca88314bc30e3d7bc7eccea0682971f5522a43413c2ad14f1ff535c2",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-04",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "ecfd75f26efce7f6643c1d0d82ae55e29f6189f1a4d8a3c4f0ea581ad78e32a3",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-05",
+    "section": "concept",
+    "title": "Read together, read aloud",
+    "sourceHash": "9e7e9613d951f4b46f51eb4f4bd9b75d42d7ec994a4d2606e23bdc35001786e1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-05",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "2295ecf41e2d6e8080f460e39b2bc8d1a43bff9b3e310202900fc1f8d9ef6963",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-05",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "b8e3f6be479deac855d96ea6020aef8d519207b20087169653a25d804cf40702",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-05",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "a20615cc0b2a2afb4a2df763bda633f5bb9477b1ecdaed9963c4c4eb2da1e52c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-06",
+    "section": "concept",
+    "title": "Making sentences",
+    "sourceHash": "5d8203ef2d0141fc81a712673fba6cf01929ac4c541a16cbd1c888902f591f3a",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-06",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "e52b3054c2ee8b0176eea38adc249ac8933fe67946a1aa626d8b8754917ca21c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-06",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "16c62fc1463c12e17fa6a29558984e8843c3fa2d0a922710c66859e2ea3603f5",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-06",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "179e604c53032f8cdff2c462cff90a5c378c1e096bc060f2f96a803f1e0e492e",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-07",
+    "section": "concept",
+    "title": "Telling and writing stories",
+    "sourceHash": "cd7534d05713b8cf1f24cdf3827c8417f4b99158d6785694205da4d02f0447ac",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-07",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "45f2f408f3dcd1095dff9a9e1864e666f4a9a3d00c39b2351af1ae34e2e650bd",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-07",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "958e6816c3ffe4b557836a4960825fde1ce19c5674c1045c6ccbde0443e2698f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-07",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "3485a16f5d127856c0615c5a4b6318093976b2b91bad19d0a995483aa6333791",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-08",
+    "section": "concept",
+    "title": "Books, instructions and information",
+    "sourceHash": "c9f4e9f0c2021fe107932865e147c6edfba33afdd1882b685461cd6b4fb586e2",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-08",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "3d395ac32c68ec2637e0b096916c42954fbe610cbf7ccca8f62bac9bb9fd91d6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-08",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "d189f6c1f734494042faf2ae267c73ffee63504720c516f1f0abd701e0ae5e39",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-08",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "8133279dd39ca40722896a46f88869ce5cd876367ddc0edab1a44b26719e44cc",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-09",
+    "section": "concept",
+    "title": "Read, infer and explain",
+    "sourceHash": "746635d21576107cf1fc24c31b8564a8a27ce15000e097005742a7ce3bbbd927",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-09",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "9bce11a1d9575e5e312ab91268db70c539b5055af3ed9c8aa559beb0f5170025",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-09",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "15f06ec3f90cea93742869bc58c951eba2da4e1644e6b4001e5b010f22f44ead",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-09",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "901e7bea23e9a5ac09af94be6329c8b59dfbf43b8f0db298ab245636576f21ad",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-10",
+    "section": "concept",
+    "title": "Reading choices and writer reflection",
+    "sourceHash": "1df22dafd81dcf8a1088919a8a9767eda3f0fabda9e78e95d276a140eb20a809",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-10",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "e7933fec1a83285482f756f352614071a54e8a056717d66796222adbbb2eb44c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-10",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "8cef0f8e84fd25e895e100c38169cc5a203cc1a9c9e6b0109be8367eb9c10e89",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-10",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "99a7e008039beb9eb1634e4149d9f458e5a04051bcbdcbfaf87c98546576ad80",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-11",
+    "section": "concept",
+    "title": "Listen, ask and discuss",
+    "sourceHash": "08814940e581c0ada999f690da94b6092bcbe941a8ab6530322f08ea3e13c646",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-11",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "a0ce7ce6c63db14adb90f4f4d88c5e4554c610279bf915fc5a6ee39c506ce76c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-11",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "23879aab337e2ba62ed80c0d745a6214e326ad12d252ce5c7f072ef7a346ba44",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-11",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "b2028176268910344f2b2a76d43f0851156a329a58cfd32146014c2062fa1b4e",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-12",
+    "section": "concept",
+    "title": "Perform, speak and reflect",
+    "sourceHash": "481df72fc734f8941a0421d4f8d9c60978916124e8d3227e58a09634bf2ff3e0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "english",
+    "unit": "english-12",
+    "section": "reading-and-example",
+    "title": "English reading and worked example",
+    "sourceHash": "2c4a2dfedf19de7c902736c8a8c1242c7b0fb1703fd012a52dd6befdc14c7f8d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-12",
+    "section": "practice",
+    "title": "Independent practice",
+    "sourceHash": "369c6b53e3eeb3fd6bbd5fead099cc0647ccc3626321db80b085b167dec36cdf",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "identical-target-language-or-untranslated"
+  },
+  {
+    "subject": "english",
+    "unit": "english-12",
+    "section": "adult-observation",
+    "title": "Practice with an adult",
+    "sourceHash": "ad98465c19614ceff01ecf863fbda2862e7f9affedc1fd24b4c1675a2cd464aa",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-reading",
+    "section": "topic-1",
+    "title": "Letters, marks and sounds",
+    "sourceHash": "1dc71787d02853854c37b7ef44fe95b6d2ff444fdfac7cb8635253d4cad465f3",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-reading",
+    "section": "topic-2",
+    "title": "Reading with care",
+    "sourceHash": "b728a46580b7bf21237ee9f54725bc13d6bfe9a30fc5e9963ab51ecc4b445bbf",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-meaning",
+    "section": "topic-1",
+    "title": "One Allah",
+    "sourceHash": "16a4ce66eb5bec8ef7617f2fd4e93416e63912b074d2f92442bdfafe19cfe0ed",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "quran-meaning",
+    "section": "topic-2",
+    "title": "From listening to recalling",
+    "sourceHash": "243c677f3d0c53af37fb2e667e933b638e3074bdb2665c35fa6e0edcdf429f72",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "daily-words",
+    "section": "topic-1",
+    "title": "Starting and thanking",
+    "sourceHash": "924593d60f85c5b3ee18a5a9113e3bb71d450a424acfa0d5d3d251df6a73706a",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "daily-words",
+    "section": "topic-2",
+    "title": "Plans and good news",
+    "sourceHash": "578112e7a90e2d6a7cc091100b22a6ac2b2785e94168c9dcbc4292f1aa26dff9",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "dua-for-learning",
+    "section": "topic-1",
+    "title": "A prayer for knowledge",
+    "sourceHash": "59230a8ee6e75962f7b3466e8cf8bbb2aaaffe3e9f672b4fd69ba853afbdbd59",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "dua-for-learning",
+    "section": "topic-2",
+    "title": "Names of Allah",
+    "sourceHash": "2e048be841ed96c60d72971813e4be84d9d9ea3e815a6cbc5802a9c096ccb45d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "tawhid",
+    "section": "topic-1",
+    "title": "The Creator",
+    "sourceHash": "d66606952ecd01b6c79d2e3b16003a4221dd5e1173d01b46450ad6d1d12cd7e9",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "tawhid",
+    "section": "topic-2",
+    "title": "Notice and care",
+    "sourceHash": "a8187b7e3c3e87236abbabe55f389189c1bd0c39c61de0a09220ae30624dad00",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prayer",
+    "section": "topic-1",
+    "title": "Prayer, mosque and adhan",
+    "sourceHash": "796b6ce6e37d85e96369cdd09d84a95bc3c84ddcab79ac59e5879f6c8ece97b1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prayer",
+    "section": "topic-2",
+    "title": "Five names in order",
+    "sourceHash": "50c9615ab5a949659dde8fa02bcd9f2c37e775b22aaea19fcf818f75d4ccab23",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prophets",
+    "section": "topic-1",
+    "title": "Why prophets were sent",
+    "sourceHash": "5fd7ee1451ef9859e272a1b8511c02663c8df15885b301d3c039b9caf07bd8b0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prophets",
+    "section": "topic-2",
+    "title": "What guidance looks like",
+    "sourceHash": "7ce77450e585fc39ca0b179d575d20be4e4e18b371a98849fc0801596b5a56ee",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "seerah",
+    "section": "topic-1",
+    "title": "A place and a family",
+    "sourceHash": "237b574e936b7f877c5a2de3dc5b2e7c967c9e2b80b150bd1e39c8b06343849c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "seerah",
+    "section": "topic-2",
+    "title": "Truthful and trustworthy",
+    "sourceHash": "38fd2133875ac75c37b9c8d1159acf258193c8531988139640fafe46b3a87ef5",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "cleanliness",
+    "section": "topic-1",
+    "title": "Cleanliness in daily life",
+    "sourceHash": "cb8c7080ad333fa92fefee808b4065243ca937101a5746f394a0207d544bd76f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "cleanliness",
+    "section": "topic-2",
+    "title": "Good conduct",
+    "sourceHash": "e66c8f03cdaa278ca37f9187629336b71a97b67e9ceab5a24a53034ccfc609d0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "salam",
+    "section": "topic-1",
+    "title": "Beginning a greeting",
+    "sourceHash": "e94ac7ce2ac8d213a0d9f656fbece027970260d23131aedbc3e97c709a0116b6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "salam",
+    "section": "topic-2",
+    "title": "Reply and listen",
+    "sourceHash": "4bac0112f9779f09c3a5b9ce7813df632a93e40c562f39f096aacfb13b931b71",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "screen-for-arabic-before-narration"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "counting",
+    "section": "lesson-1",
+    "title": "Counting collections from 0 to 20",
+    "sourceHash": "546b22553b02fa98fbda359fd167a5be7ce12848b9b2fbd8dfb4acc6061ee0d0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "number-names",
+    "section": "lesson-1",
+    "title": "Say, read and write",
+    "sourceHash": "17ac7ea19259ef316bb7414648fcbf1b998bf871a01e806b3c6e38df0a59f37a",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "number-names",
+    "section": "lesson-2",
+    "title": "Know a familiar pattern at a glance",
+    "sourceHash": "4140d9820bd6c4649a6bec3fdae3145b7444da5e02501694efedf043bc5c1352",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "number-names",
+    "section": "lesson-3",
+    "title": "Estimate, then count to check",
+    "sourceHash": "2421c4fbc44c9498acb705146cc54e0f3a6e2e797249bc4d83c85687301dd059",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-03",
+    "section": "lesson-1",
+    "title": "Build and break apart",
+    "sourceHash": "2cb9961a37d607e7bf87e902dd69671998b940bd6d64436250734153c575a7a1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-03",
+    "section": "lesson-2",
+    "title": "Which group is larger?",
+    "sourceHash": "8648e51df77bdd6c2732195d6f6ec245306c4946472c4c2357a4ac440c349950",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-03",
+    "section": "lesson-3",
+    "title": "Where in the line?",
+    "sourceHash": "100de248acd806ba6e9c34b6949e0fcccc8b93af764e779652ae827efa5e331f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-04",
+    "section": "lesson-1",
+    "title": "Travel on a number path",
+    "sourceHash": "bf622a1effdde27f50e7d2dd32114b0c7a07a7387e1a30c318c39efbb01d5a7a",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-04",
+    "section": "lesson-2",
+    "title": "Every other number",
+    "sourceHash": "b8ac967db5c0d59f0e914e36ecc2c6d51d3c80e472598fed01f5c7cc49208360",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-04",
+    "section": "lesson-3",
+    "title": "Tell what repeats",
+    "sourceHash": "9cfafd056ddbdaff64b6816d8a928c3e86246eb697bb5ecbe418a82006a0a4ef",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-05",
+    "section": "lesson-1",
+    "title": "Join groups and count on",
+    "sourceHash": "04308bc0e04de48f755f2f63c2c52c398f3aee5c9c0f71da9ae2b45951d222a3",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-05",
+    "section": "lesson-2",
+    "title": "Take away, count back, compare",
+    "sourceHash": "4afc7a4e20a6d6dc2433a2d2bf4dd27fa03a85bb19c7ef626b64468c45e9d1d4",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-06",
+    "section": "lesson-1",
+    "title": "Fill ten spaces",
+    "sourceHash": "1e6803c30427daf7889d80a1bffb57f27a89fc1b242ad8456f9182338ce1c71d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-06",
+    "section": "lesson-2",
+    "title": "Two equal groups",
+    "sourceHash": "b53a76f4a92a8781b1586838969864a4e2ccef74c1df0a91a7875f2e530ab345",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-06",
+    "section": "lesson-3",
+    "title": "Estimate, calculate, check",
+    "sourceHash": "779eaf3e72b36c7184abe59193252b6d74a94165af5a065a0bb0e78b1b04cc75",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-1",
+    "title": "Equal and unequal splits",
+    "sourceHash": "0b08391d5a59b593904fb471b0b7255979e3ca88ef544ae733665f2c2f0d838f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-2",
+    "title": "One of two equal shares",
+    "sourceHash": "6477c310faea500a0e48cba265a1d8d8bd8f3ee42ef825f2822e5bf96291e32e",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-3",
+    "title": "Find half of an amount",
+    "sourceHash": "e8e89a3cb4a17dde4dcc5037c5b878cab3756c1f1765026aba6b52ace0cd3628",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-4",
+    "title": "Put the halves together",
+    "sourceHash": "ec416da3561613c0a055a14015109734bf5e5245c4a1f4c867518e016aadcbd8",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-08",
+    "section": "lesson-1",
+    "title": "Read the value on a coin or note",
+    "sourceHash": "a73ad030360357b6098a594ce944f3d264d54962edb9851c55455ae544b0f2e0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-09",
+    "section": "lesson-1",
+    "title": "Look at the sides",
+    "sourceHash": "078db3a20d5f6d9c1d0b8db0222379bf9a7374ea73a6cbece7a6956a08fd0c70",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-09",
+    "section": "lesson-2",
+    "title": "Explore solid shapes",
+    "sourceHash": "e385fc8d4b0157bc94acd57b88d635b74d0141a3828acd9dd09cfc412b9a82ef",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-09",
+    "section": "lesson-3",
+    "title": "Flat shape or solid object?",
+    "sourceHash": "29d1bf5d8730a2b3c51e3fb5b68e0f1f6b2b71c3e7c38d2c2ea868a94f9402a7",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-09",
+    "section": "lesson-4",
+    "title": "Turn and match the outline",
+    "sourceHash": "9ce9f1d96dc4d27f0f9f8b7b7f477fc9bded553f142163e5777ae686a13977ce",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-10",
+    "section": "lesson-1",
+    "title": "Say where the object is",
+    "sourceHash": "34ea5975f96c6bafae548ff8e2e8764b38436dc3ebd630913588ecc8164a421a",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-11",
+    "section": "lesson-1",
+    "title": "Longer, taller, thicker",
+    "sourceHash": "e401adf716613e1469474a6d927a5992fd87f35b04b38ec44e99d341962ba47c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-11",
+    "section": "lesson-2",
+    "title": "Heavier or lighter?",
+    "sourceHash": "45aa8cb50dd6788de00a45c5c151cbfc02e607b3e9727d79b9a80b29440726db",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-11",
+    "section": "lesson-3",
+    "title": "What holds more?",
+    "sourceHash": "5bfc7a92db9a33a3ec12139e5848bdfc89130b659b6fda8d28766895f793a8f3",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-11",
+    "section": "lesson-4",
+    "title": "Choose a numbered measuring tool",
+    "sourceHash": "8603085115b60c2c951581ab09b943cc76e2d0f87fa543531d8d2b27b95c99f0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-12",
+    "section": "lesson-1",
+    "title": "Talk about time",
+    "sourceHash": "f3a06971ed19c6ea62d43d565ec2f0360217d8b3b1135eb21b90e0e0fd3a1833",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-12",
+    "section": "lesson-2",
+    "title": "Days and months in order",
+    "sourceHash": "2a560d127c53f5c54bb2a528395f94c1b28b60caa2abee271f73f1406e7c5264",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-12",
+    "section": "lesson-3",
+    "title": "Read the hour and half hour",
+    "sourceHash": "915b3ecc6a676d797977d14187d3760d37f3dc46549d6f7248f2e7c341b564c5",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-13",
+    "section": "lesson-1",
+    "title": "Ask about a collection",
+    "sourceHash": "0bbc8f1f323015e7fb06b40fb8b025e44784a2ab8361f43e63cc45d28c356e68",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-13",
+    "section": "lesson-2",
+    "title": "Show the same data in different ways",
+    "sourceHash": "0f6e7420d6b65dd99db6b2c3278167474b6593889ed1e99b71a97bf63c1eb3e9",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-13",
+    "section": "lesson-3",
+    "title": "Compare and tell what you found",
+    "sourceHash": "7424e162092a5a0bc02ad5d76167d201798ecc3f08bb0d77ed01e40e48cea744",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "myself",
+    "section": "topic-1",
+    "title": "A short introduction",
+    "sourceHash": "33e9d7716f28697fbdb1863ac9cabe5e78d13fbd246dd703dfd9e1f8f6e427e0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "myself",
+    "section": "topic-2",
+    "title": "Same, different and kind",
+    "sourceHash": "49ae7dbe9a28f886126d78cde95cb7642da54b563e86f436733cc174cf9bc67d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "family-and-friends",
+    "section": "topic-1",
+    "title": "Families and caring friends",
+    "sourceHash": "a65f1f3e99921e3508a3a7be7f6d50e6498fb24a6a2f4c3822cc0db33d48f06b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "family-and-friends",
+    "section": "topic-2",
+    "title": "Then and now",
+    "sourceHash": "372e433338c9d77444dde6282d33de565758d11168ab07f8e5c0c428201c3be6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "school-and-games",
+    "section": "topic-1",
+    "title": "The people at school",
+    "sourceHash": "7a86c8308b06ab376c98ecc46a7112d7028ab7371c5ba8e8737fd9179b4280f6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "school-and-games",
+    "section": "topic-2",
+    "title": "Fair games",
+    "sourceHash": "3df4003d8c0d8a4aa26269eb9fd3203e495ebe0ab29243336301d140a5905a2e",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "neighbourhood",
+    "section": "topic-1",
+    "title": "Places and paths",
+    "sourceHash": "2f175ebad08b3cbd66aa990579d5561bae1d272d79ec2aa45db735fa13315829",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "neighbourhood",
+    "section": "topic-2",
+    "title": "Homes and shared spaces",
+    "sourceHash": "d9021ed8e4de46c6a958e7b20ef0804fa229c4be76958feeba07365ace14ac58",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "faith-and-courtesy",
+    "section": "topic-1",
+    "title": "Different places of worship",
+    "sourceHash": "5c948dceb8d4801a9dd37d276bc7c7f581fd74ff281e87298f04647f079a6ab7",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "faith-and-courtesy",
+    "section": "topic-2",
+    "title": "Good manners in action",
+    "sourceHash": "bf059331cf1749a674e44dd011bd86e36241cb4db475b615c776104d82021f29",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "pakistan-and-flag",
+    "section": "topic-1",
+    "title": "Pakistan is our country",
+    "sourceHash": "14d6b9f05cd3bf9fe0403b9290b5707ffc6e86bb543d694c489a9822235027a7",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "pakistan-and-flag",
+    "section": "topic-2",
+    "title": "Draw the flag",
+    "sourceHash": "642446ae71348ecbb9e56e87d2f41945edfe0725cd50490a8e08be69e47ead0d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "getting-around",
+    "section": "topic-1",
+    "title": "Where journeys begin",
+    "sourceHash": "b644a97ba6f573937e61b9d58d455f50ce8f9ad170340eb273f9e8e9ebb18ffb",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "getting-around",
+    "section": "topic-2",
+    "title": "A safe crossing",
+    "sourceHash": "2c6f2a1b65d9520c3339f49d2445c812bf8621c188189d9ffa0d189fa584d737",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "clean-and-healthy",
+    "section": "topic-1",
+    "title": "Hands and germs",
+    "sourceHash": "2fa4ef69993b048671c5f6a6551f6a8533290d7f998e7a0d4332fe933388367b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "clean-and-healthy",
+    "section": "topic-2",
+    "title": "A clean space for everyone",
+    "sourceHash": "94fce73c628da43c63e697fabdc5cd39910b29f1a8ce4b627f6b35a0cf61d5ed",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-01",
+    "section": "lesson-1",
+    "title": "Living things and their needs",
+    "sourceHash": "a6be26d6a3c66e850c6ac664df17a86f39b3eac0be42287a09326b6635767a68",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-01",
+    "section": "lesson-2",
+    "title": "Practical enquiry with an adult",
+    "sourceHash": "9f9a0b17515116e9cacd0f04270dec62636c8bd2b18101e3eac4f7ee1b05d977",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-02",
+    "section": "topic-1",
+    "title": "Roots and stems",
+    "sourceHash": "590ddcd3d486f67e2e236f00336cfb02b543cf092d96697f143a55f379710516",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-02",
+    "section": "topic-2",
+    "title": "Leaves and flowers",
+    "sourceHash": "11315b7e2201b20211a6a70dbabd6bb302292dd0dae8c62123375ae77119afe6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-02",
+    "section": "topic-3",
+    "title": "Observe a plant",
+    "sourceHash": "e9c4cb62eea97332776886bb5ab4374cde2a9bc0fc9e0fd63604cfb9ca3baab5",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-03",
+    "section": "topic-1",
+    "title": "Parts of the body",
+    "sourceHash": "7d321aa83519812baa2849ed6dd850ec4c66935267dddf5b5aafa950810a4eb0",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-03",
+    "section": "topic-2",
+    "title": "Five senses",
+    "sourceHash": "b3e726f4150e08c37b0a550caa00d87a058afcc11e5cebdc30b58e73996d6d85",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-03",
+    "section": "topic-3",
+    "title": "People have things in common",
+    "sourceHash": "8d5c19a8b4b931d945f52ff33fe92bf33ba0a71667623190d4e860d75c54275b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-04",
+    "section": "topic-1",
+    "title": "Object or material?",
+    "sourceHash": "170ceb5fd9c8c354b45908970d24adb18722bd62fc72ca85f845f281a98ba4b1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-04",
+    "section": "topic-2",
+    "title": "Describe and sort",
+    "sourceHash": "1f2b42eca2d7cce22ac4af33bb13d1f20df7af323e1b19a79c441f298ad4ba69",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-04",
+    "section": "topic-3",
+    "title": "Change a shape safely",
+    "sourceHash": "87b47608e26e46c54f81689d468b5dce5f5616d3ffc5cdfa2cb2b6970ffb043c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-05",
+    "section": "topic-1",
+    "title": "Ways to move",
+    "sourceHash": "f9a0de9ef5eaf228cc79654ad46a973a79825fd24c3a3cda16960f7f267c2a2b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-05",
+    "section": "topic-2",
+    "title": "Push and pull",
+    "sourceHash": "d1b9185bda10deadc632b50bbfe0f5d2050336d6f0f100c69d966560ff7aa713",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-05",
+    "section": "topic-3",
+    "title": "Measure distance",
+    "sourceHash": "9252d94a5e13b3af94cb63798b01c5403c353374e70d742f7214a363baea9a12",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-06",
+    "section": "topic-1",
+    "title": "Plan a fair observation",
+    "sourceHash": "0b586fa8866c6de83bc751d5f52a7d49a48edcdf31a02b1020d929ead23948b8",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-06",
+    "section": "topic-2",
+    "title": "Test safely",
+    "sourceHash": "419dc8d5f8d9c43abd7e7205a005110881b02d1c3eab802f41d4ca2c16ef81ec",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-06",
+    "section": "topic-3",
+    "title": "Record and compare",
+    "sourceHash": "5bb06ddb06d93f4ef94eba8d4b32175e472481f8939f1c8857271ef2458c1bd9",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-07",
+    "section": "topic-1",
+    "title": "Sound sources",
+    "sourceHash": "392b6b8f0c972102c4d935247a3e48e33abb8981ac6c0af261a907dca47191a9",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-07",
+    "section": "topic-2",
+    "title": "Electric objects",
+    "sourceHash": "9a9a7abfc56bcde3499d6645f76f7360696b71fb5064abd3f8fb5d2c59ff1f7b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-07",
+    "section": "topic-3",
+    "title": "Magnets",
+    "sourceHash": "9403141cbe305452d956063e61eab8fe741e49908705c7ad0009298f3f123a5f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-08",
+    "section": "topic-1",
+    "title": "Our planet",
+    "sourceHash": "091d40c46c0f2811493f3d8377df40585c9610a247ee45802c1c6b938241bf11",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-08",
+    "section": "topic-2",
+    "title": "Land and care",
+    "sourceHash": "630b6824cb508e85d844dad7c7fd763fcebbead849a6a8fdbafb5f8d403eb068",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "science",
+    "unit": "science-08",
+    "section": "topic-3",
+    "title": "A star that warms Earth",
+    "sourceHash": "caa1284d2e5455dccc9579132011eff6881ff1236fd9dab4d52cb71f167a0c25",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "instructional-pashto"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-01-listen",
+    "section": "spoken-directions",
+    "title": "Hear the action",
+    "sourceHash": "9d5a1d688b08c9b496bf40c9aca86a805fec82a4ea840fb24588333612b54f70",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-01-listen",
+    "section": "turns-and-introductions",
+    "title": "Introduce yourself and respond",
+    "sourceHash": "3b330839814c70db42874966d41058eb2ed7bf6e2787aac917337db554d3ae8d",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-02-first-letters",
+    "section": "read-the-row",
+    "title": "Read from the right",
+    "sourceHash": "9ff7fef89852be6ac100fafc05eb71076f10c97dfbb5c96277592debfe41187c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-02-first-letters",
+    "section": "write-the-dots",
+    "title": "Draw and check the dots",
+    "sourceHash": "89b53e46fe6494e9b320a3f6f73006bae027cfd01715a2a5c58be185ea2a3a3b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-03-later-letters",
+    "section": "middle-groups",
+    "title": "Compare the middle letter groups",
+    "sourceHash": "241d0c0d7949293e1c531b7d6481c708b5f4f2c153b634c71095e27d2a81b634",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-03-later-letters",
+    "section": "last-letters",
+    "title": "Recognize the last letters",
+    "sourceHash": "950c7905e28bf6eaa015929d2bda74ea2a6b5034ee2c78f86ea633da1e8d1739",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-04-joining",
+    "section": "joined-shapes",
+    "title": "Follow the join",
+    "sourceHash": "498c6d14f3d4f5d8100cf904fcf2bcb47b188ebba147410ee10426193ceedccc",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-04-joining",
+    "section": "broken-joins",
+    "title": "Leave a joining break",
+    "sourceHash": "ad0b0e852dc70f5dc4a6af8c65c60a54f4c3766378817068acc97308a378311b",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-05-vowels",
+    "section": "vowel-marks",
+    "title": "Find the vowel mark",
+    "sourceHash": "1474cbe045e5775f7f33a127ae9849b9ace29dcaa3ebdba879f060e8d5f61dc6",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-05-vowels",
+    "section": "heavy-sounds",
+    "title": "Hear the extra air",
+    "sourceHash": "aa639a5feca5c1df7daf6ccabe3a89cd403b93e021ab33a47607f250ee5f1e1f",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-06-blend",
+    "section": "blend-and-point",
+    "title": "Blend sounds and look for known words",
+    "sourceHash": "258e72e4bb975220f577f5fc5494ddb3f02497995e7ef47e8410b8c4f5bbbaa5",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-06-blend",
+    "section": "notice-special-forms",
+    "title": "Listen to the special spellings",
+    "sourceHash": "5a08f7e6d08612cba54b5745b6323c20028f6bb1237ffdda4190f1e3394922d2",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-07-word-meanings",
+    "section": "one-many",
+    "title": "Change one to many",
+    "sourceHash": "ab4e7523a924ded5cce3963fec932e26f471f103ada9490375840779ba6e55fd",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-07-word-meanings",
+    "section": "opposite-clues",
+    "title": "Use clues and opposites",
+    "sourceHash": "6471589bf4d1f9a4f6e30ed90263a0f2c454ff62d8e5a30ebe0316be45a5db37",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-08-sentences",
+    "section": "name-action",
+    "title": "Say who and what happens",
+    "sourceHash": "2ed37dfeb8480a475ca266fdbc4e0fbc939ee7cf1b76e6ec924ae6c44b20f02c",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-08-sentences",
+    "section": "end-marks",
+    "title": "Choose the mark at the end",
+    "sourceHash": "10ac3735ea4d2db7f0f0001e81a86eca8582ffaac7511ec679c851ea94ac5f53",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-09-picture-story",
+    "section": "picture-clues",
+    "title": "Find the picture clue",
+    "sourceHash": "29dc9c156c74d16acc98d57911e1afe8afb46d433e084cc0013935043948ff88",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-09-picture-story",
+    "section": "story-order",
+    "title": "Put the events in order",
+    "sourceHash": "d8a5fc5e18efd425031d6931c7a0be7a5e6c9f4a96c4741fb97cd9b1218b1dc8",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "draft-ready-for-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-10-read-aloud",
+    "section": "poem",
+    "title": "Hear the sound at the end",
+    "sourceHash": "eba992e64f2e29fc437ffbe6d6d88587e950d54db2f8a95f38e4f3765863f5e1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-10-read-aloud",
+    "section": "prose",
+    "title": "Read a short account",
+    "sourceHash": "15141307708c059ec4021d982e0cd00dd214537d2fe7ca6ced0737ac2899d305",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-10-read-aloud",
+    "section": "riddle",
+    "title": "Solve a little riddle",
+    "sourceHash": "7d2a9621c7d76e6bf365749a77eddbab71d63801a5b3eb52496da112af5ea1cb",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-11-signs-and-numbers",
+    "section": "signs",
+    "title": "Read a sign",
+    "sourceHash": "29b6de0fcfbacfbb1aee0181882203eab2a108f1c0d25d08c079d23b96cad2a2",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-11-signs-and-numbers",
+    "section": "number-words",
+    "title": "Link the digit and the word",
+    "sourceHash": "3b65a7b9c7ae9d32303a93286ca98d9029fa4464a73c11e2aa9b66fa67d4c784",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-11-signs-and-numbers",
+    "section": "context",
+    "title": "Read familiar words in context",
+    "sourceHash": "43a19242a2aacec6b180a9c60cf4c517b786387e488534cdf4013d2b57e4e888",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-12-write-and-share",
+    "section": "time",
+    "title": "Say when it happened",
+    "sourceHash": "2cd870f0d9e33c67e4093be777a7fdd00e46fb7b946e770d31957ad523ddb6de",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-12-write-and-share",
+    "section": "draft",
+    "title": "Draft and check",
+    "sourceHash": "e60478725debdadb04c58275bb322ec36f19480cb9920c579d1de93fedb468d1",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  },
+  {
+    "subject": "urdu",
+    "unit": "urdu-12-write-and-share",
+    "section": "longer-reading",
+    "title": "Read a longer story",
+    "sourceHash": "73f5931b0cd8d3f817128bbf47bf1138a34227b925f07e7f7c86399ad61760dd",
+    "hasPashtoPresentation": true,
+    "reviewStatus": "pending-native-review",
+    "contentKind": "language-lesson-check-target-material"
+  }
+]

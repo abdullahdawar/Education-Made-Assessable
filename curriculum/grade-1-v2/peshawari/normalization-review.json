@@ -1,0 +1,122 @@
+[
+  {
+    "subject": "islamiyat",
+    "unit": "daily-words",
+    "section": "topic-2",
+    "sourceHash": "578112e7a90e2d6a7cc091100b22a6ac2b2785e94168c9dcbc4292f1aa26dff9",
+    "status": "qualified-review-required",
+    "reason": "Separate Arabic expressions and the declaration from spoken Pashto. Retain the exact written Arabic and arrange a qualified pronunciation check."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "dua-for-learning",
+    "section": "topic-1",
+    "sourceHash": "59230a8ee6e75962f7b3466e8cf8bbb2aaaffe3e9f672b4fd69ba853afbdbd59",
+    "status": "qualified-review-required",
+    "reason": "Preserve the exact Quranic quotation and Taha 20:114 citation on screen. Separate recitation for a qualified reviewer."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "prophets",
+    "section": "topic-1",
+    "sourceHash": "5fd7ee1451ef9859e272a1b8511c02663c8df15885b301d3c039b9caf07bd8b0",
+    "status": "qualified-review-required",
+    "reason": "Retain the written honorific and verify how the spoken Pashto narration should present it with a qualified reviewer."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "seerah",
+    "section": "topic-1",
+    "sourceHash": "237b574e936b7f877c5a2de3dc5b2e7c967c9e2b80b150bd1e39c8b06343849c",
+    "status": "qualified-review-required",
+    "reason": "Retain the written honorific and verify how the spoken Pashto narration should present it with a qualified reviewer."
+  },
+  {
+    "subject": "islamiyat",
+    "unit": "cleanliness",
+    "section": "topic-1",
+    "sourceHash": "cb8c7080ad333fa92fefee808b4065243ca937101a5746f394a0207d544bd76f",
+    "status": "qualified-review-required",
+    "reason": "Retain Sahih Muslim 223 and verify the citation and spoken number with a qualified reviewer."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "number-names",
+    "section": "lesson-2",
+    "sourceHash": "4140d9820bd6c4649a6bec3fdae3145b7444da5e02501694efedf043bc5c1352",
+    "status": "draft-passes-normalization",
+    "pashto": "د لوبې د مکعب ټکو ته وګورئ. په څلورو کونجونو کې څلور ټکي دي. په منځ کې یو ټکی دی. ټول پنځه شول. په لس خانو کې لومړی کتار پنځه ټکي لري. بل کتار درې ټکي لري. یو په یو شمېرلو ته اړتیا نشته. پنځه او درې اته دي.\n\nد لسو خانو چوکاټ رسم کړئ. دواړه کتارونه ډک کړئ. څو ټکي وینئ؟ ووایئ چې څنګه پوه شوئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-06",
+    "section": "lesson-1",
+    "sourceHash": "1e6803c30427daf7889d80a1bffb57f27a89fc1b242ad8456f9182338ce1c71d",
+    "status": "draft-passes-normalization",
+    "pashto": "دوه ډلې یو ځای لس جوړوي. د لسو خانو په چوکاټ کې دانې کېږدئ. وګورئ چې څو خانې تشې دي. تشې خانې ډکې کړئ چې دانې لس شي.\n\nپه لومړي کتار کې پنځه دانې دي. په دویم کتار کې دوه دانې دي او درې خانې تشې دي. اووه دانې او درې تشې خانې ټول لس ځایونه دي.\n\nشپږ ټکي په چوکاټ کې رسم کړئ. وښيئ چې نورې خانې څنګه ډکوئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-06",
+    "section": "lesson-3",
+    "sourceHash": "779eaf3e72b36c7184abe59193252b6d74a94165af5a065a0bb0e78b1b04cc75",
+    "status": "draft-passes-normalization",
+    "pashto": "له جمع یا کمولو مخکې ووایئ چې ځواب به څه ته نږدې وي. بیا په دانو یا د شمېرې پر کرښه سم حساب وکړئ. وګورئ چې ځواب مو له اټکل سره څنګه دی.\n\nاته جمع درې لس ته نږدې دي. له درې دانې دوه ورزیاتې کړئ چې لس شي. بیا وروستۍ دانه ورزیاته کړئ. سم ځواب یوولس دی. له دیارلسو درې کم کړئ. سم ځواب لس دی.\n\nاټکل وکړئ چې له اتلسو اووه کم شي، څو پاتې کېږي. بیا سم حساب وکړئ او له اټکل سره یې پرتله کړئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-1",
+    "sourceHash": "0b08391d5a59b593904fb471b0b7255979e3ca88ef544ae733665f2c2f0d838f",
+    "status": "draft-passes-normalization",
+    "pashto": "یو بشپړ شی په دوو برخو ووېشئ. که دواړه برخې یو شان لویې وي، وېش برابر دی. کاغذ قات کړئ، یا یوه برخه پر بلې کېږدئ.\n\nد څلورو خانو پټه وګورئ. دوه خانې په یو لوري او دوه په بل لوري دي. دواړه برخې برابرې دي. که یو لوري ته یوه خانه وي او بل لوري ته درې وي، برخې برابرې نه دي.\n\nمستطیل رسم کړئ. یو برابر او یو نابرابر وېش پکې وښيئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-07",
+    "section": "lesson-4",
+    "sourceHash": "ec416da3561613c0a055a14015109734bf5e5245c4a1f4c867518e016aadcbd8",
+    "status": "draft-passes-normalization",
+    "pashto": "دوې نیمایي چې د یوه شي وي، یو ځای یې کړئ. څنډې سره برابرې کړئ. له دوو نیمایي برخو بېرته هماغه بشپړ شی جوړېږي.\n\nپه هره نیمه پټه کې دوه خانې دي. دواړه پټې چې یو ځای کړئ، د څلورو خانو پټه جوړېږي.\n\nکاغذي پټه قات کړئ او پر کرښه یې ووېشئ. دواړه نیمایي سره یو ځای کړئ او بشپړه پټه رسم کړئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-08",
+    "section": "lesson-1",
+    "sourceHash": "a73ad030360357b6098a594ce944f3d264d54962edb9851c55455ae544b0f2e0",
+    "status": "draft-passes-normalization",
+    "pashto": "په پاکستان کې پیسې په روپیو حسابوو. سکه له فلزه وي. نوټ چاپ شوی وي. پر سکه او نوټ لیکل شوی شمېر ولولئ. یوازې رنګ او بڼه مه ګورئ. له یوه مشر سره د دواړو مخونه وګورئ یا د ټولګي انځورونه وکاروئ.\n\nد یوې، دوو، پنځو او لسو روپیو سکې وګورئ. د لسو، شلو او پنځوسو روپیو نوټونه هم وګورئ. د لسو روپیو سکه او د لسو روپیو نوټ بېلې بڼې لري، خو ارزښت یې یو شان دی.\n\nپر انځور یا سکه شمېر پیدا کړئ. ووایئ چې سکه ده که نوټ او څو روپۍ پرې لیکل شوې دي."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-11",
+    "section": "lesson-4",
+    "sourceHash": "8603085115b60c2c951581ab09b943cc76e2d0f87fa543531d8d2b27b95c99f0",
+    "status": "draft-passes-normalization",
+    "pashto": "د اندازه کولو لپاره سم شی وټاکئ. د اوږدوالي لپاره خط کش واخلئ. د کتلې لپاره تله واخلئ. د لوښي د ځای معلومولو لپاره نښه لرونکی لوښی واخلئ. تودوخه په ترمامیتر معلوموو. له مشر سره د وسایلو نښې وګورئ.\n\nپر خط کش صفر، یو، دوه او درې لیدلی شئ. پر نښه لرونکي لوښي هم دا شمېرې لیدلی شئ. د خط کش نښې اوږدوالی ښيي. د لوښي نښې ښيي چې څومره اوبه پکې دي.\n\nووایئ د پنسل اوږدوالی، د مېوې کتله، د لوښي ظرفیت او د خونې تودوخه په څه معلوموئ."
+  },
+  {
+    "subject": "mathematics",
+    "unit": "maths-12",
+    "section": "lesson-3",
+    "sourceHash": "915b3ecc6a676d797977d14187d3760d37f3dc46549d6f7248f2e7c341b564c5",
+    "status": "draft-passes-normalization",
+    "pashto": "د ساعت اوږده ستنه دقیقې ښيي. په پوره ساعت کې دا ستنه پر دولسو وي. لنډه ستنه ساعت ښيي. په نیم ساعت کې اوږده ستنه پر شپږو وي. لنډه د دوو شمیرو په منځ کې وي.\n\nپه درې بجو کې لنډه ستنه پر درې وي او اوږده پر دولسو وي. په درې نیمو بجو کې لنډه ستنه د درې او څلورو په منځ کې وي او اوږده پر شپږو وي.\n\nکاغذي ساعت جوړ کړئ. دواړه ستنې وخوځوئ. لومړی پنځه بجې وښيئ، بیا پنځه نیمې بجې."
+  },
+  {
+    "subject": "pakistan-studies",
+    "unit": "pakistan-and-flag",
+    "section": "topic-1",
+    "sourceHash": "14d6b9f05cd3bf9fe0403b9290b5707ffc6e86bb543d694c489a9822235027a7",
+    "status": "draft-passes-normalization",
+    "pashto": "پاکستان د سویلي اسیا یو هېواد دی. رسمي نوم یې د پاکستان اسلامي جمهوریت دی. پاکستان په نولس سوه اووه څلوېښتم کال کې خپلواک شو. هر کال د اګست په څوارلسمه د خپلواکۍ ورځ لمانځو. هر هېواد خپل بیرغ لري. چې بیرغ پورته کېږي، په درناوي ارام ودرېږه.\n\nد خپل هېواد نوم ووایه. د اګست څوارلسمه په جنتري کې نښه کړه."
+  },
+  {
+    "subject": "science",
+    "unit": "science-06",
+    "section": "topic-1",
+    "sourceHash": "0b586fa8866c6de83bc751d5f52a7d49a48edcdf31a02b1020d929ead23948b8",
+    "status": "draft-passes-normalization",
+    "pashto": "د کارک ټوټه او ډبره په اوبو کې څه کوي؟ لومړی اټکل وکړئ. ولیکئ یا رسم کړئ چې هر یو به د اوبو پر سر پاتې شي که لاندې به لاړ شي. بیا دواړه په هماغه کاسه کې وازمویئ. په کاسه کې لږې اوبه واچوئ."
+  }
+]

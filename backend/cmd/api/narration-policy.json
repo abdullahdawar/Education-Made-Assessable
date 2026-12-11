@@ -1,0 +1,9 @@
+{
+  "mathematics": ["en", "ps"],
+  "english": ["en"],
+  "science": ["en", "ps"],
+  "urdu": ["ur"],
+  "pakistan-studies": ["en", "ps"],
+  "islamiyat": ["en", "ps"],
+  "computer-science": ["en", "ps"]
+}

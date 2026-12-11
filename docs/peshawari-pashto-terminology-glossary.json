@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": 1,
+  "language": "ps",
+  "targetVariety": "Peshawar / north-eastern Yusufzai reference",
+  "references": {
+    "grammar": "https://eric.ed.gov/?id=ED399825",
+    "dialect": "https://onlinelibrary.wiley.com/doi/10.1111/1467-968X.12293",
+    "textbooks": "https://tbb.kp.gov.pk/",
+    "academy": "https://www.uop.edu.pk/departments/pashto-academy"
+  },
+  "entries": [
+    {
+      "subject": "count",
+      "englishSourceTerm": "count verb",
+      "existingPashtoTranslation": "شمېرل",
+      "preferredPeshawariPashto": "شمېرل",
+      "alternatives": [
+        "حساب کول"
+      ],
+      "pronunciationGuidance": "Keep ش /ʃ/ distinct from ښ.",
+      "examplePashto": "دانې یو په یو وشمېرئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "دانې یوه یوه وشمېرئ.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "number",
+      "existingPashtoTranslation": "شمېره",
+      "preferredPeshawariPashto": "عدد",
+      "alternatives": [
+        "شمېره",
+        "شمېر"
+      ],
+      "pronunciationGuidance": "Keep the mid vowel in شمېر and the two syllables of عدد.",
+      "examplePashto": "وروستی عدد د ټولو دانو شمېر ښيي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "zero",
+      "existingPashtoTranslation": "۰",
+      "preferredPeshawariPashto": "صفر",
+      "alternatives": [
+        "هېڅ",
+        "تش"
+      ],
+      "pronunciationGuidance": "Teach صفر as a number and هېڅ as its contextual meaning.",
+      "examplePashto": "چې یوه دانه هم نه وي، صفر لیکو.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "one",
+      "existingPashtoTranslation": "یو",
+      "preferredPeshawariPashto": "یو",
+      "alternatives": [
+        "یوه (feminine)"
+      ],
+      "pronunciationGuidance": "Check noun agreement and the vowel with a reviewer.",
+      "examplePashto": "یوه دانه کېږدئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "two",
+      "existingPashtoTranslation": "دوه",
+      "preferredPeshawariPashto": "دوه",
+      "alternatives": [
+        "دواړه (both)"
+      ],
+      "pronunciationGuidance": "Review final ه and avoid conflating two with both.",
+      "examplePashto": "دوه پنسلونه راواخلئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "three",
+      "existingPashtoTranslation": "درې",
+      "preferredPeshawariPashto": "درې",
+      "alternatives": [
+        "درېیم (ordinal)"
+      ],
+      "pronunciationGuidance": "Keep final ې distinct from ي.",
+      "examplePashto": "درې ټکي رسم کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "four",
+      "existingPashtoTranslation": "څلور",
+      "preferredPeshawariPashto": "څلور",
+      "alternatives": [
+        "څلورم (ordinal)"
+      ],
+      "pronunciationGuidance": "Confirm the local pronunciation of څ in connected speech.",
+      "examplePashto": "څلور دانې مې وشمېرلې.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "count",
+      "englishSourceTerm": "counter",
+      "existingPashtoTranslation": "د شمېرلو دانې",
+      "preferredPeshawariPashto": "دانه",
+      "alternatives": [
+        "د شمېرلو ټوټه"
+      ],
+      "pronunciationGuidance": "Check stress and plural دانې in context.",
+      "examplePashto": "شپږ دانې پر مېز کېږدئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "هرې دانې ته یو ځل ګوته ونیسئ.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "math",
+      "englishSourceTerm": "addition",
+      "existingPashtoTranslation": "جمع",
+      "preferredPeshawariPashto": "جمع",
+      "alternatives": [
+        "یو ځای کول",
+        "ورزیاتول"
+      ],
+      "pronunciationGuidance": "Ask for the local classroom vowel pattern in جمع.",
+      "examplePashto": "دوه ډلې یو ځای کړئ او جمع یې کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "دوه ډلې سره یو ځای کړئ. دې ته جمع وايي.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "math",
+      "englishSourceTerm": "subtraction",
+      "existingPashtoTranslation": "کمول",
+      "preferredPeshawariPashto": "کمول",
+      "alternatives": [
+        "تفریق"
+      ],
+      "pronunciationGuidance": "Introduce the school term alongside the action.",
+      "examplePashto": "له اوو نه دوه کم کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "څو دانې لرې کړئ. پاتې دانې وشمېرئ. دې حساب ته تفریق وايي.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "math",
+      "englishSourceTerm": "difference",
+      "existingPashtoTranslation": "توپیر",
+      "preferredPeshawariPashto": "توپیر",
+      "alternatives": [
+        "فرق"
+      ],
+      "pronunciationGuidance": "Have the reviewer compare both in an equation context.",
+      "examplePashto": "توپیر دوه دی.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "math",
+      "englishSourceTerm": "equal",
+      "existingPashtoTranslation": "برابر",
+      "preferredPeshawariPashto": "برابر",
+      "alternatives": [
+        "یو شان"
+      ],
+      "pronunciationGuidance": "Use برابر for equal quantities.",
+      "examplePashto": "دواړه ډلې برابرې دي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "triangle",
+      "existingPashtoTranslation": "مثلث",
+      "preferredPeshawariPashto": "مثلث",
+      "alternatives": [
+        "درې اړخیز شکل"
+      ],
+      "pronunciationGuidance": "Say the term at natural classroom pace.",
+      "examplePashto": "مثلث درې نېغ اړخونه لري.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "square",
+      "existingPashtoTranslation": "مربع",
+      "preferredPeshawariPashto": "مربع",
+      "alternatives": [
+        "څلور برابر اړخونه لرونکی شکل"
+      ],
+      "pronunciationGuidance": "Check the borrowed word in a complete sentence.",
+      "examplePashto": "مربع څلور برابر نېغ اړخونه لري.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "circle",
+      "existingPashtoTranslation": "دایره",
+      "preferredPeshawariPashto": "دایره",
+      "alternatives": [
+        "ګرد شکل"
+      ],
+      "pronunciationGuidance": "Use ګرد shape description alongside the geometry term.",
+      "examplePashto": "د دایرې څنډه ګرده ده.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "edge",
+      "existingPashtoTranslation": "څنډه",
+      "preferredPeshawariPashto": "څنډه",
+      "alternatives": [
+        "غاړه"
+      ],
+      "pronunciationGuidance": "Check څ and retroflex ړ in غاړه.",
+      "examplePashto": "پر څنډه ګوته راچاپېره کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "length",
+      "existingPashtoTranslation": "اوږدوالی",
+      "preferredPeshawariPashto": "اوږدوالی",
+      "alternatives": [
+        "اوږدوالی اندازه کول"
+      ],
+      "pronunciationGuidance": "Listen for the local realization of ږ in اوږد.",
+      "examplePashto": "د پنسل اوږدوالی اندازه کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "shapes",
+      "englishSourceTerm": "measure",
+      "existingPashtoTranslation": "اندازه کول",
+      "preferredPeshawariPashto": "اندازه کول",
+      "alternatives": [
+        "اندازه اخیستل"
+      ],
+      "pronunciationGuidance": "Keep taking an estimate distinct from measuring.",
+      "examplePashto": "د مېز اوږدوالی اندازه کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "living things",
+      "existingPashtoTranslation": "ژوندي موجودات",
+      "preferredPeshawariPashto": "ژوندي شیان",
+      "alternatives": [
+        "ژوندي موجودات"
+      ],
+      "pronunciationGuidance": "ډول and stress to be checked in full sentences.",
+      "examplePashto": "وزه او بوټی ژوندي شیان دي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "وزه، انسان او بوټی ژوندي دي.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "animal",
+      "existingPashtoTranslation": "حیوان",
+      "preferredPeshawariPashto": "حیوان",
+      "alternatives": [
+        "ځناور"
+      ],
+      "pronunciationGuidance": "Use the formal category for people and other animals where scientifically required.",
+      "examplePashto": "حیوانات هوا او اوبو ته اړتیا لري.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "goat",
+      "existingPashtoTranslation": "وزه",
+      "preferredPeshawariPashto": "وزه",
+      "alternatives": [
+        "بزه (review regional usage)"
+      ],
+      "pronunciationGuidance": "Check word-initial vowel and plural وزې.",
+      "examplePashto": "وزه اوبه څښي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "plant",
+      "existingPashtoTranslation": "بوټی",
+      "preferredPeshawariPashto": "بوټی",
+      "alternatives": [
+        "نبات"
+      ],
+      "pronunciationGuidance": "Check retroflex ټ and final ی.",
+      "examplePashto": "دا بوټی ګل لري.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "root",
+      "existingPashtoTranslation": "ریښې",
+      "preferredPeshawariPashto": "ریښه",
+      "alternatives": [
+        "جرړه"
+      ],
+      "pronunciationGuidance": "Check north-eastern ښ, generally /x/ in this environment.",
+      "examplePashto": "ریښه اوبه اخلي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ریښې بوټی په خاوره کې ټینګ ساتي. له خاورې اوبه اخلي.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "stem",
+      "existingPashtoTranslation": "ډنډر",
+      "preferredPeshawariPashto": "ډنډر",
+      "alternatives": [
+        "تنه (depending on plant)"
+      ],
+      "pronunciationGuidance": "Keep the retroflex stop and check locally preferred wording.",
+      "examplePashto": "ډنډر پاڼې اوچتې نیسي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ډنډر پاڼې او ګلونه پورته نیسي.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "leaf",
+      "existingPashtoTranslation": "پاڼې",
+      "preferredPeshawariPashto": "پاڼه",
+      "alternatives": [
+        "پته (verify meaning and usage)"
+      ],
+      "pronunciationGuidance": "Keep retroflex ڼ.",
+      "examplePashto": "پاڼه پر ډنډر ده.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "push",
+      "existingPashtoTranslation": "ټېل",
+      "preferredPeshawariPashto": "ټېل ورکول",
+      "alternatives": [
+        "ټیل ورکول (spelling to review)"
+      ],
+      "pronunciationGuidance": "Confirm the retroflex ټ and vowel.",
+      "examplePashto": "موټر ته ټېل ورکړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "force",
+      "existingPashtoTranslation": "قوه",
+      "preferredPeshawariPashto": "قوه",
+      "alternatives": [
+        "ځواک (explain sense)"
+      ],
+      "pronunciationGuidance": "Keep the classroom term tied to push and pull.",
+      "examplePashto": "ټېل ورکول د قوې یوه بېلګه ده.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "ټېل ورکول قوه ده. ځان ته راکاږل هم قوه ده.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "body",
+      "englishSourceTerm": "nose",
+      "existingPashtoTranslation": "پوزه",
+      "preferredPeshawariPashto": "پوزه",
+      "alternatives": [],
+      "pronunciationGuidance": "Check long vowel and vowel endings.",
+      "examplePashto": "په پوزه بوی پېژنو.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "body",
+      "englishSourceTerm": "hand",
+      "existingPashtoTranslation": "لاس",
+      "preferredPeshawariPashto": "لاس",
+      "alternatives": [],
+      "pronunciationGuidance": "Test لاس and plural لاسونه in phrases.",
+      "examplePashto": "خپل لاس پورته کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "body",
+      "englishSourceTerm": "ear",
+      "existingPashtoTranslation": "غوږ",
+      "preferredPeshawariPashto": "غوږ",
+      "alternatives": [],
+      "pronunciationGuidance": "Listen for ږ, commonly /g/ in north-eastern speech.",
+      "examplePashto": "په غوږونو غږ اورو.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "objects",
+      "englishSourceTerm": "pencil",
+      "existingPashtoTranslation": "پنسل",
+      "preferredPeshawariPashto": "پنسل",
+      "alternatives": [],
+      "pronunciationGuidance": "Check the unstressed vowels of the loanword.",
+      "examplePashto": "پنسل او کاغذ راواخلئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "objects",
+      "englishSourceTerm": "paper",
+      "existingPashtoTranslation": "کاغذ",
+      "preferredPeshawariPashto": "کاغذ",
+      "alternatives": [
+        "پاڼه (sheet)"
+      ],
+      "pronunciationGuidance": "Distinguish paper as material from a sheet.",
+      "examplePashto": "پر کاغذ ټکي رسم کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "classroom",
+      "englishSourceTerm": "school",
+      "existingPashtoTranslation": "ښوونځی",
+      "preferredPeshawariPashto": "ښوونځی",
+      "alternatives": [
+        "سکول"
+      ],
+      "pronunciationGuidance": "Check ښ and ځ in the full word.",
+      "examplePashto": "سبا به ښوونځي ته ځو.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "classroom",
+      "englishSourceTerm": "teacher",
+      "existingPashtoTranslation": "ښوونکی",
+      "preferredPeshawariPashto": "ښوونکی",
+      "alternatives": [
+        "استاد",
+        "استاده"
+      ],
+      "pronunciationGuidance": "Review local preference and appropriate form of address.",
+      "examplePashto": "له ښوونکي نه پوښتنه وکړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "classroom",
+      "englishSourceTerm": "row",
+      "existingPashtoTranslation": "لیکه",
+      "preferredPeshawariPashto": "کتار",
+      "alternatives": [
+        "لیکه"
+      ],
+      "pronunciationGuidance": "Use لیکه for a drawn line where needed.",
+      "examplePashto": "درې دانې په یوه کتار کې کېږدئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "community",
+      "englishSourceTerm": "family",
+      "existingPashtoTranslation": "کورنۍ",
+      "preferredPeshawariPashto": "کورنۍ",
+      "alternatives": [
+        "د کور خلک"
+      ],
+      "pronunciationGuidance": "Distinguish final ۍ from ی.",
+      "examplePashto": "د خپلې کورنۍ په اړه یوه خبره وکړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "community",
+      "englishSourceTerm": "neighbourhood",
+      "existingPashtoTranslation": "ګاونډ",
+      "preferredPeshawariPashto": "ګاونډ",
+      "alternatives": [
+        "محله (where familiar)"
+      ],
+      "pronunciationGuidance": "Check the retroflex ending and everyday register.",
+      "examplePashto": "په ګاونډ کې یو دوکان شته.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "خلک چې یو بل ته نږدې اوسېږي، دا یې ګاونډ دی.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "geography",
+      "englishSourceTerm": "picture map",
+      "existingPashtoTranslation": "انځوریزه نقشه",
+      "preferredPeshawariPashto": "نقشه",
+      "alternatives": [
+        "د ځایونو نقشه"
+      ],
+      "pronunciationGuidance": "Narrate that this is an overhead depiction.",
+      "examplePashto": "په نقشه کې پارک پیدا کړئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "geography",
+      "englishSourceTerm": "street or lane",
+      "existingPashtoTranslation": "کوڅې",
+      "preferredPeshawariPashto": "کوڅه",
+      "alternatives": [
+        "ګلۍ"
+      ],
+      "pronunciationGuidance": "Check څ and choose a term by street size and context.",
+      "examplePashto": "زموږ په کوڅه کې کورونه دي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "religion",
+      "englishSourceTerm": "mosque",
+      "existingPashtoTranslation": "جومات",
+      "preferredPeshawariPashto": "جومات",
+      "alternatives": [
+        "مسجد"
+      ],
+      "pronunciationGuidance": "Review both terms with the Islamiyat educator.",
+      "examplePashto": "جومات د لمانځه ځای دی.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "په جومات کې لمونځ کوو.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "religion",
+      "englishSourceTerm": "prayer",
+      "existingPashtoTranslation": "لمونځ",
+      "preferredPeshawariPashto": "لمونځ",
+      "alternatives": [
+        "نماز (familiar alternative)"
+      ],
+      "pronunciationGuidance": "Review the final ځ in the local variety.",
+      "examplePashto": "خلک د لمانځه لپاره جومات ته ځي.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "religion",
+      "englishSourceTerm": "call to prayer",
+      "existingPashtoTranslation": "اذان",
+      "preferredPeshawariPashto": "اذان",
+      "alternatives": [
+        "د لمانځه بلنه"
+      ],
+      "pronunciationGuidance": "Verify the explanatory pronunciation with an Islamiyat teacher.",
+      "examplePashto": "اذان د لمانځه بلنه ده.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "اذان چې وشي، خلک خبرېږي چې د لمانځه وخت دی.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "computer-science",
+      "englishSourceTerm": "computer",
+      "existingPashtoTranslation": null,
+      "preferredPeshawariPashto": "کمپیوټر",
+      "alternatives": [],
+      "pronunciationGuidance": "Check normal local pronunciation of the loanword.",
+      "examplePashto": "انځور په کمپیوټر کې وګورئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "computer-science",
+      "englishSourceTerm": "keyboard",
+      "existingPashtoTranslation": null,
+      "preferredPeshawariPashto": "کیبورډ",
+      "alternatives": [
+        "د تڼیو تخته (explanation)"
+      ],
+      "pronunciationGuidance": "Check connection between technical name and physical object.",
+      "examplePashto": "پر کیبورډ یوه تڼۍ کېکاږئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "computer-science",
+      "englishSourceTerm": "screen",
+      "existingPashtoTranslation": null,
+      "preferredPeshawariPashto": "سکرین",
+      "alternatives": [
+        "پردې",
+        "صفحه (context to review)"
+      ],
+      "pronunciationGuidance": "Use a phrase that identifies the device display.",
+      "examplePashto": "سکرین ته وګورئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "instruction",
+      "englishSourceTerm": "point to",
+      "existingPashtoTranslation": "ګوته ونیسئ",
+      "preferredPeshawariPashto": "ګوته ونیسئ",
+      "alternatives": [
+        "په ګوته یې وښایئ"
+      ],
+      "pronunciationGuidance": "Pause after the action if a child must respond.",
+      "examplePashto": "هغه شکل ته ګوته ونیسئ چې درې اړخونه لري.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending",
+      "grade1PlainLanguageExample": "هرې دانې ته یو ځل ګوته ونیسئ.",
+      "grade1WordingStatus": "pending vocabulary review"
+    },
+    {
+      "subject": "instruction",
+      "englishSourceTerm": "read aloud",
+      "existingPashtoTranslation": "په غږ ولولئ",
+      "preferredPeshawariPashto": "په لوړ غږ ولولئ",
+      "alternatives": [
+        "په څرګند غږ ولولئ"
+      ],
+      "pronunciationGuidance": "Teach audibility without asking children to shout.",
+      "examplePashto": "جمله په لوړ غږ ولولئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "assessment",
+      "englishSourceTerm": "choose",
+      "existingPashtoTranslation": "وټاکئ",
+      "preferredPeshawariPashto": "وټاکئ",
+      "alternatives": [
+        "غوره کړئ"
+      ],
+      "pronunciationGuidance": "Keep the command singular in meaning when one response is required.",
+      "examplePashto": "یو ځواب وټاکئ.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "assessment",
+      "englishSourceTerm": "explain",
+      "existingPashtoTranslation": "تشریح کړئ",
+      "preferredPeshawariPashto": "ووایئ چې ولې",
+      "alternatives": [
+        "تشریح یې کړئ"
+      ],
+      "pronunciationGuidance": "Use ووایئ چې ولې when the goal is reasoning aloud.",
+      "examplePashto": "ووایئ چې ولې شمېر هماغسې پاتې دی.",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "assessment",
+      "englishSourceTerm": "how many more",
+      "existingPashtoTranslation": "څو ډېر",
+      "preferredPeshawariPashto": "څو زیات",
+      "alternatives": [
+        "څو ډېر دي"
+      ],
+      "pronunciationGuidance": "Keep comparison rather than asking for the larger total.",
+      "examplePashto": "په غټه ډله کې څو دانې زیاتې دي؟",
+      "references": [
+        "grammar",
+        "dialect",
+        "textbooks"
+      ],
+      "sourceScope": "EMA usage or proposed classroom wording. References guide comparison. Exact local usage needs educator attestation.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "beak",
+      "existingPashtoTranslation": "مښوکه",
+      "preferredPeshawariPashto": "مښوکه",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "چرګه مښوکه لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "feathers",
+      "existingPashtoTranslation": "بڼکې",
+      "preferredPeshawariPashto": "بڼکې",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "چرګه او کوتره دواړه بڼکې لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "fish scales",
+      "existingPashtoTranslation": "فلسونه",
+      "preferredPeshawariPashto": "فلسونه",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "کارپ فلسونه لري.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "swimming fin",
+      "existingPashtoTranslation": "د لامبو پَر",
+      "preferredPeshawariPashto": "د لامبو پَر",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "په شکل کې ۳ د کارپ د لامبو پَر ښيي.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "body covering",
+      "existingPashtoTranslation": "د بدن پوښ",
+      "preferredPeshawariPashto": "د بدن پوښ",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "په هر انځور کې د بدن پوښ ته ځیر شئ.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    },
+    {
+      "subject": "science",
+      "englishSourceTerm": "observation",
+      "existingPashtoTranslation": "مشاهده",
+      "preferredPeshawariPashto": "مشاهده",
+      "alternatives": [],
+      "pronunciationGuidance": "Confirm with a native educator before narration.",
+      "examplePashto": "هغه څه چې په ځیر کتلو سره یې وینئ، مشاهده ده.",
+      "references": [],
+      "sourceScope": "Grade 2 Science Unit 1 draft classroom usage.",
+      "nativeSpeakerApprovalStatus": "pending"
+    }
+  ],
+  "editorialStatus": {
+    "dialect": "owner-approved",
+    "childFacingVocabulary": "draft pending owner review"
+  }
+}
