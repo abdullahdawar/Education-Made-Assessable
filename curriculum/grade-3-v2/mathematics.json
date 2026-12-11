@@ -1,0 +1,405 @@
+{
+  "units": [
+    {
+      "grade": 3,
+      "subject": "mathematics",
+      "slug": "hundreds-tens-and-ones",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Hundreds, tens and ones",
+        "ps": "سلګونه، لسګونه او یوګونه"
+      },
+      "description": {
+        "en": "Build, compare and round numbers through one thousand.",
+        "ps": "تر زرو پورې شمېرې جوړې او پرتله کړئ او نږدې شمېر یې پیدا کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Ni.01",
+          "label": {
+            "en": "Read, write and say numbers through one thousand.",
+            "ps": "تر زرو پورې شمېرې ولولئ، ولیکئ او په خوله یې ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Np.01",
+          "label": {
+            "en": "Explain what each digit is worth in a three-digit number.",
+            "ps": "په درې عددي شمېره کې د هر عدد ارزښت ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Np.03",
+          "label": {
+            "en": "Make, split and regroup hundreds, tens and ones.",
+            "ps": "سلګونه، لسګونه او یوګونه جوړ، جلا او بدل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Np.04",
+          "label": {
+            "en": "Compare and order positive three-digit numbers.",
+            "ps": "درې عددي شمېرې سره پرتله او په ترتیب یې کېږدئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Np.05",
+          "label": {
+            "en": "Round three-digit numbers to the nearest ten and hundred.",
+            "ps": "درې عددي شمېره نږدې لسګون او نږدې سلګون ته یوسئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-build",
+          "label": {
+            "en": "Read and build numbers",
+            "ps": "شمېرې ولولئ او جوړې یې کړئ"
+          },
+          "body": {
+            "en": "Ten tens make one hundred. Four hundreds, zero tens and seven ones make four hundred and seven. Write four in the hundreds place, zero in the tens place and seven in the ones place. The zero keeps the tens place. Without it, the digits would show forty-seven.\n\nOur school has three boxes with one hundred cards in each, two bundles of ten and six loose cards. Add three hundred, twenty and six to get three hundred and twenty-six. Try it with five boxes, no bundles and two loose cards. Then write how you would count one more after nine hundred and ninety-nine.",
+            "ps": "لس لسګونه یو سلګون جوړوي. څلور سلګونه، صفر لسګونه او اووه یوګونه څلور سوه او اووه کېږي. څلور د سلګونو په ځای کې ولیکئ، صفر د لسګونو په ځای او اووه د یوګونو په ځای. صفر د لسګونو ځای ساتي. که صفر لرې کړئ، اووه څلوېښت ترې جوړېږي.\n\nزموږ په ښوونځي کې درې بکسونه دي. په هر بکس کې سل کارتونه دي. دوه د لسو بنډلونه او شپږ جلا کارتونه هم شته. درې سوه، شل او شپږ سره جمع کړئ. درې سوه شپږ ویشت کېږي. اوس پنځه بکسونه، هېڅ بنډل او دوه جلا کارتونه وشمېرئ. بیا ولیکئ چې له نهه سوه نهه نوي نه وروسته کوم شمېر راځي."
+          }
+        },
+        {
+          "id": "exchange-and-order",
+          "label": {
+            "en": "Exchange and compare",
+            "ps": "بدل کړئ او پرتله یې کړئ"
+          },
+          "body": {
+            "en": "Two hundreds, thirteen tens and four ones make three hundred and thirty-four. Trade ten of the thirteen tens for one hundred. Now there are three hundreds, three tens and four ones. The total stays the same. Try trading one hundred back into ten tens.\n\nTo compare four hundred and eighteen with four hundred and eighty-one, look at the hundreds first. They match. Compare one ten with eight tens. One ten is less than eight tens, so four hundred and eighteen is smaller. Looking at the last digit first can give the wrong answer. Order these from smallest to largest: four hundred and eighty, four hundred and eight, and four hundred and eighteen.",
+            "ps": "دوه سلګونه، دیارلس لسګونه او څلور یوګونه درې سوه څلور دېرش کېږي. له دیارلسو لسګونو نه لس واخلئ او په یوه سلګون یې بدل کړئ. اوس درې سلګونه، درې لسګونه او څلور یوګونه دي. ټول شمېر هماغه دی. اوس یو سلګون بېرته په لسو لسګونو بدل کړئ.\n\nڅلور سوه اتلس او څلور سوه یو اتیا سره پرتله کړئ. لومړی سلګونه وګورئ. دواړه یو شان دي. اوس یو لسګون له اتو لسګونو سره پرتله کړئ. یو لسګون کم دی، نو څلور سوه اتلس کوچنی شمېر دی. که لومړی وروستی عدد وګورئ، ځواب مو غلطېدای شي. دا شمېرې له کوچنۍ نه تر لویې پورې کېږدئ: څلور سوه اتیا، څلور سوه اته او څلور سوه اتلس."
+          }
+        },
+        {
+          "id": "round-and-explain",
+          "label": {
+            "en": "Round and explain",
+            "ps": "نږدې شمېر پیدا کړئ او دلیل ووایئ"
+          },
+          "body": {
+            "en": "On a number line, three hundred and forty-six sits between three hundred and forty and three hundred and fifty. It is six steps from the lower ten and four steps from the higher ten. The higher ten is nearer. For rounding to hundreds, the same number sits between three hundred and four hundred. Three hundred is nearer. The rounding unit matters.\n\nThe school needs about five hundred cups for a fair. It has four hundred and ninety-five. Round that count to the nearest ten. The count is halfway between four hundred and ninety and five hundred; when the two distances are equal, round up. Keep the exact count when checking whether every child can get a cup. On your own, round six hundred and sixty-two to tens and hundreds and show the endpoints both times.",
+            "ps": "د شمیرو پر کرښه درې سوه شپږ څلوېښت د درې سوه څلوېښت او درې سوه پنځوس تر منځ دی. له ټیټ لسګون نه شپږ قدمه او له لوړ لسګون نه څلور قدمه لرې دی. لوړ لسګون نږدې دی. که نږدې سلګون غواړئ، همدا شمېر د درې سوه او څلور سوه تر منځ دی. درې سوه نږدې دی. وګورئ چې پوښتنه نږدې لسګون غواړي او که سلګون.\n\nښوونځي ته د مېلې لپاره شاوخوا پنځه سوه پیالې پکار دي. څلور سوه پنځه نوي پیالې لري. نږدې لسګون پیدا کړئ. شمېر د څلور سوه نوي او پنځه سوه په منځ کې برابر دی. چې واټن برابر وي، لوی لسګون واخلئ. که ګورئ چې هر ماشوم ته پیاله رسېږي، سم شمېر وکاروئ. اوس د شپږ سوه دوه شپېتو نږدې لسګون او نږدې سلګون پیدا کړئ. دواړه سرونه وښیئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "place-value-laboratory",
+          "type": "sequencing",
+          "title": {
+            "en": "Place Value Laboratory",
+            "ps": "د شمیرو کارځای"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build 407. Select hundreds, tens and ones in that order.",
+                "ps": "۴۰۷ جوړ کړئ. لومړی سلګونه، بیا لسګونه او بیا یوګونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "0 tens",
+                    "ps": "۰ لسګونه"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "7 ones",
+                    "ps": "۷ یوګونه"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "4 hundreds",
+                    "ps": "۴ سلګونه"
+                  }
+                }
+              ],
+              "answer": [
+                "part-3",
+                "part-1",
+                "part-2"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Exchange 14 tens. Build the result with hundreds and tens.",
+                "ps": "۱۴ لسګونه بدل کړئ. ځواب په سلګونو او لسګونو جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "4 tens",
+                    "ps": "۴ لسګونه"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "1 hundred",
+                    "ps": "۱ سلګون"
+                  }
+                }
+              ],
+              "answer": [
+                "part-2",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Order these numbers from smallest to largest.",
+                "ps": "شمېرې له کوچنۍ نه تر لویې پورې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "381",
+                    "ps": "۳۸۱"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "318",
+                    "ps": "۳۱۸"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "308",
+                    "ps": "۳۰۸"
+                  }
+                }
+              ],
+              "answer": [
+                "part-3",
+                "part-2",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Arrange the lower ten, 672 and the upper ten.",
+                "ps": "ټیټ لسګون، ۶۷۲ او لوړ لسګون په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "680",
+                    "ps": "۶۸۰"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "672",
+                    "ps": "۶۷۲"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "670",
+                    "ps": "۶۷۰"
+                  }
+                }
+              ],
+              "answer": [
+                "part-3",
+                "part-2",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange the lower hundred, 550 and the higher hundred. At halfway, round up.",
+                "ps": "ټیټ سلګون، ۵۵۰ او لوړ سلګون په ترتیب کېږدئ. په برابر واټن کې لوړ سلګون واخلئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "600",
+                    "ps": "۶۰۰"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "500",
+                    "ps": "۵۰۰"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "550",
+                    "ps": "۵۵۰"
+                  }
+                }
+              ],
+              "answer": [
+                "part-2",
+                "part-3",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build 326 from its expanded parts, starting with the largest part.",
+                "ps": "۳۲۶ له برخو جوړ کړئ. له لویې برخې پیل وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "300",
+                    "ps": "۳۰۰"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "20",
+                    "ps": "۲۰"
+                  }
+                }
+              ],
+              "answer": [
+                "part-2",
+                "part-3",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Start with 6 hundreds and 4 tens. After exchanging two hundreds into tens, show 640 in hundreds, tens and ones.",
+                "ps": "له ۶ سلګونو او ۴ لسګونو پیل وکړئ. دوه سلګونه په لسګونو بدل کړئ. ۶۴۰ په سلګونو، لسګونو او یوګونو وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "part-1",
+                  "label": {
+                    "en": "0 ones",
+                    "ps": "۰ یوګونه"
+                  }
+                },
+                {
+                  "id": "part-2",
+                  "label": {
+                    "en": "24 tens",
+                    "ps": "۲۴ لسګونه"
+                  }
+                },
+                {
+                  "id": "part-3",
+                  "label": {
+                    "en": "4 hundreds",
+                    "ps": "۴ سلګونه"
+                  }
+                }
+              ],
+              "answer": [
+                "part-3",
+                "part-2",
+                "part-1"
+              ],
+              "hint": {
+                "en": "Use the place value or mark the endpoints first.",
+                "ps": "لومړی د عدد ځای یا د کرښې سرونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A number line showing distances from 346 to 340 and 350",
+          "ps": "کرښه چې د ۳۴۶ واټن له ۳۴۰ او ۳۵۰ سره ښيي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\"><rect width=\"340\" height=\"115\" fill=\"#edf7f2\"/><path d=\"M40 62H300M40 54v16m156-16v16m104-16v16\" stroke=\"#214c44\" stroke-width=\"3\"/><g fill=\"#173830\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\"><text x=\"40\" y=\"93\">340</text><text x=\"196\" y=\"93\">346</text><text x=\"300\" y=\"93\">350</text><text x=\"118\" y=\"43\">6</text><text x=\"248\" y=\"43\">4</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write 509 in words. Circle the tens digit and explain its job. Write the number that comes after 999.",
+          "ps": "۵۰۹ په تورو ولیکئ. د لسګونو عدد چاپېر کړئ او دنده یې ووایئ. له ۹۹۹ نه وروسته شمېره ولیکئ."
+        },
+        {
+          "en": "Start with 3 hundreds, 15 tens and 2 ones. Cross out 10 tens, draw their replacement and write the standard number.",
+          "ps": "له ۳ سلګونو، ۱۵ لسګونو او ۲ یوګونو پیل کړئ. پر ۱۰ لسګونو خط راکاږئ، پر ځای یې بل شی رسم کړئ او شمېره ولیکئ."
+        },
+        {
+          "en": "Build 803 and 830 in a place-value chart. Compare them with a symbol. Order them with 808.",
+          "ps": "۸۰۳ او ۸۳۰ په جدول کې جوړ کړئ. په نښه یې پرتله کړئ. له ۸۰۸ سره یې په ترتیب کېږدئ."
+        },
+        {
+          "en": "Draw a number line with endpoints 710 and 720. Mark 716. Show the distances and circle the nearer ten.",
+          "ps": "د ۷۱۰ او ۷۲۰ تر منځ کرښه رسم کړئ. ۷۱۶ په نښه کړئ. واټنونه وښیئ او نږدې لسګون چاپېر کړئ."
+        },
+        {
+          "en": "Round 385 to a ten and to a hundred. Write 385 using hundreds, tens and ones. Make a second model by trading one hundred.",
+          "ps": "۳۸۵ نږدې لسګون او نږدې سلګون ته یوسئ. په سلګونو، لسګونو او یوګونو یې ولیکئ. یو سلګون بدل کړئ او بله بڼه یې جوړه کړئ."
+        },
+        {
+          "en": "Two classrooms collect 295 and 304 cards. Both round their counts to the nearest hundred. Explain why the rounded counts match and which room has more.",
+          "ps": "دوو ټولګیو ۲۹۵ او ۳۰۴ کارتونه راټول کړل. دواړه شمېرې نږدې سلګون ته یوسئ. ولې نږدې شمېر یو شان دی؟ د کوم ټولګي کارتونه ډېر دي؟"
+        },
+        {
+          "en": "Write 760 in words, exchange a ten into ones, order it with 706 and 767, and explain each number’s nearest hundred.",
+          "ps": "۷۶۰ په تورو ولیکئ. یو لسګون په یوګونو بدل کړئ. له ۷۰۶ او ۷۶۷ سره یې په ترتیب کېږدئ. د هرې شمېرې نږدې سلګون په دلیل ووایئ."
+        }
+      ]
+    }
+  ]
+}

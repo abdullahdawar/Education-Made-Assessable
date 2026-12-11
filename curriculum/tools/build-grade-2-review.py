@@ -1,4 +1,4 @@
-"""Prepare a private Grade 2 review bundle with the existing EMA print engine."""
+"""Prepare a private upper-primary review bundle with the existing EMA print engine."""
 import argparse
 import hashlib
 import importlib.util
@@ -15,23 +15,26 @@ spec.loader.exec_module(printing)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--grade", type=int, choices=(2, 3), default=2)
     parser.add_argument("--playwright", type=Path, required=True)
     parser.add_argument("--chrome", type=Path, required=True)
     parser.add_argument("--preserve-generated", action="store_true", help="Keep unchanged PDFs already verified for this review.")
     parser.add_argument("--reprint", action="append", default=[], metavar="UNIT_SLUG",
                         help="Reprint an updated unit while preserving the other generated PDFs.")
     args = parser.parse_args()
-    output = ROOT / "output/local/grade2-review"
+    grade = args.grade
+    output = ROOT / f"output/local/grade{grade}-review"
     output.mkdir(parents=True, exist_ok=True)
     jobs, units, queue = [], [], []
-    for source in sorted((ROOT / "curriculum/grade-2-v2").glob("*.json")):
-        private = ROOT / "output/local/grade2-private" / source.name
+    for source in sorted((ROOT / f"curriculum/grade-{grade}-v2").glob("*.json")):
+        private = ROOT / f"output/local/grade{grade}-private" / source.name
         assessments = printing.load(private) if private.is_file() else {}
         exams_path = private.with_name(private.stem + "-examinations.json")
         exams = printing.load(exams_path) if exams_path.is_file() else None
         for authored in printing.load(source)["units"]:
             unit = {key: value for key, value in authored.items() if key not in ("homework", "illustration")}
-            assert unit["grade"] == 2
+            if unit["grade"] != grade:
+                raise ValueError(f"Unexpected grade in {source.name}: {unit['grade']}")
             languages = {"english": ("en",), "urdu": ("ur",)}.get(unit["subject"], ("en", "ps"))
             printing.materialize(unit, authored, output, jobs, languages=languages)
             if unit["slug"] in assessments:
@@ -46,11 +49,13 @@ def main():
                     status = {"en": "awaiting-generation", "ur": "experimental-voice-hold"}.get(language, "normalization-review")
                     if unit["subject"] == "islamiyat":
                         status = "qualified-recitation-hold" if language == "ar" else "religious-wording-review"
-                    queue.append(dict(grade=2, subject=unit["subject"], unit=unit["slug"], topic=topic["id"],
+                    queue.append(dict(grade=grade, subject=unit["subject"], unit=unit["slug"], topic=topic["id"],
                                       language=language, sourceHash=hashlib.sha256(body.encode()).hexdigest(),
                                       status=status))
+    if not units:
+        raise ValueError(f"No authored units found for Grade {grade}")
     if findings := printing.collisions(units):
-        raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
+        raise ValueError(f"Duplicate Grade {grade} assessment prompts: {findings}")
     compact_note_targets = {
         output / resource["path"]
         for unit in units
@@ -62,7 +67,7 @@ def main():
     with tempfile.TemporaryDirectory() as scratch:
         files = []
         for target, markup in jobs:
-            revised = any(target.parent.name == f"grade-2-{slug}-review" for slug in args.reprint)
+            revised = any(target.parent.name == f"grade-{grade}-{slug}-review" for slug in args.reprint)
             if args.preserve_generated and target.is_file() and not revised:
                 continue
             path = Path(scratch) / str(len(files))
