@@ -60,3 +60,7 @@ The activity and assessment columns specify planned evidence. Practical tasks re
 ## Safety and review gates
 
 Use adult-selected materials and supervised practical work. Keep electricity examples picture-based or use intact battery-powered objects. Avoid mains equipment, loose or small magnets, broken glass, tasting, loud sounds and direct viewing of the Sun. Educator and fluent Standard Written Pashto review are pending.
+
+## Local implementation checkpoint
+
+The legacy Grade 1 Science branch contains the first bilingual chapter, its observation activity, an original diagram and a playable lesson route. The frontend test suite, lint and production build passed. Treat the other chapters and the local educator and language review as unfinished. This branch is separate from the populated Grade 1 V2 review database.
