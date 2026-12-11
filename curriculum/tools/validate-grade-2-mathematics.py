@@ -65,7 +65,8 @@ def main():
                 identity = (slug, topic["id"], locale)
                 require(identity not in sources, f"{slug}: duplicate topic identity")
                 sources[identity] = sha256(text.encode()).hexdigest()
-    queue = json.loads((review / "narration-queue.json").read_text())
+    queue = [job for job in json.loads((review / "narration-queue.json").read_text())
+             if job["grade"] == 2 and job["subject"] == "mathematics"]
     hashes = {(r["unit"], r["topic"], r["language"]): r["sourceHash"] for r in queue}
     require(len(hashes) == len(queue) and hashes == sources, "Narration queue is duplicated or stale")
     print(f"{len(units)} units · {len(actual)} objectives · 39 unit tests · 2 cumulative exams "

@@ -51,10 +51,13 @@ def main():
                                       status=status))
     if findings := printing.collisions(units):
         raise ValueError(f"Duplicate Grade 2 assessment prompts: {findings}")
-    english_note_targets = {
+    compact_note_targets = {
         output / resource["path"]
-        for unit in units if unit["subject"] == "english"
-        for resource in unit["resources"] if resource["kind"] == "notes"
+        for unit in units
+        for resource in unit["resources"]
+        if resource["kind"] == "notes"
+        and (unit["subject"] == "english" or
+             (unit["slug"] == "pakistan-map-flag" and resource.get("language") == "en"))
     }
     with tempfile.TemporaryDirectory() as scratch:
         files = []
@@ -66,7 +69,7 @@ def main():
             path = path.with_suffix(".html")
             markup = markup.replace('src="illustration.svg"', f'src="{(target.parent / "illustration.svg").as_uri()}"')
             print_style = "h2{break-after:avoid}"
-            if target in english_note_targets or '<blockquote lang="ar"' in markup:
+            if target in compact_note_targets or '<blockquote lang="ar"' in markup:
                 print_style += "img{max-height:34mm;margin:4mm auto}h2{margin-top:5mm}p{margin:0 0 3mm}"
             if '<blockquote lang="ar"' in markup:
                 print_style += 'blockquote[lang="ar"]{break-inside:avoid;margin-block:3mm;line-height:1.7}'
