@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classroom narration verification</title>
+<link rel="stylesheet" href="peshawari-review.css">
+<main>
+<h1>Classroom narration verification</h1>
+<p id="totals" role="status">Loading the local verification results.</p>
+<p><a href="reports/classroom-library-verification/inventory.json" download>Download technical results</a> · <button id="export" type="button">Export this browser’s review decisions</button> · <a href="grade1-omnivoice-review.html">Peshawari native-listening checklist</a></p>
+<label>Language <select id="language"><option value="">All</option><option value="en">English</option><option value="ps">Peshawari Pashto</option><option value="ur">Experimental Urdu</option></select></label>
+<label>Find a recording <input id="search" type="search"></label>
+<label><input type="checkbox" id="flags"> Screen flags only</label>
+<p id="visible" role="status"></p>
+<div id="recordings"></div>
+<h2>Held Islamiyat passages</h2>
+<ul id="held"></ul>
+<p>Acoustic flags need listening confirmation. The checks measure signal and file integrity. Use the native-listening checklist to approve pronunciation, fluency and text accuracy.</p>
+</main>
+<script type="module" src="classroom-library.js"></script>
+</html>

@@ -157,4 +157,10 @@ GitHub accepted the existing public key. Apple SSH authenticated using the saved
 
 ## Latest batch snapshot
 
-2026-12-09T11:11:31.402670+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 20. Imported 20. Classroom-servable 20. Pending native listening 20. Unresolved render failures 0.
+2026-12-09T15:40:01.867916+00:00 · Source-reviewed topics 89. Admitted jobs 79. Technically validated 79. Imported 79. Classroom-servable 79. Pending native listening 79. Unresolved render failures 0.
+
+## Local library verification
+
+The Grade 1 isolated classroom and Narration Lab were restored for loopback review. The [library dashboard](http://127.0.0.1:8766/classroom-library.html) and [downloadable report](http://127.0.0.1:8766/reports/classroom-library-verification/inventory.json) reconcile the current lesson source and database association for all 333 registered MP3 files. The inventory contains 119 Bella, 119 Adam, 79 Peshawari Pashto and 16 experimental Urdu recordings, totaling 8,547.98 decoded seconds and 68,462,460 bytes. The 16 matching Urdu source WAVs are listed separately. The human-readable report is in the Lab at `reports/classroom-library-verification/report.md`. Ten English recordings triggered a pause screen for individual listening. All 15 Islamiyat exceptions remain held. No narration was regenerated or marked approved by the audit.
+
+All 333 protected classroom media responses matched their registered hashes, with fresh sessions denied access to locked units. Representative playback and language switching passed at mobile and desktop widths.
