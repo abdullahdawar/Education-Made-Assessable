@@ -201,3 +201,7 @@ The retained browser logs show all seven Pakistan Studies transitions and all 56
 The [release report](grade-2-v2-completion-report.md) records 60 units, 383 mapped objectives, 60 games, 784 PDFs, 180 private unit assessment forms, 12 cumulative examinations and 240 narration scripts plus two Arabic review blocks. The [quality assurance record](grade-2-v2-full-quality-assurance.md) records the checks and how to repeat them. Use the [Pakistan Studies educator checklist](grade-2-pakistan-studies-educator-review.md) alongside the existing five subject reviews before broader classroom use.
 
 Continue on `feature/complete-grade-2-v2` with the existing isolated classroom at [port 5196](http://127.0.0.1:5196/grades/2). Preserve the private assessment packs, pre-Pakistan Studies baseline and local review outputs. Narration remains a separate workstream with the existing holds. Grade 1 continues independently.
+
+## Educator handoff
+
+Use the [six-subject educator-review pack](grade-2-educator-review-pack.md) to open the isolated courses, prioritise Pakistan Studies curriculum alignment and safeguarding, resolve the qualified Islamiyat review, and record native-language decisions. Technical acceptance remains at the completed six-subject baseline. Educator approvals and the existing narration holds remain open.
