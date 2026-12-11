@@ -1,0 +1,277 @@
+{
+  "folders": [
+    {
+      "name": "EMA Application",
+      "path": "Worktrees/Education-Made-Assessable-platform-v2"
+    },
+    {
+      "name": "EMA Grade 2 Development",
+      "path": "Worktrees/Education-Made-Assessable-grade-2-v2"
+    },
+    {
+      "name": "Narration Lab",
+      "path": "Narration-Lab"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.venv": true,
+      "**/*venv": true,
+      "**/dist": true,
+      "**/__pycache__": true,
+      "**/.DS_Store": true,
+      "**/.env": true,
+      "**/.env.local": true,
+      "**/.env.*.local": true,
+      "**/models": true,
+      "**/samples": true,
+      "**/benchmarks": true,
+      "**/archive": true,
+      "**/pip-cache": true,
+      "**/database-password": true,
+      "**/*.pem": true,
+      "**/*.key": true,
+      "**/output/local": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/.venv": true,
+      "**/*venv": true,
+      "**/dist": true,
+      "**/__pycache__": true,
+      "**/.DS_Store": true,
+      "**/.env": true,
+      "**/.env.local": true,
+      "**/.env.*.local": true,
+      "**/models": true,
+      "**/samples": true,
+      "**/benchmarks": true,
+      "**/archive": true,
+      "**/pip-cache": true,
+      "**/database-password": true,
+      "**/*.pem": true,
+      "**/*.key": true,
+      "**/output/local": true
+    },
+    "editor.formatOnSave": false,
+    "[go]": {
+      "editor.defaultFormatter": "golang.go"
+    },
+    "[python]": {
+      "editor.defaultFormatter": "ms-python.black-formatter"
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "golang.go",
+      "ms-python.python",
+      "ms-python.black-formatter",
+      "esbenp.prettier-vscode",
+      "mtxr.sqltools",
+      "yzhang.markdown-all-in-one"
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Start platform and Lab",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh start",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Open meeting pages",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh open",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Stop presentation",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh stop",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Restart platform",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh restart",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Check service health",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh health",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Presentation logs",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh logs",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Start Narration Lab",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh lab-start",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Stop launcher-owned Narration Lab",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh lab-stop",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Open fresh learner",
+        "type": "shell",
+        "command": "node scripts/demo-learners.mjs fresh",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Open unlock learner",
+        "type": "shell",
+        "command": "node scripts/demo-learners.mjs one-test",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Reset fresh learner",
+        "type": "shell",
+        "command": "node scripts/demo-learners.mjs fresh reset",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Reset unlock learner",
+        "type": "shell",
+        "command": "node scripts/demo-learners.mjs one-test reset",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Generate demo narration",
+        "type": "process",
+        "command": "${workspaceFolder:EMA Application}/../../Narration-Lab/.venv/bin/python",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": [],
+        "args": [
+          "scripts/tts_demo.py",
+          "--voice",
+          "${input:voice}",
+          "--text",
+          "${input:sentence}"
+        ]
+      },
+      {
+        "label": "Frontend tests",
+        "type": "shell",
+        "command": "npm --prefix frontend test",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Backend tests",
+        "type": "shell",
+        "command": "bash scripts/test-db.sh",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Validate curriculum",
+        "type": "shell",
+        "command": "python3 curriculum/tools/validate-grade-1.py output/local/grade1-review --inventory output/local/presentation/inventory.json --matrix output/local/presentation/coverage.md",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Build application",
+        "type": "shell",
+        "command": "npm --prefix frontend run build && (cd backend && go build -o ../output/local/presentation/ema-api ./cmd/api)",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Inspect demo database",
+        "type": "shell",
+        "command": "bash scripts/ema-demo.sh db-check",
+        "options": {
+          "cwd": "${workspaceFolder:EMA Application}"
+        },
+        "problemMatcher": []
+      }
+    ],
+    "inputs": [
+      {
+        "id": "voice",
+        "type": "pickString",
+        "description": "Kokoro voice",
+        "options": [
+          "af_bella",
+          "am_adam"
+        ]
+      },
+      {
+        "id": "sentence",
+        "type": "promptString",
+        "description": "New English sentence"
+      }
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "EMA browser",
+        "type": "pwa-chrome",
+        "request": "launch",
+        "url": "http://127.0.0.1:5193/grades/1",
+        "webRoot": "${workspaceFolder:EMA Application}/frontend"
+      }
+    ]
+  }
+}
