@@ -1,0 +1,780 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "numbers-above-and-below-zero",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Numbers above and below zero",
+        "ps": "له صفر نه لوړې او ټیټې شمېرې"
+      },
+      "description": {
+        "en": "Read larger numbers, exchange place-value groups and reason across zero.",
+        "ps": "لوی عددونه ولولئ، ډلې بدلې کړئ او له صفر نه پورته او ښکته شمېرې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.01",
+          "label": {
+            "en": "Read and write large whole numbers and negative integers.",
+            "ps": "لوی پوره عددونه او منفي عددونه ولولئ او ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Np.01",
+          "label": {
+            "en": "Explain how position determines what each digit is worth.",
+            "ps": "ووایئ چې د عدد ځای یې ارزښت څنګه ټاکي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Np.03",
+          "label": {
+            "en": "Compose, split and regroup whole numbers.",
+            "ps": "پوره عددونه جوړ، په برخو ووېشئ او ډلې یې بدلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Np.04",
+          "label": {
+            "en": "Compare and order both positive and negative numbers.",
+            "ps": "مثبت او منفي عددونه سره پرتله او په ترتیب یې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nc.01",
+          "label": {
+            "en": "Count forwards and backwards in equal steps through zero.",
+            "ps": "په برابرو قدمونو مخکې او شاته وشمېرئ او له صفره واوړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "numbers-in-context",
+          "label": {
+            "en": "Read numbers in context",
+            "ps": "شمېرې په خپلو ځایونو کې ولولئ"
+          },
+          "body": {
+            "en": "The school library counted twelve thousand and forty-six page views. Read the thousands group first, then the remaining group. In 12,046 the zero shows that there are no hundreds. A weather reading three degrees below zero is written −3 and read minus three. A floor below the ground floor can also have a negative number. The symbol tells us where a value sits relative to zero. It does not say that something is missing.\n\nWrite fourteen thousand and sixty in digits. Explain where both zeros belong. Then record a temperature two degrees below zero and one two degrees above zero. What fact does the minus sign add?",
+            "ps": "د ښوونځي د کتابتون پاڼې دولس زره شپږ څلوېښت ځله کتل شوې دي. لومړی د زرګونو برخه ولولئ، بیا پاتې برخه. په دې شمېر کې صفر ښيي چې سلګونه نشته. که هوا له صفر نه درې درجې ټیټه وي، منفي درې یې لیکو. د ودانۍ هغه پوړ چې د ځمکې لاندې وي هم منفي عدد لرلای شي. د منفي نښه ښيي چې عدد له صفر نه ټیټ دی. دا نښه دا نه وايي چې څه ورک شوي دي.\n\nڅوارلس زره او شپېته په عددونو ولیکئ. ووایئ چې صفرونه په کومو ځایونو کې راځي. بیا له صفر نه دوه درجې ټیټه او دوه درجې لوړه تودوخه ولیکئ. د منفي نښه څه درته وايي؟"
+          }
+        },
+        {
+          "id": "bundle-exchanges",
+          "label": {
+            "en": "Exchange bundles without changing the total",
+            "ps": "ډلې بدلې کړئ، خو ټول شمېر هماغه وساتئ"
+          },
+          "body": {
+            "en": "A stationery depot has 4,260 cards. The 4 represents four thousands, and the 2 represents two hundreds. A box of one thousand can be exchanged for ten packets of one hundred. After one exchange the depot has three thousand cards in large boxes, twelve hundred cards in packets, and sixty loose cards. The packaging changed. The number of cards stayed the same.\n\nA pupil says the 6 is worth six because it looks the same in every position. Test that claim by moving the 6 from tens to hundreds. Explain the difference. Independently write 5,370 in two different groupings and show a single exchange between them.",
+            "ps": "د قرطاسیې په ګدام کې څلور زره دوه سوه شپېته کارتونه دي. څلور د زرګونو په ځای کې دي او دوه د سلګونو په ځای کې دي. د زرو یو بکس په لسو پاکټونو بدلېدای شي چې په هر پاکټ کې سل کارتونه وي. له یوه بدلونه وروسته په لویو بکسونو کې درې زره، په پاکټونو کې دولس سوه او شپېته جلا کارتونه دي. بسته بدله شوه، خو ټول شمېر هماغه دی.\n\nیو زده کوونکی وايي چې د شپږ ارزښت تل شپږ وي. شپږ د لسګونو له ځایه د سلګونو ځای ته یوسئ او دا خبره وازمویئ. فرق یې ووایئ. پنځه زره درې سوه اویا په دوو طریقو ولیکئ او وښیئ چې یوه ډله څنګه بدلېږي."
+          }
+        },
+        {
+          "id": "step-across-zero",
+          "label": {
+            "en": "Use a number line to justify an order",
+            "ps": "د عددونو پر کرښه ترتیب په دلیل وښیئ"
+          },
+          "body": {
+            "en": "Start at 4 and step back by three each time. Land on 1, then −2, then −5. The gaps stay equal even when a step crosses zero. On a horizontal number line numbers increase to the right. So −2 is greater than −5, although five is greater than two. The sign and position matter. Write −5 < −2 or −2 > −5.\n\nOn an imaginary mountain trail, checkpoints are marked relative to the camp. Order −6, 2, −1 and 0. Next start at −6 and jump forward by four three times. Mark all the landings. Explain to a partner how the line helps when a step skips zero.\n\nTry larger steps. From 16, count back in tens. The first three landings are 6, −4 and −14. From −250, step forward by hundreds. Where is the third landing? Start at 2,500 and jump back by thousands until you reach a negative number. Two different descriptions can name the same position. For example, zero degrees of change and a change of 0 degrees are equal, so we write 0 = 0.",
+            "ps": "له څلورو پیل وکړئ او هر ځل درې قدمه شاته لاړ شئ. لومړی یو، بیا منفي دوه او بیا منفي پنځه راځي. چې له صفره هم واوړئ، قدمونه هماغسې برابر وي. د عددونو پر کرښه ښي خوا ته عددونه لویېږي. نو منفي دوه له منفي پنځو لوی دی، که څه هم پنځه له دوو لوی دی. نښه او ځای دواړه مهم دي.\n\nفکر وکړئ چې په غره کې د تم ځای د صفر نښه لري. منفي شپږ، دوه، منفي یو او صفر په ترتیب کېږدئ. بیا له منفي شپږو پیل وکړئ او درې ځله څلور قدمه مخکې لاړ شئ. هر ځای په کرښه وښیئ. خپل ملګري ته ووایئ چې کرښه څنګه مرسته کوي که قدم مو له صفره واوړي.\n\nاوس لوی قدمونه واخلئ. له شپاړسو نه هر ځل لس قدمه شاته لاړ شئ. لومړي درې ځایونه شپږ، منفي څلور او منفي څوارلس دي. له منفي دوه سوه پنځوسو نه هر ځل سل قدمه مخکې لاړ شئ. درېیم ځای کوم دی؟ له دوه زره پنځه سوو نه هر ځل زر قدمه شاته لاړ شئ، تر څو منفي عدد ته ورسېږئ. کله کله دوه بېلې خبرې یو شان عدد ښيي. چې تودوخه بدله نه شي، بدل یې صفر دی. صفر له صفر سره برابر دی."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "number-line-lab",
+          "type": "sequencing",
+          "title": {
+            "en": "Number Line Lab",
+            "ps": "د عددونو د کرښې لوبه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the temperatures from coldest to warmest.",
+                "ps": "تودوخې له یخې نه تر ګرمې پورې په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "−3",
+                    "ps": "−۳"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "−8",
+                    "ps": "−۸"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Start at six. Pick the next three landings when you step back by four.",
+                "ps": "له شپږو پیل وکړئ. هر ځل څلور قدمه شاته لاړ شئ او درې ځایونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "−6",
+                    "ps": "−۶"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "−2",
+                    "ps": "−۲"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Start at minus five. Pick the next three landings when you step forward by three.",
+                "ps": "له منفي پنځو پیل وکړئ. هر ځل درې قدمه مخکې لاړ شئ او درې ځایونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "1",
+                    "ps": "۱"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "−2",
+                    "ps": "−۲"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "In 30,507, order the nonzero digits by the value they represent, least first.",
+                "ps": "په ۳۰۵۰۷ کې له صفر پرته عددونه د ارزښت له مخې له کوچني نه لوی ته کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "7",
+                    "ps": "۷"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the thousands, hundreds and tens contributions to 24,360, in that order.",
+                "ps": "په ۲۴۳۶۰ کې لومړی د زرګونو، بیا د سلګونو او بیا د لسګونو برخه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "300",
+                    "ps": "۳۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "60",
+                    "ps": "۶۰"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "24,000",
+                    "ps": "۲۴,۰۰۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "An elevator goes down from floor 2 in steps of two. Order its next three stops.",
+                "ps": "لفټ له دوهم پوړ نه هر ځل دوه پوړه ښکته ځي. درې راتلونکي پوړونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "−4",
+                    "ps": "−۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "−2",
+                    "ps": "−۲"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "0",
+                    "ps": "۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order the numbers −12, −2 and −20 from greatest to least.",
+                "ps": "منفي دولس، منفي دوه او منفي شل له لوی نه تر کوچني پورې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "−12",
+                    "ps": "−۱۲"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "−20",
+                    "ps": "−۲۰"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "−2",
+                    "ps": "−۲"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check each value against the place-value chart or number line.",
+                "ps": "هر عدد د خپل ځای په جدول یا د عددونو پر کرښه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Two equal three-step jumps across zero",
+          "ps": "له صفره تېرېدونکي دوه برابر درې قدمه ټوپونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 136\"><path d=\"M24 74H396\" stroke=\"#21465b\" stroke-width=\"3\"/><path d=\"M388 69l8 5-8 5M32 69l-8 5 8 5\" fill=\"none\" stroke=\"#21465b\"/><path d=\"M42 66v16\" stroke=\"#21465b\"/><text x=\"42\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-6</text><path d=\"M70 66v16\" stroke=\"#21465b\"/><text x=\"70\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-5</text><path d=\"M98 66v16\" stroke=\"#21465b\"/><text x=\"98\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-4</text><path d=\"M126 66v16\" stroke=\"#21465b\"/><text x=\"126\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-3</text><path d=\"M154 66v16\" stroke=\"#21465b\"/><text x=\"154\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-2</text><path d=\"M182 66v16\" stroke=\"#21465b\"/><text x=\"182\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">-1</text><path d=\"M210 66v16\" stroke=\"#21465b\"/><text x=\"210\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">0</text><path d=\"M238 66v16\" stroke=\"#21465b\"/><text x=\"238\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">1</text><path d=\"M266 66v16\" stroke=\"#21465b\"/><text x=\"266\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">2</text><path d=\"M294 66v16\" stroke=\"#21465b\"/><text x=\"294\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">3</text><path d=\"M322 66v16\" stroke=\"#21465b\"/><text x=\"322\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">4</text><path d=\"M350 66v16\" stroke=\"#21465b\"/><text x=\"350\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">5</text><path d=\"M378 66v16\" stroke=\"#21465b\"/><text x=\"378\" y=\"101\" text-anchor=\"middle\" font-size=\"13\">6</text><path d=\"M98 63Q140 18 182 63M182 63Q224 18 266 63\" fill=\"none\" stroke=\"#aa4a26\" stroke-width=\"3\"/><path d=\"M173 60l9 3-2-9M257 60l9 3-2-9\" fill=\"none\" stroke=\"#aa4a26\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Read the numbers 10,040 and 40,010 aloud. Write each in words. Explain why the positions of the zeros matter.",
+          "ps": "۱۰٬۰۴۰ او ۴۰٬۰۱۰ په لوړ غږ ولولئ او په تورو یې ولیکئ. ووایئ چې د صفر ځای ولې مهم دی."
+        },
+        {
+          "en": "Show 6,480 in two different groupings. Circle the group that you traded and explain why the total stayed the same.",
+          "ps": "۶٬۴۸۰ په دوو طریقو د ډلو په بڼه وښیئ. هغه ډله چاپېره کړئ چې بدله مو کړه. ووایئ ټول شمېر ولې هماغه پاتې شو."
+        },
+        {
+          "en": "Draw a number line from −10 to 5. Mark −7 and −4. Write two comparisons using opposite inequality signs and explain why both are true.",
+          "ps": "له منفي لسو تر پنځو د عددونو کرښه رسم کړئ. منفي اووه او منفي څلور په نښه کړئ. دوه پرتله د بېلو نښو په کارولو ولیکئ او دلیل ووایئ."
+        },
+        {
+          "en": "Count back from 7 in steps of five. Record four landings. Explain why zero is skipped.",
+          "ps": "له اوو پیل وکړئ او هر ځل پنځه قدمه شاته لاړ شئ. څلور ځایونه ولیکئ. ووایئ چې ولې پر صفر نه درېږئ."
+        },
+        {
+          "en": "The lift starts on floor −3 and moves up by two floors at a time. Draw four jumps, label each stop and explain when it passes ground level.",
+          "ps": "لفټ له منفي درېیم پوړ نه هر ځل دوه پوړه پورته ځي. څلور ټوپونه رسم کړئ، هر ځای ونوموئ او ووایئ چې کله د ځمکې له پوړه تېرېږي."
+        },
+        {
+          "en": "A pupil writes −11 > −2 because 11 > 2. Use a diagram to show what was overlooked. Invent a second example that makes the same error clear.",
+          "ps": "یو زده کوونکی وايي منفي یوولس له منفي دوو لوی دی، ځکه یوولس له دوو لوی دی. په شکل کې تېروتنه وښیئ او خپله بله بېلګه جوړه کړئ."
+        },
+        {
+          "en": "Choose three different digits and a zero. Build the greatest and smallest four-digit numbers possible. Use each digit once. Explain why zero cannot come first.",
+          "ps": "درې بېل عددونه او صفر وټاکئ. تر ټولو لوی او تر ټولو کوچنی څلور عددي شمېر ترې جوړ کړئ. هر عدد یو ځل وکاروئ. ووایئ چې صفر ولې لومړی نه شي راتلای."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "scale-round-and-estimate",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Scale, round and estimate",
+        "ps": "لس چنده او سل چنده کول، نږدې شمېر او اټکل"
+      },
+      "description": {
+        "en": "Scale whole numbers, choose useful estimates and explain when exact totals matter.",
+        "ps": "پوره شمېرې لویې او وړې کړئ، اټکل وکاروئ او ووایئ چې سم شمېر کله پکار دی."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Np.02",
+          "label": {
+            "en": "Scale whole numbers by ten and one hundred in both directions.",
+            "ps": "پوره شمېرې په لس او سل ضرب کړئ او پرې یې ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Np.05",
+          "label": {
+            "en": "Round to the nearest ten, hundred, thousand, ten thousand or hundred thousand.",
+            "ps": "نږدې لس، سل، زر، لس زره یا سل زره پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.02",
+          "label": {
+            "en": "Estimate and calculate sums and differences of up to three-digit whole numbers.",
+            "ps": "تر درې عددي شمیرو پورې جمع او تفریق اټکل او حساب کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "scale",
+          "label": {
+            "en": "Exchange places when scaling",
+            "ps": "چې شمېر لوی یا وړوکی کوئ، ځایونه بدل کړئ"
+          },
+          "body": {
+            "en": "A shop stocks thirty-six bicycle bells. Ten identical shops stock three hundred and sixty. Each digit has ten times its original value. The three tens become three hundreds, and the six ones become six tens. The empty ones place is written as zero. This same shift works when a number already contains a zero, as in four hundred and five multiplied by one hundred. For division, reverse the exchange. Twelve thousand divided by one hundred is one hundred and twenty. Use a chart to explain why that answer has a zero. Practise scaling three hundred and eight up by ten and scaling sixty-one thousand down by one hundred.",
+            "ps": "یو دوکان شپږ دېرش د بایسکل زنګونه لري. همداسې لس دوکانونه درې سوه شپېته زنګونه لري. د هر عدد ارزښت لس چنده شو. درې لسګونه درې سلګونه شول او شپږ یوګونه شپږ لسګونه شول. د یوګونو په تش ځای کې صفر لیکو. په څلور سوه او پنځه کې هم همدا کار وکړئ او شمېر په سل ضرب کړئ. په وېش کې دا بدلون بېرته واړوئ. دولس زره پر سلو ووېشئ، یو سل او شل کېږي. په جدول کې وښیئ چې په ځواب کې صفر ولې شته. درې سوه او اته لس چنده کړئ او یو شپېته زره پر سلو ووېشئ."
+          }
+        },
+        {
+          "id": "choose-a-rounding-unit",
+          "label": {
+            "en": "Choose the rounding unit",
+            "ps": "وټاکئ چې کوم نږدې شمېر پکار دی"
+          },
+          "body": {
+            "en": "A town has eighty-six thousand four hundred people. To the nearest thousand, compare eighty-six thousand and eighty-seven thousand. The first is nearer. To the nearest ten thousand, compare eighty thousand and ninety thousand. Now ninety thousand is nearer. To the nearest hundred thousand, compare zero and one hundred thousand. One hundred thousand is nearer. If a number is exactly halfway, use the larger endpoint. On your own, round two hundred and forty-five thousand five hundred and eighty to tens, hundreds, thousands, ten thousands and hundred thousands. Draw a different pair of endpoints each time. Discuss which rounding unit would be useful for choosing how many seats a room needs.",
+            "ps": "په یوه ښارګوټي کې شپږ اتیا زره او څلور سوه کسان اوسېږي. د نږدې زرګون لپاره شپږ اتیا زره او اووه اتیا زره سره پرتله کړئ. لومړی شمېر نږدې دی. د نږدې لس زره لپاره اتیا زره او نوي زره سره پرتله کړئ. اوس نوي زره نږدې دی. د نږدې سل زره لپاره صفر او سل زره وګورئ. سل زره نږدې دی. که شمېر په سم منځ کې وي، لوی سر واخلئ. دوه سوه پنځه څلوېښت زره پنځه سوه اتیا نږدې لس، سل، زر، لس زره او سل زره ته یوسئ. هر ځل دوه سرونه رسم کړئ. ووایئ چې د یوې کوټې د څوکیو لپاره کوم نږدې شمېر ګټور دی."
+          }
+        },
+        {
+          "id": "estimate-and-check",
+          "label": {
+            "en": "Estimate before doing the exact work",
+            "ps": "له سم حساب نه مخکې اټکل وکړئ"
+          },
+          "body": {
+            "en": "A school collected three hundred and eighty-six notebooks on Monday and two hundred and nine on Tuesday. Round to the nearest ten to estimate six hundred. The exact total is five hundred and ninety-five. If the school gives away one hundred and seventy-eight, first estimate four hundred and twenty. For the exact answer subtract one hundred then seventy then eight. The result is four hundred and seventeen. Explain why the estimate and the exact answer differ. An estimate of four hundred and twenty does not guarantee that four hundred and twenty children can each get one. Now estimate and check how many books remain when three hundred and seven are taken from eight hundred and sixty-two. Use addition to check the exact difference.",
+            "ps": "ښوونځي د ګل په ورځ درې سوه شپږ اتیا کتابچې او د نهې په ورځ دوه سوه او نهه کتابچې راټولې کړې. نږدې لسګونو ته یې یوسئ. اټکل شپږ سوه دی. سم ټول پنځه سوه پنځه نوي دی. که یو سل اته اویا کتابچې ورکړي، لومړی اټکل وکړئ. اټکل څلور سوه شل دی. د سم ځواب لپاره لومړی سل، بیا اویا او بیا اته کمې کړئ. څلور سوه اوولس پاتې کېږي. ووایئ چې اټکل او سم ځواب ولې یو شان نه دي. اټکل دا نه شي ویلای چې څلور سوه شلو ماشومانو ته ټولې رسېږي. اوس له اته سوه دوه شپېتو نه درې سوه او اووه کتابونه کم کړئ. اټکل او سم ځواب ومومئ. سم ځواب په جمع وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "rounding-desk",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Estimation desk",
+            "ps": "د اټکل مېز"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A digit moves two columns towards the thousands when scaling up. What is 304 × 100?",
+                "ps": "چې عدد دوه ځایه د زرګونو خوا ته لاړ شي، ۳۰۴ په سل ضرب څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "3,040",
+                    "ps": "۳,۰۴۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "30,400",
+                    "ps": "۳۰,۴۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "300,004",
+                    "ps": "۳۰۰,۰۰۴"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A warehouse divides 67,000 labels into 100 equal packs. How many go in a pack?",
+                "ps": "۶۷۰۰۰ پاڼې پر سلو پاکټونو برابرې ووېشئ. یوه پاکټ ته څو رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "67",
+                    "ps": "۶۷"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "6,700",
+                    "ps": "۶,۷۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "670",
+                    "ps": "۶۷۰"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Round the population 146,320 to the nearest ten thousand.",
+                "ps": "۱۴۶۳۲۰ کسان نږدې لس زره ته یوسئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "150,000",
+                    "ps": "۱۵۰,۰۰۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "140,000",
+                    "ps": "۱۴۰,۰۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "146,000",
+                    "ps": "۱۴۶,۰۰۰"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which result is correct when 235,000 is rounded to the nearest ten thousand?",
+                "ps": "۲۳۵۰۰۰ نږدې لس زره ته یوسئ. سم ځواب کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "235,000",
+                    "ps": "۲۳۵,۰۰۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "240,000",
+                    "ps": "۲۴۰,۰۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "230,000",
+                    "ps": "۲۳۰,۰۰۰"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which estimate for 382 + 468 comes from rounding each number to tens?",
+                "ps": "۳۸۲ او ۴۶۸ نږدې لسګونو ته یوسئ. د جمع اټکل څو دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "800",
+                    "ps": "۸۰۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "840",
+                    "ps": "۸۴۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "850",
+                    "ps": "۸۵۰"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which exact difference can 403 + 298 check when the larger number is 701?",
+                "ps": "که لوی شمېر ۷۰۱ وي، ۴۰۳ او ۲۹۸ جمع کول کوم سم فرق ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "701 − 298 = 403",
+                    "ps": "۷۰۱ − ۲۹۸ = ۴۰۳"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "701 − 298 = 503",
+                    "ps": "۷۰۱ − ۲۹۸ = ۵۰۳"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "701 − 298 = 393",
+                    "ps": "۷۰۱ − ۲۹۸ = ۳۹۳"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A shop guesses 400 seats are free by rounding 364 to hundreds. What is it actually safe to promise?",
+                "ps": "دوکان ۳۶۴ نږدې سلګون ته وړي او اټکل ۴۰۰ څوکۍ کوي. په رښتیا څو څوکۍ ورکولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "400",
+                    "ps": "۴۰۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "364",
+                    "ps": "۳۶۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "460",
+                    "ps": "۴۶۰"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the rounding endpoints or trace the place of each digit.",
+                "ps": "د نږدې کولو دواړه سرونه وګورئ یا د هر عدد ځای پیدا کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A number line shows why eighty-six thousand two hundred rounds to ninety thousand.",
+          "ps": "د عددونو کرښه ښيي چې شپږ اتیا زره او دوه سوه نوي زرو ته نږدې دی."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect x=\"18\" y=\"66\" width=\"364\" height=\"22\" rx=\"11\" fill=\"#cde9e4\"/><path d=\"M24 77h352M24 64v26m176-26v26m176-26v26\" stroke=\"#204c56\" stroke-width=\"3\"/><circle cx=\"242\" cy=\"77\" r=\"7\" fill=\"#923b22\"/><path d=\"M242 62v-21\" stroke=\"#923b22\" stroke-width=\"2\"/><g text-anchor=\"middle\" font-size=\"14\" fill=\"#173a44\"><text x=\"24\" y=\"108\">80,000</text><text x=\"200\" y=\"108\">85,000</text><text x=\"376\" y=\"108\">90,000</text><text x=\"242\" y=\"36\">86,200</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw three place-value charts for 507, 507 × 10 and 507 × 100. Explain what each zero means.",
+          "ps": "د ۵۰۷، د هغه لس چنده او سل چنده لپاره جدولونه رسم کړئ. د هر صفر ځای ووایئ."
+        },
+        {
+          "en": "Explain how 92,000 divided by ten differs from dividing it by one hundred. Use an exchange diagram.",
+          "ps": "۹۲۰۰۰ پر لس او سل ووېشئ. په شکل کې د دواړو ځوابونو فرق وښیئ."
+        },
+        {
+          "en": "Round 547,486 to tens, hundreds, thousands, ten thousands and hundred thousands. Show all pairs of endpoints.",
+          "ps": "۵۴۷۴۸۶ نږدې لس، سل، زر، لس زره او سل زره ته یوسئ. هر ځل دواړه سرونه وښیئ."
+        },
+        {
+          "en": "Two villages report 65,000 and 64,999 visitors. Round to the nearest ten thousand. Explain why a difference of one changes the result.",
+          "ps": "دوو کلیو ته ۶۵۰۰۰ او ۶۴۹۹۹ خلک راغلي دي. نږدې لس زره پیدا کړئ. ووایئ چې یو کس ولې اټکل بدلوي."
+        },
+        {
+          "en": "Estimate 237 + 489 using tens and then hundreds. Find the exact total and compare which estimate was closer.",
+          "ps": "د ۲۳۷ او ۴۸۹ جمع د لسګونو او سلګونو په کارولو اټکل کړئ. سم ځواب وباسئ او نږدې اټکل پیدا کړئ."
+        },
+        {
+          "en": "A bus company reserved 748 seats and sold 369. Estimate how many remain. Calculate and check by addition.",
+          "ps": "بسونو کې ۷۴۸ څوکۍ وې او ۳۶۹ خرڅې شوې. لومړی اټکل وکړئ، بیا سم شمېر وباسئ او په جمع یې وګورئ."
+        },
+        {
+          "en": "Invent a pair of three-digit numbers whose exact sum is below 600 but whose sum rounds to 600. Explain how you checked.",
+          "ps": "دوه درې عددي شمېرې جوړې کړئ چې سمه جمع یې له ۶۰۰ کمه وي، خو نږدې سلګون یې ۶۰۰ وي. خپل حساب وښیئ."
+        }
+      ]
+    }
+  ]
+}

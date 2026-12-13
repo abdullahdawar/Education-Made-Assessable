@@ -2,8 +2,10 @@ import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 
+const grade = Number(process.env.EMA_BROWSER_GRADE || 3)
+assert.ok([3, 4, 5, 6].includes(grade))
 const subject = process.argv[2] || 'mathematics'
-assert.ok(['mathematics', 'english', 'science', 'pakistan-studies'].includes(subject))
+assert.ok(['mathematics', 'english', 'science', 'pakistan-studies', 'computer-science'].includes(subject))
 const tools = process.env.EMA_PLAYWRIGHT_ROOT
 const { chromium } = createRequire(resolve(tools, 'package.json'))('playwright')
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
@@ -11,7 +13,7 @@ const browser = await chromium.launch({ executablePath: process.env.EMA_CHROME_P
 try {
   for (const width of [390, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 900 } })
-    const course = await context.request.get(origin + '/api/v2/grades/3/subjects').then(r => r.json())
+    const course = await context.request.get(origin + '/api/v2/grades/' + grade + '/subjects').then(r => r.json())
     const selected = course.subjects.find(row => row.slug === subject)
     const { units } = await context.request.get(origin + '/api/v2/courses/' + selected.id).then(r => r.json())
     const [first, next] = units

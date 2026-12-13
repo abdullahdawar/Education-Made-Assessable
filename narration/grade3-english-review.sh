@@ -3,8 +3,13 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 lab=${EMA_NARRATION_LAB:?Set EMA_NARRATION_LAB to the independent Narration Lab path.}
-assets="$PWD/output/local/grade3-review"
-state="$PWD/output/local/dev-profiles/grade3-review"
+grade=${EMA_ENGLISH_REVIEW_GRADE:-3}
+[[ $grade =~ ^[3-6]$ ]] || { echo 'Select an English review grade from 3 through 6.' >&2; exit 2; }
+api_port=$((8194 + grade))
+assets="$PWD/output/local/grade$grade-review"
+state="$PWD/output/local/dev-profiles/grade$grade-review"
+subjects=(--subject mathematics --subject english --subject science --subject pakistan-studies)
+if (( grade >= 4 )); then subjects+=(--subject computer-science); fi
 manifest="$assets/english-tracks.json"
 lock="$assets/english-render.lock"
 mode=${1:-generate}
@@ -26,11 +31,11 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 
 if [[ $mode == generate ]]; then
-  mkdir "$lock" || { echo 'Grade 3 English narration is already locked.' >&2; exit 1; }
+  mkdir "$lock" || { echo "Grade $grade English narration is already locked." >&2; exit 1; }
   generation_lock=true
   "$lab/.venv/bin/python" narration/generate.py "$assets/import.json" \
     --lab "$lab" --assets "$assets" --manifest "$manifest" \
-    --grade 3 --language en --subject mathematics --subject english --subject science --subject pakistan-studies
+    --grade "$grade" --language en "${subjects[@]}"
 fi
 
 # The renderer replaces the manifest atomically. Use one immutable revision for
@@ -39,7 +44,7 @@ snapshot=$(mktemp "$assets/.english-import.XXXXXX")
 cp "$manifest" "$snapshot"
 "$lab/.venv/bin/python" narration/generate.py "$assets/import.json" \
   --lab "$lab" --assets "$assets" --manifest "$snapshot" --validate-only
-curl --fail --silent --show-error http://127.0.0.1:8197/api/health >/dev/null
+curl --fail --silent --show-error "http://127.0.0.1:$api_port/api/health" >/dev/null
 read -r DB_SOCKET <"$state/running/socket"
 test -S "$DB_SOCKET"
 api="$(dirname "$DB_SOCKET")/api"

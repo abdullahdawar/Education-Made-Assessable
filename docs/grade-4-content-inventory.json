@@ -1,0 +1,46 @@
+{
+  "grade": 4,
+  "checkpointDate": "2026-12-13",
+  "registeredSubjects": 7,
+  "technicallyAcceptedCourses": 0,
+  "subjects": {
+    "mathematics": {
+      "publishedUnits": 2,
+      "curriculumObjectivesMapped": 8,
+      "topics": 6,
+      "illustrations": 2,
+      "activities": 2,
+      "gameRounds": 14,
+      "notesPdfs": 4,
+      "homeworkPdfs": 28,
+      "privateUnitAssessmentForms": 6,
+      "examinations": 0,
+      "narrationScripts": {
+        "english": 6,
+        "peshawariPashto": 6
+      },
+      "eligibleTrackJobs": {
+        "english": 12,
+        "peshawariPashto": 6
+      }
+    },
+    "english": {
+      "publishedUnits": 0
+    },
+    "science": {
+      "publishedUnits": 0
+    },
+    "urdu": {
+      "publishedUnits": 0
+    },
+    "islamiyat": {
+      "publishedUnits": 0
+    },
+    "pakistan-studies": {
+      "publishedUnits": 0
+    },
+    "computer-science": {
+      "publishedUnits": 0
+    }
+  }
+}

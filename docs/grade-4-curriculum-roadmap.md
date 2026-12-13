@@ -1,6 +1,6 @@
 # Grade 4 curriculum roadmap
 
-EMA's existing Grade 4 subject registry contains seven subjects. The six from Grade 3 continue, and **Computer Science** first appears at Grade 4. The registry assigns Cambridge Primary Computing 0059 to that subject. The handoff calls for seven subjects and leaves their names unspecified. Computing is the repository-backed seventh subject for planning. Confirm that this matches the intended school programme before initiating implementation.
+EMA's existing Grade 4 subject registry contains seven subjects. The six from Grade 3 continue, and **Computer Science** first appears at Grade 4. The registry assigns Cambridge Primary Computing 0059 to that subject. The Grade 4 master milestone confirms Computer Science as the seventh subject.
 
 ## Framework decisions
 
@@ -18,9 +18,9 @@ The federal NNCP 2026 schedule covers Islamabad Capital Territory and federal in
 
 ## Recommended sequence
 
-1. Confirm Grade 3 technical acceptance and document the remaining production review. Confirm the intended Grade 4 school jurisdiction and seventh subject.
+1. Start from the verified Grade 3 technical baseline and track production review separately. Use the specified Cambridge and Punjab baselines.
 2. Freeze the authorised editions and obtain complete Grade 4 objectives. Mark each source page and requirement, separating official codes, uncoded provincial bullets and EMA locators.
-3. Establish an isolated Grade 4 development environment when implementation is approved. Start the seven-course inventory with zero authored outcomes. Record Grade 3 prerequisites and prototype coverage only after checking source requirements.
+3. Use the isolated Grade 4 development environment. Record Grade 3 prerequisites and map evidence as units are authored.
 4. Define educator, language and assessment review evidence as each subject is mapped. Use existing progression and protected private assessments. Preserve all narration holds and continue Grade 1–3 review on their established worktrees.
 
-This document identifies the framework baselines and preparation sequence. Grade 4 authoring, integration, objective counts and acceptance are pending.
+The [coverage matrix](grade-4-curriculum-coverage-matrix.md) records objective references and authored evidence. The [checkpoint](grade-4-continuation-checkpoint.md) records the live classroom and the remaining development.
