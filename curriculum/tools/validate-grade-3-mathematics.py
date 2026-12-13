@@ -31,7 +31,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("review", type=Path)
     parser.add_argument("--complete", action="store_true")
-    parser.add_argument("--subject", choices=STRANDS, default="mathematics")
+    parser.add_argument("--subject", choices=(*STRANDS, "islamiyat", "pakistan-studies"), default="mathematics")
     args = parser.parse_args()
     subject = args.subject
     authored = load(ROOT / "curriculum/grade-3-v2" / f"{subject}.json")["units"]
@@ -39,16 +39,50 @@ def main():
              if unit["grade"] == 3 and unit["subject"] == subject]
     queue = [job for job in load(args.review / "narration-queue.json")
              if job["grade"] == 3 and job["subject"] == subject]
-    expected = {f"3{strand}.{number:02}" for strand, total in STRANDS[subject].items()
-                for number in range(1, total + 1)}
-    coverage = Counter(objective["reference"].split()[-1]
-                       for unit in authored for objective in unit["objectives"])
+    if subject in STRANDS:
+        expected = {f"3{strand}.{number:02}" for strand, total in STRANDS[subject].items()
+                    for number in range(1, total + 1)}
+        coverage = Counter(objective["reference"].split()[-1]
+                           for unit in authored for objective in unit["objectives"])
+    elif subject == "islamiyat":
+        pattern = r"p\.\s*(\d+)|\*\*([^*]+?) (\d+)(?:–(\d+))?:\*\*"
+        matrix = (ROOT / "docs/grade-3-islamiyat-coverage.md").read_text()
+        expected = set()
+        for line in matrix.splitlines():
+            if not re.match(r"^\| \d+\.", line):
+                continue
+            page = None
+            for match in re.finditer(pattern, line.split("|")[2]):
+                if match[1]:
+                    page = match[1]
+                else:
+                    for index in range(int(match[3]), int(match[4] or match[3]) + 1):
+                        expected.add(f"{int(page)} {match[2]} {index}".casefold())
+        require(len(expected) == 80, "Unexpected Islamiyat framework inventory")
+    else:
+        ranges = [
+            (41, "Sun", 3, 5), (42, "Resources", 1, 8), (40, "Habitat", 8, 8),
+            (43, "Conservation", 1, 7), (44, "Quaid-e-Azam", 1, 2), (44, "Allama Iqbal", 1, 2),
+            (44, "Changing World", 1, 3), (45, "Inventions", 1, 3), (45, "Force and Machines", 4, 4),
+            (46, "Government and Citizens", 1, 8), (47, "Disagreement", 1, 5), (47, "Safety", 1, 7),
+        ]
+        expected = {f"{page} {theme} {i}".casefold()
+                    for page, theme, first, last in ranges for i in range(first, last + 1)}
+        require(len(expected) == 50, "Unexpected Pakistan Studies framework inventory")
+    if subject not in STRANDS:
+        coverage = Counter()
+        for unit in authored:
+            for objective in unit["objectives"]:
+                match = re.search(r"p\.\s*(\d+)[, ]*([^,]+?\s+\d+)\s*$", objective["reference"])
+                require(match is not None, f"Invalid page-qualified {subject} objective")
+                coverage[f"{int(match[1])} {match[2]}".casefold()] += 1
     require(coverage.keys() <= expected and all(count == 1 for count in coverage.values()),
-            "Duplicate or unknown Cambridge objectives")
+            "Duplicate or unknown curriculum objectives")
     require([u["slug"] for u in units] == [u["slug"] for u in authored], "Stale import inventory")
     require([u["position"] for u in units] == list(range(1, len(units) + 1)), "Invalid unit sequence")
     expected_hashes = {}
     pdf_count = round_count = exam_count = 0
+    unit_total = {"islamiyat": 11, "pakistan-studies": 8}.get(subject, 12)
     for public, imported in zip(authored, units):
         slug = public["slug"]
         require(len(public["homework"]) == 7 and len(imported["assessments"]) == 3,
@@ -74,13 +108,15 @@ def main():
         exams = imported.get("examinations", [])
         exam_count += len(exams)
         for exam in exams:
-            require(len(exam["questions"]) == 12 and sum(q["marks"] for q in exam["questions"]) == 48,
-                    "Cumulative form should contain twelve tasks, totalling 48 marks")
+            require(len(exam["questions"]) == unit_total and sum(q["marks"] for q in exam["questions"]) == 4 * unit_total,
+                    "Incorrect cumulative form inventory or marks")
     actual_hashes = {(r["unit"], r["topic"], r["language"]): r["sourceHash"] for r in queue}
     require(len(queue) == len(actual_hashes) and actual_hashes == expected_hashes,
             "Stale, missing or duplicate narration jobs")
+    if subject == "islamiyat":
+        require(all(j["status"] == "religious-wording-review" for j in queue), "Islamiyat narration hold changed")
     if args.complete:
-        require(len(units) == 12 and coverage.keys() == expected and exam_count == 2,
+        require(len(units) == unit_total and coverage.keys() == expected and exam_count == 2,
                 f"Incomplete {subject} course")
         if subject == "mathematics":
             matrix = (ROOT / "docs/grade-3-mathematics-coverage.md").read_text()

@@ -1,0 +1,4471 @@
+{
+  "units": [
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "position": 1,
+      "state": "published",
+      "slug": "nazra-and-short-surahs",
+      "label": {
+        "en": "Nazra and short surahs",
+        "ps": "ناظره او لنډ سورتونه"
+      },
+      "description": {
+        "en": "Plan supervised reading and memorisation with the approved mushaf.",
+        "ps": "له ښوونکي سره له منظور شوي مصحف نه د لوست او حفظ پلان جوړ کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Nazra 1",
+          "label": {
+            "en": "Read Juz 3 to 8 under qualified guidance with tajwid.",
+            "ps": "له استاد سره له درېیمې تر اتمې سپارې په تجوید ولولئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Nazra 2",
+          "label": {
+            "en": "Observe articulation and pause signs during recitation.",
+            "ps": "د تلاوت پر مهال مخرجونه او د وقف نښې په پام کې ونیسئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Hifz 1",
+          "label": {
+            "en": "Memorise Al-Fatihah, Al-Kawthar, Al-Asr and Al-Ikhlas with accurate pronunciation.",
+            "ps": "فاتحه، کوثر، عصر او اخلاص په سم تلفظ حفظ کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Hifz 2",
+          "label": {
+            "en": "Practise reciting the memorised surahs with tajwid in and outside prayer.",
+            "ps": "حفظ شوي سورتونه په لمانځه کې او له لمانځه بهر په تجوید ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Read with your teacher",
+            "ps": "له استاد سره لوست"
+          },
+          "body": {
+            "en": "This year the supervised Nazra course covers Juz three through eight. Use the mushaf your teacher approves. Your teacher will show you the start of a small passage and explain the pause marks. Follow with a finger, listen first, then read back slowly. If a sound is difficult, stop and ask where to place your tongue or how the sound is made. Write the date, place and one point to practise in a reading log. Only the qualified teacher checks recitation.",
+            "ps": "سږکال له استاد سره له درېیمې تر اتمې سپارې ناظره وایو. هغه مصحف وکاروئ چې استاد مو منظور کړی وي. استاد به د وړې برخې پیل او د وقف نښې دروښيي. په ګوته کرښه تعقیب کړئ، لومړی یې واورئ او بیا یې ورو ولولئ. که غږ ګران وي، تم شئ او له استاد نه د خولې د ځای او غږ پوښتنه وکړئ. نېټه، ځای او یوه د تمرین خبره په کتابچه کې ولیکئ. تلاوت یوازې وړ استاد ګوري."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "A short practice plan",
+            "ps": "لنډ تمرین"
+          },
+          "body": {
+            "en": "The four short surahs for this class are Al-Fatihah, Al-Kawthar, Al-Asr and Al-Ikhlas. Do not learn a new line from a guess or an unreviewed recording. Listen to a teacher, repeat a short part, then try it from memory. Ask the teacher to check both the sounds and the place to pause. Your teacher will guide how to use these surahs in prayer and when practising outside prayer. Keep a note of what to revisit next time.",
+            "ps": "په دې ټولګي کې څلور سورتونه دي: فاتحه، کوثر، عصر او اخلاص. نوې کرښه په اټکل یا له نا کتل شوي غږ نه مه زده کوئ. له استاد نه یې واورئ، لنډه برخه تکرار کړئ او بیا یې له یاده ووایئ. له استاد نه وغواړئ چې غږونه او د تم ځای وګوري. په لمانځه او له لمانځه بهر د تمرین لار استاد درښيي. د بل ځل د تمرین خبره ولیکئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three supervised reading steps",
+          "ps": "د استاد تر څار لاندې د لوست درې ګامونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Listen</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Practise</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Review</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "nazra-and-short-surahs-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Nazra and short surahs",
+            "ps": "ناظره او لنډ سورتونه"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Prepare one supervised reading.",
+                "ps": "د یوه لوست تیاری وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Listen to the teacher",
+                    "ps": "استاد ته غوږ شئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Read back",
+                    "ps": "بیا یې ولولئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Find the marked place",
+                    "ps": "په نښه شوی ځای پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Work on a sound you find difficult.",
+                "ps": "ګران غږ تمرین کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Listen to the model",
+                    "ps": "سم غږ واورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Try once more",
+                    "ps": "بیا هڅه وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Stop and ask",
+                    "ps": "تم شئ او پوښتنه وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Review one memorised part.",
+                "ps": "حفظ شوې برخه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Repeat",
+                    "ps": "تکرار کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Try from memory",
+                    "ps": "له یاده یې ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Listen",
+                    "ps": "واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Use your reading log.",
+                "ps": "د لوست کتابچه وکاروئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Record the place",
+                    "ps": "ځای ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Record next practice",
+                    "ps": "بل تمرین ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Record the date",
+                    "ps": "نېټه ولیکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Ask about a pause mark.",
+                "ps": "د وقف د نښې پوښتنه وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask the teacher",
+                    "ps": "له استاد نه پوښتنه وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Follow the guidance",
+                    "ps": "لارښوونه تعقیب کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Point to the mark",
+                    "ps": "نښې ته ګوته ونیسئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Check a recalled part.",
+                "ps": "له یاده ویل شوې برخه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Listen to feedback",
+                    "ps": "لارښوونه واورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Make the correction",
+                    "ps": "سمونه وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Say the short part",
+                    "ps": "لنډه برخه ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Finish a practice session.",
+                "ps": "تمرین پای ته ورسوئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Choose one point to revisit",
+                    "ps": "یوه خبره د بیا لپاره وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Plan a time",
+                    "ps": "وخت وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Note what went well",
+                    "ps": "سم کار ولیکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Make a Nazra log with space for the date, starting place and teacher feedback.",
+          "ps": "د ناظرې جدول کې نېټه، پیل او د استاد نظر ولیکئ."
+        },
+        {
+          "en": "Write the four surah names from this unit and check them with a teacher.",
+          "ps": "د څلورو سورتونو نومونه ولیکئ او له استاد سره یې وګورئ."
+        },
+        {
+          "en": "Describe two steps you take before reading a new part.",
+          "ps": "د نوې برخې له لوست مخکې دوه کارونه ولیکئ."
+        },
+        {
+          "en": "Draw a simple sequence for listening, repeating and checking.",
+          "ps": "د اورېدو، تکرار او کتلو لړۍ رسم کړئ."
+        },
+        {
+          "en": "Explain why a qualified listener is useful when you practise a difficult sound.",
+          "ps": "ووایئ چې وړ اورېدونکی د ګران غږ په تمرین کې ولې ګټور دی."
+        },
+        {
+          "en": "Plan two short adult-guided practice times for the coming week.",
+          "ps": "د بلې اوونۍ لپاره له استاد سره دوه لنډ تمرینونه پلان کړئ."
+        },
+        {
+          "en": "Write one question about pausing to ask your teacher. Ask it at the next lesson.",
+          "ps": "د وقف په اړه یوه پوښتنه ولیکئ او په بل درس کې یې وکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "position": 2,
+      "state": "published",
+      "slug": "expressions-prayer-meal-duas",
+      "label": {
+        "en": "Expressions, prayer wording and meal duas",
+        "ps": "ذکرونه، د لمانځه خبرې او د خوراک دعاګانې"
+      },
+      "description": {
+        "en": "Connect approved phrases to their meanings and practise them with a teacher.",
+        "ps": "منظورې جملې له معنا سره وتړئ او له استاد سره یې تمرین کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Memorisation and translation 1",
+          "label": {
+            "en": "Memorise the three prescribed expressions.",
+            "ps": "درې ټاکل شوي ذکرونه حفظ کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Memorisation and translation 2",
+          "label": {
+            "en": "Explain and use the expressions in suitable situations.",
+            "ps": "د ذکرونو معنا ووایئ او په مناسب وخت یې وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Memorisation and translation 3",
+          "label": {
+            "en": "Learn prayer wording and practise with correct pronunciation and fluency.",
+            "ps": "د لمانځه خبرې په سم تلفظ او روانۍ زده او تمرین کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Memorisation and translation 4",
+          "label": {
+            "en": "Learn Durood Ibrahim correctly and practise regularly.",
+            "ps": "درود ابراهیم سم زده او په وار وار یې تمرین کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 24 Memorisation and translation 5",
+          "label": {
+            "en": "Use the prescribed blessing at the beginning and end of dua.",
+            "ps": "د دعا په پیل او پای کې ټاکل شوی درود ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Duas 1",
+          "label": {
+            "en": "Learn and use the approved supplication before meals.",
+            "ps": "له خوراک مخکې ټاکل شوې دعا زده او وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Duas 2",
+          "label": {
+            "en": "Learn and use the approved supplication after meals.",
+            "ps": "له خوراک وروسته ټاکل شوې دعا زده او وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Meaning before memorisation",
+            "ps": "له حفظ مخکې معنا"
+          },
+          "body": {
+            "en": "Three classroom expressions show three ideas. Takbir recognises Allah’s greatness. Asking forgiveness belongs with noticing a mistake and trying to put it right. Thanking a person with a blessing shows gratitude and asks for good for them. Ask your teacher for the approved forms of these three expressions. Hear one clearly, say what it means in your own words, then practise it with your teacher. These notes explain meanings. Exact religious wording is held for qualified guidance.",
+            "ps": "درې ذکرونه درې خبرې راښيي. تکبیر د الله لویي راښيي. چې تېروتنه وپېژنو او سمه یې کړو نو بښنه غواړو. چا ته له دعا سره مننه کول د هغه احسان منل او د خیر غوښتل دي. سمې جملې له استاد نه زده کړئ. یوه ښه واورئ، په خپلو خبرو یې معنا ووایئ او بیا یې له استاد سره تمرین کړئ. دلته معنا ښودل کېږي. اصلي الفاظ وړ استاد درښيي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "A regular practice routine",
+            "ps": "د تمرین عادت"
+          },
+          "body": {
+            "en": "Prayer wording and Durood Ibrahim need careful listening and regular practice. Take one small part at a time and let the teacher check the words and flow. Ask how blessings are used around a dua. At meals, the before-meal supplication and the after-meal supplication have different places. Pause before eating to remember the approved words. When finished, pause again to give thanks. Ask a qualified teacher to show both exact forms and their meanings.",
+            "ps": "د لمانځه خبرې او درود ابراهیم په ښه اورېدو او وار په وار تمرین زده کېږي. هر ځل لنډه برخه واخلئ او استاد ته یې ووایئ چې توري او رواني وګوري. پوښتنه وکړئ چې د دعا په پیل او پای کې درود څنګه وايي. له خوراک مخکې او وروسته دعا بېل وختونه لري. له خوراک مخکې تم شئ او ټاکلې دعا په یاد کړئ. چې خلاص شوئ، بیا تم شئ او شکر وکړئ. دواړه اصلي دعاګانې او معناوې له وړ استاد نه زده کړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "From meaning to daily use",
+          "ps": "له معنا نه تر ورځني کار پورې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Meaning</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Practice</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Routine</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "expressions-prayer-meal-duas-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Expressions, prayer wording and meal duas",
+            "ps": "ذکرونه، د لمانځه خبرې او د خوراک دعاګانې"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Learn one new expression.",
+                "ps": "یو نوی ذکر زده کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Explain the meaning",
+                    "ps": "معنا ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Practise the words",
+                    "ps": "الفاظ تمرین کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Listen to the teacher",
+                    "ps": "استاد واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Care for a mistake.",
+                "ps": "تېروتنه سمه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask forgiveness",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Put it right",
+                    "ps": "سمه یې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Notice the mistake",
+                    "ps": "تېروتنه وپېژنئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Plan the meal practice.",
+                "ps": "د خوراک د دعا تمرین وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Eat",
+                    "ps": "خوراک وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Give thanks afterwards",
+                    "ps": "وروسته شکر وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Pause before eating",
+                    "ps": "مخکې تم شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Ask about the order of a dua.",
+                "ps": "د دعا د ترتیب پوښتنه وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask about the request",
+                    "ps": "د غوښتنې پوښتنه"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Ask about closing",
+                    "ps": "د پای پوښتنه"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Ask about opening",
+                    "ps": "د پیل پوښتنه"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build a regular prayer-wording practice.",
+                "ps": "د لمانځه خبرې تمرین کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Repeat with the teacher",
+                    "ps": "له استاد سره تکرار کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Review it later",
+                    "ps": "وروسته یې بیا ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Pick one small part",
+                    "ps": "یوه لنډه برخه وټاکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Thank someone after receiving help.",
+                "ps": "له مرستې وروسته مننه وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Thank the helper",
+                    "ps": "مننه وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Wish them good",
+                    "ps": "د خیر دعا ورته وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Notice the help",
+                    "ps": "مرسته په یاد کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Prepare to learn Durood Ibrahim.",
+                "ps": "د درود ابراهیم تیاری."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Repeat a small part",
+                    "ps": "لنډه برخه تکرار کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Ask for feedback",
+                    "ps": "نظر وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Listen carefully",
+                    "ps": "ښه یې واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw three meaning cards for the listed expressions, using your own words.",
+          "ps": "د درې ذکرونو معنا په خپلو خبرو پر کارتونو ولیکئ."
+        },
+        {
+          "en": "Write one everyday example where asking for forgiveness and making a correction go together.",
+          "ps": "یوه ورځنۍ بېلګه ولیکئ چې بښنه او سمونه سره وي."
+        },
+        {
+          "en": "Make a meal sequence chart with room for teacher-approved wording.",
+          "ps": "د خوراک جدول جوړ کړئ او د استاد ښوولې دعا لپاره ځای پرېږدئ."
+        },
+        {
+          "en": "Describe the difference between what you do before and after a meal.",
+          "ps": "له خوراک مخکې او وروسته د کار فرق ووایئ."
+        },
+        {
+          "en": "Plan two short practice times for learned prayer wording.",
+          "ps": "د لمانځه د خبرو دوه لنډ تمرینونه پلان کړئ."
+        },
+        {
+          "en": "Write a question about the use of blessings when making dua.",
+          "ps": "د دعا پر مهال د درود په اړه پوښتنه ولیکئ."
+        },
+        {
+          "en": "Describe a way to thank a person for help and wish them good.",
+          "ps": "چا ته د مرستې مننه او د خیر دعا څنګه کوئ؟"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "position": 3,
+      "state": "published",
+      "slug": "four-hadith-teachings",
+      "label": {
+        "en": "Four Hadith teachings",
+        "ps": "د څلورو حدیثونو ښوونې"
+      },
+      "description": {
+        "en": "Discuss daily examples from the curriculum themes with qualified guidance.",
+        "ps": "د نصاب د موضوعاتو ورځنۍ بېلګې له وړ استاد سره وڅېړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Hadith 1",
+          "label": {
+            "en": "Understand the four curriculum selections under qualified guidance.",
+            "ps": "څلور ټاکل شوي حدیثونه له وړ استاد سره وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Hadith 2",
+          "label": {
+            "en": "Apply the teachings of the selections in daily life.",
+            "ps": "د حدیثونو ښوونې په ورځني ژوند کې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Four themes to discuss",
+            "ps": "د خبرو څلور موضوعات"
+          },
+          "body": {
+            "en": "The four Grade Three Hadith topics are intentions, learning and teaching the Qur’an, supplication, and everyday kindness. Start with the idea of intention. You can help a neighbour to be helpful, or you can do the same action merely to be praised. Think about your own reason without guessing what is in another person’s mind. For learning and teaching, listen carefully to your teacher. If a friend asks for a reminder, share only what you learned correctly and ask the teacher when uncertain.",
+            "ps": "د درېیم ټولګي د حدیثونو څلور موضوعات نیت، د قرآن زده کول او ورښوول، دعا او ورځنۍ نېکي دي. لومړی د نیت په اړه فکر وکړئ. له ګاونډي سره د مرستې لپاره کار کولای شئ یا یوازې د ستاینې لپاره هماغه کار کولای شئ. پر خپل نیت فکر وکړئ او د بل چا په زړه اټکل مه کوئ. د زده کولو او ورښوولو لپاره استاد ته غوږ شئ. که ملګری یادونه وغواړي، سمه زده کړې خبره ورسره شریکه کړئ او که شک وي له استاد نه پوښتنه وکړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Dua and everyday kindness",
+            "ps": "دعا او ورځنۍ نېکي"
+          },
+          "body": {
+            "en": "Supplication means asking Allah. A child who worries about a school task can make dua, then still ask a teacher for help and make time to practise. Everyday kindness can be a small useful action, such as returning an item or making space for someone. Consider what would help the person rather than making their difficulty public. These are classroom examples of the topic meanings. The exact Hadith wording, translation and attribution remain held for the qualified teacher.",
+            "ps": "دعا یعنې له الله نه غوښتنه. ماشوم چې د ښوونځي په کار اندېښمن وي، دعا کولی شي، له استاد نه مرسته غوښتلی شي او تمرین هم کولی شي. وړوکی ګټور کار هم نېکي ده، لکه د چا شی بېرته ورکول یا چا ته ځای ورکول. فکر وکړئ چې څه به هغه ته ګټه وکړي، او د هغه ستونزه ټولو ته مه وایئ. دا د معنا د زده کړې بېلګې دي. د حدیث اصلي الفاظ، ژباړه او حواله وړ استاد ګوري."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reflect, verify and act on a teaching",
+          "ps": "فکر، کره کتنه او عمل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Reflect</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Check</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Act</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "four-hadith-teachings-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Four Hadith teachings",
+            "ps": "د څلورو حدیثونو ښوونې"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Reflect on an intention.",
+                "ps": "په نیت فکر وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask why you want to do it",
+                    "ps": "ووایئ ولې یې کوئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Choose a helpful reason",
+                    "ps": "ګټور هدف وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name the action",
+                    "ps": "کار ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Help a learner with a remembered point.",
+                "ps": "له زده کوونکي سره مرسته وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Share a verified point",
+                    "ps": "کتلې خبره ورسره شریکه کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Refer uncertainty to the teacher",
+                    "ps": "ناڅرګنده خبره استاد ته یوسئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Hear the question",
+                    "ps": "پوښتنه واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Respond to a worry about schoolwork.",
+                "ps": "د ښوونځي اندېښنې ته ځواب."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask for advice",
+                    "ps": "سلا وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Take a practical step",
+                    "ps": "یو ګټور ګام واخلئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Make a dua",
+                    "ps": "دعا وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Return a lost notebook.",
+                "ps": "ورکه کتابچه بېرته ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Tell the teacher privately",
+                    "ps": "استاد ته په پټه ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Return it safely",
+                    "ps": "په خوندي ډول یې وسپارئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Find the name",
+                    "ps": "نوم پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Make space for a classmate.",
+                "ps": "ملګري ته ځای ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Move your bag",
+                    "ps": "بکس لرې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Invite them to sit",
+                    "ps": "د کېناستو بلنه ورکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Notice they need space",
+                    "ps": "د ځای اړتیا یې ووینئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Check a statement someone attributes to Hadith.",
+                "ps": "د حدیث په نوم خبره وڅېړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask for the source",
+                    "ps": "حواله وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Ask the teacher to verify",
+                    "ps": "له استاد نه کتنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Pause before repeating it",
+                    "ps": "تر ویلو مخکې تم شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "After a kind act, reflect.",
+                "ps": "له نېک کار وروسته فکر وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Think about what helped",
+                    "ps": "ګټه یې وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Plan another quiet action",
+                    "ps": "بل ارام کار پلان کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Remember your aim",
+                    "ps": "خپل هدف یاد کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Make a four-part chart of the curriculum Hadith topics without copying any quotation.",
+          "ps": "د څلورو موضوعاتو جدول جوړ کړئ او اصلي عبارت مه نقلوئ."
+        },
+        {
+          "en": "Describe two different intentions for the same action.",
+          "ps": "د یوه کار دوه بېل نیتونه ووایئ."
+        },
+        {
+          "en": "Describe a practical action that could follow a dua about schoolwork.",
+          "ps": "د ښوونځي لپاره له دعا وروسته یو عملي کار ولیکئ."
+        },
+        {
+          "en": "Explain how to help a friend review a point when you are unsure of its wording.",
+          "ps": "چې الفاظ درته سم یاد نه وي، له ملګري سره څنګه مرسته کوئ؟"
+        },
+        {
+          "en": "Write about a small act of kindness without judging another person’s intention.",
+          "ps": "یوه وړه نېکي ولیکئ او د بل په نیت اټکل مه کوئ."
+        },
+        {
+          "en": "Write a question for a teacher about how to check a Hadith reference.",
+          "ps": "له استاد نه د حدیث د حوالې د کتلو پوښتنه ولیکئ."
+        },
+        {
+          "en": "Choose a school problem and explain which two lesson themes could guide your response.",
+          "ps": "یوه ستونزه وټاکئ او ووایئ چې دوې موضوعګانې څنګه مرسته کوي."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "position": 4,
+      "state": "published",
+      "slug": "tawhid-and-prophethood",
+      "label": {
+        "en": "Tawhid and prophethood",
+        "ps": "توحید او نبوت"
+      },
+      "description": {
+        "en": "Learn how belief, gratitude and the example of prophets guide everyday conduct.",
+        "ps": "وپېژنئ چې عقیده، شکر او د پېغمبرانو بېلګه زموږ کارونه څنګه سموي."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 1",
+          "label": {
+            "en": "Explain the meaning of belief in Islamic teaching.",
+            "ps": "په اسلامي ښوونه کې د عقیدې معنا ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 2",
+          "label": {
+            "en": "Explain tawhid in simple words.",
+            "ps": "توحید په اسانو خبرو ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 3",
+          "label": {
+            "en": "Recognise Allah as unique and without partner in His attributes.",
+            "ps": "الله یو او بې شریکه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 4",
+          "label": {
+            "en": "Understand the meaning and teaching of the first kalimah and Al-Ikhlas with qualified guidance.",
+            "ps": "د لومړۍ کلمې او اخلاص معنا له وړ استاد سره زده کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 5",
+          "label": {
+            "en": "Connect Allah’s greatness and blessings with gratitude.",
+            "ps": "د الله لویي او نعمتونه له شکر سره وتړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 25 Tawhid 6",
+          "label": {
+            "en": "Explain how tawhid guides practice.",
+            "ps": "ووایئ چې توحید عمل ته څنګه لار ښيي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prophethood 1",
+          "label": {
+            "en": "Explain prophethood and messengership.",
+            "ps": "د نبوت او رسالت معنا ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prophethood 2",
+          "label": {
+            "en": "Explain why prophetic guidance is important.",
+            "ps": "ووایئ چې د پېغمبرانو لارښوونه ولې مهمه ده."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prophethood 3",
+          "label": {
+            "en": "Recognise prophetic qualities and apply them to conduct.",
+            "ps": "د پېغمبرانو صفتونه وپېژنئ او په خپل چلند کې یې وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prophethood 4",
+          "label": {
+            "en": "Recognise Muhammad as the final Prophet in Islamic belief.",
+            "ps": "په اسلامي عقیده کې محمد وروستی پېغمبر وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prophethood 5",
+          "label": {
+            "en": "Connect daily conduct with the Prophet’s example and Sunnah.",
+            "ps": "ورځني کارونه د پېغمبر له بېلګې او سنت سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Belief, oneness and thanks",
+            "ps": "عقیده، یووالی او شکر"
+          },
+          "body": {
+            "en": "A belief is something we hold to be true. Tawhid is belief that Allah is one, without a partner, and that worship is for Allah alone. Ask your teacher to explain how the first kalimah and Al-Ikhlas teach this meaning using the approved text. Notice an ordinary blessing such as water or help from others. You can thank the person who helped, thank Allah for the blessing and use what you have carefully. These are ways to connect learning with life.",
+            "ps": "عقیده هغه خبره ده چې رښتیا یې ګڼو. توحید دا دی چې الله یو دی، شریک نه لري او عبادت یوازې د الله لپاره دی. له استاد نه وغواړئ چې په منظور شوي متن کې د لومړۍ کلمې او اخلاص معنا درته وښيي. د اوبو یا د چا د مرستې په شان یو عادي نعمت وګورئ. له مرسته کوونکي مننه او د الله شکر وکړئ او خپل شی په پام وکاروئ. په دې ډول زده کړه له ژوند سره تړل کېږي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Prophets and guidance",
+            "ps": "پېغمبران او لارښوونه"
+          },
+          "body": {
+            "en": "In Islam, prophets give people guidance from Allah. A qualified teacher will explain the terms prophet and messenger and the sources used in class. Muhammad is the final Prophet in Islamic belief. Muslims learn from his example and Sunnah. Qualities such as truthfulness and trustworthiness can guide us at school. For example, say what really happened when a shared item goes missing. If someone gives you something to keep, return it safely. Ask your teacher for verified examples before quoting religious text or recounting a particular event.",
+            "ps": "په اسلام کې پېغمبران خلکو ته د الله لارښوونه رسوي. وړ استاد د نبي او رسول معنا او د ټولګي سرچینې درښيي. په اسلامي عقیده کې محمد وروستی پېغمبر دی. مسلمانان د هغه له بېلګې او سنت نه زده کړه کوي. رښتیا او امانت په ښوونځي کې هم لار راښيي. که ګډ شی ورک شي، رښتیا ووایئ چې څه وشول. که څوک درته شی وسپاري، په خوندي ډول یې بېرته ورکړئ. د اصلي متن یا ځانګړې پېښې تر ویلو مخکې له استاد نه کره بېلګه وغواړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Learning and applying a verified teaching",
+          "ps": "د کره ښوونې زده کړه او عمل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Learn</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Reflect</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Practise</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "tawhid-and-prophethood-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Tawhid and prophethood",
+            "ps": "توحید او نبوت"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Describe gratitude for a shared resource.",
+                "ps": "د ګډ شي شکر وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Give thanks",
+                    "ps": "شکر وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Avoid waste",
+                    "ps": "اسراف مه کوئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Notice water is available",
+                    "ps": "وګورئ چې اوبه شته"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Return a loaned pencil.",
+                "ps": "اخیستی پنسل بېرته ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Keep it safe",
+                    "ps": "خوندي یې وساتئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Return it",
+                    "ps": "بېرته یې ورکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Remember who lent it",
+                    "ps": "پور ورکوونکی یاد کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Learn an approved explanation.",
+                "ps": "منظوره تشریح زده کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask what it means",
+                    "ps": "معنا وپوښتئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Say the meaning in your own words",
+                    "ps": "په خپلو خبرو یې ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read with a teacher",
+                    "ps": "له استاد سره ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Connect a lesson to conduct.",
+                "ps": "درس له چلند سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Choose a school example",
+                    "ps": "د ښوونځي بېلګه وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Explain the link",
+                    "ps": "اړیکه ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name a quality",
+                    "ps": "صفت ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Respond when a shared item breaks.",
+                "ps": "ګډ شی مات شي نو څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Tell the truth",
+                    "ps": "رښتیا ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Offer to help",
+                    "ps": "د مرستې وړاندیز وکړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Notice what happened",
+                    "ps": "پېښه وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Check a story before retelling.",
+                "ps": "کیسه تر ویلو مخکې وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask for the approved source",
+                    "ps": "منظوره سرچینه وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Share only verified details",
+                    "ps": "یوازې کره خبرې شریکې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Identify the account",
+                    "ps": "پېښه وپېژنئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Review an everyday action.",
+                "ps": "ورځنی کار بیا وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Compare it with a teaching",
+                    "ps": "له ښوونې سره یې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Plan a better choice",
+                    "ps": "غوره لار پلان کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Think about a choice",
+                    "ps": "پر ټاکنه فکر وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Explain tawhid in your own words without quoting a text.",
+          "ps": "توحید په خپلو خبرو ووایئ او متن مه نقلوئ."
+        },
+        {
+          "en": "Name two everyday blessings and write a responsible way to use each.",
+          "ps": "دوه ورځني نعمتونه ووایئ او د سم کار لار یې ولیکئ."
+        },
+        {
+          "en": "Write a question for your teacher about the first kalimah and Al-Ikhlas.",
+          "ps": "د لومړۍ کلمې او اخلاص په اړه استاد ته پوښتنه ولیکئ."
+        },
+        {
+          "en": "Describe one way guidance helps a child make a choice.",
+          "ps": "لارښوونه ماشوم ته په ټاکنه کې څنګه مرسته ورکوي؟"
+        },
+        {
+          "en": "Write a short school example of truthfulness and one of trustworthiness.",
+          "ps": "د ښوونځي د رښتیا او امانت لنډې بېلګې ولیکئ."
+        },
+        {
+          "en": "Explain why it matters to ask a teacher about an unfamiliar religious story.",
+          "ps": "د نابلدې دیني کیسې لپاره د استاد پوښتنه ولې مهمه ده؟"
+        },
+        {
+          "en": "Choose one daily action and explain how it can show gratitude or trustworthiness.",
+          "ps": "یو ورځنی کار وټاکئ او ووایئ چې شکر یا امانت څنګه ښيي."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islam3-shahadah-adhan-wudu-prayer",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Shahadah, adhan, wudu and prayer",
+        "ps": "شهادت، اذان، اودس او لمونځ"
+      },
+      "description": {
+        "en": "Recognise the pillars of Islam at an introductory level.",
+        "ps": "د اسلام ستنې په ساده ډول وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Shahadah 1",
+          "label": {
+            "en": "Recognise the pillars of Islam at an introductory level.",
+            "ps": "د اسلام ستنې په ساده ډول وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Shahadah 2",
+          "label": {
+            "en": "Practise the declaration and its meaning with a qualified teacher.",
+            "ps": "د شهادت کلمه او مانا له وړ ښوونکي سره زده کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Shahadah 3",
+          "label": {
+            "en": "Explain the importance of the declaration of faith.",
+            "ps": "د شهادت د کلمې اهمیت ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Adhan 1",
+          "label": {
+            "en": "Recognise the adhan as the call to prayer.",
+            "ps": "اذان د لمانځه بلنه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Adhan 2",
+          "label": {
+            "en": "Explain the value and etiquette of the call.",
+            "ps": "د اذان ارزښت او ادب ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Wudu 1",
+          "label": {
+            "en": "Explain the place of wudu in preparing for prayer.",
+            "ps": "ووایئ چې اودس د لمانځه په تیاري کې څه ځای لري."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Wudu 2",
+          "label": {
+            "en": "Explain the value and etiquette of wudu.",
+            "ps": "د اودس ارزښت او ادب ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prayer 1",
+          "label": {
+            "en": "Explain the importance and etiquette of prayer.",
+            "ps": "د لمانځه ارزښت او ادب ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Prayer 2",
+          "label": {
+            "en": "Identify the five daily prayers and learn their units from a qualified teacher.",
+            "ps": "پنځه وخته لمونځونه وپېژنئ او رکعتونه له وړ ښوونکي زده کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "The five pillars",
+            "ps": "د اسلام پنځه ستنې"
+          },
+          "body": {
+            "en": "The five pillars are the declaration of faith, daily prayer, zakat, fasting in Ramadan, and Hajj for those able to make the journey. Shahadah means bearing witness. It declares that Allah alone is worthy of worship and that Muhammad is Allah's Messenger. It expresses what a Muslim believes and gives direction to daily life. Learn and repeat the approved declaration and translation with your teacher. Exact Arabic wording and oral assessment are held for teacher-led review.",
+            "ps": "د اسلام پنځه ستنې د شهادت کلمه، لمونځ، زکات، د روژې میاشتې روژې او د وس لرونکو لپاره حج دي. شهادت د ګواهۍ مانا لري: عبادت یوازې د الله دی او محمد ﷺ د الله رسول دی. دا د مسلمان عقیده او د ژوند لار ښيي. کلمه او ژباړه له وړ ښوونکي سره زده او تکرار کړئ. د عربي کره عبارت او د ویلو ارزونه د ښوونکي د کتنې لپاره ساتل شوي دي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "The call and preparation",
+            "ps": "بلنه او تیاری"
+          },
+          "body": {
+            "en": "Adhan calls people to prayer and reminds them when prayer time has come. Pause an unnecessary conversation and listen respectfully. Wudu prepares a person for prayer through ritual washing. Use water carefully and leave the place clean and safe. With your teacher, observe the approved method and practise it under guidance. The exact order, wording and school-specific practice are held for a qualified educator.",
+            "ps": "اذان خلک لمانځه ته رابلي او د لمانځه وخت ور یادوي. بې ضرورته خبرې ودروئ او په ادب یې واورئ. اودس د لمانځه لپاره د ځان پاکولو تیاری دی. اوبه په پام وکاروئ او ځای پاک پرېږدئ. د اودس منل شوې طریقه له وړ ښوونکي وګورئ او د هغه په لارښوونه تمرین وکړئ. کره ترتیب، الفاظ او د ښوونځي طریقه د وړ ښوونکي د کتنې لپاره ساتل شوي دي."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Five times to pray",
+            "ps": "د لمانځه پنځه وختونه"
+          },
+          "body": {
+            "en": "The five daily prayers are Fajr, Zuhr, Asr, Maghrib and Isha, in that daily order. A rak‘ah is a unit of prayer. Ask your teacher to show you a checked chart of the obligatory units and explain how these are distinguished from other prayers. The chart and practical recitation are teacher-led and held from automatic publication. Use a personal, private reminder to make time for prayer without bothering others.",
+            "ps": "پنځه وخته لمونځونه سهار، ماسپښین، مازیګر، ماښام او ماخستن دي. د لمانځه یوې برخې ته رکعت وايي. له وړ ښوونکي د فرضو رکعتونو کتل شوی جدول وغواړئ او وپوښتئ چې له نورو لمونځونو څنګه بېلېږي. جدول او په خوله تمرین د ښوونکي کار دی او په خپله نه خپرېږي. د لمانځه وخت ځان ته په یاد وساتئ او نورو ته مزاحمت مه کوئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Shahadah, adhan, wudu and prayer",
+            "ps": "شهادت، اذان، اودس او لمونځ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange the first three daily prayers.",
+                "ps": "د ورځې لومړي درې لمونځونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Zuhr",
+                    "ps": "ماسپښین"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Asr",
+                    "ps": "مازیګر"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Fajr",
+                    "ps": "سهار"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Put the daily prayers after Asr before the next dawn in order.",
+                "ps": "له مازیګر وروسته تر بل سحر پورې ترتیب جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Isha",
+                    "ps": "ماخستن"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Next Fajr",
+                    "ps": "بل سهار"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Maghrib",
+                    "ps": "ماښام"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a preparation routine for hearing the call at home.",
+                "ps": "په کور کې د اذان اورېدو تیاری جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Pause unnecessary talk",
+                    "ps": "بې ضرورته خبرې ودروئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Prepare for prayer",
+                    "ps": "لمانځه ته تیار شئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Notice the call",
+                    "ps": "اذان واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Place the pillar terms for witness, regular worship and giving in order.",
+                "ps": "ګواهي، ورځنی عبادت او ورکړه په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Prayer",
+                    "ps": "لمونځ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Zakat",
+                    "ps": "زکات"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Shahadah",
+                    "ps": "شهادت"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Order a responsible end to using the wash area.",
+                "ps": "له اودس وروسته د ځای خیال ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Turn off water",
+                    "ps": "اوبه بندې کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leave the place tidy",
+                    "ps": "ځای پاک پرېږدئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Finish washing",
+                    "ps": "مینځل پوره کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Place these learning actions before the teacher-led practice.",
+                "ps": "د ښوونکي د تمرین لپاره کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Watch the method",
+                    "ps": "طریقه وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Practise with feedback",
+                    "ps": "د ښوونکي په مرسته تمرین وکړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Ask for approved guidance",
+                    "ps": "منل شوې لارښوونه وغواړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Choose meanings for call, preparation and unit in order.",
+                "ps": "د بلنې، تیاري او یوې برخې نومونه په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Wudu",
+                    "ps": "اودس"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Rak‘ah",
+                    "ps": "رکعت"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Adhan",
+                    "ps": "اذان"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Shahadah, adhan, wudu and prayer",
+          "ps": "شهادت، اذان، اودس او لمونځ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"3\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"none\" stroke=\"#367563\" stroke-width=\"3\">M33 62Q49 44 65 62M119 64Q128 37 141 64M197 62H225m-14-12V73<path d=\"M80 58H98M161 58H179\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write the name of each pillar and one brief meaning in your own words.",
+          "ps": "د هرې ستنې نوم او لنډه مانا په خپلو ټکو ولیکئ."
+        },
+        {
+          "en": "Tell a trusted adult why the declaration matters. Practise memorisation only with approved wording.",
+          "ps": "باوري مشر ته د کلمې ارزښت ووایئ. حفظ یوازې په منل شوي عبارت وکړئ."
+        },
+        {
+          "en": "Draw a sound symbol and explain why the call matters to worshippers.",
+          "ps": "د غږ نښه رسم کړئ او د اذان ارزښت ووایئ."
+        },
+        {
+          "en": "Write an example of respectful behaviour when you hear the call during a game.",
+          "ps": "که په لوبه کې اذان واورئ، د ادب یوه بېلګه ولیکئ."
+        },
+        {
+          "en": "Make a three-step plan to leave a washing area clean and save water.",
+          "ps": "د پاک ځای او د اوبو د ساتلو درې قدمونه ولیکئ."
+        },
+        {
+          "en": "Place the five prayer names on a day strip. Read it to an adult.",
+          "ps": "د پنځو لمونځونو نومونه د ورځې پر کرښه ولیکئ او مشر ته یې ولولئ."
+        },
+        {
+          "en": "Ask your teacher about the approved rak‘ah chart. Write one question and keep the practical check with the teacher.",
+          "ps": "له ښوونکي د منل شوي رکعت جدول پوښتنه وکړئ. یوه پوښتنه ولیکئ او تمرین له ښوونکي سره وکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islam3-qiblah-and-mosque",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Qiblah and mosque",
+        "ps": "قبله او جومات"
+      },
+      "description": {
+        "en": "Explain qiblah and recognise the first qiblah.",
+        "ps": "قبله تشریح او لومړۍ قبله وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Qiblah and mosque 1",
+          "label": {
+            "en": "Explain qiblah and recognise the first qiblah.",
+            "ps": "قبله تشریح او لومړۍ قبله وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Qiblah and mosque 2",
+          "label": {
+            "en": "Practise respectful conduct related to the qiblah.",
+            "ps": "د قبلې په اړه ادب وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Qiblah and mosque 3",
+          "label": {
+            "en": "Explain what a mosque is and how it is used.",
+            "ps": "ووایئ جومات څه دی او څه کار پکې کېږي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 26 Qiblah and mosque 4",
+          "label": {
+            "en": "Practise respectful mosque conduct.",
+            "ps": "د جومات آداب وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "One direction for prayer",
+            "ps": "د لمانځه یو ګډ لور"
+          },
+          "body": {
+            "en": "Qiblah means the direction Muslims face in prayer. Today it is towards the Ka‘bah in Makkah. Muslims historically faced towards Bayt al-Maqdis in Jerusalem before the change to the Ka‘bah. The lesson holds the exact chronology and detailed historical wording for a qualified educator. The direction differs by location: ask a trusted local teacher or use an approved direction marker instead of guessing. Respect the prayer area and give others room to worship.",
+            "ps": "قبله هغه لور دی چې مسلمانان ورته مخامخ لمونځ کوي. اوس د مکې د کعبې لور قبله ده. له بدلون مخکې مسلمانانو په بیت المقدس کې د مسجد اقصی لور ته مخ کاوه. د پېښو کره وخت او تفصیل د وړ ښوونکي د کتنې لپاره ساتل شوي دي. قبله د ځای له مخې بېل لور وي. اټکل مه کوئ؛ له ځايي ښوونکي وپوښتئ یا منل شوې نښه وګورئ. د لمانځه ځای ته درناوی وکړئ او نورو ته ځای ورکړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Use a mosque with care",
+            "ps": "د جومات خیال ساتل"
+          },
+          "body": {
+            "en": "A mosque is a place where Muslims pray. It can also be a place to learn, meet and help the community. Speak gently, keep doorways clear and put shoes where local arrangements provide. Keep prayer spaces clean. If visiting an unfamiliar mosque, ask a trusted adult about the arrangements. When a friend forgets a rule, offer a quiet reminder rather than embarrass them.",
+            "ps": "جومات هغه ځای دی چې مسلمانان پکې لمونځ کوي. هلته زده کړه، لیدنه او د خلکو مرسته هم کېدای شي. په نرمه ژبه خبرې وکړئ، دروازه خلاصه پرېږدئ او بوټان په ټاکلي ځای کې کېږدئ. د لمانځه ځای پاک وساتئ. په نوي جومات کې د ځای د طریقې پوښتنه له باوري مشر وکړئ. که ملګری یوه خبره هېره کړي، په ارامه یې ور یاده کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Qiblah and mosque",
+            "ps": "قبله او جومات"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange a simple direction check.",
+                "ps": "د قبلې د لوري کتنه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Check the direction",
+                    "ps": "لور وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Share space respectfully",
+                    "ps": "نورو ته په ادب ځای ورکړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Find a trusted marker",
+                    "ps": "باوري نښه ومومئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Put the qiblah history cards in teaching order.",
+                "ps": "د قبلې تاریخي کارتونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Change",
+                    "ps": "بدلون"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Direction today",
+                    "ps": "اوسنی لور"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "First direction",
+                    "ps": "لومړی لور"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Order what to do on arriving when you do not know the local arrangements.",
+                "ps": "که د نوي جومات طریقه نه پېژنئ، کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Follow the arrangements",
+                    "ps": "طریقه تعقیب کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Enter quietly",
+                    "ps": "په ارامه ننوځئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Ask a trusted adult",
+                    "ps": "له باوري مشر وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Arrange the three different mosque purposes: worship, learning, community help.",
+                "ps": "عبادت، زده کړه او د خلکو مرسته په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Study together",
+                    "ps": "ګډه زده کړه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Help neighbours",
+                    "ps": "د ګاونډ مرسته"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Prayer",
+                    "ps": "لمونځ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build a quiet reminder with an opening, a request and thanks.",
+                "ps": "د ارامې یادونې پیل، غوښتنه او مننه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Please leave space",
+                    "ps": "مهرباني وکړئ ځای پرېږدئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Thank you",
+                    "ps": "مننه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Excuse me",
+                    "ps": "بښنه غواړم"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Place the doorway tidy-up actions in order.",
+                "ps": "د دروازې د پاکولو کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Put your shoes away",
+                    "ps": "خپل بوټان په ځای کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Keep the path clear",
+                    "ps": "لاره خلاصه پرېږدئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Notice the blocked path",
+                    "ps": "بنده لاره وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Arrange what to do in a shared quiet space.",
+                "ps": "په ګډ ارام ځای کې مناسب کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Keep space clean",
+                    "ps": "ځای پاک وساتئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leave quietly",
+                    "ps": "په ارامه ووځئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Lower your voice",
+                    "ps": "غږ ټیټ کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Qiblah and mosque",
+          "ps": "قبله او جومات"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"3\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"none\" stroke=\"#367563\" stroke-width=\"3\">M32 67L50 44L67 67M50 44V76M111 70H148M118 70V48H142V70M122 48Q130 36 139 48M191 74H228M207 74V44M203 48L207 44L211 48<path d=\"M80 58H98M161 58H179\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain the word qiblah and give the direction Muslims face today.",
+          "ps": "د قبلې مانا او اوسنی لور ووایئ."
+        },
+        {
+          "en": "Draw arrows pointing the same way from three prayer places in one room.",
+          "ps": "په یوه کوټه کې له درې ځایونو هماغه لور ته غشي رسم کړئ."
+        },
+        {
+          "en": "Write one question about the first qiblah for your teacher.",
+          "ps": "د لومړۍ قبلې په اړه یوه پوښتنه ښوونکي ته ولیکئ."
+        },
+        {
+          "en": "Write three uses of a mosque and give an example of one use.",
+          "ps": "د جومات درې کارونه او د یوه کار بېلګه ولیکئ."
+        },
+        {
+          "en": "Make a door sign encouraging quiet and a clear pathway.",
+          "ps": "د چوپتیا او خلاصې لارې نښه جوړه کړئ."
+        },
+        {
+          "en": "Write a gentle reminder to someone whose bag blocks the doorway.",
+          "ps": "هغه چا ته په نرمه ژبه ووایئ چې بکس یې دروازه بندوي."
+        },
+        {
+          "en": "Practise a two-line dialogue asking about the arrangements at an unfamiliar mosque.",
+          "ps": "په نوي جومات کې د طریقې د پوښتنې دوه خبرې تمرین کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islam3-early-life-and-seerah",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Early life and Seerah",
+        "ps": "لومړی ژوند او سیرت"
+      },
+      "description": {
+        "en": "Introduce family, birth and upbringing with source care.",
+        "ps": "کورنۍ، زېږون او لویېدل په باوري سرچینه وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 1",
+          "label": {
+            "en": "Introduce family, birth and upbringing with source care.",
+            "ps": "کورنۍ، زېږون او لویېدل په باوري سرچینه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 2",
+          "label": {
+            "en": "Recall selected childhood events.",
+            "ps": "د کوچنیوالي پېښې په یاد راوړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 3",
+          "label": {
+            "en": "Explain Abu Talib’s care.",
+            "ps": "د ابو طالب پالنه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 4",
+          "label": {
+            "en": "Discuss the journey to Sham with a checked source.",
+            "ps": "شام ته سفر په کتل شوې سرچینه زده کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 5",
+          "label": {
+            "en": "Explain the fairness theme in Hilf al-Fudul.",
+            "ps": "د حلف الفضول د انصاف خبره ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Before prophethood 6",
+          "label": {
+            "en": "Recognise the marriage to Khadijah and the Black Stone episode.",
+            "ps": "له خدیجې سره نکاح او د حجر اسود پېښه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 1",
+          "label": {
+            "en": "Explain honesty, trust and fair dealing.",
+            "ps": "رښتیا، امانت او انصاف ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 2",
+          "label": {
+            "en": "Recognise these qualities in the Prophet’s life.",
+            "ps": "د رسول ﷺ په ژوند کې دا خویونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 3",
+          "label": {
+            "en": "Put an example of good character into practice.",
+            "ps": "ښه خوی په عمل کې وښیئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 4",
+          "label": {
+            "en": "Explain effects of honesty and trustworthiness.",
+            "ps": "د رښتیا او امانت ګټه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 5",
+          "label": {
+            "en": "Practise truthful conduct in an everyday situation.",
+            "ps": "په ورځني کار کې رښتیا وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 27 Honesty and dealings 6",
+          "label": {
+            "en": "Connect the prophetic example to conduct and accountability.",
+            "ps": "د رسول ﷺ بېلګه له ورځني کار او حساب سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "A checked timeline",
+            "ps": "کتل شوې مهال کرښه"
+          },
+          "body": {
+            "en": "Muhammad was born in Makkah. His father's name was Abdullah and his mother's name was Aminah. His uncle Abu Talib cared for him during his youth. A Seerah timeline can name childhood, family care and the early Makkah years without drawing the Prophet. Ask your teacher which source the class uses. Detailed reported birth events, details of childhood care and the journey to Sham are held for teacher verification. Leave a labelled space on the timeline for reviewed details.",
+            "ps": "محمد ﷺ په مکه کې وزېږېد. د پلار نوم یې عبدالله او د مور نوم یې آمنه و. تره یې ابو طالب په وړوکوالي کې پالنه وکړه. په مهال کرښه کې کوچنیوالی، د کورنۍ پالنه او د مکې لومړي کلونه ولیکئ. د رسول ﷺ انځور مه جوړوئ. له ښوونکي د سرچینې پوښتنه وکړئ. د زېږون روایتونه، د کوچنیوالي تفصیل او شام ته سفر د ښوونکي تر کتنې پورې ساتل شوي دي. تفصیل ته په کرښه کې نوم لرونکی تش ځای پرېږدئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Justice and a peaceful choice",
+            "ps": "انصاف او ارامه پرېکړه"
+          },
+          "body": {
+            "en": "The early Makkah topics set by the curriculum include Hilf al-Fudul, a pledge associated with helping people treated unfairly; marriage to Khadijah; and the placing of the Black Stone. A traditional telling of the Black Stone episode illustrates settling a dispute through shared participation. The class teacher checks the source and exact sequence before teaching the detailed account. In a new classroom story, two groups want to show the same poster. Think of a solution that gives each group a meaningful role.",
+            "ps": "د مکې د لومړیو کلونو په درس کې حلف الفضول، له خدیجې رضي الله عنها سره نکاح او د حجر اسود اېښودل راځي. حلف الفضول له هغه تړون سره تړاو لري چې له بې انصافۍ سره مخ خلکو مرسته ورسره کېده. د حجر اسود روایت په ګډ کار د شخړې هوارول ښيي. ښوونکی د تفصیل له درس مخکې سرچینه او کره ترتیب ګوري. په ټولګي کې دوه ډلې غواړي هماغه پوستر وښيي؛ داسې لار جوړه کړئ چې دواړه ډلې برخه واخلي."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Truth and trust in daily life",
+            "ps": "په ورځني ژوند کې رښتیا او امانت"
+          },
+          "body": {
+            "en": "People trust someone who speaks truthfully, keeps a promise and treats others fairly. The Prophet's life gives Muslims an example of honesty and trustworthiness. If you borrow a book, return it as promised. If a page is damaged, say what happened and ask how to put it right. Doing the right thing builds trust and is part of being accountable to Allah. Discuss a verified example with your teacher; do not repeat disputed details as facts.",
+            "ps": "خلک په هغه چا باور کوي چې رښتیا وايي، وعده پوره کوي او انصاف کوي. د رسول ﷺ ژوند مسلمانانو ته د رښتیا او امانت بېلګه ده. که کتاب پور کړئ، پر وعده یې واپس کړئ. که پاڼه خرابه شي، پېښه ووایئ او د سمولو لار وپوښتئ. سم کار باور زیاتوي او د الله په وړاندې د حساب برخه ده. له ښوونکي سره کتل شوې بېلګه وڅېړئ؛ ناتایید شوی تفصیل د حقیقت په توګه مه وایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Early life and Seerah",
+            "ps": "لومړی ژوند او سیرت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the broad sections of an early-life timeline.",
+                "ps": "د لومړي ژوند عمومي برخې په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Childhood and care",
+                    "ps": "کوچنیوالی او پالنه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Adult years in Makkah",
+                    "ps": "په مکه کې د لویوالي کلونه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Birth",
+                    "ps": "زېږون"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Move from a source question to a checked note.",
+                "ps": "د سرچینې له پوښتنې تر کتل شوې یادونې پورې کارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Check the source",
+                    "ps": "سرچینه وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Record the checked detail",
+                    "ps": "کتل شوې خبره ولیکئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Ask the teacher",
+                    "ps": "له ښوونکي وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Order the steps of keeping a book promise.",
+                "ps": "د کتاب د وعدې کارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Keep it safe",
+                    "ps": "خوندي یې وساتئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Return on time",
+                    "ps": "پر وخت یې ورکړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Borrow with permission",
+                    "ps": "په اجازه پور واخلئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Resolve a poster disagreement fairly.",
+                "ps": "د پوستر شخړه په انصاف هواره کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Give each a role",
+                    "ps": "هرې ډلې ته کار ورکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Review whether it is fair",
+                    "ps": "انصاف وګورئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Listen to both groups",
+                    "ps": "دواړه ډلې واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "When a borrowed item breaks, choose the trustworthy sequence.",
+                "ps": "که پور شی مات شي د امانت کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Offer a repair",
+                    "ps": "د سمولو لار وښیئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Say what happened",
+                    "ps": "پېښه ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order the parts of a source-backed classroom note.",
+                "ps": "د سرچینې لرونکې یادونې برخې سمې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Identify the source",
+                    "ps": "سرچینه وښیئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Explain the lesson",
+                    "ps": "زده کړه ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Name the event",
+                    "ps": "پېښه ونوموئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Pick meanings for truth, trust and fair dealing in order.",
+                "ps": "د رښتیا، امانت او انصاف ماناوې په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Care for what is entrusted",
+                    "ps": "د امانت خیال وساتئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Give others a fair share",
+                    "ps": "نورو ته سمه برخه ورکړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Say what happened",
+                    "ps": "پېښه سمه ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Early life and Seerah",
+          "ps": "لومړی ژوند او سیرت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"3\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"none\" stroke=\"#367563\" stroke-width=\"3\">M35 53H64M35 63H56M113 52H145M113 62H141M113 72H137M195 53H226M195 63H225M195 73H214<path d=\"M80 58H98M161 58H179\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a timeline with labels for birth, childhood and early Makkah years. Leave gaps for teacher-checked detail.",
+          "ps": "د زېږون، کوچنیوالي او د مکې د کلونو کرښه رسم کړئ. د کتل شوي تفصیل لپاره ځای پرېږدئ."
+        },
+        {
+          "en": "Write the names mentioned in the lesson and say which relative gave care during childhood.",
+          "ps": "د درس نومونه ولیکئ او د کوچنیوالي پالونکی ووایئ."
+        },
+        {
+          "en": "Ask the teacher one question about the journey to Sham. Note the checked source when provided.",
+          "ps": "له ښوونکي شام ته د سفر یوه پوښتنه وکړئ او کتل شوې سرچینه ولیکئ."
+        },
+        {
+          "en": "Give an example of a fair agreement inspired by the theme of Hilf al-Fudul.",
+          "ps": "د حلف الفضول له خبرې د انصاف یوه بېلګه جوړه کړئ."
+        },
+        {
+          "en": "Build a classroom example of solving a dispute through shared roles.",
+          "ps": "په ګډو کارونو د ټولګي د شخړې د هوارولو بېلګه ولیکئ."
+        },
+        {
+          "en": "Explain how returning an item as promised strengthens trust.",
+          "ps": "ووایئ پر وعده د شي واپس کول باور څنګه زیاتوي."
+        },
+        {
+          "en": "Write what to say and do after damaging a borrowed pencil box.",
+          "ps": "د پور قلمدان له خرابېدو وروسته خبرې او کار ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islam3-patience-truth-conversation",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Patience, truthful speech and conversation",
+        "ps": "صبر، رښتیا او خبرې"
+      },
+      "description": {
+        "en": "Explain tolerance in ordinary life.",
+        "ps": "په ورځني ژوند کې زغم ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Tolerance and patience 1",
+          "label": {
+            "en": "Explain tolerance in ordinary life.",
+            "ps": "په ورځني ژوند کې زغم ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Tolerance and patience 2",
+          "label": {
+            "en": "Recognise prophetic teaching on tolerance.",
+            "ps": "د زغم نبوي لارښوونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Tolerance and patience 3",
+          "label": {
+            "en": "Practise tolerance with another viewpoint.",
+            "ps": "د بل نظر په اورېدو زغم وکړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Tolerance and patience 4",
+          "label": {
+            "en": "Explain patience and restraint with an approved example.",
+            "ps": "صبر او ځان ساتنه په منل شوې بېلګه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Tolerance and patience 5",
+          "label": {
+            "en": "Apply tolerance and restraint in a safe situation.",
+            "ps": "په خوندي حالت کې زغم او ځان ساتنه وکاروئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Truthfulness 1",
+          "label": {
+            "en": "Describe the teaching to tell the truth.",
+            "ps": "د رښتیا ویلو لارښوونه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Truthfulness 2",
+          "label": {
+            "en": "Explain why truth matters and lies harm.",
+            "ps": "د رښتیا ګټه او د دروغو زیان ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Truthfulness 3",
+          "label": {
+            "en": "Demonstrate honesty in a familiar situation.",
+            "ps": "په اشنا حالت کې رښتیا وښیئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Conversation 1",
+          "label": {
+            "en": "Explain gracious speech.",
+            "ps": "ښې او نرمې خبرې تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Conversation 2",
+          "label": {
+            "en": "Explain why gentle speech helps.",
+            "ps": "ووایئ نرمې خبرې ولې ګټه لري."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Conversation 3",
+          "label": {
+            "en": "Practise everyday conversation etiquette.",
+            "ps": "د ورځنیو خبرو ادب تمرین کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 28 Conversation 4",
+          "label": {
+            "en": "Avoid harmful gossip, tale-bearing and insults.",
+            "ps": "غیبت، بدې کیسې اړول او سپکې خبرې مه کوئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Listen before replying",
+            "ps": "له ځواب مخکې واورئ"
+          },
+          "body": {
+            "en": "Tolerance means making room for someone to hold a different view. Patience means waiting or keeping steady when something is hard. Restraint means choosing not to act in anger. If a classmate disagrees about a game, listen, pause and explain your idea without insulting them. Your teacher can share a checked example from the Prophet's life. Exact narration and wording remain held for qualified review. Tolerance does not require staying in danger or accepting bullying. If you feel unsafe, move away and tell a trusted adult.",
+            "ps": "زغم دا دی چې بل کس ته د بل نظر ځای ورکړئ. صبر په سختۍ کې ځان ټینګ ساتل دي. ځان ساتنه دا ده چې په غوسه بد کار ونه کړئ. که ملګری د لوبې بل نظر لري، وا یې ورئ، لږ ودریږئ او خپل نظر بې له سپکاوي ووایئ. ښوونکی د رسول ﷺ له ژونده کتل شوې بېلګه درښودلی شي. کره روایت او عبارت د وړ ښوونکي له کتنې مخکې نه کارېږي. زغم دا نه دی چې په خطر کې پاتې شئ. که وېرېږئ، لرې شئ او باوري مشر ته ووایئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Tell the truth and repair mistakes",
+            "ps": "رښتیا ووایئ او تېروتنه سمه کړئ"
+          },
+          "body": {
+            "en": "Imagine you stepped on a classmate's drawing by accident. Say what happened. Do not blame someone else. Apologise and ask what you can do to help. Truth gives other people the facts they need to decide what to do. A lie can harm another person and make it harder to solve the problem. If you are unsure what took place, say that you are unsure.",
+            "ps": "فکر وکړئ چې د ملګري پر رسم مو په تېروتنه پښه کېښوده. پېښه ووایئ او بل څوک مه ملامتوئ. بښنه وغواړئ او وپوښتئ چې څنګه مرسته کولی شئ. رښتیا نورو ته د سمې پرېکړې لپاره اصل خبره ښيي. دروغ بل کس ته زیان رسولی شي او د ستونزې سمول سختوي. که په پېښه نه پوهېږئ، ووایئ چې ډاډه نه یاست."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Use words that protect people",
+            "ps": "د خلکو د عزت خبرې وکړئ"
+          },
+          "body": {
+            "en": "Greet others, take turns, speak gently and ask if you did not understand. Do not pass on an embarrassing story about an absent person or carry messages to make people quarrel. Saying something hurtful behind someone's back is harmful even when the detail is true. To get help about a risk, tell a trusted adult what happened. That is different from spreading a story to shame someone. Practise replacing an insulting label with a description of the behaviour and a helpful request.",
+            "ps": "سلام وکړئ، وار مراعت کړئ، په نرمه ژبه ووایئ او که پوه نه شوئ پوښتنه وکړئ. د ناست نه کس د شرم خبره مه خپروئ او د جګړې لپاره د خلکو خبرې مه اړوئ. د چا شاته بده خبره زیان لري که سمه هم وي. د خطر د مرستې لپاره باوري مشر ته پېښه ووایئ. دا له شرمولو لپاره کیسه خپرولو سره فرق لري. سپک نوم په داسې خبره بدل کړئ چې کار بیان کړي او مرسته وغواړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Patience, truthful speech and conversation",
+            "ps": "صبر، رښتیا او خبرې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange a patient response when a friend has another idea.",
+                "ps": "د ملګري د بل نظر لپاره د صبر ځواب سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Pause",
+                    "ps": "لږ ودریږئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Explain calmly",
+                    "ps": "په ارامه ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Listen",
+                    "ps": "واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order a truthful repair after a mistake.",
+                "ps": "له تېروتنې وروسته د رښتیا کارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Offer help",
+                    "ps": "مرسته وړاندې کړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Tell what happened",
+                    "ps": "پېښه ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a greeting and request for help.",
+                "ps": "سلام او د مرستې غوښتنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "May I ask a question?",
+                    "ps": "یوه پوښتنه کولی شم؟"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Thank you for listening",
+                    "ps": "له اورېدو مننه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Peace be with you",
+                    "ps": "السلام علیکم"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Order what to do when someone repeats a hurtful story.",
+                "ps": "کله چې څوک بده کیسه تکراروي، کارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Change the subject",
+                    "ps": "خبره بله کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Seek adult help if needed",
+                    "ps": "که پکار وي له مشر مرسته واخلئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Do not repeat it",
+                    "ps": "مه یې تکراروئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange a safe response when bullying makes you afraid.",
+                "ps": "که زورونه مو وېروي، خوندي کارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Find a trusted adult",
+                    "ps": "باوري مشر ومومئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Explain what happened",
+                    "ps": "پېښه ورته ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Leave the situation",
+                    "ps": "له ځایه ووځئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a question for when a direction was unclear.",
+                "ps": "چې په لارښوونه پوه نه شئ، پوښتنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "I did not understand",
+                    "ps": "خبره مې سمه وانه ورېده"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Please say it again",
+                    "ps": "مهرباني وکړئ بیا یې ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Excuse me",
+                    "ps": "بښنه غواړم"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order a calm response when you want your own turn.",
+                "ps": "خپل وار په ارامه وغواړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Ask for your turn",
+                    "ps": "خپل وار وغواړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Speak gently",
+                    "ps": "په نرمه ژبه ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Let them finish",
+                    "ps": "خبره یې پرېږدئ پوره کړي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Patience, truthful speech and conversation",
+          "ps": "صبر، رښتیا او خبرې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"3\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"none\" stroke=\"#367563\" stroke-width=\"3\">M32 50H67V65H51L43 71V65H32ZM118 63L126 71L145 50M195 50H226V65H216L208 71V65H195Z<path d=\"M80 58H98M161 58H179\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain one difference between tolerance and patience.",
+          "ps": "د زغم او صبر یو توپیر ووایئ."
+        },
+        {
+          "en": "Write two sentences that show restraint when somebody interrupts you.",
+          "ps": "که څوک خبره مو پرې کړي، د ځان ساتنې دوه جملې ولیکئ."
+        },
+        {
+          "en": "Explain why it is right to ask an adult for help when a disagreement feels unsafe.",
+          "ps": "ووایئ د ناامنۍ پر وخت له مشر مرسته غوښتل ولې سم دي."
+        },
+        {
+          "en": "Write a truthful apology for spilling somebody's water.",
+          "ps": "د بل چا د اوبو تویېدو لپاره رښتینې بښنه ولیکئ."
+        },
+        {
+          "en": "Explain one way a lie can make solving a problem harder.",
+          "ps": "ووایئ دروغ د ستونزې سمول څنګه سختوي."
+        },
+        {
+          "en": "Replace an insulting label in a made-up example with a gentle request.",
+          "ps": "په فرضي بېلګه کې سپک نوم په نرمه غوښتنه بدل کړئ."
+        },
+        {
+          "en": "Write a short dialogue using a greeting, a patient reply and a truthful closing.",
+          "ps": "د سلام، صبرناک ځواب او رښتینې پای لنډې خبرې ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islamiyat3-relationships",
+      "position": 9,
+      "state": "published",
+      "label": {
+        "en": "Relationships and responsibilities",
+        "ps": "خپلوي او ذمه وارۍ"
+      },
+      "description": {
+        "en": "Choose fair and respectful actions with the people you meet every day.",
+        "ps": "له هغو خلکو سره چې هره ورځ ورسره وینئ، د انصاف او عزت چلند وکړئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 1",
+          "label": {
+            "en": "Explain a right another person has.",
+            "ps": "ووایئ چې بل کس څه حق لري۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 2",
+          "label": {
+            "en": "Recognise kind treatment of parents and teachers.",
+            "ps": "له مور، پلار او استاذانو سره ښه چلند وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 3",
+          "label": {
+            "en": "Use respectful actions with siblings.",
+            "ps": "له خور او ورور سره په عزت چلند وکړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 4",
+          "label": {
+            "en": "Show care to relatives.",
+            "ps": "له خپلوانو سره ښه سلوک وکړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 5",
+          "label": {
+            "en": "Practise kindness at home, on a journey, at school and in the neighbourhood.",
+            "ps": "په کور، سفر، سکول او محله کې له خلکو سره ښه چلند وکړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 6",
+          "label": {
+            "en": "Build good relationships with neighbours and peers.",
+            "ps": "له ګاونډیانو او همزولو سره ښې اړیکې جوړې کړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Relationships 7",
+          "label": {
+            "en": "Show respect for women and girls.",
+            "ps": "د ښځو او جینکو عزت وکړئ۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "rights-and-care",
+          "label": {
+            "en": "Rights nearby",
+            "ps": "د نږدې خلکو حقونه"
+          },
+          "body": {
+            "en": "A right is something another person should be able to expect, such as fair treatment or respect. A responsibility is what you can do to help protect a right. At home, listen when a parent speaks and help with a safe job. At school, listen to the teacher and ask a question politely if you do not understand. When two siblings want to use the same pencil, say what you both need, decide on turns, and return the pencil when your turn ends. When a relative visits, offer a greeting or a seat. Respect does not mean accepting an unsafe request. If something worries you, tell a trusted adult.",
+            "ps": "حق هغه څه دي چې بل کس یې تمه کولی شي، لکه انصاف او عزت۔ ذمه واري هغه کار دی چې د بل حق پرې ساتلی شئ۔ په کور کې د مور او پلار خبره واورئ او په خوندي کار کې مرسته ورسره وکړئ۔ په سکول کې د استاذ خبره واورئ۔ که یو څه درته روښانه نه وي، په ادب پوښتنه وکړئ۔ که خور او ورور ته یو پنسل پکار وي، دواړه خپله اړتیا ووایئ، وارونه وټاکئ او پنسل پر خپل وخت بېرته ورکړئ۔ چې خپلوان راشي، روغبړ ورسره وکړئ یا د کښېناستو ځای ورکړئ۔ عزت دا نه دی چې ناامنه غوښتنه ومنئ۔ که څه مو اندېښمن کړي، یو باوري لوی کس ته یې ووایئ۔"
+          }
+        },
+        {
+          "id": "away-and-at-home",
+          "label": {
+            "en": "Kindness wherever you go",
+            "ps": "هر چېرته ښه چلند"
+          },
+          "body": {
+            "en": "A journey, a classroom and a neighbourhood bring different responsibilities. On a bus, keep the way clear and follow the adult’s safe instructions. At school, let classmates finish speaking. A neighbour may need quiet when resting, so move a noisy game to an appropriate place. A new classmate may appreciate being invited to join a safe game. Treat women and girls with respect. Listen to their views, give the same chance to participate, and challenge unfair exclusion by asking a trusted adult for help. Imagine the art club has one spare place and two children ask for it. How could you decide fairly without choosing by gender?",
+            "ps": "سفر، سکول او محله هر یو خپلې ذمه وارۍ لري۔ په بس کې لار بنده نه کړئ او د لوی کس خوندي لارښوونې ومنئ۔ په سکول کې همزولي پرېږدئ چې خپله خبره پوره کړي۔ ګاونډی ښايي د ارام پر وخت چوپتیا غواړي، نو شور لرونکې لوبه مناسب ځای ته یوسئ۔ نوی همزولی خوندي لوبې ته راوبلئ۔ د ښځو او جینکو عزت وکړئ۔ خبرې یې واورئ او د ګډ کار یو شان موقع ورکړئ۔ که څوک په ناحقه له کاره وباسي، له باوري لوی کس نه مرسته وغواړئ۔ فکر وکړئ چې د رسم په ډلې کې یو ځای تش دی او دوه ماشومان یې غواړي۔ له دې پرته چې هلک یا جینۍ ته وګورئ، په انصاف پرېکړه څنګه کوئ؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "islamiyat3-relationships-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Relationships and responsibilities",
+            "ps": "خپلوي او ذمه وارۍ"
+          },
+          "instructions": {
+            "en": "Read the situation and choose a helpful response.",
+            "ps": "حالت ولولئ او سم ځواب وټاکئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Both siblings need the same ruler. What is fair?",
+                "ps": "خور او ورور دواړو ته هماغه خط کش پکار دی۔ انصاف څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Hide the ruler.",
+                    "ps": "خط کش پټ کړئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Agree on turns.",
+                    "ps": "وارونه وټاکئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Make room for both needs.",
+                "ps": "د دواړو اړتیا په پام کې ونیسئ۔"
+              },
+              "explanation": {
+                "en": "Make room for both needs.",
+                "ps": "د دواړو اړتیا په پام کې ونیسئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A teacher’s explanation is unclear. What can you do?",
+                "ps": "د استاذ خبره درته روښانه نه ده۔ څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Ask politely.",
+                    "ps": "په ادب پوښتنه وکړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Mock the explanation.",
+                    "ps": "په خبره ملنډې ووهئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "A polite question can help others too.",
+                "ps": "په ادب پوښتنه د نورو مرسته هم کوي۔"
+              },
+              "explanation": {
+                "en": "A polite question can help others too.",
+                "ps": "په ادب پوښتنه د نورو مرسته هم کوي۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "An older relative arrives with a bag. What is kind?",
+                "ps": "یو مشر خپلوان له کڅوړې سره راورسېد۔ ښه چلند څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Ignore them.",
+                    "ps": "هېڅ پام ورته مه کوئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Greet them and offer safe help.",
+                    "ps": "روغبړ او د خوندي مرستې وړاندیز وکړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Ask before you carry anything.",
+                "ps": "له پورته کولو مخکې پوښتنه وکړئ۔"
+              },
+              "explanation": {
+                "en": "Ask before you carry anything.",
+                "ps": "له پورته کولو مخکې پوښتنه وکړئ۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What keeps a bus journey fair and safe?",
+                "ps": "څه د بس سفر سم او خوندي ساتي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Keep bags out of the walkway.",
+                    "ps": "کڅوړې له لارې لرې کړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Pile bags in the walkway.",
+                    "ps": "کڅوړې په لار کې ډېرې کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Other passengers need a clear way.",
+                "ps": "نورو سپرلیو ته پاکه لار پکار ده۔"
+              },
+              "explanation": {
+                "en": "Other passengers need a clear way.",
+                "ps": "نورو سپرلیو ته پاکه لار پکار ده۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A neighbour asks for quiet while resting. What can you do?",
+                "ps": "ګاونډی د ارام لپاره چوپتیا غواړي۔ څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Play louder by the door.",
+                    "ps": "ور سره لا ډېر شور وکړئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Move the noisy game.",
+                    "ps": "شور لرونکې لوبه بل ځای ته یوسئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Find an appropriate place for the game.",
+                "ps": "لوبې ته مناسب ځای ومومئ۔"
+              },
+              "explanation": {
+                "en": "Find an appropriate place for the game.",
+                "ps": "لوبې ته مناسب ځای ومومئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A girl wants to join the model-making group. What is fair?",
+                "ps": "یوه جینۍ د ماډل جوړولو ډلې ته راتلل غواړي۔ انصاف څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Offer the same chance as anyone else.",
+                    "ps": "د نورو په شان موقع ورکړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Refuse because she is a girl.",
+                    "ps": "یوازې د جینۍ والي له امله یې مه پرېږدئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Participation should be fair.",
+                "ps": "ګډون کې انصاف پکار دی۔"
+              },
+              "explanation": {
+                "en": "Participation should be fair.",
+                "ps": "ګډون کې انصاف پکار دی۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Someone asks you to keep an unsafe action secret. What can you do?",
+                "ps": "یو کس درته وايي چې ناامنه کار پټ وساته۔ څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Stay silent forever.",
+                    "ps": "تل چوپ پاتې شئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Tell a trusted adult.",
+                    "ps": "باوري لوی کس خبر کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Help-seeking can protect you and others.",
+                "ps": "مرسته غوښتل تاسو او نور خلک ساتلی شي۔"
+              },
+              "explanation": {
+                "en": "Help-seeking can protect you and others.",
+                "ps": "مرسته غوښتل تاسو او نور خلک ساتلی شي۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Rights → Choices → Care",
+          "ps": "حقونه، ټاکنه، پام"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 82\"><rect width=\"340\" height=\"82\" rx=\"10\" fill=\"#f0f6f3\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#214038\"><rect x=\"8\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#c7dfec\"/><text x=\"59\" y=\"35\" text-anchor=\"middle\">Rights</text><text x=\"59\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">حقونه</text><path d=\"M111 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"119\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#bcdfd1\"/><text x=\"170\" y=\"35\" text-anchor=\"middle\">Choices</text><text x=\"170\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">ټاکنه</text><path d=\"M222 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"230\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#eedcb7\"/><text x=\"281\" y=\"35\" text-anchor=\"middle\">Care</text><text x=\"281\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">پام</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "List one right and one way to protect it during group work.",
+          "ps": "په ډله ییز کار کې یو حق او د ساتلو یوه لاره ولیکئ۔"
+        },
+        {
+          "en": "Write a safe household job you could offer to do for a parent or carer.",
+          "ps": "په کور کې یو خوندي کار ولیکئ چې د مور، پلار یا پالونکي مرسته پرې کوئ۔"
+        },
+        {
+          "en": "Write a polite question to a teacher about a difficult instruction.",
+          "ps": "د سختې لارښوونې په اړه استاذ ته په ادب پوښتنه ولیکئ۔"
+        },
+        {
+          "en": "Describe how two siblings can share one book without arguing.",
+          "ps": "ووایئ چې خور او ورور څنګه یو کتاب له شخړې پرته کارولی شي۔"
+        },
+        {
+          "en": "Make a short welcome plan for a relative, a neighbour and a new classmate.",
+          "ps": "خپلوان، ګاونډي او نوي همزولي ته د هرکلي لنډ پلان ولیکئ۔"
+        },
+        {
+          "en": "Describe an unfair game rule that excludes girls. Change the rule to give everyone a fair chance.",
+          "ps": "د لوبې داسې ناعادلانه قاعده ولیکئ چې جینکۍ ترې وباسي۔ قاعده بدله کړئ چې ټولو ته عادلانه موقع ورسېږي۔"
+        },
+        {
+          "en": "Draw home, school and the road between them. Write one responsibility for each place.",
+          "ps": "کور، سکول او د دواړو تر منځ لار رسم کړئ۔ د هر ځای یوه ذمه واري ولیکئ۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islamiyat3-adam-nuh-abu-bakr",
+      "position": 10,
+      "state": "published",
+      "label": {
+        "en": "Adam, Nuh and Abu Bakr",
+        "ps": "آدم، نوح او ابوبکر"
+      },
+      "description": {
+        "en": "Identify the people and the sources, then connect a lesson to a new situation.",
+        "ps": "خلک او سرچینې وپېژنئ، بیا یو درس په نوي حالت کې وکاروئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Adam 1",
+          "label": {
+            "en": "Identify Adam as the first human and a Prophet in Islamic teaching.",
+            "ps": "د اسلامي تعلیم له مخې آدم لومړی انسان او پېغمبر وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Adam 2",
+          "label": {
+            "en": "Summarise the creation account and the purpose of the supplication.",
+            "ps": "د پیدایښت کیسه لنډه کړئ او د دعا مقصد ووایئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Adam 3",
+          "label": {
+            "en": "Apply a lesson about admitting a mistake.",
+            "ps": "د غلطۍ منلو درس په عمل کې وکاروئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Nuh 1",
+          "label": {
+            "en": "Recall the ark and events in the account of Nuh.",
+            "ps": "د نوح په کیسه کې کشتۍ او پېښې یادې کړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 29 Nuh 2",
+          "label": {
+            "en": "Explain a lesson about patience and doing right.",
+            "ps": "د صبر او سم کار یو درس ووایئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Abu Bakr 1",
+          "label": {
+            "en": "Identify Abu Bakr and basic family information.",
+            "ps": "ابوبکر او د کورنۍ بنسټیز معلومات وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Abu Bakr 2",
+          "label": {
+            "en": "Recognise early acceptance of Islam and the title Al-Siddiq.",
+            "ps": "وپوهېږئ چې اسلام یې ژر قبول کړ او صدیق لقب یې درلود۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Abu Bakr 3",
+          "label": {
+            "en": "Recognise trustworthiness and steady support.",
+            "ps": "باوري چلند او ټینګه مرسته وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Abu Bakr 4",
+          "label": {
+            "en": "Connect service to a helpful action today.",
+            "ps": "خدمت د نن له یو ګټور کار سره وتړئ۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "adam-and-nuh",
+          "label": {
+            "en": "Adam and Nuh",
+            "ps": "آدم او نوح"
+          },
+          "body": {
+            "en": "Islamic teaching identifies Adam as the first human and a Prophet. The Qur’an describes how Allah created and taught Adam. In the account of Adam and his wife, they acknowledged their mistake and asked Allah for forgiveness and mercy. A classroom lesson is to admit a mistake, ask forgiveness and try to repair the harm. Ask a qualified teacher to check the account in Al-Baqarah, verses thirty to thirty-nine, and the supplication in Al-Araf, verse twenty-three. The lesson does not supply words for recitation. The account of Nuh in Hud, verses thirty-six to forty-four, tells how he built the ark as Allah directed. The ark carried those on board through the flood. The story offers an example of continuing a right action patiently when people mock it.",
+            "ps": "د اسلامي تعلیم له مخې آدم لومړی انسان او پېغمبر و۔ قرآن بیانوي چې الله آدم پیدا کړ او علم یې ورکړ۔ د آدم او د هغه د مېرمنې په کیسه کې دواړو خپله غلطي ومنله او له الله نه یې بخښنه او مهرباني وغوښته۔ موږ زده کوو چې غلطي ومنو، بخښنه وغواړو او زیان سم کړو۔ وړ استاذ دې کیسه په البقره سورت کې له دېرشم نه تر نهه دېرشم آیت پورې او دعا د الاعراف په درویشتم آیت کې وګوري۔ دلته د تلاوت الفاظ نه دي ورکړل شوي۔ په هود سورت کې له شپږ دېرشم نه تر څلور څلوېښتم آیت پورې د نوح کیسه ده۔ نوح د الله په حکم کشتۍ جوړه کړه۔ کشتۍ د سېلاب پر وخت هغه کسان او شیان یووړل چې پکې وو۔ کیسه ښيي چې که څوک ټوکې هم کوي، په صبر سم کار ته دوام ورکوو۔"
+          }
+        },
+        {
+          "id": "abu-bakr-and-service",
+          "label": {
+            "en": "Abu Bakr and service",
+            "ps": "ابوبکر او خدمت"
+          },
+          "body": {
+            "en": "Abu Bakr Al-Siddiq was a close companion of Prophet Muhammad. His father was known as Abu Quhafa, and his daughter Aisha was part of his family. Abu Bakr accepted Islam early and gave support in difficult times. He also served as the first caliph after the Prophet’s death. His title Al-Siddiq is associated with truthfulness. A teacher can check the family and timeline with an approved history reference before adding further stories. Think of a group with one child who needs help to finish a shared job. Steady support means doing the agreed task carefully, returning what you borrowed and keeping your promise. Which action could your group use today?",
+            "ps": "ابوبکر صدیق د پېغمبر محمد نږدې ملګری و۔ پلار یې په ابوقحافه مشهور و، او عایشه یې لور وه۔ ابوبکر ژر اسلام قبول کړ او په سختو وختونو کې یې مرسته وکړه۔ د پېغمبر له وفات وروسته لومړی خلیفه شو۔ د صدیق لقب له رښتینولۍ سره تړاو لري۔ استاذ دې له نورو کیسو وړاندې د کورنۍ او وخت خبرې په منل شوي تاریخي کتاب کې وګوري۔ فکر وکړئ چې په یوه ډله کې یو ماشوم د ګډ کار د ختمولو لپاره مرستې ته اړتیا لري۔ د مرستې مطلب دا دی چې منلی کار په پام وکړو، اخیستی شی بېرته ورکړو او خپله وعده پوره کړو۔ ستاسو ډله نن کوم کار کولی شي؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "islamiyat3-adam-nuh-abu-bakr-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Adam, Nuh and Abu Bakr",
+            "ps": "آدم، نوح او ابوبکر"
+          },
+          "instructions": {
+            "en": "Read the situation and choose a helpful response.",
+            "ps": "حالت ولولئ او سم ځواب وټاکئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who is identified as the first human in this lesson?",
+                "ps": "په دې لوست کې لومړی انسان څوک دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Abu Bakr",
+                    "ps": "ابوبکر"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Adam",
+                    "ps": "آدم"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Read the opening of the creation account.",
+                "ps": "د پیدایښت د کیسې پیل وګورئ۔"
+              },
+              "explanation": {
+                "en": "Read the opening of the creation account.",
+                "ps": "د پیدایښت د کیسې پیل وګورئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What did Adam and his wife ask for after admitting their mistake?",
+                "ps": "آدم او د هغه مېرمنې له غلطۍ منلو وروسته څه وغوښتل؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Forgiveness and mercy",
+                    "ps": "بخښنه او مهرباني"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Praise for hiding it",
+                    "ps": "د پټولو ستاینه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Think about the purpose of their supplication.",
+                "ps": "د دعا مقصد په یاد کړئ۔"
+              },
+              "explanation": {
+                "en": "Think about the purpose of their supplication.",
+                "ps": "د دعا مقصد په یاد کړئ۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did Nuh build as directed by Allah?",
+                "ps": "نوح د الله په حکم څه جوړ کړل؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "A market",
+                    "ps": "بازار"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "An ark",
+                    "ps": "کشتۍ"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "It carried those aboard through the flood.",
+                "ps": "د سېلاب پر وخت پکې سپاره ولاړل۔"
+              },
+              "explanation": {
+                "en": "It carried those aboard through the flood.",
+                "ps": "د سېلاب پر وخت پکې سپاره ولاړل۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which lesson fits Nuh continuing despite mockery?",
+                "ps": "چې نوح له ملنډو سره سره کار جاري وساته، څه درس راکوي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Keep doing right patiently.",
+                    "ps": "په صبر سم کار ته دوام ورکړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Give up as soon as people laugh.",
+                    "ps": "چې خلک وخاندي، کار پرېږدئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Think about patience and a right action.",
+                "ps": "صبر او سم کار په یاد کړئ۔"
+              },
+              "explanation": {
+                "en": "Think about patience and a right action.",
+                "ps": "صبر او سم کار په یاد کړئ۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which title is associated with Abu Bakr?",
+                "ps": "له ابوبکر سره کوم لقب تړاو لري؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Caliph of the ark",
+                    "ps": "د کشتۍ خلیفه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Al-Siddiq",
+                    "ps": "صدیق"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "The title is associated with truthfulness.",
+                "ps": "لقب له رښتینولۍ سره تړاو لري۔"
+              },
+              "explanation": {
+                "en": "The title is associated with truthfulness.",
+                "ps": "لقب له رښتینولۍ سره تړاو لري۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What did Abu Bakr become after the Prophet’s death?",
+                "ps": "د پېغمبر له وفات وروسته ابوبکر څه شو؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "First caliph",
+                    "ps": "لومړی خلیفه"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Builder of the ark",
+                    "ps": "د کشتۍ جوړوونکی"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Keep the accounts separate on a timeline.",
+                "ps": "هره کیسه پر خپل وخت وساتئ۔"
+              },
+              "explanation": {
+                "en": "Keep the accounts separate on a timeline.",
+                "ps": "هره کیسه پر خپل وخت وساتئ۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which action shows a trustworthy promise today?",
+                "ps": "نن کوم کار ښيي چې په وعده ولاړ یئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Keep it and deny borrowing it.",
+                    "ps": "کتابچه وساتئ او له پور اخیستو انکار وکړئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Return the borrowed notebook at the agreed time.",
+                    "ps": "په ټاکلي وخت د پور کتابچه بېرته ورکړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Choose an action that keeps the agreement.",
+                "ps": "هغه کار وټاکئ چې منلې خبره پوره کوي۔"
+              },
+              "explanation": {
+                "en": "Choose an action that keeps the agreement.",
+                "ps": "هغه کار وټاکئ چې منلې خبره پوره کوي۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Account → Lesson → Action",
+          "ps": "کیسه، درس، عمل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 82\"><rect width=\"340\" height=\"82\" rx=\"10\" fill=\"#f0f6f3\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#214038\"><rect x=\"8\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#c7dfec\"/><text x=\"59\" y=\"35\" text-anchor=\"middle\">Account</text><text x=\"59\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">کیسه</text><path d=\"M111 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"119\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#bcdfd1\"/><text x=\"170\" y=\"35\" text-anchor=\"middle\">Lesson</text><text x=\"170\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">درس</text><path d=\"M222 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"230\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#eedcb7\"/><text x=\"281\" y=\"35\" text-anchor=\"middle\">Action</text><text x=\"281\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">عمل</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write two facts about Adam from the lesson and one lesson for your own conduct.",
+          "ps": "د آدم دوه خبرې له لوسته او د خپل چلند یو درس ولیکئ۔"
+        },
+        {
+          "en": "Explain in your own words why someone asks for forgiveness. Leave the recitation to a qualified teacher.",
+          "ps": "په خپلو ټکو ووایئ چې ولې څوک بخښنه غواړي۔ تلاوت وړ استاذ ته پرېږدئ۔"
+        },
+        {
+          "en": "Draw three boxes labelled instruction, ark and flood. Put the events of Nuh’s account in order. Use no pictures of people.",
+          "ps": "درې خانې د حکم، کشتۍ او سېلاب په نوم جوړې کړئ۔ د نوح پېښې په وخت کې سره وتړئ۔ د خلکو انځور مه جوړوئ۔"
+        },
+        {
+          "en": "Give an example of acknowledging a mistake and repairing a small harm.",
+          "ps": "د خپلې غلطۍ د منلو او لږ زیان سمولو یوه بېلګه ولیکئ۔"
+        },
+        {
+          "en": "Write the title of Abu Bakr and explain how it relates to truthful conduct.",
+          "ps": "د ابوبکر لقب ولیکئ او رښتینولۍ سره یې تړاو ووایئ۔"
+        },
+        {
+          "en": "Make an Abu Bakr timeline using just early acceptance, support and first caliph.",
+          "ps": "په درې ټکو د ابوبکر د وخت لړۍ جوړه کړئ: ژر اسلام منل، مرسته، لومړی خلیفه۔"
+        },
+        {
+          "en": "Choose one lesson from these accounts and show how it could help a group solve a new problem.",
+          "ps": "له کیسو یو درس واخلئ او وښيئ چې په نوي ګډ مشکل کې څنګه مرسته کوي۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "islamiyat",
+      "slug": "islamiyat3-health-cleanliness",
+      "position": 11,
+      "state": "published",
+      "label": {
+        "en": "Health and cleanliness",
+        "ps": "روغتیا او پاکوالی"
+      },
+      "description": {
+        "en": "Choose everyday cleanliness routines that care for you and others.",
+        "ps": "د هرې ورځې د پاکوالي داسې عادتونه وټاکئ چې تاسو او نور خلک وساتي۔"
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Health 1",
+          "label": {
+            "en": "Explain the value and principles of cleanliness.",
+            "ps": "د پاکوالي ارزښت او اصول ووایئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Health 2",
+          "label": {
+            "en": "Demonstrate personal cleanliness routines.",
+            "ps": "د ځان پاک ساتلو عادتونه وښيئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 Islamiyat Grade III p. 30 Health 3",
+          "label": {
+            "en": "Choose hygiene actions that help reduce illness.",
+            "ps": "د پاکوالي داسې کارونه وټاکئ چې ناروغي کموي۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "clean-at-the-right-time",
+          "label": {
+            "en": "Clean hands at the right times",
+            "ps": "لاسونه په خپل وخت پاک کړئ"
+          },
+          "body": {
+            "en": "Cleanliness means caring for your body and the places you share. Hands can carry germs even when they look clean. Before eating, after using the toilet and after outdoor play, wash with soap and clean running water. Wet your hands, put on soap and rub for at least twenty seconds. Rub palms, backs, between fingers and around the nails. Rinse the soap away and dry your hands with a clean towel or the drying method at school. If a tap or soap is missing, tell an adult so the class can follow its safe plan. Washing helps reduce the spread of some illnesses. It cannot prevent every illness, and a person who is ill deserves kindness.",
+            "ps": "پاکوالی دا دی چې خپل بدن او ګډ ځایونه پاک وساتو۔ لاسونه که پاک هم ښکاري، جراثیم پکې کېدای شي۔ له خوړو مخکې، له تشنابه وروسته او له دباندې لوبې وروسته لاسونه په صابون او پاکو روانو اوبو ووینځئ۔ لاسونه لامده کړئ، صابون پرې وموښئ او لږ تر لږه شل ثانیې یې ومښئ۔ ورغوي، د لاس شا، د ګوتو منځ او د نوکانو خواوې پاکې کړئ۔ صابون په اوبو لرې کړئ او لاسونه په پاکه تولیه یا د سکول په طریقه وچ کړئ۔ که اوبه یا صابون نه وي، لوی کس خبر کړئ چې د سکول خوندي پلان وکاروي۔ لاس وینځل د ځینو ناروغیو د خپرېدو مخه نیسي، خو ټولې ناروغۍ نه شي بندولی۔ له ناروغ کس سره ښه چلند وکړئ۔"
+          }
+        },
+        {
+          "id": "personal-and-shared",
+          "label": {
+            "en": "Care for yourself and shared space",
+            "ps": "ځان او ګډ ځای پاک وساتئ"
+          },
+          "body": {
+            "en": "Use your own toothbrush and clean your teeth as directed by a trusted adult. Wear clean clothes when possible and keep a reusable water bottle clean. When you cough or sneeze, use a tissue or the inside of your elbow, and put a used tissue in a bin. Wash your hands after blowing your nose. Put rubbish where the school asks you to and tell an adult about a spill or broken item. Keep water use sensible and close the tap after washing. If you are unwell, tell a trusted adult. Make a routine for one school day with a reason for each action. Explain which actions help you and which also care for the next person.",
+            "ps": "خپل د غاښونو برس وکاروئ او د باوري لوی کس په لارښوونه غاښونه پاک کړئ۔ که شوني وي پاکې جامې واغوندئ او د اوبو خپل بوتل پاک وساتئ۔ چې ټوخی یا پرنجی کوئ، دستمال یا د څنګلې دننه برخه وکاروئ۔ کارولی دستمال د کثافاتو لوښي ته واچوئ۔ د پوزې له پاکولو وروسته لاسونه ووینځئ۔ کثافات د سکول په ټاکلي ځای کې واچوئ۔ که اوبه تویې وي یا شی مات وي، لوی کس خبر کړئ۔ اوبه بېځایه مه بهوئ او له وینځلو وروسته نل بند کړئ۔ که ناروغه یئ، باوري لوی کس خبر کړئ۔ د سکول د یوې ورځې د پاکوالي پلان جوړ کړئ او د هر کار دلیل ووایئ۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "islamiyat3-health-cleanliness-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Health and cleanliness",
+            "ps": "روغتیا او پاکوالی"
+          },
+          "instructions": {
+            "en": "Read the situation and choose a helpful response.",
+            "ps": "حالت ولولئ او سم ځواب وټاکئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "When is a good time to wash hands?",
+                "ps": "لاسونه په کوم وخت وینځل ښه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Only when they look dirty",
+                    "ps": "یوازې چې چټل ښکاري"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Before eating",
+                    "ps": "له خوړو مخکې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Germs can be present even when hands look clean.",
+                "ps": "په ظاهره پاکو لاسونو کې هم جراثیم کېدای شي۔"
+              },
+              "explanation": {
+                "en": "Germs can be present even when hands look clean.",
+                "ps": "په ظاهره پاکو لاسونو کې هم جراثیم کېدای شي۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What can you use with running water to wash your hands?",
+                "ps": "په روانو اوبو د لاسونو وینځلو لپاره څه کاروئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Soap",
+                    "ps": "صابون"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Dry paper only",
+                    "ps": "یوازې وچ کاغذ"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Washing uses soap and water together.",
+                "ps": "صابون او اوبه دواړه پکار دي۔"
+              },
+              "explanation": {
+                "en": "Washing uses soap and water together.",
+                "ps": "صابون او اوبه دواړه پکار دي۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How long should you rub soapy hands in the lesson?",
+                "ps": "په لوست کې صابوني لاسونه څومره وخت مښو؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "One second",
+                    "ps": "یوه ثانیه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "At least twenty seconds",
+                    "ps": "لږ تر لږه شل ثانیې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Allow time to reach the backs and between fingers.",
+                "ps": "د لاس شا او د ګوتو منځ ته هم وخت ورکړئ۔"
+              },
+              "explanation": {
+                "en": "Allow time to reach the backs and between fingers.",
+                "ps": "د لاس شا او د ګوتو منځ ته هم وخت ورکړئ۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What happens after rinsing your hands?",
+                "ps": "په اوبو د لاسونو له پاکولو وروسته څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Dry them using a clean method.",
+                    "ps": "په پاکه طریقه یې وچ کړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Wipe them on a dirty floor.",
+                    "ps": "په خیرن فرش یې وچ کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Use the drying method provided at school.",
+                "ps": "د سکول د وچولو طریقه وکاروئ۔"
+              },
+              "explanation": {
+                "en": "Use the drying method provided at school.",
+                "ps": "د سکول د وچولو طریقه وکاروئ۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What can you do if you sneeze and cannot reach a tissue?",
+                "ps": "چې پرنجی کوئ او دستمال نه لرئ، څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Sneeze into a friend’s face.",
+                    "ps": "د ملګري مخ ته پرنجی وکړئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Use the inside of your elbow.",
+                    "ps": "د څنګلې دننه برخه وکاروئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Try to keep droplets away from other people.",
+                "ps": "څاڅکي له نورو خلکو لرې وساتئ۔"
+              },
+              "explanation": {
+                "en": "Try to keep droplets away from other people.",
+                "ps": "څاڅکي له نورو خلکو لرې وساتئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Soap is missing at the school sink. What should you do?",
+                "ps": "د سکول پر نل صابون نشته۔ څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Tell an adult.",
+                    "ps": "لوی کس خبر کړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Tell nobody.",
+                    "ps": "هېچا ته مه وایئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "The school can follow a safe plan.",
+                "ps": "سکول خوندي پلان کارولی شي۔"
+              },
+              "explanation": {
+                "en": "The school can follow a safe plan.",
+                "ps": "سکول خوندي پلان کارولی شي۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which item should be your own rather than shared?",
+                "ps": "کوم شی باید خپل وي او شریک نه وي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Classroom clock",
+                    "ps": "د ټولګي ګړۍ"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Toothbrush",
+                    "ps": "د غاښونو برس"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Think of an item used inside the mouth.",
+                "ps": "هغه شی وګورئ چې په خوله کې کارېږي۔"
+              },
+              "explanation": {
+                "en": "Think of an item used inside the mouth.",
+                "ps": "هغه شی وګورئ چې په خوله کې کارېږي۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Wash → Rinse → Dry",
+          "ps": "ووینځئ، اوبه پرې واچوئ، وچ یې کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 82\"><rect width=\"340\" height=\"82\" rx=\"10\" fill=\"#f0f6f3\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#214038\"><rect x=\"8\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#c7dfec\"/><text x=\"59\" y=\"35\" text-anchor=\"middle\">Wash</text><text x=\"59\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">ووینځئ</text><path d=\"M111 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"119\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#bcdfd1\"/><text x=\"170\" y=\"35\" text-anchor=\"middle\">Rinse</text><text x=\"170\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">اوبه پرې واچوئ</text><path d=\"M222 41h8l-4-4m4 4-4 4\" stroke=\"#345350\" fill=\"none\"/><rect x=\"230\" y=\"12\" width=\"102\" height=\"58\" rx=\"8\" fill=\"#eedcb7\"/><text x=\"281\" y=\"35\" text-anchor=\"middle\">Dry</text><text x=\"281\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">وچ یې کړئ</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a picture list of three daily times for handwashing.",
+          "ps": "په ورځ کې د لاس وینځلو درې وختونه رسم کړئ۔"
+        },
+        {
+          "en": "Write wet, soap, rub, rinse and dry in order and explain one step.",
+          "ps": "لامده کول، صابون، مښل، په اوبو پاکول او وچول په ترتیب ولیکئ او یو کار تشریح کړئ۔"
+        },
+        {
+          "en": "Make a plan to keep a water bottle and toothbrush clean.",
+          "ps": "د اوبو بوتل او د غاښونو برس پاک ساتلو پلان جوړ کړئ۔"
+        },
+        {
+          "en": "Explain how you use a tissue when sneezing and what to do afterwards.",
+          "ps": "ووایئ چې پر پرنجي دستمال څنګه کاروئ او وروسته څه کوئ۔"
+        },
+        {
+          "en": "Write two ways to care for a shared classroom sink and keep water use sensible.",
+          "ps": "د ګډ نل د ساتلو او د اوبو د سم کارولو دوه لارې ولیکئ۔"
+        },
+        {
+          "en": "Tell a trusted adult which school handwashing supplies are missing in an imaginary situation. Show what you would say.",
+          "ps": "په خیالي حالت کې یو باوري لوی کس خبر کړئ چې د لاس وینځلو کوم شی نشته۔ خپله خبره ولیکئ۔"
+        },
+        {
+          "en": "Create a school-day hygiene chart. Give a reason for one action that helps you and one that helps others.",
+          "ps": "د سکول د ورځې د پاکوالي جدول جوړ کړئ۔ د ځان او د نورو لپاره د یو یو کار دلیل ووایئ۔"
+        }
+      ]
+    }
+  ]
+}

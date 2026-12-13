@@ -66,6 +66,7 @@ try {
     const {lessons, resources} = await api(path)
     assert.equal(lessons.length, authored[index].lessons.length)
     assert.ok(lessons.every(lesson => lesson.body.en && lesson.body.ps))
+    if (subjectSlug === 'islamiyat') assert.deepEqual(await api(path + '/narration'), [])
     const pdfs = resources.filter(resource => ['notes', 'homework'].includes(resource.kind))
     assert.equal(pdfs.length, 16)
     for (const pdf of pdfs) {
@@ -104,7 +105,7 @@ try {
   await learner.close()
   console.log('PASS isolated inventory, bilingual downloads and private teacher-review scoring')
 
-  for (const width of [390, 1440]) {
+  await Promise.all([390, 1440].map(async width => {
     const locale = width === 390 ? 'ps' : 'en'
     const context = await browser.newContext({storageState:state,viewport:{width,height:900},hasTouch:width===390})
     const page = await context.newPage()
@@ -149,7 +150,7 @@ try {
       console.log('PASS seven rounds at ' + width + 'px · ' + unit.slug + ' · ' + locale)
     }
     await context.close()
-  }
+  }))
 } finally {
   await browser.close()
 }
