@@ -38,6 +38,8 @@ type PracticeCatalog interface {
 	Resolve(ctx context.Context, course string, revision int, unit, form string, version int) (map[string]bool, error)
 }
 
+var errInvalidChoice = errors.New("invalid choice")
+
 func Grade(ctx context.Context, catalog PracticeCatalog, e Event) (int, error) {
 	choices, err := catalog.Resolve(ctx, e.Course, e.Revision, e.Unit, e.Form, e.Version)
 	if err != nil {
@@ -45,7 +47,7 @@ func Grade(ctx context.Context, catalog PracticeCatalog, e Event) (int, error) {
 	}
 	correct, ok := choices[e.Choice]
 	if !ok || e.Choice == "" {
-		return 0, errors.New("invalid choice")
+		return 0, errInvalidChoice
 	}
 	if correct {
 		return 1, nil
