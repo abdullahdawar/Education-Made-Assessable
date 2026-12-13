@@ -28,3 +28,9 @@ EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-mathematics.mjs
 ```
 
 The builder defaults to Grade 2 for existing callers. Preserve the private Grade 3 pack across restarts. After updating an authored unit, pass its slug with `--reprint` when preserving generated PDFs.
+
+## Reopen the isolated review
+
+From the Grade 3 checkout, start with `EMA_EXPERIMENTAL_NARRATION=1 bash scripts/grade3-review.sh start`. Use `bash scripts/grade3-review.sh stop` to stop it and run the same start command to restart it. Use `bash scripts/grade3-review.sh health` or the [API health route](http://127.0.0.1:8197/api/health) to verify readiness. While the service is running, `bash scripts/grade3-review.sh import` loads updated grade-specific content without a restart.
+
+The private assessment packs, generated PDFs and media are local dependencies of this review checkout. Preserve them in their ignored locations when recovering the environment. See [English narration replay and local evaluation](grade-3-narration-review.md) for resuming the manifest-based workflow. [Classroom](http://127.0.0.1:5197/grades/3) · [Narration Lab](http://127.0.0.1:8766/)

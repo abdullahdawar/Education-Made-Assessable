@@ -6,9 +6,9 @@ This checkpoint records local pipeline progress on 13 December 2026. Source entr
 | --- | --- | --- | --- |
 | 1 | All 238 eligible Bella/Adam recordings match current lesson hashes. The 40 gaps remain held for voice quality or mixed script. | 79 admitted recordings are preserved. | 16 recorded Urdu excerpts remain experimental. The 15 Islamiyat exceptions remain held. |
 | 2 | All 216 Bella/Adam recordings from 108 eligible passages were generated and registered in a separate review profile covering English, Mathematics, Science and Pakistan Studies. Four first-unit clips passed browser playback and served-hash checks. Existing classroom data was preserved. | 84 scripts remain in normalization review. Script preflight passed 83 and flagged one numeral beyond the existing reviewed vocabulary. | 20 Urdu scripts remain on voice hold, 28 Islamiyat scripts on religious wording review and two Arabic passages on qualified recitation hold. |
-| 3 | All 190 Bella and Adam recordings from 35 Mathematics, 36 English and 24 Science passages are generated, validated and registered. Both voices passed frontend playback at 390px and 1440px in each course. | All 59 Mathematics and Science sources remain on normalization review. Script preflight passed 56 and flagged three for decimal, numeral and mixed-script handling. | Grade 3 Urdu has 29 validated source hashes under the voice and output-rights hold. Prior religious holds apply. |
+| 3 | All 224 Bella and Adam recordings from 35 Mathematics, 36 English, 24 Science and 17 Pakistan Studies passages are generated, validated and registered. Both voices passed frontend playback at 390px and 1440px in all four courses. | All 76 Mathematics, Science and Pakistan Studies sources remain on normalization review. Script preflight passed 73. Three proposed spoken drafts now pass and await native review. | Grade 3 Urdu has 29 validated source hashes under the voice and output-rights hold. All 50 Islamiyat sources remain held for religious wording review. |
 
-Recovered after the session interruption. Both English workers had stopped after completing their eligible queues. Grade 2 produced 7,581.95 audio seconds in 4,001.25 logged synthesis seconds, using 60,809,376 bytes. Grade 3 Mathematics, English and Science produced 6,471.27 audio seconds using 51,906,920 bytes. The 48 Science recordings accounted for 1,587.91 audio seconds and 12,738,240 bytes. There are no pending or unresolved failed jobs in these completed English scopes. A four-clip Grade 3 diagnostic sample across both voices found no silence of at least 1.5 seconds below −45 dB and peaks from −3.8 to −3.3 dB. Pronunciation, phrasing and native-language approval remain open.
+Recovered after the session interruption. Both English workers had stopped after completing their eligible queues. Grade 2 produced 7,581.95 audio seconds in 4,001.25 logged synthesis seconds, using 60,809,376 bytes. Grade 3 produced 7,829.58 audio seconds in 4,270.80 logged synthesis seconds, using 62,797,312 bytes. The 48 Science recordings accounted for 1,587.91 audio seconds and 12,738,240 bytes. The 34 Pakistan Studies recordings account for 1,358.31 audio seconds, 10,890,392 bytes and 709.04 logged synthesis seconds (1.92 audio seconds per logged synthesis second). There are no pending or unresolved failed jobs in these completed English scopes. A four-clip Grade 3 diagnostic sample across both voices found no silence of at least 1.5 seconds below −45 dB and peaks from −3.8 to −3.3 dB. Pronunciation, phrasing and native-language approval remain open.
 
 The render configuration uses one Kokoro worker per active grade queue. During concurrent runs the two worker processes each used roughly four logical CPU cores on the 16-logical-CPU, 32-GiB review host. The two checkpoints represent 1.69–1.89 seconds of encoded audio per logged second of synthesis. That measurement does not include validation, import or cooldown. Keep two workers as the observed concurrent configuration while checks are running.
 
@@ -17,6 +17,21 @@ The render configuration uses one Kokoro worker per active grade queue. During c
 The compatible Pashto renderer still requires a source-matched Grade 1 allowlist. A text preflight pass does not admit a Grade 2 or Grade 3 source. Urdu generation remains stopped pending voice quality and output-rights review.
 
 To measure current English render progress, run `python3 narration/english_queue_progress.py output/local/grade3-review/narration-queue.json output/local/grade3-review/english-tracks.json` from the Grade 3 checkout. The command joins current planned sources to rendered files by lesson and source hash. Classroom registration and educator approval are verified separately.
+
+
+## Current classroom registrations by subject
+
+Grade 2 figures refer to the separate audio preview database. Grade 1 Urdu is experimental. Private Pashto and Urdu trial clips for Grade 3 are outside the classroom counts.
+
+| Subject | Grade 1 English / Pashto / Urdu | Grade 2 English / Pashto / Urdu | Grade 3 English / Pashto / Urdu |
+| --- | ---: | ---: | ---: |
+| Mathematics | 70 / 35 / 0 | 76 / 0 / 0 | 70 / 0 / 0 |
+| English | 68 / 0 / 0 | 48 / 0 / 0 | 72 / 0 / 0 |
+| Science | 46 / 23 / 0 | 60 / 0 / 0 | 48 / 0 / 0 |
+| Urdu | 0 / 0 / 16 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Islamiyat | 22 / 5 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Pakistan Studies | 32 / 16 / 0 | 32 / 0 / 0 | 34 / 0 / 0 |
+| **Total** | **238 / 79 / 16** | **216 / 0 / 0** | **224 / 0 / 0** |
 
 ## Private narration evaluations
 
