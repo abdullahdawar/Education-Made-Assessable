@@ -28,8 +28,10 @@ def main():
     parser.add_argument("--complete", action="store_true")
     args = parser.parse_args()
     authored = load(ROOT / "curriculum/grade-3-v2/mathematics.json")["units"]
-    units = load(args.review / "import.json")["units"]
-    queue = load(args.review / "narration-queue.json")
+    units = [unit for unit in load(args.review / "import.json")["units"]
+             if unit["grade"] == 3 and unit["subject"] == "mathematics"]
+    queue = [job for job in load(args.review / "narration-queue.json")
+             if job["grade"] == 3 and job["subject"] == "mathematics"]
     expected = {f"3{strand}.{number:02}" for strand, total in STRANDS.items()
                 for number in range(1, total + 1)}
     coverage = Counter(objective["reference"].split()[-1]

@@ -1,6 +1,6 @@
 # Grade 3 English curriculum coverage
 
-EMA Grade 3 English uses Cambridge Primary English **0058 Stage 3**, curriculum framework v2.1, June 2025. The Stage 3 text recommendations and objective tables appear on printed pages 30–38. The official programme is the first-language framework selected for EMA. Stage 2 serves as the entry baseline. All units, assessments and educator sign-offs below are **planned**. English authoring starts after Grade 3 Mathematics technical acceptance. [Cambridge programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/english/) · [Stage 3 framework, pp. 30–38](https://studylib.net/doc/28550210/0058-english-curriculum-framework#p30)
+EMA Grade 3 English uses Cambridge Primary English **0058 Stage 3**, curriculum framework v2.1, June 2025. The Stage 3 text recommendations and objective tables appear on printed pages 30–38. The official programme is the first-language framework selected for EMA. Stage 2 serves as the entry baseline. All twelve units and both cumulative examinations are authored for local review. Educator sign-off remains pending. [Technical review](grade-3-english-technical-acceptance.md) [Cambridge programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/english/) · [Stage 3 framework, pp. 30–38](https://studylib.net/doc/28550210/0058-english-curriculum-framework#p30)
 
 ## Objective inventory
 
