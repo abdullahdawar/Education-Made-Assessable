@@ -12,6 +12,8 @@ Later-grade tracks use the separate experimental narrator `omnivoice-pbu-review`
 
 Run `bash scripts/pashto-review-batch.sh GRADE REVIEW_BUNDLE CLASSROOM_ASSETS PROFILE_STATE` with `EMA_NARRATION_LAB` set to the independent Lab. Set `EMA_PASHTO_DRAFTS` to the optional local draft JSON. The arguments must identify the private bundle, assets and database socket profile for that grade. Keep the queue, draft text, audio and database files in ignored storage. The batch can stop between lessons when `pashto-review/pause-requested` exists under the asset directory. Remove that marker to continue. If a hard interruption leaves a lock directory, first check that its worker and render child have exited before moving the stale lock aside. Restart with the same queue and cache path.
 
+To retry classroom imports while a worker is rendering, run `bash scripts/pashto-review-register.sh CLASSROOM_ASSETS PROFILE_STATE watch` with absolute paths. The importer admits only tracks that still match the planned written and spoken hashes. It preserves technical validation and native-review status in the classroom track metadata.
+
 ## Commercial and public distribution
 
 The upstream OmniVoice software is Apache 2.0. The GGUF publisher identifies the converted OmniVoice weights as CC BY-NC 4.0 and separately identifies the tokenizer as Apache 2.0 and conversion tooling as MIT. Record the exact weights revision and SHA-256 values and retain applicable notices. The upstream model card identifies training-data constraints. [Upstream model card](https://huggingface.co/k2-fsa/OmniVoice#license) · [GGUF component terms](https://huggingface.co/Serveurperso/OmniVoice-GGUF#license)

@@ -60,6 +60,25 @@ def plan(units, queue, grade, drafts):
     return dict(admitted=admitted, held=held)
 
 
+def classroom_snapshot(records, queue, grade):
+    admitted = index_queue(queue, grade)
+    result = []
+    for row in records:
+        key = tuple(row[k] for k in ("Grade", "Subject", "Unit", "Section"))
+        job = admitted.get(key)
+        if not job or row["SourceHash"] != job["SourceHash"]:
+            continue
+        if row["Settings"].get("speechHash") != job.get("SpeechHash", job["SourceHash"]):
+            continue
+        if row["Experimental"] is not True or row["Narrator"] != "omnivoice-pbu-review":
+            raise ValueError("Expected isolated review-only narration")
+        current = dict(row)
+        review = {k: current.pop(k) for k in ("GeneratedAt", "Segments", "QualityStatus") if k in current}
+        current["Settings"] = {**row["Settings"], "review": review}
+        result.append(current)
+    return result
+
+
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
