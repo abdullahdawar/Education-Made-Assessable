@@ -8,9 +8,11 @@ The Grade 3 launcher uses profile `grade3-review`, frontend 5197, API 8197, and 
 
 The Grade 1 platform baseline is `43b5fe36639a3e4fabc338b57d8d544fc26a5d27`. Its existing checkpoints record 63 units, 333 registered recordings including 79 imported Peshawari Pashto tracks, and 15 held Islamiyat passages. The Grade 2 release records 60 units, 784 PDFs, 192 private assessment forms including exams, 240 narration candidates and two held Arabic blocks. Both previous worktrees were clean and their existing APIs responded during Grade 3 review. Their database, content and audio files were outside the Grade 3 import.
 
-## Continue with Unit 2
+## Continue with Unit 3
 
-Only Unit 1, Hundreds, tens and ones, is authored and imported. Keep its three bilingual topics, one illustration, seven game rounds, two notes PDFs, fourteen worksheets, three private forms and six narration candidates. Implement Counting, parity and patterns next, then exercise the first progression transition before expanding. Use genuine Stage 3 reasoning and preserve the two-distinct-final-submissions rule. Both cumulative exams, educator and language sign-offs, and full-course acceptance are pending. Keep English implementation and Grade 3 narration generation unscheduled.
+Mathematics Units 1–2 are authored and imported. Together they cover 11 of 53 content objectives with six bilingual topics, two diagrams, 14 game rounds, four notes PDFs, 28 worksheets, six private forms and 12 source-hashed narration entries. The Grade 3 browser regression verifies that Unit 2 denies lessons, PDFs and assessment access until two distinct final submissions. Saving and abandoning a draft and repeating the first test do not unlock it. Unit 1 remains accessible.
+
+Continue with Addition and subtraction. Units 3–12 and both Mathematics exams remain open, followed by English, Science, Urdu, Islamiyat and Pakistan Studies. Native language and educator approvals remain pending. All narration holds remain active.
 
 Set `EMA_PLAYWRIGHT_ROOT` and `EMA_CHROME_PATH` to the existing Playwright tooling directory and Chrome executable. From the Grade 3 root:
 

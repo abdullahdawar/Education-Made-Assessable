@@ -28,6 +28,14 @@ try {
   const course = '/courses/' + subjects.find(subject => subject.slug === 'mathematics').id
   const {units} = await api(course)
   assert.deepEqual(units.map(unit => unit.slug), authored.map(unit => unit.slug))
+  const next = '/units/' + units[1].id
+  async function locked() {
+    await api(next, 'GET', undefined, 403)
+    const pdf = await learner.request.get(origin + '/api/v2' + next + '/resources/review-notes-en')
+    assert.equal(pdf.status(), 403)
+    await api(next + '/assessments', 'GET', undefined, 403)
+  }
+  await locked()
   const path = '/units/' + units[0].id
   const {lessons, resources} = await api(path)
   assert.equal(lessons.length, 3)
@@ -42,7 +50,12 @@ try {
   }
   const forms = await api(path + '/assessments')
   assert.equal(forms.length, 3)
-  for (const form of forms) {
+  const draft = await api('/assessments/' + forms[2].id + '/attempts', 'POST', {}, 201)
+  await api('/attempts/' + draft.id, 'PUT', {responses:{[draft.questions[0].id]:'1'}})
+  await locked()
+  await api('/attempts/' + draft.id, 'DELETE')
+  await locked()
+  for (const [index, form] of [forms[0], forms[0], forms[1]].entries()) {
     const attempt = await api('/assessments/' + form.id + '/attempts', 'POST', {}, 201)
     assert.equal(attempt.questions.length, 4)
     assert.ok(attempt.questions.every(question => question.answer === undefined && question.prompt.en && question.prompt.ps))
@@ -52,7 +65,14 @@ try {
     const scored = await api('/attempts/' + attempt.id + '/submit', 'POST', {responses})
     assert.equal(scored.earnedMarks, 0)
     assert.equal(scored.pendingMarks, reasoning.marks)
+    if (index < 2) await locked()
   }
+  const second = await api(next)
+  assert.equal(second.lessons.length, 3)
+  assert.equal(second.resources.filter(resource => ['notes', 'homework'].includes(resource.kind)).length, 16)
+  assert.equal((await api(next + '/assessments')).length, 3)
+  await api(path)
+  console.log('PASS exactly two distinct final submissions unlock Unit 2')
   const state = await learner.storageState()
   await learner.close()
   console.log('PASS isolated inventory, bilingual downloads, narration fallback API and private teacher-review scoring')

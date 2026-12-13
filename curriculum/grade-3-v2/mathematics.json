@@ -400,6 +400,438 @@
           "ps": "۷۶۰ په تورو ولیکئ. یو لسګون په یوګونو بدل کړئ. له ۷۰۶ او ۷۶۷ سره یې په ترتیب کېږدئ. د هرې شمېرې نږدې سلګون په دلیل ووایئ."
         }
       ]
+    },
+    {
+      "grade": 3,
+      "subject": "mathematics",
+      "slug": "counting-parity-patterns",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Counting, parity and patterns",
+        "ps": "شمېر، جفت او طاق، او بڼې"
+      },
+      "description": {
+        "en": "Estimate groups, follow fixed steps and explain number patterns.",
+        "ps": "د ډلو اټکل وکړئ، په برابرو قدمونو لاړ شئ او قاعده ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Nc.01",
+          "label": {
+            "en": "Estimate groups to one thousand.",
+            "ps": "تر زرو پورې د ډلو اټکل وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Nc.02",
+          "label": {
+            "en": "Count forward and backward in equal steps.",
+            "ps": "په برابرو قدمونو مخکې او شاته شمېر وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Nc.03",
+          "label": {
+            "en": "Use the last digit to sort even and odd numbers.",
+            "ps": "په وروستي عدد جفت او طاق شمېرې بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Nc.05",
+          "label": {
+            "en": "Explain and extend a number rule.",
+            "ps": "د شمیرو قاعده ووایئ او لړۍ اوږده کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Nc.06",
+          "label": {
+            "en": "Grow or shrink a picture by a fixed amount.",
+            "ps": "په هر قدم کې تصویر په هماغه شمېر لوی یا وړوکی کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 3, 3Ni.10",
+          "label": {
+            "en": "Find multiples of two, five and ten through one thousand.",
+            "ps": "تر زرو پورې هغه شمېرې پیدا کړئ چې په دوه، پنځه او لس پوره وېشل کېږي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "estimate",
+          "label": {
+            "en": "Estimate using a sample",
+            "ps": "په بېلګه اټکل وکړئ"
+          },
+          "body": {
+            "en": "A hall has nine rows. One typical row has about thirty chairs. Estimate nine groups of thirty, or about two hundred and seventy chairs. Use another row to check your estimate. If rows have different sizes, count a short row and a long row before choosing a typical size. Try estimating the cards in six similar piles.",
+            "ps": "په تالار کې نهه کتارونه دي. په یوه عادي کتار کې شاوخوا دېرش څوکۍ دي. نهه ډلې د دېرشو شاوخوا دوه سوه اویا څوکۍ کېږي. بل کتار وشمېرئ او اټکل وګورئ. که کتارونه یو شان نه وي، یو لنډ او یو اوږد کتار وشمېرئ. اوس په شپږو ورته ډلو کې د کارتونو اټکل وکړئ."
+          }
+        },
+        {
+          "id": "steps",
+          "label": {
+            "en": "Fixed steps and growing pictures",
+            "ps": "برابر قدمونه او لویېدونکي شکلونه"
+          },
+          "body": {
+            "en": "Start at two hundred and ninety-seven. Add six to reach three hundred and three, then add six again to reach three hundred and nine. The jump stays six even when the hundreds digit changes. For a picture, start with a row of four tiles and add a row of three each time. The totals are four, seven and ten. Draw the next picture, then remove a row to go back.",
+            "ps": "له دوه سوه اووه نوي نه پیل وکړئ. شپږ ورزیات کړئ، درې سوه درې کېږي. بیا شپږ ورزیات کړئ، درې سوه نهه کېږي. که د سلګونو عدد بدل شي هم، قدم هماغه شپږ دی. په شکل کې له څلورو دانو پیل وکړئ. هر ځل د درې دانو یو کتار ورزیات کړئ. ټولې دانې څلور، اووه او لس کېږي. بل شکل رسم کړئ او بیا یو کتار لرې کړئ."
+          }
+        },
+        {
+          "id": "groups",
+          "label": {
+            "en": "Even numbers and multiples",
+            "ps": "جفت شمېرې او پوره ډلې"
+          },
+          "body": {
+            "en": "Each ten splits into five pairs. To decide if two hundred and forty-six is even, check the six ones. They make three pairs with none left. In two hundred and forty-seven, one is left. Multiples of five end in zero or five, and multiples of ten end in zero. A number ending in five is a multiple of five but cannot be a multiple of ten. Sort two hundred and fifty, two hundred and fifty-five, and two hundred and fifty-eight, then explain any overlap.",
+            "ps": "هر لسګون پنځه جوړې لري. په دوه سوه شپږ څلوېښت کې شپږ یوګونه وګورئ. درې جوړې ترې جوړېږي او هېڅ نه پاتې کېږي. په دوه سوه اووه څلوېښت کې یوه دانه پاتې کېږي. په پنځه پوره وېشل کېدونکې شمېرې په صفر یا پنځه ختمېږي. په لس پوره وېشل کېدونکې شمېرې په صفر ختمېږي. که په پنځه ختمېږي، په لس پوره نه وېشل کېږي. دوه سوه پنځوس، دوه سوه پنځه پنځوس او دوه سوه اته پنځوس بېل کړئ او دلیل ووایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "pattern-explorer",
+          "type": "sequencing",
+          "title": {
+            "en": "Pattern Explorer",
+            "ps": "د بڼو لوبه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build the sequence from 297 in jumps of six.",
+                "ps": "له ۲۹۷ نه شپږ شپږ مخکې لاړ شئ."
+              },
+              "choices": [
+                {
+                  "id": "n-303",
+                  "label": {
+                    "en": "303",
+                    "ps": "303"
+                  }
+                },
+                {
+                  "id": "n-309",
+                  "label": {
+                    "en": "309",
+                    "ps": "309"
+                  }
+                },
+                {
+                  "id": "n-297",
+                  "label": {
+                    "en": "297",
+                    "ps": "297"
+                  }
+                }
+              ],
+              "answer": [
+                "n-297",
+                "n-303",
+                "n-309"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Start at 612 and count back in twenties.",
+                "ps": "له ۶۱۲ نه شل شل شاته لاړ شئ."
+              },
+              "choices": [
+                {
+                  "id": "n-592",
+                  "label": {
+                    "en": "592",
+                    "ps": "592"
+                  }
+                },
+                {
+                  "id": "n-572",
+                  "label": {
+                    "en": "572",
+                    "ps": "572"
+                  }
+                },
+                {
+                  "id": "n-612",
+                  "label": {
+                    "en": "612",
+                    "ps": "612"
+                  }
+                }
+              ],
+              "answer": [
+                "n-612",
+                "n-592",
+                "n-572"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Start at 37 and add one hundred each time.",
+                "ps": "له ۳۷ نه پیل کړئ او هر ځل سل زیات کړئ."
+              },
+              "choices": [
+                {
+                  "id": "n-137",
+                  "label": {
+                    "en": "137",
+                    "ps": "137"
+                  }
+                },
+                {
+                  "id": "n-237",
+                  "label": {
+                    "en": "237",
+                    "ps": "237"
+                  }
+                },
+                {
+                  "id": "n-37",
+                  "label": {
+                    "en": "37",
+                    "ps": "37"
+                  }
+                }
+              ],
+              "answer": [
+                "n-37",
+                "n-137",
+                "n-237"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A picture starts with four tiles and gains three each time. Order the totals.",
+                "ps": "شکل څلور دانې لري. هر ځل درې ورزیاتېږي. شمېرې په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "n-7",
+                  "label": {
+                    "en": "7",
+                    "ps": "7"
+                  }
+                },
+                {
+                  "id": "n-10",
+                  "label": {
+                    "en": "10",
+                    "ps": "10"
+                  }
+                },
+                {
+                  "id": "n-13",
+                  "label": {
+                    "en": "13",
+                    "ps": "13"
+                  }
+                },
+                {
+                  "id": "n-4",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                }
+              ],
+              "answer": [
+                "n-4",
+                "n-7",
+                "n-10",
+                "n-13"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Start with 19 tiles and remove four each time.",
+                "ps": "له ۱۹ دانو پیل کړئ او هر ځل څلور کمې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "n-15",
+                  "label": {
+                    "en": "15",
+                    "ps": "15"
+                  }
+                },
+                {
+                  "id": "n-11",
+                  "label": {
+                    "en": "11",
+                    "ps": "11"
+                  }
+                },
+                {
+                  "id": "n-7",
+                  "label": {
+                    "en": "7",
+                    "ps": "7"
+                  }
+                },
+                {
+                  "id": "n-19",
+                  "label": {
+                    "en": "19",
+                    "ps": "19"
+                  }
+                }
+              ],
+              "answer": [
+                "n-19",
+                "n-15",
+                "n-11",
+                "n-7"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Place the consecutive multiples of five from 470.",
+                "ps": "له ۴۷۰ نه پنځه پنځه مخکې لاړ شئ."
+              },
+              "choices": [
+                {
+                  "id": "n-475",
+                  "label": {
+                    "en": "475",
+                    "ps": "475"
+                  }
+                },
+                {
+                  "id": "n-480",
+                  "label": {
+                    "en": "480",
+                    "ps": "480"
+                  }
+                },
+                {
+                  "id": "n-470",
+                  "label": {
+                    "en": "470",
+                    "ps": "470"
+                  }
+                }
+              ],
+              "answer": [
+                "n-470",
+                "n-475",
+                "n-480"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Start from 986 and reach 1000 in jumps of seven.",
+                "ps": "له ۹۸۶ نه اووه اووه مخکې لاړ شئ تر ۱۰۰۰ پورې."
+              },
+              "choices": [
+                {
+                  "id": "n-993",
+                  "label": {
+                    "en": "993",
+                    "ps": "993"
+                  }
+                },
+                {
+                  "id": "n-1000",
+                  "label": {
+                    "en": "1000",
+                    "ps": "1000"
+                  }
+                },
+                {
+                  "id": "n-986",
+                  "label": {
+                    "en": "986",
+                    "ps": "986"
+                  }
+                }
+              ],
+              "answer": [
+                "n-986",
+                "n-993",
+                "n-1000"
+              ],
+              "hint": {
+                "en": "Find the starting number and make the same jump each time.",
+                "ps": "د پیل شمېره پیدا کړئ او هر ځل هماغومره قدم واخلئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 90\"><title>Three tile stages with four, seven and ten tiles</title><g fill=\"#2e7768\"><rect x=\"10\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"24\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"38\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"10\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"100\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"114\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"128\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"100\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"114\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"128\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"100\" y=\"38\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"190\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"204\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"218\" y=\"10\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"190\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"204\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"218\" y=\"24\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"190\" y=\"38\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"204\" y=\"38\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"218\" y=\"38\" width=\"11\" height=\"11\" rx=\"2\"/><rect x=\"190\" y=\"52\" width=\"11\" height=\"11\" rx=\"2\"/></g></svg>",
+        "label": {
+          "en": "Tile stages of four, seven and ten",
+          "ps": "څلور، اووه او لس دانې"
+        }
+      },
+      "homework": [
+        {
+          "en": "Circle the even numbers among 307, 318 and 990. Draw pairs for their last digits.",
+          "ps": "په ۳۰۷، ۳۱۸ او ۹۹۰ کې جفت شمېرې چاپېر کړئ. د وروستي عدد جوړې رسم کړئ."
+        },
+        {
+          "en": "Count in jumps of 30 from 285. Write four more terms.",
+          "ps": "له ۲۸۵ نه دېرش دېرش مخکې لاړ شئ. څلور نورې شمېرې ولیکئ."
+        },
+        {
+          "en": "Start at 714 and subtract 100 three times. Write each result.",
+          "ps": "له ۷۱۴ نه درې ځله سل کم کړئ. هر ځواب ولیکئ."
+        },
+        {
+          "en": "Draw stages starting with seven tiles. Add four tiles at every stage until you have drawn four stages.",
+          "ps": "له اوو دانو پیل کړئ. هر ځل څلور دانې ورزیاتې کړئ. څلور شکلونه رسم کړئ."
+        },
+        {
+          "en": "Sort 325, 410, 462 and 785 into multiples of two, five and ten. Use overlapping groups.",
+          "ps": "۳۲۵، ۴۱۰، ۴۶۲ او ۷۸۵ د دوه، پنځه او لس په پوره ډلو کې واچوئ. یوه شمېره په څو ډلو کې راتلی شي."
+        },
+        {
+          "en": "There are eight similar boxes and about 45 shells in one box. Estimate the total and explain how to check it.",
+          "ps": "اته ورته بکسونه دي. په یوه کې شاوخوا ۴۵ صدفونه دي. د ټول شمېر اټکل وکړئ او ووایئ چې څنګه یې ګورئ."
+        },
+        {
+          "en": "Extend 982, 977, 972 by three terms. Draw a shrinking picture with the same rule. Explain which terms are even.",
+          "ps": "له ۹۸۲، ۹۷۷، ۹۷۲ وروسته درې شمېرې ولیکئ. یو شکل په هماغه قاعده وړوکی کړئ. جفت شمېرې وښیئ او دلیل ووایئ."
+        }
+      ]
     }
   ]
 }
