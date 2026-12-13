@@ -1,0 +1,3458 @@
+{
+  "units": [
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 1,
+      "state": "published",
+      "slug": "quran-reading-expressions",
+      "label": {
+        "en": "Qur’an Reading and Expressions",
+        "ps": "د قرآن لوستل او ورځنۍ ویناوې"
+      },
+      "description": {
+        "en": "Locate, listen and log.",
+        "ps": "پیدا کړئ، واورئ، ولیکئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Nazra 1",
+          "label": {
+            "en": "Read Juz 1 and 2 with tajwid and a qualified teacher.",
+            "ps": "دواړه سیپارې له ښوونکي او تجوید سره ولولئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Nazra 2",
+          "label": {
+            "en": "Notice articulation and stop signs.",
+            "ps": "مخرجونه او د درېدو نښې وګورئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Memorisation 1",
+          "label": {
+            "en": "Explain the opening formulas and short salawat.",
+            "ps": "د پیل ویناوې او لنډ درود بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Memorisation 2",
+          "label": {
+            "en": "Know when to say salawat.",
+            "ps": "د درود مناسب وخت وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Memorisation 3",
+          "label": {
+            "en": "Understand expressions of praise and prayer for mercy.",
+            "ps": "د ستاینې او رحم د دعا مانا وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Reading with a teacher",
+            "ps": "له ښوونکي سره لوستل"
+          },
+          "body": {
+            "en": "In Grade 2 we work through Juz 1 and Juz 2 with a qualified teacher and a school-approved mushaf. Find the beginning and end of the part your teacher assigns. Listen first. Follow the letters with your eyes. Your teacher will help you notice where a sound is made and where a sign guides a pause. Then read a small section to your teacher. In your log, record the date, the assigned verses and one point to practise. Ask your teacher to initial the entry. The teacher tracks both parts across the year and listens again where needed.",
+            "ps": "په دویم ټولګي کې لومړۍ او دویمه سیپاره له وړ ښوونکي سره په منل شوي قرآن کې لولو. د ښوونکي ټاکلې برخه پیدا کړئ. لومړی یې واورئ او په سترګو حروف تعقیب کړئ. ښوونکی درښيي چې آواز له کوم ځایه راوځي او د درېدو نښه چېرته ده. بیا لنډه برخه ورته ولولئ. نېټه، ټاکلي آیتونه او د تمرین یو ټکی ولیکئ. ښوونکی دې یادښت وګوري. د کال په اوږدو کې ښوونکی د دواړو سیپارو لوستل ګوري."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Words for everyday occasions",
+            "ps": "د ورځنیو وختونو ویناوې"
+          },
+          "body": {
+            "en": "The first line asks Allah for protection before reading. The second means beginning in the name of Allah, the Most Compassionate and Merciful. The third is the short blessing for the Prophet. Learn to say it with your teacher when hearing, reading or writing his name. The fourth expresses praise and gratitude to Allah. At a sneeze, when the person praises Allah, the fifth is a prayer asking Allah to have mercy on them. Look at the five lines with a teacher, discuss the meaning, and rehearse one everyday situation. Use the reading log rather than scoring someone’s recitation in a game.",
+            "ps": "لومړۍ کرښه له لوستلو مخکې له الله نه پناه غوښتل دي. دویمه د مهربان او رحم کوونکي الله په نوم پیل دی. درېیمه پر نبي کریم لنډ درود دی. د هغه د نوم په اورېدو، لوستلو او لیکلو درود له ښوونکي زده کړئ. څلورمه د الله ستاینه او شکر دی. که پرنجی کوونکی د الله شکر وباسي، په پنځمه کرښه کې د هغه لپاره د رحم دعا ده. له ښوونکي سره پنځه کرښې وګورئ، مطلبونه ووایئ او یوه ورځنۍ بېلګه تمرین کړئ.",
+            "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nصَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ\nالْحَمْدُ لِلَّهِ\nيَرْحَمُكَ اللَّهُ"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Make a reading log with date, assigned verses and teacher feedback.",
+          "ps": "د لوست جدول جوړ کړئ: نېټه، ټاکلي آیتونه او د ښوونکي خبره."
+        },
+        {
+          "en": "Show your teacher where the first assigned passage begins in your mushaf.",
+          "ps": "ښوونکي ته په قرآن کې د ټاکلې برخې پیل وښایئ."
+        },
+        {
+          "en": "Ask your teacher to point to a stop sign and note what you learned.",
+          "ps": "له ښوونکي د درېدو یوه نښه وپوښتئ او زده کړه ولیکئ."
+        },
+        {
+          "en": "Explain in your own words why we listen to a careful reading first.",
+          "ps": "په خپلو خبرو ووایئ چې ولې لومړی سم لوست اورو."
+        },
+        {
+          "en": "Describe an occasion for thanking Allah.",
+          "ps": "هغه وخت بیان کړئ چې د الله شکر وباسو."
+        },
+        {
+          "en": "Discuss what to say when you hear the Prophet’s name.",
+          "ps": "بحث وکړئ چې د نبي کریم نوم واورو نو څه ووایو."
+        },
+        {
+          "en": "Compare two reading logs and write one practice target for the second Juz.",
+          "ps": "د لوست دوه یادښتونه پرتله کړئ او د دویمې سیپارې د تمرین یو هدف ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Locate, Listen, Log",
+          "ps": "پیدا کړئ، واورئ، ولیکئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-25 -18h18l7 7 7-7h18v33H7l-7 7-7-7h-18z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-18 6q0-25 18-25T18 6M-20 2h7v18h-7zm33 0h7v18h-7z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-19-17h38v37h-38zM-10-7h20m-20 9h20m-20 9h20\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "quran-reading-expressions-activity",
+          "type": "sequencing",
+          "title": {
+            "en": "Reading Preparation",
+            "ps": "د لوستلو تیاری"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build the beginning of a guided reading session: find the page and hear an example.",
+                "ps": "د لوست په سر کې لومړی ټاکلې پاڼه او بیا بېلګه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "record the practice",
+                    "ps": "تمرین ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "read to the teacher",
+                    "ps": "ښوونکي ته یې ولولئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "listen to the example",
+                    "ps": "بېلګه واورئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "find the assigned page",
+                    "ps": "ټاکلې پاڼه پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "find the assigned page، listen to the example",
+                "ps": "ټاکلې پاڼه پیدا کړئ، بېلګه واورئ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Show the steps after listening: read and then log the practice.",
+                "ps": "له اورېدو وروسته لوستل او بیا یادښت ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "ask about a stop sign",
+                    "ps": "د درېدو نښه وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "listen to the example",
+                    "ps": "بېلګه واورئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "record the practice",
+                    "ps": "تمرین ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "read to the teacher",
+                    "ps": "ښوونکي ته یې ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "read to the teacher، record the practice",
+                "ps": "ښوونکي ته یې ولولئ، تمرین ولیکئ"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Put the teacher's example before your own reading.",
+                "ps": "د ښوونکي بېلګه له خپل لوست مخکې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "thank Allah",
+                    "ps": "د الله شکر وباسئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "ask about a stop sign",
+                    "ps": "د درېدو نښه وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "read to the teacher",
+                    "ps": "ښوونکي ته یې ولولئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "listen to the example",
+                    "ps": "بېلګه واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen to the example، read to the teacher",
+                "ps": "بېلګه واورئ، ښوونکي ته یې ولولئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show what to do when you find a stop sign you do not know, then record your practice.",
+                "ps": "نااشنا د درېدو نښه وپوښتئ او بیا تمرین ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "pray for mercy",
+                    "ps": "د رحم دعا وکړئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "thank Allah",
+                    "ps": "د الله شکر وباسئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "record the practice",
+                    "ps": "تمرین ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "ask about a stop sign",
+                    "ps": "د درېدو نښه وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "ask about a stop sign، record the practice",
+                "ps": "د درېدو نښه وپوښتئ، تمرین ولیکئ"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Show what you do after hearing the Prophet’s name.",
+                "ps": "د نبي کریم نوم له اورېدو وروسته مناسب کار وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "thank Allah",
+                    "ps": "د الله شکر وباسئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "ask about a stop sign",
+                    "ps": "د درېدو نښه وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "send blessings",
+                    "ps": "درود ووایئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "hear the Prophet’s name",
+                    "ps": "د نبي کریم نوم اورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-9",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "hear the Prophet’s name، send blessings",
+                "ps": "د نبي کریم نوم اورئ، درود ووایئ"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Show polite actions when someone sneezes: praise first, then a prayer for them.",
+                "ps": "په پرنجي کې لومړی ستاینه او بیا د هغه لپاره دعا وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "hear the Prophet’s name",
+                    "ps": "د نبي کریم نوم اورئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "send blessings",
+                    "ps": "درود ووایئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "pray for mercy",
+                    "ps": "د رحم دعا وکړئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "thank Allah",
+                    "ps": "د الله شکر وباسئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "thank Allah، pray for mercy",
+                "ps": "د الله شکر وباسئ، د رحم دعا وکړئ"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Arrange a whole short session from finding the page to recording your practice.",
+                "ps": "له پاڼې نه تر یادښت پورې د لوست کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "ask about a stop sign",
+                    "ps": "د درېدو نښه وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "teacher listens",
+                    "ps": "ښوونکی اوري"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "record the practice",
+                    "ps": "تمرین ولیکئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "read to the teacher",
+                    "ps": "ښوونکي ته یې ولولئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "listen to the example",
+                    "ps": "بېلګه واورئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "find the assigned page",
+                    "ps": "ټاکلې پاڼه پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-2",
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "find the assigned page، listen to the example، read to the teacher، record the practice",
+                "ps": "ټاکلې پاڼه پیدا کړئ، بېلګه واورئ، ښوونکي ته یې ولولئ، تمرین ولیکئ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 2,
+      "state": "published",
+      "slug": "hadith-dua-parents",
+      "label": {
+        "en": "Hadith and Dua for Parents",
+        "ps": "حدیث او د مور پلار دعا"
+      },
+      "description": {
+        "en": "Hear, meaning and apply.",
+        "ps": "واورئ، مانا، عمل۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Hadith 1",
+          "label": {
+            "en": "Explain two hadith teachings.",
+            "ps": "د دوو حدیثونو زده کړې ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Hadith 2",
+          "label": {
+            "en": "Apply the hadith teachings.",
+            "ps": "د حدیثونو په ښوونو عمل وکړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 20, Dua 1",
+          "label": {
+            "en": "Learn and use the dua for parents with a teacher.",
+            "ps": "د مور پلار دعا له ښوونکي زده او وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Two lessons from hadith",
+            "ps": "له حدیثونو دوه زده کړې"
+          },
+          "body": {
+            "en": "A hadith tells us something transmitted about the Prophet’s words or actions. Sahih Muslim 408 teaches the value of asking Allah to bless the Prophet. The first Arabic line is its short text. The second is from Sahih Muslim 223 and means that prayer is light. Here light helps us think about guidance and doing what is right. Talk about a way to put each teaching into practice, such as saying salawat with care and preparing calmly for prayer. Your teacher will guide the Arabic reading.",
+            "ps": "حدیث د نبي کریم له خبرو یا کارونو را نقل شوې خبره ده. صحیح مسلم ۴۰۸ ښيي چې پر نبي کریم درود ویل ارزښت لري. لومړۍ عربي کرښه د همدې حدیث لنډ متن دی. دویمه له صحیح مسلم ۲۲۳ نه ده. مانا یې دا ده چې لمونځ رڼا ده. دلته رڼا د سمې لارې په پوهېدو کې مرسته کوي. له ښوونکي سره د هرې زده کړې یو عمل وټاکئ، لکه په پام درود ویل او لمانځه ته په ارام تیاری.",
+            "ar": "مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا\nوَالصَّلَاةُ نُورٌ\nرَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا"
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "A prayer for parents",
+            "ps": "د مور پلار دعا"
+          },
+          "body": {
+            "en": "The final Arabic line is a supplication from Qur’an 17:24. In simple English it asks our Lord to show mercy to our parents, as they cared for us when we were small. Read it with a qualified teacher, explain its meaning in your own words, and make a quiet daily reminder for it. Thanking a parent or caregiver and helping with an age-appropriate task are separate good actions. Discuss how kindness can be shown even on a busy day.",
+            "ps": "وروستۍ عربي کرښه د قرآن د ۱۷ سورت د ۲۴ آیت دعا ده. له الله نه غواړو چې پر مور او پلار مو رحم وکړي، لکه څنګه چې هغوی په وړکتوب کې زمونږ پالنه کړې ده. له وړ ښوونکي سره یې ولولئ، مانا یې په خپلو خبرو ووایئ او د ورځې یو یادښت ورته جوړ کړئ. له مور، پلار یا پالونکي نه مننه او په ساده کار کې مرسته جلا ښه کارونه دي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Tell an adult one thing you learned from the hadith on salawat.",
+          "ps": "مشر ته له درود حدیث نه یوه زده کړه ووایئ."
+        },
+        {
+          "en": "Give a simple example of preparing for prayer calmly.",
+          "ps": "په ارام د لمانځه د تیاري یو مثال ووایئ."
+        },
+        {
+          "en": "Write what the supplication for parents asks Allah for.",
+          "ps": "ولیکئ چې د مور او پلار په دعا کې له الله نه څه غواړو."
+        },
+        {
+          "en": "Plan a suitable quiet time for the dua.",
+          "ps": "د دعا لپاره د ارام وخت پلان جوړ کړئ."
+        },
+        {
+          "en": "Name one helpful action for a caregiver and why it helps.",
+          "ps": "د پالونکي لپاره یو کار او ګټه یې ولیکئ."
+        },
+        {
+          "en": "Ask a qualified teacher to read the Arabic lines. Record only the source and a practice point.",
+          "ps": "له وړ ښوونکي عربي کرښې واورئ. سرچینه او د تمرین ټکی ولیکئ."
+        },
+        {
+          "en": "Compare thanking a parent with making a supplication for them.",
+          "ps": "له مور او پلار مننه او دعا ورته پرتله کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Hear, Meaning, Apply",
+          "ps": "واورئ، مانا، عمل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-16 4h5l13 10v-28l-13 10h-5zM10-9q13 9 0 18\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-27-16h54v27H7l-9 9v-9h-25z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-18 4l10 9L18-13\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "hadith-dua-parents-activity",
+          "type": "matching",
+          "title": {
+            "en": "Meanings in Practice",
+            "ps": "مانا په عمل کې"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place the hadith discussion steps from listening to action.",
+                "ps": "د حدیث د بحث کارونه له اورېدو نه تر عمله ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "dua for parents",
+                    "ps": "د مور پلار دعا"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "prayer as light",
+                    "ps": "لمونځ د رڼا په شان"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "choose a good action",
+                    "ps": "ښه کار وټاکئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "explain its meaning",
+                    "ps": "مانا یې ووایئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "hear the hadith",
+                    "ps": "حدیث واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "hear the hadith، explain its meaning، choose a good action",
+                "ps": "حدیث واورئ، مانا یې ووایئ، ښه کار وټاکئ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair prayer as light with a way of preparing for prayer.",
+                "ps": "د لمانځه رڼا له مناسب تیاري سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "thank a caregiver",
+                    "ps": "له پالونکي مننه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask for mercy",
+                    "ps": "رحم وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quiet preparation",
+                    "ps": "په ارام تیاری"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "prayer as light",
+                    "ps": "لمونځ د رڼا په شان"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "prayer as light، quiet preparation",
+                "ps": "لمونځ د رڼا په شان، په ارام تیاری"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Pair the parents’ dua with what we ask for.",
+                "ps": "د مور او پلار دعا له هغې غوښتنې سره جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "hear the hadith",
+                    "ps": "حدیث واورئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "thank a caregiver",
+                    "ps": "له پالونکي مننه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask for mercy",
+                    "ps": "رحم وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "dua for parents",
+                    "ps": "د مور پلار دعا"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "dua for parents، ask for mercy",
+                "ps": "د مور پلار دعا، رحم وغواړئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Make a home plan: thank a caregiver and leave a daily reminder for the dua.",
+                "ps": "له پالونکي مننه وکړئ او دعا ته هره ورځ یادښت کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "hear the hadith",
+                    "ps": "حدیث واورئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quiet preparation",
+                    "ps": "په ارام تیاری"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "make a reminder",
+                    "ps": "یادښت جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "thank a caregiver",
+                    "ps": "له پالونکي مننه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "thank a caregiver، make a reminder",
+                "ps": "له پالونکي مننه، یادښت جوړ کړئ"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange the lesson connection from hearing the hadith to remembering salawat.",
+                "ps": "له حدیث اورېدو نه تر درود یادولو پورې کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "make a reminder",
+                    "ps": "یادښت جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "choose a good action",
+                    "ps": "ښه کار وټاکئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "salawat",
+                    "ps": "درود"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "explain its meaning",
+                    "ps": "مانا یې ووایئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "hear the hadith",
+                    "ps": "حدیث واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7",
+                "card-0"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "hear the hadith، explain its meaning، salawat",
+                "ps": "حدیث واورئ، مانا یې ووایئ، درود"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Place a meaning before a suitable action: prayer as light, then quiet preparation.",
+                "ps": "لومړی د لمانځه د رڼا مانا، بیا ارام تیاری وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "make a reminder",
+                    "ps": "یادښت جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "choose a good action",
+                    "ps": "ښه کار وټاکئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "quiet preparation",
+                    "ps": "په ارام تیاری"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "prayer as light",
+                    "ps": "لمونځ د رڼا په شان"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "prayer as light، quiet preparation",
+                "ps": "لمونځ د رڼا په شان، په ارام تیاری"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Complete the order: think about mercy, recall the dua and make a daily reminder.",
+                "ps": "د رحم مطلب، دعا او ورځنی یادښت په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "prayer as light",
+                    "ps": "لمونځ د رڼا په شان"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "salawat",
+                    "ps": "درود"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "make a reminder",
+                    "ps": "یادښت جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "dua for parents",
+                    "ps": "د مور پلار دعا"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask for mercy",
+                    "ps": "رحم وغواړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-3",
+                "card-2",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "ask for mercy، dua for parents، make a reminder",
+                "ps": "رحم وغواړئ، د مور پلار دعا، یادښت جوړ کړئ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 3,
+      "state": "published",
+      "slug": "books-angels-hereafter",
+      "label": {
+        "en": "Revealed Books, Angels and the Hereafter",
+        "ps": "آسماني کتابونه، فرښتې او آخرت"
+      },
+      "description": {
+        "en": "Book, guidance and messenger.",
+        "ps": "کتاب، لارښوونه، رسول۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs A 1",
+          "label": {
+            "en": "Recognise revealed guidance.",
+            "ps": "آسماني لارښوونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs A 2",
+          "label": {
+            "en": "Match revealed books with their messengers.",
+            "ps": "آسماني کتابونه له رسولانو سره برابر کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs A 3",
+          "label": {
+            "en": "Recognise the final revealed book.",
+            "ps": "وروستی آسماني کتاب وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs A 4",
+          "label": {
+            "en": "Recognise angels as created from light.",
+            "ps": "وپېژنئ چې فرښتې له رڼا جوړې دي."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs A 5",
+          "label": {
+            "en": "Name four major angels.",
+            "ps": "څلور لویې فرښتې ونوموئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs B 1",
+          "label": {
+            "en": "Explain life after death at a basic level.",
+            "ps": "له مرګ وروسته ژوند په ساده خبرو ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Beliefs B 2",
+          "label": {
+            "en": "Relate deeds to accountability.",
+            "ps": "عملونه له حساب سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Revelation and guidance",
+            "ps": "وحي او لارښوونه"
+          },
+          "body": {
+            "en": "Muslims believe Allah sent guidance to people through His messengers. The Tawrat was given to Musa, the Zabur to Dawud, the Injil to Isa, and the Qur’an to Muhammad, peace be upon them. Muslims believe the Qur’an is the final revealed book. Qur’an 4:163 names the Zabur, Qur’an 5:44–46 speaks of the Tawrat and Injil, and Qur’an 2:97 associates the bringing of revelation with Jibril. Make a chart with two columns, book and messenger. Use words only and leave personal depictions out of the chart.",
+            "ps": "مسلمانان باور لري چې الله د خپلو رسولانو له لارې خلکو ته لارښوونه رالېږلې ده. تورات موسی ته، زبور داود ته، انجیل عیسی ته او قرآن محمد صلی الله علیه وآله وسلم ته ورکړل شو. مسلمانان قرآن وروستی آسماني کتاب ګڼي. په قرآن ۴:۱۶۳ کې زبور او په ۵:۴۴ تر ۴۶ کې تورات او انجیل یاد دي. د قرآن ۲:۹۷ د وحي راوړل له جبرئیل سره تړي. د کتاب او رسول نومونه په دوو کالمونو کې ولیکئ. د پیغمبرانو شکلونه مه جوړوئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Angels and accountability",
+            "ps": "فرښتې او د عمل حساب"
+          },
+          "body": {
+            "en": "Islamic teaching describes angels as Allah’s creation. Sahih Muslim 2996 describes angels as created from light. The names taught here are Jibril, Mikail, Israfil and the Angel of Death, traditionally called Azrail. The Qur’an names the Angel of Death by title, in 32:11. Muslims believe there is life after death and that Allah will judge people’s deeds with perfect knowledge. This is called accountability. Think of a fair way to correct an everyday mistake. We cannot know or declare another person’s final judgment.",
+            "ps": "په اسلامي ښوونه کې فرښتې د الله مخلوق دي. صحیح مسلم ۲۹۹۶ وايي چې فرښتې له رڼا پیدا دي. دلته جبرئیل، میکائیل، اسرافیل او د مرګ فرښته زده کوو. د مرګ فرښتې ته په دود کې عزرائیل وايي. قرآن په ۳۲:۱۱ کې د مرګ فرښته په لقب یادوي. مسلمانان باور لري چې له مرګ وروسته ژوند شته او الله د خلکو د عملونو حساب په پوره پوهه کوي. د خپلې یوې تېروتنې د سمولو ښه لار پیدا کړئ. د بل چا د آخرت پرېکړه مونږ ته معلومه نه ده."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Create a book and messenger table for Tawrat and Zabur.",
+          "ps": "د تورات او زبور د رسولانو جدول جوړ کړئ."
+        },
+        {
+          "en": "Write which revealed book Muslims believe came last.",
+          "ps": "ولیکئ چې مسلمانان کوم آسماني کتاب وروستی ګڼي."
+        },
+        {
+          "en": "Find two names of angels with your teacher and copy them carefully.",
+          "ps": "له ښوونکي سره د دوو فرښتو نومونه ومومئ او ولیکئ."
+        },
+        {
+          "en": "Name the four major angels taught in the lesson.",
+          "ps": "د درس د څلورو لویو فرښتو نومونه ولیکئ."
+        },
+        {
+          "en": "Explain why we can correct a mistake without judging another person’s Hereafter.",
+          "ps": "ووایئ چې تېروتنه سمولی شو خو د بل د آخرت پرېکړه نه کوو."
+        },
+        {
+          "en": "Draw two columns showing what we do and how we can make amends.",
+          "ps": "په دوو کالمونو کې یو عمل او د سمولو لار یې ولیکئ."
+        },
+        {
+          "en": "Tell a trusted adult what the word accountability means in this lesson.",
+          "ps": "مشر ته د حساب مانا ووایئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Book, Guidance, Messenger",
+          "ps": "کتاب، لارښوونه، رسول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-24-16h24v33h-24zM0-16h24v33H0z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-17 12v-23h25m-7-7 7 7-7 7\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-21-15h42v30h-42zM-12-5h24m-24 10h18\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "books-angels-hereafter-activity",
+          "type": "matching",
+          "title": {
+            "en": "Connect and Explain",
+            "ps": "نومونه او ماناوې"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair the Tawrat with the messenger taught in the lesson.",
+                "ps": "تورات له خپل رسول سره جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "Musa",
+                    "ps": "موسی"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Tawrat",
+                    "ps": "تورات"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Tawrat، Musa",
+                "ps": "تورات، موسی"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair the Zabur with its messenger.",
+                "ps": "زبور له خپل رسول سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "Zabur",
+                    "ps": "زبور"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Zabur، Dawud",
+                "ps": "زبور، داود"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Pair the Injil with its messenger.",
+                "ps": "انجیل له خپل رسول سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Qur’an",
+                    "ps": "قرآن"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Injil، Isa",
+                "ps": "انجیل، عیسی"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Pair the Qur’an with the Prophet who received it.",
+                "ps": "قرآن له هغه نبي سره یو ځای کړئ چې ورکړل شو."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Muhammad",
+                    "ps": "محمد"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Qur’an",
+                    "ps": "قرآن"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Qur’an، Muhammad",
+                "ps": "قرآن، محمد"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Connect Jibril to the guidance he brought in Qur’an 2:97.",
+                "ps": "جبرئیل د قرآن د ۲:۹۷ له راوړې لارښوونې سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Qur’an",
+                    "ps": "قرآن"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "revelation",
+                    "ps": "وحي"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Jibril",
+                    "ps": "جبرئیل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Jibril، revelation",
+                "ps": "جبرئیل، وحي"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Connect deeds with the idea of being answerable for them.",
+                "ps": "عملونه له حساب سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Muhammad",
+                    "ps": "محمد"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Qur’an",
+                    "ps": "قرآن"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "accountability",
+                    "ps": "حساب"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "deeds",
+                    "ps": "عملونه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "deeds، accountability",
+                "ps": "عملونه، حساب"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two book and messenger pairs, first Zabur, then Injil.",
+                "ps": "لومړی زبور او رسول یې، بیا انجیل او رسول یې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Tawrat",
+                    "ps": "تورات"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "accountability",
+                    "ps": "حساب"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "Zabur",
+                    "ps": "زبور"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3",
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Zabur، Dawud، Injil، Isa",
+                "ps": "زبور، داود، انجیل، عیسی"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 4,
+      "state": "published",
+      "slug": "ramadan-and-eids",
+      "label": {
+        "en": "Ramadan, Eid and Community Occasions",
+        "ps": "رمضان، اخترونه او د ټولنې ورځې"
+      },
+      "description": {
+        "en": "Dawn, daytime and sunset.",
+        "ps": "سپېده، ورځ، لمر لوېدل۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship A 1",
+          "label": {
+            "en": "Identify fasting as a pillar.",
+            "ps": "روژه د اسلام ستنه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship A 2",
+          "label": {
+            "en": "Name Ramadan as the month of fasting.",
+            "ps": "رمضان د روژې میاشت ونوموئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship A 3",
+          "label": {
+            "en": "Describe suhoor and iftar.",
+            "ps": "پېشلمی او روژه ماتی بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship B 1",
+          "label": {
+            "en": "Identify the two Eids.",
+            "ps": "دواړه اخترونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship B 2",
+          "label": {
+            "en": "Place Eid al-Fitr after Ramadan.",
+            "ps": "وړوکی اختر له رمضان وروسته کېږدئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship B 3",
+          "label": {
+            "en": "Place Eid al-Adha in Dhu al-Hijjah.",
+            "ps": "لوی اختر په ذوالحجه کې وښایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship B 4",
+          "label": {
+            "en": "Describe common Eid practices.",
+            "ps": "د اختر ګډ کارونه بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 21, Worship B 5",
+          "label": {
+            "en": "Recognise other occasions observed in Pakistan.",
+            "ps": "په پاکستان کې نورې لمانځل کېدونکې ورځې وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Fasting in Ramadan",
+            "ps": "د رمضان روژه"
+          },
+          "body": {
+            "en": "Fasting is one of the pillars of Islam. Ramadan is the ninth month of the Islamic calendar and is the month of fasting for Muslims. The fast lasts from dawn to sunset. Suhoor is the meal before dawn, and iftar is when the fast is broken at sunset. A child may learn about fasting without being asked to fast in class. Families and teachers can answer questions about individual readiness. Describe a day in order without treating one person’s health or practice as a competition.",
+            "ps": "روژه د اسلام له ستنو یوه ده. رمضان د اسلامي کلیزې نهمه میاشت او د مسلمانانو د روژې میاشت ده. روژه له سپېدو نه تر لمر لوېدو پورې وي. پېشلمی له سپېدو مخکې خوراک دی او روژه ماتی په لمر لوېدو کېږي. ماشوم په ټولګي کې د روژې په اړه زده کړه کولی شي، په ټولګي کې ترې د روژې نیول نه غوښتل کېږي. د تیارۍ پوښتنې له کورنۍ او ښوونکي وکړئ. د ورځې کارونه په ترتیب ووایئ او د بل چا د روغتیا یا عمل سره سیالي مه کوئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Two Eids and other occasions",
+            "ps": "دوه اخترونه او نورې ورځې"
+          },
+          "body": {
+            "en": "Eid al-Fitr comes after Ramadan at the beginning of Shawwal. Eid al-Adha falls in Dhu al-Hijjah. Families often greet others, pray, visit or help people and share food. Compare what the two Eids have in common and what is different about their dates. Some communities in Pakistan mark occasions such as the Prophet’s birthday or the days of Muharram with gatherings, learning or remembrance. Customs vary. Ask a trusted adult what they have seen, and listen respectfully when a family observes a day differently.",
+            "ps": "وړوکی اختر له رمضان وروسته د شوال په پیل کې وي. لوی اختر د ذوالحجې په میاشت کې وي. کورنۍ ډېر وخت خلکو ته مبارکي ورکوي، لمونځ کوي، د خلکو لیدو ته ورځي، مرسته او خوراک ورسره شریکوي. د دواړو اخترونو ګډ کارونه او بېلې نېټې پرتله کړئ. په پاکستان کې ځینې خلک د میلاد یا د محرم ورځې په غونډو، زده کړه یا یاد لمانځي. دودونه بېل دي. له مشر وپوښتئ چې څه یې لیدلي او د بېلو دودونو خبرې په درناوي واورئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a calm fasting-day timeline from before dawn to sunset.",
+          "ps": "له سپېدو مخکې نه تر لمر لوېدو د روژې د ورځې ترتیب رسم کړئ."
+        },
+        {
+          "en": "Explain the difference between iftar and suhoor.",
+          "ps": "د پېشلمي او روژه ماتي توپیر بیان کړئ."
+        },
+        {
+          "en": "Make a two-box chart showing the Eids and their months.",
+          "ps": "د اخترونو او میاشتو دوه خانې جوړې کړئ."
+        },
+        {
+          "en": "Describe a way children can help prepare for an Eid visit.",
+          "ps": "ووایئ چې ماشومان د اختر د لیدنې لپاره څنګه مرسته کولی شي."
+        },
+        {
+          "en": "Write a polite Eid greeting to a neighbour.",
+          "ps": "ګاونډي ته په ادب د اختر مبارکي ولیکئ."
+        },
+        {
+          "en": "Talk to an adult about an occasion observed in the community and what people do.",
+          "ps": "له مشر سره د ټولنې د یوې ورځې او د خلکو د کارونو په اړه خبرې وکړئ."
+        },
+        {
+          "en": "Compare the two Eids by one shared activity and different times.",
+          "ps": "دواړه اخترونه د یوه ګډ کار او بېلو وختونو له مخې پرتله کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Dawn, Daytime, Sunset",
+          "ps": "سپېده، ورځ، لمر لوېدل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-23 13h46M-15 13a15 15 0 0 1 30 0M0-15v7\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M0-20v6m0 28v6M-20 0h6m28 0h6M-8-8a11 11 0 1 1 0 16a11 11 0 0 1 0-16\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-23 13h46M-14 13a14 14 0 0 1 28 0M0-13v8m-5-4 5 4 5-4\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "ramadan-and-eids-activity",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Calendar and Daily Routine",
+            "ps": "کلیزه او ورځني کارونه"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Show the meal followed by the start of the fast.",
+                "ps": "لومړی پېشلمی او بیا د روژې پیل وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ramadan",
+                    "ps": "رمضان"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "iftar",
+                    "ps": "روژه ماتی"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "dawn",
+                    "ps": "سپېده"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "suhoor",
+                    "ps": "پېشلمی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "suhoor، dawn",
+                "ps": "پېشلمی، سپېده"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build the end of a fasting day.",
+                "ps": "د روژې د ورځې پای ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Eid al-Fitr",
+                    "ps": "وړوکی اختر"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ramadan",
+                    "ps": "رمضان"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "iftar",
+                    "ps": "روژه ماتی"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "sunset",
+                    "ps": "لمر لوېدل"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "sunset، iftar",
+                "ps": "لمر لوېدل، روژه ماتی"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Put the fasting day from morning meal through evening meal in order.",
+                "ps": "د ورځې له پېشلمي نه تر روژه ماتي پورې ترتیب جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dhu al-Hijjah",
+                    "ps": "ذوالحجه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "iftar",
+                    "ps": "روژه ماتی"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "sunset",
+                    "ps": "لمر لوېدل"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "dawn",
+                    "ps": "سپېده"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "suhoor",
+                    "ps": "پېشلمی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "suhoor، dawn، sunset، iftar",
+                "ps": "پېشلمی، سپېده، لمر لوېدل، روژه ماتی"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show what comes after the month of fasting.",
+                "ps": "د روژې له میاشتې وروسته څه راځي؟ ترتیب یې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Shawwal",
+                    "ps": "شوال"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Eid al-Fitr",
+                    "ps": "وړوکی اختر"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ramadan",
+                    "ps": "رمضان"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Ramadan، Eid al-Fitr",
+                "ps": "رمضان، وړوکی اختر"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Pair Eid al-Fitr with the month it begins.",
+                "ps": "وړوکی اختر له خپلې میاشتې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dhu al-Hijjah",
+                    "ps": "ذوالحجه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Shawwal",
+                    "ps": "شوال"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Eid al-Fitr",
+                    "ps": "وړوکی اختر"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Eid al-Fitr، Shawwal",
+                "ps": "وړوکی اختر، شوال"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Pair Eid al-Adha with its month.",
+                "ps": "لوی اختر له خپلې میاشتې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "greet others",
+                    "ps": "مبارکي ورکول"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Shawwal",
+                    "ps": "شوال"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dhu al-Hijjah",
+                    "ps": "ذوالحجه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Eid al-Adha، Dhu al-Hijjah",
+                "ps": "لوی اختر، ذوالحجه"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a plan to welcome guests and share food.",
+                "ps": "د مېلمنو د هرکلي او خوراک شریکولو پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dhu al-Hijjah",
+                    "ps": "ذوالحجه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "share food",
+                    "ps": "خوراک شریکول"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "greet others",
+                    "ps": "مبارکي ورکول"
+                  }
+                }
+              ],
+              "answer": [
+                "card-9",
+                "card-10"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "greet others، share food",
+                "ps": "مبارکي ورکول، خوراک شریکول"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 5,
+      "state": "published",
+      "slug": "seerah-good-examples",
+      "label": {
+        "en": "Seerah and Good Examples",
+        "ps": "سیرت او ښې بېلګې"
+      },
+      "description": {
+        "en": "Listen, repair and keep a promise.",
+        "ps": "واورئ، سم یې کړئ، وعده پوره کړئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Seerah A 1",
+          "label": {
+            "en": "Understand love for the Prophet as part of faith.",
+            "ps": "له نبي کریم سره مینه د ایمان برخه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Seerah A 2",
+          "label": {
+            "en": "Explain the value of obedience to his guidance.",
+            "ps": "د نبي کریم د لارښوونې د منلو ارزښت ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Seerah B 1",
+          "label": {
+            "en": "Recognise mercy, keeping promises and forgiveness.",
+            "ps": "رحم، د وعدې پوره کول او بښنه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Seerah B 2",
+          "label": {
+            "en": "Practise character lessons in familiar situations.",
+            "ps": "د ښو اخلاقو زده کړې په خپل ژوند کې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Love and obedience",
+            "ps": "مینه او اطاعت"
+          },
+          "body": {
+            "en": "Muslims learn about the life and character of Prophet Muhammad, peace and blessings be upon him, through the Seerah. Loving him is part of faith. Muslims seek to follow his guidance. Qur’an 21:107 describes the Prophet’s sending as a mercy. Qur’an 3:159 connects gentleness with how people were treated. These lessons can help us choose a soft voice, listen and give others a chance to correct a mistake. We practise the lesson through everyday examples and keep the Prophet’s description respectful.",
+            "ps": "مسلمانان د سیرت له لارې د نبي کریم صلی الله علیه وآله وسلم ژوند او اخلاق زده کوي. له هغه سره مینه د ایمان برخه ده. مسلمانان د هغه لارښوونه مني. قرآن په ۲۱:۱۰۷ کې د هغه رالېږل رحمت بولي. په ۳:۱۵۹ کې له خلکو سره نرمي یاده شوې ده. له دې زده کوو چې په نرمه خبره وغږېږو، نور واورو او د تېروتنې د سمولو وخت ورکړو."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Mercy, promises and forgiveness",
+            "ps": "رحم، وعده او بښنه"
+          },
+          "body": {
+            "en": "Sahih Muslim 2318’s report about showing affection to children illustrates mercy. In the Hudaybiyyah account in Sahih al-Bukhari 2731–2732, the Prophet agreed to a written treaty. Use the account to discuss taking agreements seriously. Forgiveness can mean letting go of an offence when safe, while still telling an adult if harm happens. These are applications for our own lives. Imagine a peer accidentally damages your drawing. Explain a calm response, one way to make the problem right and when to ask for help.",
+            "ps": "صحیح مسلم ۲۳۱۸ له ماشومانو سره د مینې او رحم بېلګه بیانوي. د صحیح بخاري د ۲۷۳۱ او ۲۷۳۲ په حدیبیه کې نبي کریم یوه لیکلې معاهده ومنله. له دې نه د وعدې په پاللو خبرې وکړئ. بښنه دا کېدای شي چې په خوندي حالت کې تېروتنه وبښو، خو که څوک زیان رسوي نو مشر ته یې ووایو. که ملګری په تېروتنه انځور خراب کړي نو ارام ځواب، د سمولو لار او د مرستې غوښتلو وخت بیان کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write two gentle sentences to a friend who made a mistake.",
+          "ps": "هغه ملګري ته دوه نرمې خبرې ولیکئ چې تېروتنه یې کړې ده."
+        },
+        {
+          "en": "Write a promise you can keep at home and how you will keep it.",
+          "ps": "د کور یوه وعده او د پوره کولو لار ولیکئ."
+        },
+        {
+          "en": "Explain why asking for help fits with forgiveness when there is harm.",
+          "ps": "ووایئ چې د زیان په وخت مرسته غوښتل له بښنې سره څنګه سمون خوري."
+        },
+        {
+          "en": "Give one way to show mercy to a younger child.",
+          "ps": "له کوچني ماشوم سره د رحم یوه لار ووایئ."
+        },
+        {
+          "en": "Explain an example of gentleness from the references in the lesson in your own words.",
+          "ps": "د درس له سرچینو د نرمۍ بېلګه په خپلو خبرو ووایئ."
+        },
+        {
+          "en": "Draw a reminder for a duty you promised to do without drawing religious figures.",
+          "ps": "د خپلې وعدې یادښت رسم کړئ. دیني شخصیت مه رسموئ."
+        },
+        {
+          "en": "Ask an adult about a promise they have kept and record what helped them.",
+          "ps": "له مشر نه د هغه د پوره کړې وعدې په اړه وپوښتئ او مرسته کوونکی شی ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Listen, Repair, Keep a promise",
+          "ps": "واورئ، سم یې کړئ، وعده پوره کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-22-13h44v22H4l-11 10V9h-15z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-18 0l9 10 25-25\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-18-17h36v34h-36zM-11 2l6 6L12-8\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "seerah-good-examples-activity",
+          "type": "classification",
+          "title": {
+            "en": "Choose a Caring Action",
+            "ps": "د مهربانۍ کار وټاکئ"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A pupil is upset. Put listening before a gentle response.",
+                "ps": "شاګرد خپه دی. لومړی اورېدل او بیا نرمه خبره وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return the book",
+                    "ps": "کتاب بېرته ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "say it gently",
+                    "ps": "په نرمه ووایئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "listen first",
+                    "ps": "لومړی واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-0"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen first، say it gently",
+                "ps": "لومړی واورئ، په نرمه ووایئ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a practical example of keeping a promise about a book.",
+                "ps": "د کتاب د وعدې پوره کولو بېلګه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "help repair",
+                    "ps": "په سمولو کې مرسته وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return the book",
+                    "ps": "کتاب بېرته ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "keep a promise",
+                    "ps": "وعده پوره کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "keep a promise، return the book",
+                "ps": "وعده پوره کړئ، کتاب بېرته ورکړئ"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "You accidentally tear a picture. Put an apology before repair.",
+                "ps": "په تېروتنه انځور وشلېږي. له سمولو مخکې بښنه وغواړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "stay safe",
+                    "ps": "ځان خوندي کړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return the book",
+                    "ps": "کتاب بېرته ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "help repair",
+                    "ps": "په سمولو کې مرسته وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "apologise، help repair",
+                "ps": "بښنه وغواړئ، په سمولو کې مرسته وکړئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Choose what to do if the harm keeps happening: get safe and tell an adult.",
+                "ps": "که زیان روان وي، خوندي شئ او مشر خبر کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "help repair",
+                    "ps": "په سمولو کې مرسته وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "stay safe",
+                    "ps": "ځان خوندي کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "stay safe، tell a trusted adult",
+                "ps": "ځان خوندي کړئ، باوري مشر خبر کړئ"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build a caring response: listen, then show mercy by speaking gently.",
+                "ps": "لومړی واورئ، بیا رحم او نرمه خبره وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "keep a promise",
+                    "ps": "وعده پوره کړئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "say it gently",
+                    "ps": "په نرمه ووایئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "show mercy",
+                    "ps": "رحم وکړئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "listen first",
+                    "ps": "لومړی واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-8",
+                "card-0"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen first، show mercy، say it gently",
+                "ps": "لومړی واورئ، رحم وکړئ، په نرمه ووایئ"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Put your promise and return in order, after listening to the lending terms.",
+                "ps": "خبرې واورئ، وعده وکړئ او کتاب بېرته ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "say it gently",
+                    "ps": "په نرمه ووایئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "return the book",
+                    "ps": "کتاب بېرته ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "keep a promise",
+                    "ps": "وعده پوره کړئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "listen first",
+                    "ps": "لومړی واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen first، keep a promise، return the book",
+                "ps": "لومړی واورئ، وعده پوره کړئ، کتاب بېرته ورکړئ"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a response to a mistake: listen, apologise and help repair.",
+                "ps": "لومړی واورئ، بښنه وغواړئ او په سمولو کې مرسته وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "keep a promise",
+                    "ps": "وعده پوره کړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "say it gently",
+                    "ps": "په نرمه ووایئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "help repair",
+                    "ps": "په سمولو کې مرسته وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "listen first",
+                    "ps": "لومړی واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen first، apologise، help repair",
+                "ps": "لومړی واورئ، بښنه وغواړئ، په سمولو کې مرسته وکړئ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 6,
+      "state": "published",
+      "slug": "everyday-manners-care",
+      "label": {
+        "en": "Everyday Manners and Care",
+        "ps": "ورځني آداب او پالنه"
+      },
+      "description": {
+        "en": "Listen, greet and help.",
+        "ps": "واورئ، سلام وکړئ، مرسته وکړئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners A 1",
+          "label": {
+            "en": "Recognise everyday Islamic manners.",
+            "ps": "اسلامي ورځني آداب وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners A 2",
+          "label": {
+            "en": "Recognise meal manners.",
+            "ps": "د خوراک آداب وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners A 3",
+          "label": {
+            "en": "Recognise conversation manners.",
+            "ps": "د خبرو آداب وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners A 4",
+          "label": {
+            "en": "Apply everyday manners.",
+            "ps": "په ورځنیو آدابو عمل وکړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners B 1",
+          "label": {
+            "en": "Know teachings on respecting elders.",
+            "ps": "د مشرانو د درناوي ښوونه زده کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners B 2",
+          "label": {
+            "en": "Explain why respect matters.",
+            "ps": "د درناوي ارزښت ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners B 3",
+          "label": {
+            "en": "Show respectful conduct.",
+            "ps": "ادب په عمل کې وښایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners C 1",
+          "label": {
+            "en": "Recognise people and animals as Allah’s creation.",
+            "ps": "انسانان او ژوي د الله مخلوق وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners C 2",
+          "label": {
+            "en": "Recognise duties of care for animals.",
+            "ps": "د ژوو د پالنې کارونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 22, Manners C 3",
+          "label": {
+            "en": "Practise compassion towards animals.",
+            "ps": "له ژوو سره مهرباني وکړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Meals and conversation",
+            "ps": "خوراک او خبرې"
+          },
+          "body": {
+            "en": "Islamic manners help us share daily life with care. Before a meal, clean your hands. Sahih al-Bukhari 5376 teaches saying Allah’s name, eating with the right hand and eating from what is nearest. Discuss what to do if someone needs assistance. You can wait until the other person finishes speaking, listen carefully and reply kindly. Practise a meal conversation with a partner and take turns. Notice how a quiet voice and careful listening help both people understand each other.",
+            "ps": "اسلامي آداب زمونږ په ورځني ژوند کې د یو بل خیال ساتل راښيي. له خوراک مخکې لاسونه پاک کړئ. صحیح بخاري ۵۳۷۶ د الله نوم اخیستل، په ښي لاس خوراک او له خپلې مخې خوراک راښيي. که څوک مرستې ته اړتیا لري، په دې خبرې وکړئ. د بل چا خبره تر پایه واورئ او نرم ځواب ورکړئ. له ملګري سره د خوراک د وخت خبرې تمرین کړئ او یو بل ته وار ورکړئ. ارام آواز او ښه اورېدل د پوهېدو مرسته کوي."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Elders and animals",
+            "ps": "مشران او ژوي"
+          },
+          "body": {
+            "en": "Qur’an 17:23 teaches respectful speech to parents. Respect elders by listening, greeting and offering useful help, while keeping yourself safe. Islam teaches kind treatment of Allah’s creation. The account in Sahih al-Bukhari 2363 describes the reward for giving water to a thirsty dog. Treat animals gently and meet their needs for appropriate water, food and shelter with an adult’s help. For an unfamiliar animal, keep your distance and ask an adult rather than trying to touch or feed it yourself.",
+            "ps": "قرآن ۱۷:۲۳ له مور او پلار سره په ادب خبرې راښيي. مشران په اورېدو، سلام او ګټوره مرسته درانه کړئ او ځان خوندي وساتئ. اسلام د الله له مخلوق سره ښه چلند راښيي. صحیح بخاري ۲۳۶۳ تږي سپي ته د اوبو ورکولو اجر بیانوي. له ژوو سره نرم چلند وکړئ. د مشر په مرسته ورته مناسبې اوبه، خوراک او ځای برابر کړئ. نابلده ژوي ته مه نږدې کېږئ او له مشر نه مرسته وغواړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write two steps you can use before a meal.",
+          "ps": "له خوراک مخکې دوه کارونه ولیکئ."
+        },
+        {
+          "en": "Practise and record a polite answer after listening to someone.",
+          "ps": "له اورېدو وروسته په ادب ځواب تمرین او ولیکئ."
+        },
+        {
+          "en": "Plan one way to help an elder safely at home.",
+          "ps": "په کور کې له مشر سره د خوندي مرستې یوه لار ولیکئ."
+        },
+        {
+          "en": "Explain why listening until someone finishes is kind.",
+          "ps": "ووایئ ولې د بل خبره تر پایه اورېدل ښه کار دی."
+        },
+        {
+          "en": "Draw an animal’s needs using water, food and shelter symbols.",
+          "ps": "د ژوي اړتیاوې د اوبو، خوراک او ځای په نښو رسم کړئ."
+        },
+        {
+          "en": "Write how to ask an adult to help a strange animal safely.",
+          "ps": "ولیکئ چې نابلده ژوي ته څنګه له مشر نه مرسته غواړئ."
+        },
+        {
+          "en": "Tell an adult one teaching you practised today and the action you took.",
+          "ps": "مشر ته د نن ورځې یوه زده کړه او خپل عمل ووایئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Listen, Greet, Help",
+          "ps": "واورئ، سلام وکړئ، مرسته وکړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-22-13h44v22H4l-11 10V9h-15z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-21-4l21-12 21 12M-14-4v16h28V-4\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M0 16q-22-14-22-23q0-12 10-12q8 0 12 8q4-8 12-8q10 0 10 12q0 9-22 23z\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "everyday-manners-care-activity",
+          "type": "sequencing",
+          "title": {
+            "en": "Everyday Choices",
+            "ps": "ورځني ښه کارونه"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put the first two meal preparations in order.",
+                "ps": "د خوراک لومړي دوه کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "reply gently",
+                    "ps": "نرم ځواب ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "begin in Allah’s name",
+                    "ps": "د الله په نوم پیل وکړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "clean hands",
+                    "ps": "لاسونه پاک کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "clean hands، begin in Allah’s name",
+                "ps": "لاسونه پاک کړئ، د الله په نوم پیل وکړئ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Add the eating action after beginning in Allah's name.",
+                "ps": "د الله له نوم وروسته د خوراک سم کار وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet an elder",
+                    "ps": "مشر ته سلام وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "reply gently",
+                    "ps": "نرم ځواب ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "eat from near you",
+                    "ps": "له خپلې مخې خوراک وکړئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "begin in Allah’s name",
+                    "ps": "د الله په نوم پیل وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-1",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "begin in Allah’s name، eat from near you",
+                "ps": "د الله په نوم پیل وکړئ، له خپلې مخې خوراک وکړئ"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a respectful conversation with a classmate.",
+                "ps": "له ټولګیوال سره د ادب خبرې جوړې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "offer help",
+                    "ps": "مرسته وړاندې کړئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet an elder",
+                    "ps": "مشر ته سلام وکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "reply gently",
+                    "ps": "نرم ځواب ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "listen، reply gently",
+                "ps": "واورئ، نرم ځواب ورکړئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show how to greet and offer useful help to an elder.",
+                "ps": "مشر ته سلام او مرسته وړاندې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "keep distance",
+                    "ps": "لرې پاتې شئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "reply gently",
+                    "ps": "نرم ځواب ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "offer help",
+                    "ps": "مرسته وړاندې کړئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet an elder",
+                    "ps": "مشر ته سلام وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "greet an elder، offer help",
+                "ps": "مشر ته سلام وکړئ، مرسته وړاندې کړئ"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "You see an unknown thirsty dog. Build a safe response.",
+                "ps": "نااشنا تږی سپی وینئ. خوندي کار وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "offer help",
+                    "ps": "مرسته وړاندې کړئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet an elder",
+                    "ps": "مشر ته سلام وکړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "ask an adult",
+                    "ps": "مشر ته ووایئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "keep distance",
+                    "ps": "لرې پاتې شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "keep distance، ask an adult",
+                "ps": "لرې پاتې شئ، مشر ته ووایئ"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Under adult guidance, show what to ask for and what the animal needs.",
+                "ps": "د مشر په مرسته د ژوي اړتیا وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "keep distance",
+                    "ps": "لرې پاتې شئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "offer help",
+                    "ps": "مرسته وړاندې کړئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "safe water",
+                    "ps": "خوندي اوبه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "ask an adult",
+                    "ps": "مشر ته ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "ask an adult، safe water",
+                "ps": "مشر ته ووایئ، خوندي اوبه"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a sequence for respectfully receiving a visitor: greet, listen and reply.",
+                "ps": "مېلمه ته سلام، اورېدل او ځواب په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "begin in Allah’s name",
+                    "ps": "د الله په نوم پیل وکړئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "clean hands",
+                    "ps": "لاسونه پاک کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "reply gently",
+                    "ps": "نرم ځواب ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet an elder",
+                    "ps": "مشر ته سلام وکړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "greet an elder، listen، reply gently",
+                "ps": "مشر ته سلام وکړئ، واورئ، نرم ځواب ورکړئ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "islamiyat",
+      "position": 7,
+      "state": "published",
+      "slug": "earlier-prophets",
+      "label": {
+        "en": "Earlier Prophets and Revelation",
+        "ps": "مخکیني پیغمبران او وحي"
+      },
+      "description": {
+        "en": "Name, text and reference.",
+        "ps": "نوم، متن، سرچینه۔"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat 2020 p. 23, Prophets 1",
+          "label": {
+            "en": "Recognise six named earlier prophets.",
+            "ps": "شپږ نومول شوي مخکیني پیغمبران وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat 2020 p. 23, Prophets 2",
+          "label": {
+            "en": "Recognise revealed books and earlier scriptures.",
+            "ps": "آسماني کتابونه او مخکینۍ صحیفې وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Three earlier prophets",
+            "ps": "درې مخکیني پیغمبران"
+          },
+          "body": {
+            "en": "Muslims honour all prophets. Qur’an 2:31 tells of Allah teaching Adam the names. Qur’an 11:37 refers to Allah’s guidance to Nuh to build the ship. Qur’an 21:51 mentions guidance given to Ibrahim. Qur’an 87:18–19 names earlier scriptures of Ibrahim and Musa. Read the names and their references with a teacher. Make a word-only table showing one teaching about each prophet, using the given reference.",
+            "ps": "مسلمانان د ټولو پیغمبرانو درناوی کوي. قرآن ۲:۳۱ وايي چې الله آدم ته نومونه وروښودل. ۱۱:۳۷ نوح ته د بېړۍ جوړولو لارښوونه یادوي. ۲۱:۵۱ ابراهیم ته لارښوونه یادوي. ۸۷:۱۸ او ۱۹ د ابراهیم او موسی مخکینۍ صحیفې یادوي. نومونه او سرچینې له ښوونکي سره ولولئ. په جدول کې د هر پیغمبر یوه زده کړه له سرچینې سره ولیکئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Musa, Dawud and Isa",
+            "ps": "موسی، داود او عیسی"
+          },
+          "body": {
+            "en": "In Qur’an 20:11–14, Musa receives Allah’s call. Qur’an 5:44 speaks of the Tawrat as guidance and light, and 4:163 names the Zabur given to Dawud. Qur’an 5:46 refers to the Injil given to Isa. Compare where these names appear in the lesson. A named book and the earlier scriptures are both part of our learning about revelation. Use labels and numbers in your diagram, without drawing the prophets.",
+            "ps": "په قرآن ۲۰:۱۱ تر ۱۴ کې الله موسی ته غږ کوي. ۵:۴۴ تورات لارښوونه او رڼا بولي. ۴:۱۶۳ داود ته ورکړل شوی زبور یادوي. ۵:۴۶ عیسی ته ورکړل شوی انجیل یادوي. وګورئ چې دا نومونه په درس کې چېرته راغلي دي. نوم لرونکی کتاب او مخکینۍ صحیفې دواړه د وحي په درس کې زده کوو. په شکل کې یوازې نومونه او شمېرې وکاروئ، پیغمبران مه رسموئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write one clue that helps remember Adam in the lesson.",
+          "ps": "د آدم د یاد ساتلو یوه نښه ولیکئ."
+        },
+        {
+          "en": "Explain how the ship is connected with Nuh in the lesson.",
+          "ps": "په درس کې بېړۍ له نوح سره څنګه تړلې ده؟"
+        },
+        {
+          "en": "Write the names of the two prophets mentioned with earlier scriptures in Qur’an 87:18–19.",
+          "ps": "د هغو دوو پیغمبرانو نومونه ولیکئ چې په ۸۷:۱۸ او ۱۹ کې ورسره صحیفې یادې دي."
+        },
+        {
+          "en": "Use a two-column table for Musa and Dawud and their books.",
+          "ps": "د موسی او داود نومونه او کتابونه په دوو کالمونو کې ولیکئ."
+        },
+        {
+          "en": "Write which book the lesson links to Isa and the reference given.",
+          "ps": "د عیسی کتاب او ورکړل شوې سرچینه ولیکئ."
+        },
+        {
+          "en": "Create a reference card for one earlier prophet with only a name, text and source.",
+          "ps": "یوه کارت ته یوازې د یوه پیغمبر نوم، لنډه خبره او سرچینه ولیکئ."
+        },
+        {
+          "en": "Explain the difference between a prophet’s name and a source reference using two examples.",
+          "ps": "د پیغمبر د نوم او سرچینې توپیر په دوو بېلګو ووایئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Name, Text, Reference",
+          "ps": "نوم، متن، سرچینه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 102\"><rect width=\"460\" height=\"102\" rx=\"12\" fill=\"#e8f2e8\"/><circle cx=\"80\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(80 42)\" d=\"M-21-12h42v25h-42zM-12-3h23m-23 8h19\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">1</text><circle cx=\"230\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(230 42)\" d=\"M-18-19h36v37h-36zM-10-9h20m-20 8h20m-20 8h12\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">2</text><circle cx=\"380\" cy=\"42\" r=\"29\" fill=\"#cce7d9\"/><path transform=\"translate(380 42)\" d=\"M-22 12V-15h44v27zM-11-5h22m-22 9h16\" fill=\"none\" stroke=\"#25554c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25554c\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "earlier-prophets-activity",
+          "type": "matching",
+          "title": {
+            "en": "Names and Text References",
+            "ps": "نومونه او د آیتونو سرچینې"
+          },
+          "instructions": {
+            "en": "Choose the cards in the requested order. Undo a choice if you need to try again.",
+            "ps": "کارتونه په ورکړل شوي ترتیب وټاکئ. که بیا هڅه کوئ، پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair Adam with the lesson clue from Qur’an 2:31.",
+                "ps": "آدم د قرآن د ۲:۳۱ له نښې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ibrahim",
+                    "ps": "ابراهیم"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "built the ship",
+                    "ps": "بېړۍ یې جوړه کړه"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "learned the names",
+                    "ps": "نومونه یې زده کړل"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Adam",
+                    "ps": "آدم"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Adam، learned the names",
+                "ps": "آدم، نومونه یې زده کړل"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair Nuh with the lesson clue from Qur’an 11:37.",
+                "ps": "نوح د قرآن د ۱۱:۳۷ له نښې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "earlier scriptures",
+                    "ps": "مخکینۍ صحیفې"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ibrahim",
+                    "ps": "ابراهیم"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "built the ship",
+                    "ps": "بېړۍ یې جوړه کړه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "Nuh",
+                    "ps": "نوح"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Nuh، built the ship",
+                "ps": "نوح، بېړۍ یې جوړه کړه"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Connect Ibrahim with the source that mentions earlier scriptures.",
+                "ps": "ابراهیم له مخکینیو صحیفو سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Musa",
+                    "ps": "موسی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "built the ship",
+                    "ps": "بېړۍ یې جوړه کړه"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "earlier scriptures",
+                    "ps": "مخکینۍ صحیفې"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ibrahim",
+                    "ps": "ابراهیم"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Ibrahim، earlier scriptures",
+                "ps": "ابراهیم، مخکینۍ صحیفې"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Link Musa with the named revealed book from the lesson.",
+                "ps": "موسی له هغه نوم لرونکي کتاب سره یو ځای کړئ چې په درس کې دی."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "earlier scriptures",
+                    "ps": "مخکینۍ صحیفې"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "Ibrahim",
+                    "ps": "ابراهیم"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Tawrat",
+                    "ps": "تورات"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Musa",
+                    "ps": "موسی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Musa، Tawrat",
+                "ps": "موسی، تورات"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Connect Dawud with the book named in Qur’an 4:163.",
+                "ps": "داود د قرآن په ۴:۱۶۳ کې له یاد شوي کتاب سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Musa",
+                    "ps": "موسی"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "earlier scriptures",
+                    "ps": "مخکینۍ صحیفې"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "Zabur",
+                    "ps": "زبور"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Dawud، Zabur",
+                "ps": "داود، زبور"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Connect Isa with the book named in Qur’an 5:46.",
+                "ps": "عیسی د قرآن په ۵:۴۶ کې له یاد شوي کتاب سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Tawrat",
+                    "ps": "تورات"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Musa",
+                    "ps": "موسی"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Isa، Injil",
+                "ps": "عیسی، انجیل"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two earlier book pairs in order: Dawud first, then Isa.",
+                "ps": "لومړی داود او کتاب یې، بیا عیسی او کتاب یې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Adam",
+                    "ps": "آدم"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Tawrat",
+                    "ps": "تورات"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "Injil",
+                    "ps": "انجیل"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "Isa",
+                    "ps": "عیسی"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "Zabur",
+                    "ps": "زبور"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Dawud",
+                    "ps": "داود"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9",
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Think about the order or pairing in the lesson.",
+                "ps": "د درس ترتیب یا جوړې په یاد کړئ."
+              },
+              "explanation": {
+                "en": "Dawud، Zabur، Isa، Injil",
+                "ps": "داود، زبور، عیسی، انجیل"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

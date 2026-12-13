@@ -1,0 +1,142 @@
+prompt_id	recording_group	written_pashto	spoken_pashto	delivery
+roots-and-stems	reference-first	"یو ګل لرونکی بوټی وګورئ. ریښې یې زیاتره په خاوره کې ټینګ ساتي او اوبه اخلي. ډنډر پاڼې او ګلونه اوچت نیسي.
+
+انځور ته وګورئ. له ریښو نه تر یوې پاڼې پورې لاره په ګوته وښایئ."	"یو ګل لرونکی بوټی وګورئ. ریښې یې زیاتره په خاوره کې ټینګ ساتي او اوبه اخلي. ډنډر پاڼې او ګلونه اوچت نیسي.
+
+انځور ته وګورئ. له ریښو نه تر یوې پاڼې پورې لاره په ګوته وښایئ."	Teacher explanation with a brief activity instruction
+words-01	corpus-seed	ښکلی	ښکلی	Natural pronunciation, short pause after the word
+words-02	corpus-seed	ږیره	ږیره	Natural pronunciation, short pause after the word
+words-03	corpus-seed	غوږ	غوږ	Natural pronunciation, short pause after the word
+words-04	corpus-seed	څلور	څلور	Natural pronunciation, short pause after the word
+words-05	corpus-seed	څوک	څوک	Natural pronunciation, short pause after the word
+words-06	corpus-seed	څښل	څښل	Natural pronunciation, short pause after the word
+words-07	corpus-seed	ځمکه	ځمکه	Natural pronunciation, short pause after the word
+words-08	corpus-seed	ځواب	ځواب	Natural pronunciation, short pause after the word
+words-09	corpus-seed	ورځ	ورځ	Natural pronunciation, short pause after the word
+words-10	corpus-seed	زړه	زړه	Natural pronunciation, short pause after the word
+words-11	corpus-seed	وړوکی	وړوکی	Natural pronunciation, short pause after the word
+words-12	corpus-seed	وړۍ	وړۍ	Natural pronunciation, short pause after the word
+words-13	corpus-seed	ټوټه	ټوټه	Natural pronunciation, short pause after the word
+words-14	corpus-seed	ټال	ټال	Natural pronunciation, short pause after the word
+words-15	corpus-seed	ډبره	ډبره	Natural pronunciation, short pause after the word
+words-16	corpus-seed	ډنډر	ډنډر	Natural pronunciation, short pause after the word
+words-17	corpus-seed	پاڼه	پاڼه	Natural pronunciation, short pause after the word
+words-18	corpus-seed	مڼه	مڼه	Natural pronunciation, short pause after the word
+words-19	corpus-seed	رڼا	رڼا	Natural pronunciation, short pause after the word
+words-20	corpus-seed	خوله	خوله	Natural pronunciation, short pause after the word
+words-21	corpus-seed	خاوره	خاوره	Natural pronunciation, short pause after the word
+words-22	corpus-seed	غر	غر	Natural pronunciation, short pause after the word
+words-23	corpus-seed	غږ	غږ	Natural pronunciation, short pause after the word
+words-24	corpus-seed	قلم	قلم	Natural pronunciation, short pause after the word
+words-25	corpus-seed	قوه	قوه	Natural pronunciation, short pause after the word
+words-26	corpus-seed	شیدې	شیدې	Natural pronunciation, short pause after the word
+words-27	corpus-seed	درې	درې	Natural pronunciation, short pause after the word
+words-28	corpus-seed	هګۍ	هګۍ	Natural pronunciation, short pause after the word
+words-29	corpus-seed	هغې	هغې	Natural pronunciation, short pause after the word
+words-30	corpus-seed	وکړئ	وکړئ	Natural pronunciation, short pause after the word
+everyday-01	corpus-seed	ښوونځي ته ځم.	ښوونځي ته ځم.	Ordinary conversation or classroom direction
+everyday-02	corpus-seed	دروازه خلاصه کړئ.	دروازه خلاصه کړئ.	Ordinary conversation or classroom direction
+everyday-03	corpus-seed	ما ته اوبه راکړئ.	ما ته اوبه راکړئ.	Ordinary conversation or classroom direction
+everyday-04	corpus-seed	دا زما کتاب دی.	دا زما کتاب دی.	Ordinary conversation or classroom direction
+everyday-05	corpus-seed	هغه خپله بکسچه راوړي.	هغه خپله بکسچه راوړي.	Ordinary conversation or classroom direction
+everyday-06	corpus-seed	نن باران اوري.	نن باران اوري.	Ordinary conversation or classroom direction
+everyday-07	corpus-seed	سبا به پارک ته ځو.	سبا به پارک ته ځو.	Ordinary conversation or classroom direction
+everyday-08	corpus-seed	په کتار کې ودرېږئ.	په کتار کې ودرېږئ.	Ordinary conversation or classroom direction
+everyday-09	corpus-seed	د تختې خوا ته وګورئ.	د تختې خوا ته وګورئ.	Ordinary conversation or classroom direction
+everyday-10	corpus-seed	اوس په کراره خبرې وکړئ.	اوس په کراره خبرې وکړئ.	Ordinary conversation or classroom direction
+everyday-11	reference-first	زما غوږ ته غږ راغی.	زما غوږ ته غږ راغی.	Ordinary conversation or classroom direction
+everyday-12	corpus-seed	ستا قلم چېرته دی؟	ستا قلم چېرته دی؟	Ordinary conversation or classroom direction
+everyday-13	corpus-seed	زه یوه مڼه خورم.	زه یوه مڼه خورم.	Ordinary conversation or classroom direction
+everyday-14	corpus-seed	د کور مخې ته ونه ده.	د کور مخې ته ونه ده.	Ordinary conversation or classroom direction
+everyday-15	corpus-seed	نن هوا سړه ده.	نن هوا سړه ده.	Ordinary conversation or classroom direction
+everyday-16	corpus-seed	لاسونه په اوبو ومینځئ.	لاسونه په اوبو ومینځئ.	Ordinary conversation or classroom direction
+everyday-17	corpus-seed	ماشوم په ټال کې ناست دی.	ماشوم په ټال کې ناست دی.	Ordinary conversation or classroom direction
+everyday-18	corpus-seed	تاسو څنګه یاست؟	تاسو څنګه یاست؟	Ordinary conversation or classroom direction
+everyday-19	corpus-seed	هر چا ته خپل وار ورکړئ.	هر چا ته خپل وار ورکړئ.	Ordinary conversation or classroom direction
+everyday-20	corpus-seed	د کیسې وروستۍ کرښه ولولئ.	د کیسې وروستۍ کرښه ولولئ.	Ordinary conversation or classroom direction
+math-01	reference-first	په مېز ۴ دانې دي. هرې دانې ته یو ځل ګوته ونیسئ.	په مېز څلور دانې دي. هرې دانې ته یو ځل ګوته ونیسئ.	Say the stated quantities clearly
+math-02	reference-first	۵ + ۳ = ۸.	پنځه جمع درې مساوي دي له اته سره.	Say the stated quantities clearly
+math-03	reference-first	۷ − ۲ = ۵.	اووه منفي دوه مساوي دي له پنځه سره.	Say the stated quantities clearly
+math-04	corpus-seed	څلور دانې په یوه کتار کې کېږدئ.	څلور دانې په یوه کتار کې کېږدئ.	Say the stated quantities clearly
+math-05	corpus-seed	د مربع څلور اړخونه برابر دي.	د مربع څلور اړخونه برابر دي.	Say the stated quantities clearly
+math-06	corpus-seed	دایره ګرده څنډه لري.	دایره ګرده څنډه لري.	Say the stated quantities clearly
+math-07	corpus-seed	په مثلث کې درې کونجونه دي.	په مثلث کې درې کونجونه دي.	Say the stated quantities clearly
+math-08	corpus-seed	پنځه دانې له درېیو دانو سره جوړه کړئ.	پنځه دانې له درېیو دانو سره جوړه کړئ.	Say the stated quantities clearly
+math-09	corpus-seed	شپږ دانې بیا وشمېرئ. شمېر یې هماغسې دی.	شپږ دانې بیا وشمېرئ. شمېر یې هماغسې دی.	Say the stated quantities clearly
+math-10	corpus-seed	له دوو نه شمېرل پیل کړئ او درې ته ورشئ.	له دوو نه شمېرل پیل کړئ او درې ته ورشئ.	Say the stated quantities clearly
+science-01	corpus-seed	ریښې بوټی په خاوره کې ټینګ ساتي.	ریښې بوټی په خاوره کې ټینګ ساتي.	Explain as a teacher
+science-02	corpus-seed	ډنډر پاڼې او ګلونه اوچت نیسي.	ډنډر پاڼې او ګلونه اوچت نیسي.	Explain as a teacher
+science-03	corpus-seed	وزه ساه اخلي او اوبه څښي.	وزه ساه اخلي او اوبه څښي.	Explain as a teacher
+science-04	corpus-seed	ښیښه هېڅکله ژوندۍ نه وه.	ښیښه هېڅکله ژوندۍ نه وه.	Explain as a teacher
+science-05	corpus-seed	پاڼه له رڼا نه ګټه اخلي.	پاڼه له رڼا نه ګټه اخلي.	Explain as a teacher
+science-06	corpus-seed	ټېل ورکول او راکاږل د قوې بېلګې دي.	ټېل ورکول او راکاږل د قوې بېلګې دي.	Explain as a teacher
+science-07	corpus-seed	توپ ورټېل وهئ او حرکت یې وګورئ.	توپ ورټېل وهئ او حرکت یې وګورئ.	Explain as a teacher
+science-08	corpus-seed	موږ په غوږونو غږ اورو.	موږ په غوږونو غږ اورو.	Explain as a teacher
+science-09	corpus-seed	لمر ځمکې ته رڼا او تودوخه راکوي.	لمر ځمکې ته رڼا او تودوخه راکوي.	Explain as a teacher
+science-10	corpus-seed	د ونې پاڼه او کاڼی سره پرتله کړئ.	د ونې پاڼه او کاڼی سره پرتله کړئ.	Explain as a teacher
+long-01	reference-first	"زه یوه ډله شیان شمېرلی شم. که هماغه شیان بل ځای ته کېږدم، شمېر یې نه بدلېږي. راځئ چې دا په خپله وازمایو.
+
+پنسل او کاغذ راواخلئ. تر شلو پورې دانې کارولی شئ. که دانې نه وي، پر کاغذ ټکي رسم کړئ.
+
+لومړی تش ځای ته وګورئ. یوه دانه هم پکې نشته. چې هېڅ نه وي، صفر لیکو.
+
+څلور ټکي رسم کړئ. هر ټکي ته یوازې یو ځل ګوته ونیسئ. ووایئ: یو، دوه، درې، څلور. وروستی عدد راته وايي چې ټول ټکي څو دي.
+
+اوس په لومړي کتار کې لس ټکي او په بل کتار کې درې ټکي رسم کړئ. له یو نه یې وشمېرئ. چې کوم ټکی مو وشمېره، کرښه پرې راکاږئ. په دیارلس به ودرېږئ. که درنه ځای ورک شي، ټکي بیا رسم کړئ او له سره یې وشمېرئ.
+
+شپږ دانې په یوه کتار کې کېږدئ. هماغه دانې په ګردۍ دایره کې کېږدئ او بیا یې وشمېرئ. څو دانې دي؟ لا هم شپږ دي. یوازې ځای یې بدل شو. که ټکي رسموئ، یو یو ټکی د دایرې پر غاړه رسم کړئ او پر زاړه ټکي کرښه راکاږئ.
+
+اوس هر عدد ته ګوته ونیسئ او په وار یې ووایئ: یو، دوه، درې، څلور، پنځه، شپږ، اووه، اته، نهه، لس، یوولس، دولس، دیارلس، څوارلس، پنځلس، شپاړس، اوولس، اتلس، نولس، شل."	"زه یوه ډله شیان شمېرلی شم. که هماغه شیان بل ځای ته کېږدم، شمېر یې نه بدلېږي. راځئ چې دا په خپله وازمایو.
+
+پنسل او کاغذ راواخلئ. تر شلو پورې دانې کارولی شئ. که دانې نه وي، پر کاغذ ټکي رسم کړئ.
+
+لومړی تش ځای ته وګورئ. یوه دانه هم پکې نشته. چې هېڅ نه وي، صفر لیکو.
+
+څلور ټکي رسم کړئ. هر ټکي ته یوازې یو ځل ګوته ونیسئ. ووایئ: یو، دوه، درې، څلور. وروستی عدد راته وايي چې ټول ټکي څو دي.
+
+اوس په لومړي کتار کې لس ټکي او په بل کتار کې درې ټکي رسم کړئ. له یو نه یې وشمېرئ. چې کوم ټکی مو وشمېره، کرښه پرې راکاږئ. په دیارلس به ودرېږئ. که درنه ځای ورک شي، ټکي بیا رسم کړئ او له سره یې وشمېرئ.
+
+شپږ دانې په یوه کتار کې کېږدئ. هماغه دانې په ګردۍ دایره کې کېږدئ او بیا یې وشمېرئ. څو دانې دي؟ لا هم شپږ دي. یوازې ځای یې بدل شو. که ټکي رسموئ، یو یو ټکی د دایرې پر غاړه رسم کړئ او پر زاړه ټکي کرښه راکاږئ.
+
+اوس هر عدد ته ګوته ونیسئ او په وار یې ووایئ: یو، دوه، درې، څلور، پنځه، شپږ، اووه، اته، نهه، لس، یوولس، دولس، دیارلس، څوارلس، پنځلس، شپاړس، اوولس، اتلس، نولس، شل."	Natural connected teaching pace
+long-02	corpus-seed	"چې ځان ورپېژنئ، خپل نوم، عمر او د خوښې یو کار ویلی شئ. علي وايي: «زه علي یم. شپږ کلن یم. د مرغانو انځورونه جوړول مې خوښېږي.»
+
+که کوم ځواب ځان سره ساتل غواړئ، ویل یې ضروري نه دي. په عام ځای کې د خپل کور پته او د ټیلیفون شمېره چاته مه وایئ.
+
+هغه مشر ته چې باور پرې لرئ، د خپلې خوښې یو کار او یو شی ووایئ چې زده کول یې غواړئ. که خبرې نه کوئ، انځور هم جوړولی شئ."	"چې ځان ورپېژنئ، خپل نوم، عمر او د خوښې یو کار ویلی شئ. علي وايي: «زه علي یم. شپږ کلن یم. د مرغانو انځورونه جوړول مې خوښېږي.»
+
+که کوم ځواب ځان سره ساتل غواړئ، ویل یې ضروري نه دي. په عام ځای کې د خپل کور پته او د ټیلیفون شمېره چاته مه وایئ.
+
+هغه مشر ته چې باور پرې لرئ، د خپلې خوښې یو کار او یو شی ووایئ چې زده کول یې غواړئ. که خبرې نه کوئ، انځور هم جوړولی شئ."	Natural connected teaching pace
+long-03	corpus-seed	"چې خلک یو بل ته نږدې اوسېږي، هغه ځای ته ګاونډ وایو. په ځینو ځایونو کې پټي او کوڅې وي. په نورو کې فلېټونه او له تګ راتګ نه ډک سړکونه وي. د ځایونو نقشه داسې ښکاري لکه له پاسه چې ورته ګورئ.
+
+د ښوونځي او پارک تر منځ یو سړک رسم کړئ. کوم دوکان پارک ته نږدې دی؟ هغه چې د پارک ترڅنګ دی، که هغه چې وررسېدو ته دوه سړکونه اوړئ؟
+
+د دوکان، پارک او کور لپاره بېلې نښې جوړې کړئ. په نقشه کې یوه لاره په ګوته وښایئ."	"چې خلک یو بل ته نږدې اوسېږي، هغه ځای ته ګاونډ وایو. په ځینو ځایونو کې پټي او کوڅې وي. په نورو کې فلېټونه او له تګ راتګ نه ډک سړکونه وي. د ځایونو نقشه داسې ښکاري لکه له پاسه چې ورته ګورئ.
+
+د ښوونځي او پارک تر منځ یو سړک رسم کړئ. کوم دوکان پارک ته نږدې دی؟ هغه چې د پارک ترڅنګ دی، که هغه چې وررسېدو ته دوه سړکونه اوړئ؟
+
+د دوکان، پارک او کور لپاره بېلې نښې جوړې کړئ. په نقشه کې یوه لاره په ګوته وښایئ."	Natural connected teaching pace
+long-04	corpus-seed	"وزه، انسان او لویېدونکی بوټی ژوندي دي. کاڼی او ښیښه هېڅکله ژوندي نه وو. ژوندي شیان لویېږي او د ژوند لپاره مناسبو شرایطو ته اړتیا لري. د لوبو شی که وخوځېږي هم، ژوندی نه دی. کاغذ له ونې جوړ شوی دی. ځکه یې بېلګه له کاڼي سره فرق لري.
+
+د کلي په انګړ کې یوه وزه په خیال کې راوړئ. هغه ساه اخلي، اوبه څښي او داسې خوراک خوري چې ورته مناسب وي. انسانان هم حیوانات دي او د ژوندي پاتې کېدو لپاره هوا، اوبو او مناسب خوراک ته اړتیا لري. یو داسې شی ووایئ چې انسان ورته هم اړتیا لري."	"وزه، انسان او لویېدونکی بوټی ژوندي دي. کاڼی او ښیښه هېڅکله ژوندي نه وو. ژوندي شیان لویېږي او د ژوند لپاره مناسبو شرایطو ته اړتیا لري. د لوبو شی که وخوځېږي هم، ژوندی نه دی. کاغذ له ونې جوړ شوی دی. ځکه یې بېلګه له کاڼي سره فرق لري.
+
+د کلي په انګړ کې یوه وزه په خیال کې راوړئ. هغه ساه اخلي، اوبه څښي او داسې خوراک خوري چې ورته مناسب وي. انسانان هم حیوانات دي او د ژوندي پاتې کېدو لپاره هوا، اوبو او مناسب خوراک ته اړتیا لري. یو داسې شی ووایئ چې انسان ورته هم اړتیا لري."	Natural connected teaching pace
+long-05	corpus-seed	"د یوه نیکه خبره واورئ. هغه وايي: «چې زه ماشوم وم، خپلوانو ته به مو خبر په لیک کې استاوه. لیک به سمدستي نه رسېده. اوس کله کله ټیلیفون ورته کوم.» په دواړو لارو خبر رسېږي.
+
+له هغه مشر نه چې باور پرې لرئ، پوښتنه وکړئ چې په ماشومتوب کې یې کوم هنر زده کړ، یا به څنګه یو ځای ته تلو. د هر چا کیسه یو شان نه وي.
+
+انځور کې وښایئ چې پخوا به خلکو څنګه پیغام استاوه او نن یې څنګه استوي."	"د یوه نیکه خبره واورئ. هغه وايي: «چې زه ماشوم وم، خپلوانو ته به مو خبر په لیک کې استاوه. لیک به سمدستي نه رسېده. اوس کله کله ټیلیفون ورته کوم.» په دواړو لارو خبر رسېږي.
+
+له هغه مشر نه چې باور پرې لرئ، پوښتنه وکړئ چې په ماشومتوب کې یې کوم هنر زده کړ، یا به څنګه یو ځای ته تلو. د هر چا کیسه یو شان نه وي.
+
+انځور کې وښایئ چې پخوا به خلکو څنګه پیغام استاوه او نن یې څنګه استوي."	Natural connected teaching pace
+held-out-01	locked-test	د جومات مخې ته دوه ونې دي. د ښي لاس خوا ته لوړه ونه وګورئ.	د جومات مخې ته دوه ونې دي. د ښي لاس خوا ته لوړه ونه وګورئ.	Natural teaching pace
+held-out-02	locked-test	زرغونې درې پاڼې پیدا کړې. هغې یوه پاڼه ملګرې ته ورکړه.	زرغونې درې پاڼې پیدا کړې. هغې یوه پاڼه ملګرې ته ورکړه.	Natural teaching pace
+held-out-03	locked-test	په مېز شپږ دانې دي. درې ورزیاتې کړئ او ټولې وشمېرئ.	په مېز شپږ دانې دي. درې ورزیاتې کړئ او ټولې وشمېرئ.	Natural teaching pace
+held-out-04	locked-test	که بکس دروند وي، له یوه مشر نه مرسته وغواړئ.	که بکس دروند وي، له یوه مشر نه مرسته وغواړئ.	Natural teaching pace
+held-out-05	locked-test	پاڼه چې له ډنډر نه بېله شي، په خاوره کې یې ځای وښایئ.	پاڼه چې له ډنډر نه بېله شي، په خاوره کې یې ځای وښایئ.	Natural teaching pace
+coverage-01	corpus-seed	ستاسو په نظر، کوم بوټی به ژر لوی شي؟	ستاسو په نظر، کوم بوټی به ژر لوی شي؟	Curious question. Leave a natural response pause.
+coverage-02	corpus-seed	واه، تاسو ټولې دانې سمې وشمېرلې!	واه، تاسو ټولې دانې سمې وشمېرلې!	Warm encouragement at a natural pace.
+coverage-03	corpus-seed	اوس یوه شېبه تم شئ. بیا خپل ملګري ته وګورئ.	اوس یوه شېبه تم شئ. بیا خپل ملګري ته وګورئ.	Calm classroom transition.
+coverage-04	corpus-seed	زما خور له ښوونځي نه راغله. هغې د باران کیسه راته وکړه.	زما خور له ښوونځي نه راغله. هغې د باران کیسه راته وکړه.	Connected conversational speech.

@@ -1,0 +1,5 @@
+.array-foundry button { min-width:44px; min-height:44px; margin:.2rem; }
+.array-foundry fieldset { min-inline-size:0; border:1px solid #a3b5ac; border-radius:.5rem; }
+.foundry-rows { display:grid; gap:.3rem; width:max-content; max-width:100%; }
+.foundry-rows div { display:flex; gap:.28rem; padding:.3rem; background:#eff7ed; border-radius:.3rem; }
+.foundry-rows span { inline-size:.8rem; block-size:.8rem; border-radius:50%; background:#317957; }
