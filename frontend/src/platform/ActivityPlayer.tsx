@@ -2,6 +2,7 @@ import { lazy, Suspense, useState } from 'react'
 import { pick, protectedResourceURL, text, urduOnly } from './api'
 import type { Activity, Language } from './api'
 import { gridPosition } from '../mathsTiles'
+import { runProgram } from '../games/programGrid'
 import type { Direction } from '../mathsTiles'
 
 const specializedActivities = {
@@ -72,7 +73,8 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
     { id: 'true', label: { en: 'True', ps: 'سم' } },
     { id: 'false', label: { en: 'False', ps: 'ناسم' } },
   ] : [])
-  const sequence = ['sorting', 'sequencing', 'matching', 'classification', 'drag-and-drop', 'word-construction'].includes(activity.type) && Array.isArray(round?.answer)
+  const program = round?.program
+  const sequence = Boolean(program) || ['sorting', 'sequencing', 'matching', 'classification', 'drag-and-drop', 'word-construction'].includes(activity.type) && Array.isArray(round?.answer)
   const closed = feedback === 'correct' || feedback === 'recorded'
   const joinLetters = urdu && activity.type === 'word-construction'
   const dragAndDrop = activity.type === 'drag-and-drop' && sequence
@@ -82,15 +84,24 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
     const direction = round?.grid?.moves?.[choices.findIndex(choice => choice.id === id)]
     return direction && directions.includes(direction as Direction) ? [direction as Direction] : []
   })
+  const programRun = program && feedback && runProgram(program, response.map(id => choices.findIndex(c => c.id === id)))
   const position = round?.grid && gridPosition(round.grid.start, round.grid.blocked, moves)
 
   function choose(id: string) {
-    setResponse(previous => sequence ? [...previous, id] : [id])
+    setResponse(previous => {
+      if (program && previous.length >= program.maxBlocks) return previous
+      return sequence ? [...previous, id] : [id]
+    })
     setFeedback(null)
   }
 
   function checkAnswer() {
     if (!round) return
+    if (program) {
+      const result = runProgram(program, response.map(id => choices.findIndex(choice => choice.id === id)))
+      setFeedback(result.collision || result.position !== program.goal ? 'retry' : 'correct')
+      return
+    }
     if (round.answer === undefined) {
       setFeedback('recorded')
       return
@@ -119,11 +130,28 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
           return <span key={cell} className={cell === position ? 'maze-position' : ''}>{role}</span>
         })}
       </div>}
+      {program && <div className="activity-maze program-grid" dir="ltr" role="group"
+        aria-label={tr('Program board', 'د پروګرام تخته')}
+        style={{ gridTemplateColumns: `repeat(${program.columns}, minmax(0, 1fr))` }}>
+        {Array.from({ length: program.rows * program.columns }, (_, cell) => {
+          const actor = cell === (programRun ? programRun.position : program.start)
+          const goal = cell === program.goal
+          const blocked = program.blocked?.includes(cell)
+          const passed = programRun && programRun.visited.includes(cell)
+          const name = actor ? tr('Robot', 'روبوټ') : goal ? tr('Goal', 'موخه')
+            : blocked ? tr('Blocked', 'بند') : passed ? tr('Visited', 'تېر شوی') : tr('Open', 'خلاص')
+          return <span key={cell} className={actor ? 'maze-position' : undefined}>
+            <bdi><span className="program-cell-number">{cell + 1}</span> {name}</bdi>
+          </span>
+        })}
+      </div>}
+      {program && <p>{response.length} / {program.maxBlocks} {tr('blocks', 'بلاکونه')}</p>}
       {choices.length ? <fieldset disabled={closed}>
         <legend>{sequence ? tr('Select items in order', 'توکي په ترتیب وټاکئ') : tr('Choose an answer', 'یو ځواب وټاکئ')}</legend>
         <div className="activity-choices">
           {choices.map(choice => <button type="button" key={choice.id} className="platform-secondary"
             aria-pressed={!sequence && response[0] === choice.id}
+            disabled={Boolean(program && response.length >= program.maxBlocks)}
             draggable={dragAndDrop && !closed}
             onDragStart={dragAndDrop ? event => event.dataTransfer.setData('text/plain', choice.id) : undefined}
             onClick={() => choose(choice.id)}>
@@ -140,7 +168,7 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
           <output>{response.length
             ? response.map(id => text(choices.find(choice => choice.id === id)?.label, language)).join(joinLetters ? '' : urdu ? ' ۔ ' : ' → ')
             : tr('Select or drag items to build your answer.', 'توکي وټاکئ یا یې راکش کړئ.')}</output>
-          <button type="button" className="platform-secondary" onClick={() => setResponse(response.slice(0, -1))} disabled={!response.length}>
+          <button type="button" className="platform-secondary" onClick={() => { setResponse(response.slice(0, -1)); if (program) setFeedback(null) }} disabled={!response.length}>
             {tr('Undo selection', 'وروستی ټاکنه بېرته واخلئ')}
           </button>
         </div>}
@@ -151,10 +179,12 @@ function ConfigurableActivity({ activity, language }: { activity: Activity; lang
         {tr('Hint', 'لارښوونه')}
       </button>}
       {hintVisible && <p>{text(round.hint, language)}</p>}
-      <p role="status">{feedback === 'correct' ? tr('Correct!', 'سم دی!') : feedback === 'retry' ? tr('Try again.', 'بیا هڅه وکړئ.') : feedback === 'recorded' ? tr('Response recorded for this activity.', 'ځواب ثبت شو.') : ''}</p>
+      <p role="status">{feedback === 'correct' ? tr('Correct!', 'سم دی!') : feedback === 'retry' ? programRun && programRun.collision
+        ? tr('The robot hit a boundary or a blocked cell.', 'روبوټ له پولې یا بند ځای سره ولګېد.')
+        : tr('Try again.', 'بیا هڅه وکړئ.') : feedback === 'recorded' ? tr('Response recorded for this activity.', 'ځواب ثبت شو.') : ''}</p>
       {closed && round.explanation && <p>{text(round.explanation, language)}</p>}
       {closed ? <button className="platform-primary" onClick={() => advance(roundIndex + 1)}>{tr('Continue', 'دوام ورکړئ')}</button>
-        : <button className="platform-primary" onClick={checkAnswer} disabled={!response.some(value => value.trim())}>{tr('Check response', 'ځواب وګورئ')}</button>}
+        : <button className="platform-primary" onClick={checkAnswer} disabled={!response.some(value => value.trim())}>{program ? tr('Run program', 'پروګرام وچلوئ') : tr('Check response', 'ځواب وګورئ')}</button>}
     </> : <>
       <p role="status">{tr('Activity complete.', 'فعالیت بشپړ شو.')}</p>
       <button className="platform-primary" onClick={() => advance(0)}>{tr('Play again', 'بیا لوبه وکړئ')}</button>

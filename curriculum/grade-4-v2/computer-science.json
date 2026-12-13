@@ -1,0 +1,566 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "computer-science",
+      "position": 1,
+      "slug": "first-programs-and-loops",
+      "state": "published",
+      "label": {
+        "en": "First programs and loops",
+        "ps": "لومړي پروګرامونه او تکرار"
+      },
+      "description": {
+        "en": "Trace instructions, build counted loops and fix a robot's route.",
+        "ps": "لارښوونې وګورئ، تکرار وکاروئ او د روبوټ لاره سمه کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Computing 0059, Stage 4, 4P.02",
+          "label": {
+            "en": "Build a program that uses repetition.",
+            "ps": "داسې پروګرام جوړ کړئ چې یو کار بیا وکړي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Computing 0059, Stage 4, 4P.03",
+          "label": {
+            "en": "Build a program that uses a counted loop.",
+            "ps": "داسې پروګرام جوړ کړئ چې کار په ټاکلي شمېر تکرار کړي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "tell-a-robot",
+          "label": {
+            "en": "Give instructions a robot can follow",
+            "ps": "روبوټ ته روښانه لارښوونې ورکړئ"
+          },
+          "body": {
+            "en": "A program is a list of instructions a device can follow. A friend who is pretending to be a robot can help you test it. Give one instruction at a time. Say move one square right, then one square down. Use a paper grid and agree where the robot starts. Now swap the two instructions. Did the robot visit the same squares? It can reach the same place by a different route, but one route might cross a blocked square. Mark a blocked square and find out which order still works. The robot will follow the steps you gave it, even if you expected something different.",
+            "ps": "پروګرام د لارښوونو لړۍ ده چې یوه اله یې عملي کوي. یو ملګری مو د روبوټ لوبه کولای شي. هر ځل یوه لارښوونه ورکړئ. ووایئ چې یوه خانه ښي خوا ته او بیا یوه خانه ښکته لاړ شه. د کاغذ پر خانو د پیل ځای وټاکئ. اوس د دواړو لارښوونو ځایونه بدل کړئ. روبوټ له هماغو خانو تېر شو که نه؟ په بله لاره هم هماغه ځای ته رسېدای شي، خو یوه لاره بندېدای شي. یوه خانه بنده کړئ او وګورئ چې کوم ترتیب سم دی. روبوټ ستاسې لیکلي ګامونه عملي کوي، که مو په زړه کې بل څه هم وي."
+          }
+        },
+        {
+          "id": "repeat-a-step",
+          "label": {
+            "en": "Use a counted loop",
+            "ps": "یو ګام په ټاکلي شمېر تکرار کړئ"
+          },
+          "body": {
+            "en": "If the robot has to go right three squares, the program can say move right once, move right once, move right once. The same program can use one repeat block that says do this step three times. Each repetition moves one square, so trace each move, including any blocked square between the start and finish. A loop count is how many times to do the step. It is not the number of the destination square. Work with a partner. Draw a path using two repeat blocks, then swap programs and mark every square that the robot visits.",
+            "ps": "که روبوټ درې خانې ښي خوا ته ځي، درې ځله ورته ووایئ چې یوه خانه ښي خوا ته لاړ شه. همدا کار په یوه بلاک کې هم کېدای شي. ولیکئ چې دا ګام درې ځله وکړه. هر ځل روبوټ یوه خانه ځي. هر ګام وګورئ، ځکه د پیل او پای تر منځ یوه خانه بنده هم کېدای شي. د تکرار شمېر ښيي چې ګام څو ځله وشي. دا د وروستۍ خانې شمېره نه ده. له ملګري سره د دوو تکراري بلاکونو یوه لاره رسم کړئ. پروګرامونه سره بدل کړئ او ټولې هغه خانې په نښه کړئ چې روبوټ ترې تېرېږي."
+          }
+        },
+        {
+          "id": "fix-one-bug",
+          "label": {
+            "en": "Find and repair a bug",
+            "ps": "تېروتنه پیدا او سمه یې کړئ"
+          },
+          "body": {
+            "en": "A bug is a mistake that makes a program do something different from what you wanted. Suppose your robot must move down two squares, then right one square. The program says down three, then right one. Run it one step at a time and mark the first wrong move. Change the count from three to two. Run the whole program again from the same starting square. If you change the start as well, you cannot tell whether your fix worked. Make a new grid with a blocked square. Ask a partner to predict where a faulty program stops and change one block to fix it.",
+            "ps": "بګ په پروګرام کې یوه تېروتنه ده. روبوټ هغه کار نه کوي چې تاسو غوښت. فرض کړئ روبوټ باید دوه خانې ښکته او بیا یوه خانه ښي خوا ته لاړ شي. په پروګرام کې درې خانې ښکته او بیا یوه خانه ښي خوا ته لیکل شوي دي. پروګرام ګام په ګام وچلوئ. لومړی غلط ګام په نښه کړئ. درې په دوه بدل کړئ. ټول پروګرام بیا له هماغه پیل ځایه وچلوئ. که پیل ځای هم بدل کړئ، نه پوهېږئ چې سمون مو کار وکړ که نه. بله تخته جوړه کړئ او یوه خانه پکې بنده کړئ. له ملګري وغواړئ چې د غلط پروګرام د درېدو ځای اټکل کړي او یو بلاک سم کړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "robot-program-board",
+          "type": "visual-programming",
+          "title": {
+            "en": "Robot program board",
+            "ps": "د روبوټ د پروګرام تخته"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Move from square 1 to square 3 using one block.",
+                "ps": "له لومړۍ خانې درېیمې ته په یوه بلاک کې لاړ شئ."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 0,
+                "goal": 2,
+                "blocked": [],
+                "maxBlocks": 1,
+                "commands": [
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Move from square 2 to square 10 without crossing the wall.",
+                "ps": "له دویمې خانې لسمې ته لاړ شئ. له دېواله مه تېرېږئ."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 1,
+                "goal": 9,
+                "blocked": [
+                  6
+                ],
+                "maxBlocks": 1,
+                "commands": [
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Reach square 11 in two blocks. Trace each repeated move.",
+                "ps": "یوولسمې خانې ته په دوو بلاکونو کې ورسېږئ. هر ګام په نښه کړئ."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 0,
+                "goal": 10,
+                "blocked": [
+                  4
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Go to square 5. Correct the order so the robot avoids square 6.",
+                "ps": "پنځمې خانې ته لاړ شئ. ترتیب سم کړئ چې روبوټ له شپږمې خانې تېر نه شي."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat left twice",
+                    "ps": "دوه ځله چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat up twice",
+                    "ps": "دوه ځله پورته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Left once",
+                    "ps": "یو ځل چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Up once",
+                    "ps": "یو ځل پورته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 14,
+                "goal": 4,
+                "blocked": [
+                  5
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "left",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "up",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "up",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Use at most two blocks to go from square 5 to square 8.",
+                "ps": "له پنځمې خانې اتمې ته لاړ شئ. له دوو زیات بلاکونه مه کاروئ."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat right three times",
+                    "ps": "درې ځله ښي خوا ته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 4,
+                "goal": 7,
+                "blocked": [],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 3
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Reach square 16. A shortcut across square 10 is blocked.",
+                "ps": "شپاړسمې خانې ته ورسېږئ. د لسمې خانې لنډه لاره بنده ده."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat right three times",
+                    "ps": "درې ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 8,
+                "goal": 15,
+                "blocked": [
+                  9
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 3
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Go from square 4 to square 14 in three blocks. Trace your route to avoid squares 8 and 11.",
+                "ps": "له څلورمې خانې څوارلسمې ته په درېو بلاکونو کې لاړ شئ. له اتمې او یوولسمې خانې تېر نه شئ."
+              },
+              "hint": {
+                "en": "Trace each square on paper before running the program.",
+                "ps": "له چلولو مخکې د روبوټ هر ګام پر کاغذ وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Left once",
+                    "ps": "یو ځل چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Repeat left twice",
+                    "ps": "دوه ځله چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-5",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 3,
+                "goal": 13,
+                "blocked": [
+                  7,
+                  10
+                ],
+                "maxBlocks": 3,
+                "commands": [
+                  {
+                    "direction": "left",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A robot makes two repeated moves across three cells.",
+          "ps": "روبوټ په درېو خانو کې دوه ځله حرکت کوي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 135\"><path d=\"M24 22h342v84H24zM138 22v84m114-84v84\" fill=\"#dbebe7\" stroke=\"#27594e\" stroke-width=\"2\"/><path d=\"M72 65h232m-12-11 12 11-12 11\" fill=\"none\" stroke=\"#923b22\" stroke-width=\"4\"/><circle cx=\"65\" cy=\"65\" r=\"13\" fill=\"#27594e\"/><circle cx=\"318\" cy=\"65\" r=\"13\" fill=\"#923b22\"/><path d=\"M83 119h107m10 0h109\" stroke=\"#27594e\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a four-by-four board. Give a partner precise directions for a three-step route. Record the cells they visit.",
+          "ps": "د څلور په څلور خانو تخته رسم کړئ. ملګري ته د درې ګامه لارې روښانه لارښوونه ورکړئ. هغه خانې ولیکئ چې ترې تېرېږي."
+        },
+        {
+          "en": "Write a program that moves up three times, then left once. Show versions with and without a repeat block.",
+          "ps": "داسې پروګرام ولیکئ چې درې ځله پورته او یو ځل چپ خوا ته لاړ شي. له تکراري بلاک سره او بې له هغه یې ولیکئ."
+        },
+        {
+          "en": "On a grid, find two routes with the same endpoint. Block one cell and explain which route is still possible.",
+          "ps": "پر تخته دوې لارې جوړې کړئ چې پای یې یو ځای وي. یوه خانه بنده کړئ او ووایئ چې کومه لاره خلاصه ده."
+        },
+        {
+          "en": "Trace a program that moves right twice and then down twice. Swap the blocks and compare the two visited paths.",
+          "ps": "د ښي خوا دوو او ښکته دوو ګامونو لاره وښیئ. بلاکونه سره بدل کړئ او دواړه لارې پرتله کړئ."
+        },
+        {
+          "en": "Make a faulty route that tries to leave the board. Circle the first failed step and correct one block.",
+          "ps": "داسې غلطه لاره رسم کړئ چې له تختې ووځي. لومړی غلط ګام چاپېر کړئ او یو بلاک سم کړئ."
+        },
+        {
+          "en": "Draw an obstacle between a start and goal. Compare a short program with repeats and a longer program of single instructions.",
+          "ps": "د پیل او موخې تر منځ یوه بنده خانه وښیئ. یو لنډ تکراري پروګرام له اوږده پروګرام سره پرتله کړئ چې جلا جلا ګامونه لري."
+        },
+        {
+          "en": "Design a challenge for a classmate. Write its starting square, goal, blocked square and the maximum number of blocks.",
+          "ps": "د ټولګي ملګري ته لوبه جوړه کړئ. پیل، موخه، بنده خانه او د بلاکونو تر ټولو زیات شمېر ولیکئ."
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import type { ProgramGrid } from '../games/programGrid'
 export type NarrationLanguage = "en" | "ps" | "ur"
 export type Language = 'en' | 'ps'
 export type Localized = { en?: string; ps?: string; ur?: string; ar?: string } | string
@@ -100,6 +101,7 @@ export interface ActivityRound {
   explanation?: Localized
   image?: Resource
   grid?: { start: number; goal: number; blocked: number; moves?: string[] }
+  program?: ProgramGrid
   choices?: Array<{ id: string; label: Localized }>
   answer?: string | string[]
 }

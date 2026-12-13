@@ -152,3 +152,7 @@ progress { accent-color: var(--green); width: min(12rem, 100%); height: .66rem; 
 [lang=ur] { font-family: "Noto Nastaliq Urdu", "Geeza Pro", "Noto Sans Arabic", sans-serif; line-height: 1.8; }
 
 .lesson-quotation { white-space: pre-line; line-height: 1.9; }
+
+.program-grid { max-width: 34rem; }
+.program-grid > span { min-width: 0; overflow-wrap: anywhere; }
+.program-grid .program-cell-number { display: inline; min-height: 0; border: 0; background: none; }

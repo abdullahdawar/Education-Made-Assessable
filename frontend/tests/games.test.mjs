@@ -92,3 +92,15 @@ test('video URL validation accepts only exact HTTPS YouTube hosts and canonical 
   ]) assert.equal(youtubeVideoId(url), undefined)
   assert.deepEqual(reviewedVideos, [])
 })
+
+test('visual program repeats steps, stops at obstacles and rejects boundary wrap', async () => {
+  const { runProgram } = await import('../src/games/programGrid.ts')
+  const board = { columns: 4, rows: 3, start: 0, goal: 10, blocked: [5], maxBlocks: 2,
+    commands: [{ direction: 'right', repeat: 2 }, { direction: 'down', repeat: 2 },
+      { direction: 'left', repeat: 1 }, { direction: 'right', repeat: 4 }, { direction: 'right', repeat: 1 }] }
+  assert.deepEqual(runProgram(board, [0, 1]), { position: 10, visited: [0, 1, 2, 6, 10], collision: false })
+  assert.equal(runProgram(board, [2]).position, 0)
+  assert.equal(runProgram(board, [3]).position, 3)
+  assert.deepEqual(runProgram(board, [4, 1]), { position: 1, visited: [0, 1], collision: true })
+  assert.equal(runProgram(board, [0, 1, 2]).collision, true)
+})

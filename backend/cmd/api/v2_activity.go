@@ -26,6 +26,7 @@ type v2ActivityRound struct {
 	Choices     []v2ActivityChoice `json:"choices,omitempty"`
 	Answer      json.RawMessage    `json:"answer,omitempty"`
 	Grid        *v2ActivityGrid    `json:"grid,omitempty"`
+	Program     *v2ProgramGrid     `json:"program,omitempty"`
 }
 
 type v2ActivityChoice struct {
@@ -38,6 +39,21 @@ type v2ActivityGrid struct {
 	Goal    int      `json:"goal"`
 	Blocked int      `json:"blocked"`
 	Moves   []string `json:"moves,omitempty"`
+}
+
+type v2ProgramGrid struct {
+	Columns   int                `json:"columns"`
+	Rows      int                `json:"rows"`
+	Start     int                `json:"start"`
+	Goal      int                `json:"goal"`
+	Blocked   []int              `json:"blocked"`
+	Commands  []v2ProgramCommand `json:"commands"`
+	MaxBlocks int                `json:"maxBlocks"`
+}
+
+type v2ProgramCommand struct {
+	Direction string `json:"direction"`
+	Repeat    int    `json:"repeat"`
 }
 
 func validateV2Activities(activities []v2Activity, resources map[string]string) error {
@@ -58,7 +74,7 @@ func validateV2Activities(activities []v2Activity, resources map[string]string) 
 				return fmt.Errorf("registered component %q cannot have configurable rounds", activity.Component)
 			}
 			continue
-		case "multiple-choice", "matching", "sorting", "sequencing", "classification", "counting", "fill-in-the-blanks", "drag-and-drop", "word-construction", "picture-identification", "true-false", "prediction", "observation":
+		case "multiple-choice", "matching", "sorting", "sequencing", "classification", "counting", "fill-in-the-blanks", "drag-and-drop", "word-construction", "picture-identification", "true-false", "prediction", "observation", "visual-programming":
 		default:
 			return fmt.Errorf("unsupported activity type %q", activity.Type)
 		}
@@ -71,6 +87,9 @@ func validateV2Activities(activities []v2Activity, resources map[string]string) 
 				return fmt.Errorf("invalid or duplicate round %q", round.ID)
 			}
 			rounds[round.ID] = true
+			if (activity.Type == "visual-programming") != (round.Program != nil) {
+				return fmt.Errorf("program configuration does not match activity type %q", activity.Type)
+			}
 			if err := round.validate(resources); err != nil {
 				return fmt.Errorf("%s/%s: %w", activity.ID, round.ID, err)
 			}
@@ -132,6 +151,38 @@ func (r v2ActivityRound) validate(resources map[string]string) error {
 			default:
 				return errors.New("invalid movement direction")
 			}
+		}
+	}
+	if r.Program != nil {
+		return r.Program.validate(len(r.Choices), len(r.Answer) > 0 || r.Grid != nil)
+	}
+	return nil
+}
+
+func (p v2ProgramGrid) validate(choices int, incompatible bool) error {
+	if incompatible || p.Columns < 2 || p.Columns > 6 || p.Rows < 2 || p.Rows > 6 ||
+		p.MaxBlocks < 1 || p.MaxBlocks > 12 || choices < 1 || choices != len(p.Commands) || len(p.Blocked) > 34 {
+		return errors.New("invalid program configuration")
+	}
+	cells := p.Columns * p.Rows
+	if p.Start < 0 || p.Start >= cells || p.Goal < 0 || p.Goal >= cells || p.Start == p.Goal {
+		return errors.New("invalid program endpoints")
+	}
+	occupied := map[int]bool{p.Start: true, p.Goal: true}
+	for _, cell := range p.Blocked {
+		if cell < 0 || cell >= cells || occupied[cell] {
+			return errors.New("invalid or duplicate blocked cell")
+		}
+		occupied[cell] = true
+	}
+	for _, command := range p.Commands {
+		switch command.Direction {
+		case "up", "down", "left", "right":
+		default:
+			return errors.New("invalid program direction")
+		}
+		if command.Repeat < 1 || command.Repeat > 6 {
+			return errors.New("invalid program repeat count")
 		}
 	}
 	return nil
