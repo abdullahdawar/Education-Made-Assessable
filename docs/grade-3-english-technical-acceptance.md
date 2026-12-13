@@ -4,7 +4,7 @@ The isolated Grade 3 English course includes twelve authored units, 102 mapped r
 
 ## Validation
 
-The builder checked for duplicate assessment prompts and the English validator checked every objective reference, all PDF text and the narration hashes. A representative note PDF was visually inspected. The isolated MySQL import accepted 24 units across Mathematics and English. The Mathematics resource and source-hash validator also passed against the expanded bundle. Browser progression and activities are under final verification.
+The builder checked for duplicate assessment prompts and the English validator checked every objective reference, all PDF text and the narration hashes. A representative note PDF was visually inspected. The isolated MySQL import accepted 24 units across Mathematics and English. The Mathematics resource and source-hash validator also passed against the expanded bundle. The browser suite passed all eleven progression transitions and all 84 interactive rounds at 390px with touch and at 1440px with keyboard. The two exams remained independent of progression. Switching the interface to Pashto preserved English learning content. The run also verified that the long narration section selector fits the 390px layout.
 
 ## Educator and narration review
 
