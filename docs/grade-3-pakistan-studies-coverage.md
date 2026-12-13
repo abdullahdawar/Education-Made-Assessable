@@ -35,3 +35,9 @@ The table below accounts for the other 28 bullets in §4.3. A science-side bridg
 Build on the [Grade 2 Pakistan Studies coverage](grade-2-pakistan-studies-coverage.md) for map reading, community roles, services and rights, local resources, and fairness. Grade 3 should add route construction, comparing limited choices, historical sequencing, explaining evidence, and choosing a safe response to a specific local problem.
 
 Each proposed unit needs English and Peshawari Pashto written materials, original illustrations and activities, seven distinct worksheets and booklets for the approved languages, private assessments and source-hashed narration. Before course acceptance, check the reference and evidence for each bullet, independently review historical and public safety material, and obtain a qualified dialect check. Keep narration holds in force.
+
+## Verified references for lesson preparation
+
+Use the National Assembly’s account for Jinnah’s election as Assembly president and his swearing-in as the first Governor-General. Use Radio Pakistan for Iqbal’s Sialkot birth and the 1930 Allahabad address. Distinguish an idea expressed in 1930 from independence in 1947. [National Assembly history](https://www.na.gov.pk/en/content.php?id=75) · [Government biography of Jinnah](https://pid.gov.pk/site/profile/1) · [Radio Pakistan on Iqbal](https://www.radio.gov.pk/09-11-2022/pakistan-celebrates-birth-anniversary-of-dr-allama-muhammad-iqbal)
+
+Use WWF-Pakistan’s Indus river dolphin account for pollution, habitat fragmentation, and a locally grounded conservation response. For earthquake practice use the school’s adult-led drills and the NDMA guidance on dropping, covering the head and neck, and holding on. [WWF-Pakistan](https://www.wwfpak.org/our_work_/biodiversity/indus_dolphin/) · [NDMA school guidance](https://ndma.gov.pk/storage/guidelines/March2025/1AnQbXaJH0B5zL8p9Q3i.pdf#page=9)

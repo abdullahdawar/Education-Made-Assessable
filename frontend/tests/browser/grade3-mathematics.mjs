@@ -42,10 +42,16 @@ try {
     assert.ok(attempt.questions.every(question => question.answer === undefined && question.prompt.en && question.prompt.ps))
     return attempt
   }
+  function sampleResponse(question) {
+    if (question.options?.length) return question.options[0].id
+    if (question.type === 'true_false') return 'true'
+    if (question.type === 'long_answer') return 'I would give an example to explain my reasoning.'
+    return '0'
+  }
   async function submit(form) {
     const attempt = await begin(form)
     const responses = Object.fromEntries(attempt.questions.map(question =>
-      [question.id, question.type === 'long_answer' ? 'I would draw a model to explain my reasoning.' : '0']))
+      [question.id, sampleResponse(question)]))
     const marks = attempt.questions.filter(question => question.type === 'long_answer')
       .reduce((total, question) => total + question.marks, 0)
     const result = await api('/attempts/' + attempt.id + '/submit', 'POST', {responses})
@@ -85,7 +91,7 @@ try {
     await locked(nextPath)
     if (index === 0) {
       const draft = await begin(forms[2])
-      await api('/attempts/' + draft.id, 'PUT', {responses:{[draft.questions[0].id]:'1'}})
+      await api('/attempts/' + draft.id, 'PUT', {responses:{[draft.questions[0].id]:sampleResponse(draft.questions[0])}})
       await locked(nextPath)
       await api('/attempts/' + draft.id, 'DELETE')
       await locked(nextPath)

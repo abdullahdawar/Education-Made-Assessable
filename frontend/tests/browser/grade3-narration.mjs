@@ -3,7 +3,7 @@ import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 
 const subject = process.argv[2] || 'mathematics'
-assert.ok(['mathematics', 'english', 'science'].includes(subject))
+assert.ok(['mathematics', 'english', 'science', 'pakistan-studies'].includes(subject))
 const tools = process.env.EMA_PLAYWRIGHT_ROOT
 const { chromium } = createRequire(resolve(tools, 'package.json'))('playwright')
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
