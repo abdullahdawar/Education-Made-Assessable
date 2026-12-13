@@ -20,6 +20,7 @@ func (q *request) tokens() (Session, error) {
 	}
 	return Session{q.learner, b64.EncodeToString(a), b64.EncodeToString(b)}, nil
 }
+
 func enroll(q *request) (response, error) {
 	var in struct{ EnrollmentCode, DevicePublicKey string }
 	if strict(q.body, &in) != nil || len(in.EnrollmentCode) < 16 {
@@ -54,9 +55,11 @@ func enroll(q *request) (response, error) {
 	}
 	return reply(t)
 }
+
 func signed(pub []byte, msg, sig string) bool {
 	return len(pub) == 32 && ed25519.Verify(pub, []byte(msg), decode64(sig, 64))
 }
+
 func (q *request) authorize(active bool) error {
 	auth := q.Header.Get("Authorization")
 	token, ok := strings.CutPrefix(auth, "Bearer ")
@@ -88,6 +91,7 @@ func (q *request) authorize(active bool) error {
 	}
 	return err
 }
+
 func register(q *request) (response, error) {
 	var in struct{ PublicKey, Platform string }
 	if strict(q.body, &in) != nil || in.Platform == "" || len(in.Platform) > 20 {
@@ -106,6 +110,7 @@ func register(q *request) (response, error) {
 	}
 	return reply(map[string]string{"deviceId": q.device, "challenge": challenge})
 }
+
 func verify(q *request) (response, error) {
 	var in struct{ DeviceID, Signature string }
 	if strict(q.body, &in) != nil {
@@ -130,6 +135,7 @@ func verify(q *request) (response, error) {
 	}
 	return reply(map[string]bool{"verified": true})
 }
+
 func rotate(q *request) (response, error) {
 	var in struct{ RefreshToken, Proof string }
 	if strict(q.body, &in) != nil || decode64(in.RefreshToken, 32) == nil {
@@ -154,6 +160,7 @@ func rotate(q *request) (response, error) {
 	}
 	return reply(t)
 }
+
 func revoke(q *request) (response, error) {
 	var in struct{ DeviceID string }
 	if strict(q.body, &in) != nil {

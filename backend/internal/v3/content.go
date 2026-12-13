@@ -19,6 +19,7 @@ type Package struct {
 	Manifest, Signature []byte
 	Blobs               map[string][]byte
 }
+
 type File struct {
 	Path         string `json:"path"`
 	Bytes        int64  `json:"bytes"`
@@ -26,14 +27,17 @@ type File struct {
 	MIME         string `json:"mime"`
 	RightsExpiry int64  `json:"rightsExpiry"`
 }
+
 type Form struct {
 	ID      string `json:"id"`
 	Version int    `json:"version"`
 }
+
 type Unit struct {
 	ID    string `json:"id"`
 	Forms []Form `json:"forms"`
 }
+
 type Manifest struct {
 	Schema        int    `json:"schema"`
 	Course        string `json:"course"`
@@ -45,6 +49,7 @@ type Manifest struct {
 	Files         []File `json:"files"`
 	BaseDigest    string `json:"baseDigest,omitempty"`
 }
+
 type release struct {
 	full  Package
 	meta  Manifest
@@ -143,6 +148,7 @@ func (s *server) load() error {
 	}
 	return nil
 }
+
 func (r *release) valid(now int64) bool {
 	for _, f := range r.meta.Files {
 		if f.RightsExpiry < now+horizon {
@@ -151,6 +157,7 @@ func (r *release) valid(now int64) bool {
 	}
 	return true
 }
+
 func manifest(q *request) (response, error) {
 	course := q.PathValue("course")
 	if err := q.entitled(course); err != nil {
@@ -171,6 +178,7 @@ func manifest(q *request) (response, error) {
 		serve(q, w, p.Manifest)
 	}, nil
 }
+
 func blob(q *request) (response, error) {
 	id := q.PathValue("digest")
 	if !hexDigest.MatchString(id) {
@@ -195,6 +203,7 @@ func blob(q *request) (response, error) {
 	}
 	return nil, missing
 }
+
 func serve(q *request, w http.ResponseWriter, data []byte) {
 	w.Header().Set("ETag", `"`+hash(data)+`"`)
 	http.ServeContent(w, q.Request, "", time.Time{}, bytes.NewReader(data))

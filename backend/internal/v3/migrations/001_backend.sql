@@ -68,3 +68,11 @@ CREATE TABLE IF NOT EXISTS v3_credit (
  PRIMARY KEY(learner,course,unit,form),
  FOREIGN KEY(learner,event_id) REFERENCES v3_events(learner,event_id)
 ) ENGINE=InnoDB;
+CREATE TRIGGER IF NOT EXISTS v3_keep_version BEFORE UPDATE ON v3_practice
+ FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Practice versions are immutable';
+CREATE TRIGGER IF NOT EXISTS v3_retain_version BEFORE DELETE ON v3_practice
+ FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Practice versions are retained';
+CREATE TRIGGER IF NOT EXISTS v3_keep_event BEFORE UPDATE ON v3_events
+ FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Event receipts are immutable';
+CREATE TRIGGER IF NOT EXISTS v3_retain_event BEFORE DELETE ON v3_events
+ FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Event receipts are retained';

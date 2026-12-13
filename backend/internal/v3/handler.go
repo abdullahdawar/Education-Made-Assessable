@@ -27,10 +27,12 @@ type Config struct {
 	ReleaseKey func(string) ed25519.PublicKey
 	Packages   []Package
 }
+
 type server struct {
 	Config
 	catalog map[string]*release
 }
+
 type request struct {
 	*server
 	*http.Request
@@ -40,6 +42,7 @@ type request struct {
 	device, learner string
 	pub             []byte
 }
+
 type response func(http.ResponseWriter)
 type endpoint func(*request) (response, error)
 type problem int
@@ -64,12 +67,14 @@ func failure(w http.ResponseWriter, err error) {
 	w.WriteHeader(code)
 	json.NewEncoder(w).Encode(map[string]any{"code": strings.ToLower(strings.ReplaceAll(http.StatusText(code), " ", "_")), "retryable": code >= 500 || code == 429})
 }
+
 func reply(value any) (response, error) {
 	return func(w http.ResponseWriter) {
 		w.Header().Set("Content-Type", "application/json")
 		json.NewEncoder(w).Encode(value)
 	}, nil
 }
+
 func digest(data []byte) []byte { d := sha256.Sum256(data); return d[:] }
 func hash(data []byte) string   { return hex.EncodeToString(digest(data)) }
 
@@ -82,11 +87,13 @@ func decode64(s string, n int) []byte {
 	}
 	return b
 }
+
 func (s *server) random(n int) ([]byte, error) {
 	b := make([]byte, n)
 	_, err := io.ReadFull(s.Random, b)
 	return b, err
 }
+
 func (s *server) uuid() (string, error) {
 	b, err := s.random(16)
 	if err != nil {
@@ -183,6 +190,7 @@ func NewHandler(c Config) (http.Handler, error) {
 		mux.ServeHTTP(w, r)
 	}), nil
 }
+
 func (s *server) wrap(fn endpoint) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		body, err := io.ReadAll(http.MaxBytesReader(w, r.Body, 256<<10))
@@ -221,9 +229,11 @@ func (s *server) wrap(fn endpoint) http.HandlerFunc {
 		send(w)
 	}
 }
+
 func (q *request) row(query string, args ...any) *sql.Row {
 	return q.tx.QueryRowContext(q.Context(), query, args...)
 }
+
 func (q *request) exec(query string, args ...any) error {
 	_, err := q.tx.ExecContext(q.Context(), query, args...)
 	return err

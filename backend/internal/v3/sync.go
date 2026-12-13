@@ -22,6 +22,7 @@ func (q *request) entitled(course string) error {
 	}
 	return err
 }
+
 func (q *request) Resolve(ctx context.Context, course string, revision int, unit, form string, version int) (map[string]bool, error) {
 	var raw []byte
 	err := q.tx.QueryRowContext(ctx, "SELECT options_json FROM v3_practice WHERE course=? AND revision=? AND unit=? AND form=? AND version=?", course, revision, unit, form, version).Scan(&raw)
@@ -32,6 +33,7 @@ func (q *request) Resolve(ctx context.Context, course string, revision int, unit
 	err = json.Unmarshal(raw, &options)
 	return options, err
 }
+
 func ingest(q *request) (response, error) {
 	var in struct {
 		DeviceID string
@@ -68,6 +70,7 @@ func ingest(q *request) (response, error) {
 	}
 	return reply(map[string]any{"receipts": receipts})
 }
+
 func (q *request) record(e Event, seq *int64) (Receipt, error) {
 	raw, err := json.Marshal(e)
 	if err != nil {
@@ -116,6 +119,7 @@ func (q *request) record(e Event, seq *int64) (Receipt, error) {
 	}
 	return result, err
 }
+
 func (q *request) cursor(seq int64) string {
 	data := binary.BigEndian.AppendUint64(nil, uint64(seq))
 	mac := hmac.New(sha256.New, q.CursorKey)
