@@ -1,0 +1,4 @@
+# Local authority and recovery
+Install a verified package before opening a course. Read lessons and derive progression from immutable local evidence. A successful insert is both submission and outbox enqueue. Network state never gates practice. Show a save error on storage failure. Rebuild projections on restart.
+ 
+Production plan: wrap per-profile keys with Keychain/Keystore, rate limit local PIN unlock, keep refresh credentials separate. Expired network credentials disable sync only. Revocations take effect on contact. Explain that limitation during enrollment. Export authenticated encrypted snapshots with schema, package digests, receipts and cursor to user-controlled storage. Restore into a staging database, verify ownership and integrity, migrate, merge by event ID and swap atomically. Keep the previous database until verification. Never restore tokens. Test lost-device recovery and corrupted archives.

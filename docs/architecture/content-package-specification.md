@@ -1,0 +1,4 @@
+# Package v1
+Pilot ships trusted bundled JSON-equivalent data only. No network import. Production manifest fields: schema=1, course (stable grade/subject slug), revision (increasing integer), locale, minimumReader, keyId, units (ordered stable IDs with form versions), files (relative path, bytes, SHA-256, MIME, rights expiry), optional baseDigest. Sign exact UTF-8 manifest bytes with detached Ed25519 using offline release keys. Pin trusted public keys in app. Reject duplicate keys, rollback, invalid paths, symlinks, oversize, unlisted files, active scripts and insufficient rights for 180 days.
+ 
+Download missing hashes into staging, verify every length and digest including reused blobs, switch active pointer transactionally. Keep previous verified version and pending-event dependencies. Fallback to full package on base mismatch. Exclude private materials and all recordings without explicit distribution approval.
