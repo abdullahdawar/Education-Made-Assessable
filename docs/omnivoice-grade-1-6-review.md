@@ -14,6 +14,12 @@ Run `bash scripts/pashto-review-batch.sh GRADE REVIEW_BUNDLE CLASSROOM_ASSETS PR
 
 To retry classroom imports while a worker is rendering, run `bash scripts/pashto-review-register.sh CLASSROOM_ASSETS PROFILE_STATE watch` with absolute paths. The importer admits only tracks that still match the planned written and spoken hashes. It preserves technical validation and native-review status in the classroom track metadata.
 
+## First classroom checkpoint
+
+On 13 December 2026, the pinned renderer completed the first full Mathematics lesson in each isolated classroom. Grade 2 `place-value-workshop/bundles` rendered 19.94 seconds in 529.19 seconds. Grade 3 `hundreds-tens-and-ones/read-and-build` rendered 37.30 seconds in 903.54 seconds. Both passed source and media hash checks, experimental playback and next-unit access protection at 390 and 1440 pixels. Native listening remains pending. At that checkpoint 82 Grade 2 and 75 Grade 3 lessons remained in the active queues, with zero recorded synthesis failures.
+
+The in-flight launchers initially passed renderer bookkeeping fields directly to the strict Go importer. The separate registration watcher imported both recordings from the persisted manifests without restarting either renderer. Future launchers call the same adapter directly after each lesson.
+
 ## Commercial and public distribution
 
 The upstream OmniVoice software is Apache 2.0. The GGUF publisher identifies the converted OmniVoice weights as CC BY-NC 4.0 and separately identifies the tokenizer as Apache 2.0 and conversion tooling as MIT. Record the exact weights revision and SHA-256 values and retain applicable notices. The upstream model card identifies training-data constraints. [Upstream model card](https://huggingface.co/k2-fsa/OmniVoice#license) · [GGUF component terms](https://huggingface.co/Serveurperso/OmniVoice-GGUF#license)
