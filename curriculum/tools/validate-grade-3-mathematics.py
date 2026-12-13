@@ -1,0 +1,84 @@
+"""Verify authored Stage 3 Mathematics and the generated private review bundle."""
+import argparse
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+
+from pypdf import PdfReader
+
+ROOT = Path(__file__).resolve().parents[2]
+STRANDS = {"Nc": 6, "Ni": 10, "Nm": 2, "Np": 5, "Nf": 8,
+           "Gt": 4, "Gg": 11, "Gp": 2, "Ss": 3, "Sp": 2}
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def require(condition, message):
+    if not condition:
+        raise SystemExit(message)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("review", type=Path)
+    parser.add_argument("--complete", action="store_true")
+    args = parser.parse_args()
+    authored = load(ROOT / "curriculum/grade-3-v2/mathematics.json")["units"]
+    units = load(args.review / "import.json")["units"]
+    queue = load(args.review / "narration-queue.json")
+    expected = {f"3{strand}.{number:02}" for strand, total in STRANDS.items()
+                for number in range(1, total + 1)}
+    coverage = Counter(objective["reference"].split()[-1]
+                       for unit in authored for objective in unit["objectives"])
+    require(coverage.keys() <= expected and all(count == 1 for count in coverage.values()),
+            "Duplicate or unknown Cambridge objectives")
+    require([u["slug"] for u in units] == [u["slug"] for u in authored], "Stale import inventory")
+    require([u["position"] for u in units] == list(range(1, len(units) + 1)), "Invalid unit sequence")
+    expected_hashes = {}
+    pdf_count = round_count = exam_count = 0
+    for public, imported in zip(authored, units):
+        slug = public["slug"]
+        require(len(public["homework"]) == 7 and len(imported["assessments"]) == 3,
+                f"{slug}: incomplete worksheets or assessments")
+        require(len(public["activities"]) == 1 and len(public["activities"][0]["rounds"]) >= 7,
+                f"{slug}: missing game rounds")
+        require(public["lessons"] == imported["lessons"], f"{slug}: stale lessons in import")
+        for topic in public["lessons"]:
+            require(set(topic["body"]) == {"en", "ps"}, f"{slug}: incomplete narration languages")
+            for language, body in topic["body"].items():
+                expected_hashes[slug, topic["id"], language] = sha256(body.encode()).hexdigest()
+        resources = [r for r in imported["resources"] if r["kind"] in {"notes", "homework"}]
+        require(Counter((r["kind"], r["language"]) for r in resources) ==
+                {(kind, lang): count for kind, count in [("notes", 1), ("homework", 7)]
+                 for lang in ("en", "ps")}, f"{slug}: incomplete bilingual resources")
+        for resource in resources:
+            path = args.review / resource["path"]
+            pages = PdfReader(path).pages
+            require(len(pages) > 0 and all(page.extract_text().strip() for page in pages),
+                    f"{path.name}: missing extractable text")
+        pdf_count += len(resources)
+        round_count += len(public["activities"][0]["rounds"])
+        exams = imported.get("examinations", [])
+        exam_count += len(exams)
+        for exam in exams:
+            require(len(exam["questions"]) == 12 and sum(q["marks"] for q in exam["questions"]) == 48,
+                    "Cumulative form should contain twelve tasks, totalling 48 marks")
+    actual_hashes = {(r["unit"], r["topic"], r["language"]): r["sourceHash"] for r in queue}
+    require(len(queue) == len(actual_hashes) and actual_hashes == expected_hashes,
+            "Stale, missing or duplicate narration jobs")
+    if args.complete:
+        matrix = (ROOT / "docs/grade-3-mathematics-coverage.md").read_text()
+        require(len(units) == 12 and coverage.keys() == expected and exam_count == 2,
+                "Incomplete Mathematics course")
+        require(set(re.findall(r"TWM\.\d\d", matrix)) == {f"TWM.{i:02}" for i in range(1, 9)},
+                "Missing Thinking and Working Mathematically reference")
+    print(f"{len(units)} units · {len(coverage)} objectives · {round_count} rounds · "
+          f"{pdf_count} PDFs · {3 * len(units)} unit forms · {exam_count} exams · {len(queue)} source hashes")
+
+
+if __name__ == "__main__":
+    main()

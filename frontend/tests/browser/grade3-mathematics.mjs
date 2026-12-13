@@ -28,54 +28,79 @@ try {
   const course = '/courses/' + subjects.find(subject => subject.slug === 'mathematics').id
   const {units} = await api(course)
   assert.deepEqual(units.map(unit => unit.slug), authored.map(unit => unit.slug))
-  const next = '/units/' + units[1].id
-  async function locked() {
-    await api(next, 'GET', undefined, 403)
-    const pdf = await learner.request.get(origin + '/api/v2' + next + '/resources/review-notes-en')
+  async function locked(path) {
+    await api(path, 'GET', undefined, 403)
+    const pdf = await learner.request.get(origin + '/api/v2' + path + '/resources/review-notes-en')
     assert.equal(pdf.status(), 403)
-    await api(next + '/assessments', 'GET', undefined, 403)
+    await api(path + '/assessments', 'GET', undefined, 403)
   }
-  await locked()
-  const path = '/units/' + units[0].id
-  const {lessons, resources} = await api(path)
-  assert.equal(lessons.length, 3)
-  assert.ok(lessons.every(lesson => lesson.body.en && lesson.body.ps))
-  assert.deepEqual(await api(path + '/narration'), [])
-  const pdfs = resources.filter(resource => ['notes', 'homework'].includes(resource.kind))
-  assert.equal(pdfs.length, 16)
-  for (const pdf of pdfs) {
-    const response = await learner.request.get(origin + pdf.url)
-    assert.equal(response.status(), 200)
-    assert.equal((await response.body()).subarray(0, 4).toString(), '%PDF')
-  }
-  const forms = await api(path + '/assessments')
-  assert.equal(forms.length, 3)
-  const draft = await api('/assessments/' + forms[2].id + '/attempts', 'POST', {}, 201)
-  await api('/attempts/' + draft.id, 'PUT', {responses:{[draft.questions[0].id]:'1'}})
-  await locked()
-  await api('/attempts/' + draft.id, 'DELETE')
-  await locked()
-  for (const [index, form] of [forms[0], forms[0], forms[1]].entries()) {
+  async function begin(form) {
     const attempt = await api('/assessments/' + form.id + '/attempts', 'POST', {}, 201)
-    assert.equal(attempt.questions.length, 4)
+    assert.ok(attempt.questions.length)
     assert.ok(attempt.questions.every(question => question.answer === undefined && question.prompt.en && question.prompt.ps))
-    const reasoning = attempt.questions.find(question => question.type === 'long_answer')
-    const responses = Object.fromEntries(attempt.questions.map(question => [question.id, '0']))
-    responses[reasoning.id] = 'I would show the places and explain my answer.'
-    const scored = await api('/attempts/' + attempt.id + '/submit', 'POST', {responses})
-    assert.equal(scored.earnedMarks, 0)
-    assert.equal(scored.pendingMarks, reasoning.marks)
-    if (index < 2) await locked()
+    return attempt
   }
-  const second = await api(next)
-  assert.equal(second.lessons.length, 3)
-  assert.equal(second.resources.filter(resource => ['notes', 'homework'].includes(resource.kind)).length, 16)
-  assert.equal((await api(next + '/assessments')).length, 3)
-  await api(path)
-  console.log('PASS exactly two distinct final submissions unlock Unit 2')
+  async function submit(form) {
+    const attempt = await begin(form)
+    const responses = Object.fromEntries(attempt.questions.map(question =>
+      [question.id, question.type === 'long_answer' ? 'I would draw a model to explain my reasoning.' : '0']))
+    const marks = attempt.questions.filter(question => question.type === 'long_answer')
+      .reduce((total, question) => total + question.marks, 0)
+    const result = await api('/attempts/' + attempt.id + '/submit', 'POST', {responses})
+    assert.equal(result.pendingMarks, marks)
+  }
+  const exams = await api(course + '/examinations')
+  if (process.env.EMA_FULL_COURSE === '1') assert.equal(exams.length, 2)
+  if (units.length > 1) {
+    const firstLock = '/units/' + units[1].id
+    for (const exam of exams) {
+      await locked(firstLock)
+      await submit(exam)
+      await locked(firstLock)
+    }
+  }
+  for (const [index, unit] of units.entries()) {
+    const path = '/units/' + unit.id
+    const {lessons, resources} = await api(path)
+    assert.equal(lessons.length, authored[index].lessons.length)
+    assert.ok(lessons.every(lesson => lesson.body.en && lesson.body.ps))
+    const pdfs = resources.filter(resource => ['notes', 'homework'].includes(resource.kind))
+    assert.equal(pdfs.length, 16)
+    for (const pdf of pdfs) {
+      const response = await learner.request.get(origin + pdf.url)
+      assert.equal(response.status(), 200)
+      assert.equal((await response.body()).subarray(0, 4).toString(), '%PDF')
+    }
+    const forms = await api(path + '/assessments')
+    assert.equal(forms.length, 3)
+    const next = units[index + 1]
+    if (!next) {
+      for (const form of forms) await begin(form)
+      continue
+    }
+    const nextPath = '/units/' + next.id
+    await locked(nextPath)
+    if (index === 0) {
+      const draft = await begin(forms[2])
+      await api('/attempts/' + draft.id, 'PUT', {responses:{[draft.questions[0].id]:'1'}})
+      await locked(nextPath)
+      await api('/attempts/' + draft.id, 'DELETE')
+      await locked(nextPath)
+    }
+    await submit(forms[0])
+    await locked(nextPath)
+    if (index === 0) {
+      await submit(forms[0])
+      await locked(nextPath)
+    }
+    await submit(forms[1])
+    await api(nextPath)
+    await api(path)
+    console.log('PASS two distinct submissions unlock ' + next.slug)
+  }
   const state = await learner.storageState()
   await learner.close()
-  console.log('PASS isolated inventory, bilingual downloads, narration fallback API and private teacher-review scoring')
+  console.log('PASS isolated inventory, bilingual downloads and private teacher-review scoring')
 
   for (const width of [390, 1440]) {
     const locale = width === 390 ? 'ps' : 'en'

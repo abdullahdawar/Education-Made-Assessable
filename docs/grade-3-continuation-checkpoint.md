@@ -8,22 +8,23 @@ The Grade 3 launcher uses profile `grade3-review`, frontend 5197, API 8197, and 
 
 The Grade 1 platform baseline is `43b5fe36639a3e4fabc338b57d8d544fc26a5d27`. Its existing checkpoints record 63 units, 333 registered recordings including 79 imported Peshawari Pashto tracks, and 15 held Islamiyat passages. The Grade 2 release records 60 units, 784 PDFs, 192 private assessment forms including exams, 240 narration candidates and two held Arabic blocks. Both previous worktrees were clean and their existing APIs responded during Grade 3 review. Their database, content and audio files were outside the Grade 3 import.
 
-## Continue with Unit 3
+## Mathematics and narration checkpoint
 
-Mathematics Units 1–2 are authored and imported. Together they cover 11 of 53 content objectives with six bilingual topics, two diagrams, 14 game rounds, four notes PDFs, 28 worksheets, six private forms and 12 source-hashed narration entries. The Grade 3 browser regression verifies that Unit 2 denies lessons, PDFs and assessment access until two distinct final submissions. Saving and abandoning a draft and repeating the first test do not unlock it. Unit 1 remains accessible.
+All twelve Mathematics units and both 48-mark cumulative exams are built and imported. The complete validator verifies 53 content objectives, eight separately mapped Thinking and Working Mathematically characteristics, 35 bilingual topics, 12 illustrations, 84 game rounds, 24 notes PDFs, 168 worksheets, 36 private unit assessments and 70 narration source hashes. Preserve the private forms and exams in `output/local/grade3-private` and generated resources in `output/local/grade3-review`.
 
-Continue with Addition and subtraction. Units 3–12 and both Mathematics exams remain open, followed by English, Science, Urdu, Islamiyat and Pakistan Studies. Native language and educator approvals remain pending. All narration holds remain active.
+See the [technical acceptance record](grade-3-mathematics-technical-acceptance.md) for the tested scope and [parallel narration progress](ema-narration-progress.md) for generation and review status. The [English coverage matrix](grade-3-english-coverage.md) maps 102 verified objectives. Mathematics technical acceptance passed. English is the next implementation phase. Science, Urdu, Islamiyat and Pakistan Studies are at the roadmap stage.
 
 Set `EMA_PLAYWRIGHT_ROOT` and `EMA_CHROME_PATH` to the existing Playwright tooling directory and Chrome executable. From the Grade 3 root:
 
 ```sh
 python3 curriculum/tools/build-grade-2-review.py --grade 3 --preserve-generated \
   --playwright "$EMA_PLAYWRIGHT_ROOT" --chrome "$EMA_CHROME_PATH"
-bash scripts/grade3-review.sh stop
-bash scripts/grade3-review.sh start
-# In a separate terminal
+# Start an isolated classroom if it is stopped.
+EMA_EXPERIMENTAL_NARRATION=1 bash scripts/grade3-review.sh start
+# In a separate terminal, load an updated bundle without restarting.
+bash scripts/grade3-review.sh import
 bash scripts/grade3-review.sh health
-node frontend/tests/browser/grade3-mathematics.mjs
+EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-mathematics.mjs
 ```
 
 The builder defaults to Grade 2 for existing callers. Preserve the private Grade 3 pack across restarts. After updating an authored unit, pass its slug with `--reprint` when preserving generated PDFs.
