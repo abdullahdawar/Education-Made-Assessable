@@ -12,6 +12,7 @@
 }
 .narration-settings label {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .25rem;
   min-width: 0;
   max-width: 100%;
@@ -22,4 +23,5 @@
   padding: .35rem .6rem;
   border-radius: .45rem;
 }
+.narration-settings select { min-width: 0; }
 .classroom-narration audio { display: block; width: min(100%, 34rem); margin-block: .75rem; }
