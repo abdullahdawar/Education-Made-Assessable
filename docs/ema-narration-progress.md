@@ -14,7 +14,7 @@ The render configuration uses one Kokoro worker per active grade queue. During c
 
 [Grade 2 local audio preview](http://127.0.0.1:5296/units/1) · [Grade 3 Mathematics classroom](http://127.0.0.1:5197/courses/15) · [Grade 3 launcher and hold details](grade-3-narration-review.md)
 
-The compatible Pashto renderer still requires a source-matched Grade 1 allowlist. A text preflight pass does not admit a Grade 2 or Grade 3 source. Urdu generation remains stopped pending voice quality and output-rights review.
+Pashto classroom evaluation now uses grade-aware source admission. Grade 2 and Grade 3 launched batches for 83 and 76 admitted scripts, with experimental status and native listening tracked separately. The counts in the registration table above capture the earlier production-style inventory. Urdu bulk generation remains stopped pending voice quality and output-rights review. [OmniVoice queue and licensing](omnivoice-grade-1-6-review.md)
 
 To measure current English render progress, run `python3 narration/english_queue_progress.py output/local/grade3-review/narration-queue.json output/local/grade3-review/english-tracks.json` from the Grade 3 checkout. The command joins current planned sources to rendered files by lesson and source hash. Classroom registration and educator approval are verified separately.
 

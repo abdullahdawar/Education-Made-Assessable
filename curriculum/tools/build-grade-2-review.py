@@ -15,7 +15,7 @@ spec.loader.exec_module(printing)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--grade", type=int, choices=(2, 3), default=2)
+    parser.add_argument("--grade", type=int, choices=range(2, 7), default=2)
     parser.add_argument("--playwright", type=Path, required=True)
     parser.add_argument("--chrome", type=Path, required=True)
     parser.add_argument("--preserve-generated", action="store_true", help="Keep unchanged PDFs already verified for this review.")

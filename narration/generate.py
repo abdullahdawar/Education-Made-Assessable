@@ -74,10 +74,13 @@ def main():
             or any(name not in profiles for name in args.narrator or [])):
         parser.error("No approved generation profile exists for the requested narrator or language")
     policy = load(POLICY)
-    pashto_queue = {tuple(row[key] for key in ("Subject", "Unit", "Section")): row["SourceHash"]
-                    for row in load(args.pashto_queue)} if args.pashto_queue else {}
-    if args.language == "ps" and (args.grade != 1 or not pashto_queue):
-        parser.error("Pashto generation requires Grade 1 and a source-matched review queue")
+    try:
+        from pashto_admission import index_queue
+        pashto_queue = index_queue(load(args.pashto_queue), args.grade) if args.pashto_queue else {}
+    except ValueError as error:
+        parser.error(str(error))
+    if args.language == "ps" and not pashto_queue:
+        parser.error("Pashto generation requires an explicit grade and a source-matched review queue")
     existing = load(args.manifest) if args.manifest.exists() else []
     if any(row["Narrator"] in rejected["narrators"] or row["ModelVersion"] in rejected["modelVersions"]
            for row in existing):
@@ -108,18 +111,25 @@ def main():
                     if not all(re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}", part) for part in label.split("/")):
                         raise ValueError("Invalid asset path component")
                     if profile["provider"] == "omnivoice":
-                        if unit["grade"] != 1 or pashto_queue.get((unit["subject"], unit["slug"], section)) != digest(source):
+                        admission = pashto_queue.get((unit["grade"], unit["subject"], unit["slug"], section))
+                        if not admission or admission["SourceHash"] != digest(source):
                             continue
+                        review = admission.get("ReviewOnly", False)
+                        if review:
+                            name = "omnivoice-pbu-review"
+                        speech = admission.get("SpeechText", source)
+                        if admission.get("SpeechHash", digest(source)) != digest(speech):
+                            raise ValueError("Speech draft hash mismatch")
                         from omnivoice import OmniVoice, SETTINGS, WEIGHTS
                         settings = {**SETTINGS, "bitrate":args.bitrate, "segmentation":"sentence-v1",
                                     "frontend":fingerprint(Path(__file__).with_name("peshawari.py"))}
                         config_hash = digest(encode([profile,settings,WEIGHTS[1]]))
                         source_hash = digest(source)
-                        rel = Path("audio")/f'grade-{unit["grade"]}'/unit["subject"]/unit["slug"]/section/language/name/digest(source_hash+config_hash)
+                        rel = Path("audio")/f'grade-{unit["grade"]}'/unit["subject"]/unit["slug"]/section/language/name/digest(source_hash+config_hash+(digest(speech) if speech != source else ""))
                         entry = dict(Grade=unit["grade"],Subject=unit["subject"],Unit=unit["slug"],Section=section,
                                      Narrator=name,Label=profile["name"],Language=language,SourceHash=source_hash,
                                      ConfigHash=config_hash,ModelVersion=digest(encode(WEIGHTS)),DictionaryHash=settings["frontend"],
-                                     Experimental=False,Settings=settings,Path=(rel/f"{args.bitrate}.mp3").as_posix())
+                                     Experimental=review,Settings={**settings, "speechHash": digest(speech), "nativeReview": "pending"} if review else settings,Path=(rel/f"{args.bitrate}.mp3").as_posix())
                         target = args.assets/entry["Path"]
                         previous = records.get(key(entry), {})
                         if previous.get("Path")==entry["Path"] and target.is_file() and previous["AudioHash"]==fingerprint(target):
@@ -128,7 +138,7 @@ def main():
                         if "omnivoice" not in models:
                             models["omnivoice"] = OmniVoice(args.lab)
                         start = time.monotonic()
-                        duration, count = models["omnivoice"].render(source,target,get_ffmpeg_exe(),args.bitrate,
+                        duration, count = models["omnivoice"].render(speech,target,get_ffmpeg_exe(),args.bitrate,
                                                                      args.manifest.parent/"segments")
                         entry.update(Duration=duration,AudioHash=fingerprint(target),Bytes=target.stat().st_size,
                                      GenerationSeconds=round(time.monotonic()-start,2),Segments=count,

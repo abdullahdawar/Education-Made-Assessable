@@ -1,5 +1,7 @@
 # Peshawari Pashto narration admission review
 
+The original Grade 1 admission limit described below has been superseded for local experimental review. The [grade-aware workflow](omnivoice-grade-1-6-review.md) records current queue counts, admission rules and licensing.
+
 ## Verified Grade 1 profile
 
 All 79 Grade 1 OmniVoice manifest entries share one configuration and model fingerprint. Their durations total 1,800.44 seconds and their MP3s total 14,460,500 bytes. Grade 1 source records were read without changes.
