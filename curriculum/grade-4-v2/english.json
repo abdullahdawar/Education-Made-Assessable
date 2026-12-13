@@ -1,0 +1,328 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "english",
+      "position": 1,
+      "slug": "reading-between-the-lines",
+      "state": "published",
+      "label": {
+        "en": "Reading between the lines"
+      },
+      "description": {
+        "en": "Follow clues in an original mystery and write an ending that answers them."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.08",
+          "label": {
+            "en": "Explain how particular details develop a character or setting."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.10",
+          "label": {
+            "en": "Make a prediction that follows earlier events and clues."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.11",
+          "label": {
+            "en": "Make and justify an inference about a character or setting."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.15",
+          "label": {
+            "en": "Support an answer by referring to a relevant point in a text."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.05",
+          "label": {
+            "en": "Write an alternative beginning or ending that fits the story."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "find-the-evidence",
+          "label": {
+            "en": "Notice the detail that changes your reading"
+          },
+          "body": {
+            "en": "The Message Under the Bench\n\nAfter school, Samina found the library key under the reading bench. The return bell had already sounded. A stack of borrowed books waited by the door, and the librarian had gone to find a dry cloth for the wet floor. Samina reached for the key. Then she saw a pale square on the bench where a card had been pinned. A little paper corner was still caught under the pin.\n\nShe set the key back exactly where she had found it. Her friend Daniyal hurried past. “Just put it on the desk,” he said. Samina shook her head. “Someone may be coming back for it.” Instead, she turned the bench away from the doorway so nobody would kick the key into the drain.\n\nA stated detail is printed in the story. For instance, the key was under the bench. An inference is a conclusion you work out from details. The pale square and torn corner suggest a card had been removed. They cannot tell us who removed it. In guided practice, underline the detail that made Samina put the key back. Then explain what the turned bench shows about her. Cite a different detail to explain what she may still be uncertain about."
+          }
+        },
+        {
+          "id": "test-a-prediction",
+          "label": {
+            "en": "Make a prediction you can defend"
+          },
+          "body": {
+            "en": "A Visitor with One Wet Sleeve\n\nA boy in a green coat came to the doorway. One sleeve was soaked. He searched every pocket, then stared at the empty patch on the bench. “It said under,” he muttered. He did not reach beneath the bench. He looked toward the door and stepped away, leaving a line of damp shoeprints.\n\nSamina noticed a small card in his hand. Its top corner was missing. Before she could call him back, the librarian returned with a cloth and another key in a blue envelope. The boy stopped at the gate. He turned the card over twice.\n\nA useful prediction has a future event and an earlier reason. I predict the boy will return to read the message again because he stopped at the gate and turned the card over. A different prediction can be valid when it fits the clues. “The boy will fly away” has no support in the story. Work with a partner. Make two possible predictions about the envelope. For each, name one detail that supports it and one thing you still cannot tell. Decide which prediction is better supported and explain why."
+          }
+        },
+        {
+          "id": "write-a-fitting-ending",
+          "label": {
+            "en": "Plan an ending that pays off the clues"
+          },
+          "body": {
+            "en": "Returning the Key\n\nThe boy came back with another pupil. She held up the missing paper corner. “Our teacher asked us to bring the spare key,” she said. “We tore the note when we reached for it together.” The librarian opened the blue envelope. Inside was the key used every day. The spare had been left under the bench so a helper could open the reading cupboard while the librarian cleaned.\n\nSamina lifted the bench leg and picked up the key. “Next time, leave the whole note on the desk,” she said. Daniyal laughed and brought the stack of returned books inside.\n\nAn ending can answer a question raised earlier. In this version, the torn corner pays off when the other pupil arrives. Try a different ending. Suppose the boy had picked up the note to keep it dry and thought the key was already safe. What action would show his intention? Plan three steps: what the characters discover, what they decide and how the final action changes the situation. Write two paragraphs. Use at least two earlier details so the ending fits. Read it aloud and remove one unnecessary explanation. Ask your partner to name the earlier clues the ending resolves."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "clue-desk",
+          "type": "multiple-choice",
+          "title": {
+            "en": "The clue desk"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which detail directly establishes where the key was found?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Under the reading bench"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Inside the blue envelope"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Behind the gate"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which clue suggests that a note once hung on the bench?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Borrowed books by the door"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The pale square and the paper corner"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A wet sleeve"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is the best inference from Samina moving the bench away from the doorway?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "She thinks the bench is broken"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "She is hiding borrowed books"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "She wants to protect the key from being kicked"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which prediction uses an action the boy actually took?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "He may check the card again because he turned it over twice"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "He will enter a race because it is raining"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "He will lock the gate because he left shoeprints"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which fact is still uncertain before the librarian returns?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Whether the boy stops at the gate"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Who left the message"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Whether his coat is green"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which earlier object does the other pupil's arrival explain?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The dry cloth"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The borrowed books"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The torn paper corner"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which alternative ending can use two existing clues?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The boy matches his card to the corner and asks about the spare"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A stranger finds a jam sandwich in the drain"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A storm closes the school for a week with no mention of the note"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Re-read the relevant sentence and ask what it supports."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A key lies under a bench and a scrap of paper remains near the seat."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 124\"><rect x=\"30\" y=\"34\" width=\"290\" height=\"22\" rx=\"4\" fill=\"#236356\"/><path d=\"M60 56v36m225-36v36\" stroke=\"#236356\" stroke-width=\"10\"/><g fill=\"none\" stroke=\"#a4572a\" stroke-width=\"4\"><circle cx=\"169\" cy=\"76\" r=\"9\"/><path d=\"M177 80l22 10m-9-4-3 5m8-2-2 6\"/></g><path d=\"M234 27h33v20h-23l-10-7z\" fill=\"#f0c483\" stroke=\"#a4572a\"/><path d=\"M239 32l22 3\" stroke=\"#a4572a\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Separate four statements from four inferences about the first scene. Quote or paraphrase one clue for each inference."
+        },
+        {
+          "en": "Draw a simple map of the bench, door and drain. Explain how the setting affects Samina's decision."
+        },
+        {
+          "en": "Choose two words that reveal what the boy might be feeling. Replace each with a stronger verb or adjective and explain the change."
+        },
+        {
+          "en": "Write two plausible predictions before reading the conclusion. Under each, record an earlier event that supports it."
+        },
+        {
+          "en": "Read the conversation aloud with a partner. Describe how a pause or a change in voice alters the impression of one character."
+        },
+        {
+          "en": "Plan a different ending. Choose two earlier details to resolve and decide what action will reveal the characters’ intentions."
+        },
+        {
+          "en": "Write and revise an alternative opening or ending. Have a reader identify a concrete clue and explain what it adds."
+        }
+      ]
+    }
+  ]
+}

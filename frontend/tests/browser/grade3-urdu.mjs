@@ -5,8 +5,10 @@ import {resolve} from 'node:path'
 
 const tools = process.env.EMA_PLAYWRIGHT_ROOT
 const {chromium} = createRequire(resolve(tools, 'package.json'))('playwright')
+const grade = Number(process.env.EMA_BROWSER_GRADE || 3)
+assert.ok([3, 4, 5, 6].includes(grade))
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
-const {units: authored} = JSON.parse(await readFile(new URL('../../../curriculum/grade-3-v2/urdu.json', import.meta.url)))
+const {units: authored} = JSON.parse(await readFile(new URL(`../../../curriculum/grade-${grade}-v2/urdu.json`, import.meta.url)))
 const browser = await chromium.launch({executablePath: process.env.EMA_CHROME_PATH})
 try {
   const learner = await browser.newContext()
@@ -24,8 +26,8 @@ try {
     assert.doesNotMatch(body, /"(?:rubric|fingerprint)"\s*:/u)
     return JSON.parse(body)
   }
-  const {subjects} = await api('/grades/3/subjects')
-  assert.deepEqual(Object.fromEntries(subjects.filter(s => ['science','english','mathematics','urdu'].includes(s.slug)).map(s => [s.slug, s.unitCount])),
+  const {subjects} = await api('/grades/' + grade + '/subjects')
+  if (grade === 3) assert.deepEqual(Object.fromEntries(subjects.filter(s => ['science','english','mathematics','urdu'].includes(s.slug)).map(s => [s.slug, s.unitCount])),
     {science:12, english:12, mathematics:12, urdu:10})
   const course = '/courses/' + subjects.find(s => s.slug === 'urdu').id
   const {units} = await api(course)
@@ -43,8 +45,8 @@ try {
     assert.equal(result.pendingMarks, attempt.questions.filter(q => q.type === 'long_answer').reduce((sum, q) => sum + q.marks, 0))
   }
   const exams = await api(course + '/examinations')
-  assert.equal(exams.length, 2)
-  for (const exam of exams) await submit(await begin(exam, 10))
+  if (grade === 3 || process.env.EMA_FULL_COURSE === '1') assert.equal(exams.length, 2)
+  for (const exam of exams) await submit(await begin(exam, grade === 3 ? 10 : undefined))
   assert.equal((await api(course)).units[0].completedCount, 0)
   for (const [i, unit] of units.entries()) {
     const path = '/units/' + unit.id
@@ -84,13 +86,14 @@ try {
       assert.equal((await api(course)).units[i].completedCount, 2)
       await api(path)
       console.log('PASS unlocked ' + next.slug)
-    } else await begin(forms[0])
+    } else if (grade === 3) await begin(forms[0])
+    else for (const form of forms) await submit(await begin(form))
   }
   const state = await learner.storageState()
   await learner.close()
   console.log('PASS isolated inventory, Urdu-only downloads, narration fallback API and private teacher-review scoring')
 
-  for (const width of [390, 1440]) {
+  for (const width of grade === 3 ? [390, 1440] : [390, 768, 1440]) {
     const interfaceLanguage = width === 390 ? 'پښتو' : 'EN'
     const context = await browser.newContext({storageState:state,viewport:{width,height:900},hasTouch:width===390})
     const page = await context.newPage()

@@ -129,8 +129,12 @@ try {
         else await button.press('Space')
       }
       const diagram = page.locator('#lessons .illustration-grid img')
+      await diagram.waitFor({state:'attached'})
+      await diagram.evaluate(async img => {
+        img.scrollIntoView()
+        await img.decode()
+      })
       await diagram.waitFor()
-      await diagram.evaluate(img => img.decode())
       assert.equal(await page.locator('html').getAttribute('dir'), locale === 'ps' ? 'rtl' : 'ltr')
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
       const first = activity.rounds[0]

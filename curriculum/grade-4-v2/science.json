@@ -1,0 +1,399 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 1,
+      "slug": "skeletons-and-movement",
+      "state": "published",
+      "label": {
+        "en": "Skeletons and movement",
+        "ps": "هډوکي او حرکت"
+      },
+      "description": {
+        "en": "Explore a skeleton model, explain how muscles pull and classify animals by evidence.",
+        "ps": "هډوکي وګورئ، د عضلو کار وپېژنئ او ژوي په دلیل په ډلو ووېشئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bs.01",
+          "label": {
+            "en": "Identify the main bones and groups named in the Stage 4 framework.",
+            "ps": "د بدن غټ هډوکي او د هغوی ځایونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bs.02",
+          "label": {
+            "en": "Explain how muscle pairs pull bones when they contract and relax.",
+            "ps": "ووایئ چې عضلې څنګه لنډېږي، سستېږي او هډوکي راکاږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bs.03",
+          "label": {
+            "en": "Describe how a skeleton protects, supports, shapes and moves the body.",
+            "ps": "ووایئ چې هډوکي بدن څنګه ساتي، تکیه ورکوي، بڼه جوړوي او په حرکت کې مرسته کوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bs.04",
+          "label": {
+            "en": "Recognise that some animals have an exoskeleton.",
+            "ps": "وپېژنئ چې ځینې ژوي له بدنه بهر کلک پوښ لري."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bs.05",
+          "label": {
+            "en": "Classify animals by whether they have a backbone.",
+            "ps": "ژوي د ملا د هډوکو له مخې په ډلو ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSm.01",
+          "label": {
+            "en": "Explain one way a simple body model differs from a real body.",
+            "ps": "ووایئ چې د بدن ساده بېلګه په کوم شي کې له رښتیني بدن سره فرق لري."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSm.03",
+          "label": {
+            "en": "Draw and label a diagram to represent a body structure.",
+            "ps": "د بدن د یوې برخې شکل رسم او نومونه پرې ولیکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "find-the-bones",
+          "label": {
+            "en": "Find the bones and explain their jobs",
+            "ps": "هډوکي او د هغوی کارونه پیدا کړئ"
+          },
+          "body": {
+            "en": "Feel the hard outline of your own jaw gently, without pressing. The jaw helps you bite and chew. Your skull surrounds the brain. Ribs form a cage around the heart and lungs. A spine is a chain of bones that supports the upper body. The hip bones help support the body above the legs. Bones in the arms and legs help us reach and move. Our skeleton gives the body support and shape. It protects some organs and gives muscles a place to pull. In the diagram, point to the rib cage, hip, spine, arm bones and leg bones. Sketch the places where you expect movement. Choose one body part and explain what a hard bone protects there.\n\nSkeleton model. One skull, two jaw, three rib cage, four spine, five hip, six arm bones, seven leg bones.",
+            "ps": "خپله زنه په نرم لاس وګورئ. زور مه ورکوئ. د زنې هډوکی په چیچلو او ژوولو کې مرسته کوي. د سر هډوکي ماغزه ساتي. پښتۍ د زړه او سږو چاپېره دي. ملا د هډوکو له یوې لړۍ جوړه ده او د بدن پورتنۍ برخه نیسي. د ورنونو پورته هډوکي د بدن وزن نیسي. د لاسونو او پښو هډوکي په حرکت کې مرسته کوي. د بدن هډوکي بدن ته تکیه او بڼه ورکوي. ځینې دنننۍ برخې ساتي او عضلې ورپورې نښتي وي. په شکل کې پښتۍ، د ورنونو پورته هډوکي، د ملا، لاسونو او پښو هډوکي پیدا کړئ. هغه ځایونه رسم کړئ چې خوځېږي. د بدن یوه برخه وټاکئ او ووایئ هډوکی هلته څه ساتي.\n\nد بدن هډوکي. یو د سر هډوکي، دوه زنه، درې پښتۍ، څلور ملا، پنځه د ورنونو پورته هډوکي، شپږ د لاس او اووه د پښو هډوکي."
+          }
+        },
+        {
+          "id": "model-muscle-pairs",
+          "label": {
+            "en": "Model how muscles move an elbow",
+            "ps": "د څنګلې حرکت په بېلګه وښیئ"
+          },
+          "body": {
+            "en": "Muscles can pull when they get shorter. A muscle on the front of the upper arm can contract and pull the forearm up. A muscle at the back relaxes. To straighten the arm, the back muscle pulls and the front muscle relaxes. Two muscles can pull in different directions. They do not work by pushing the bones. With a teacher, place two pieces of card end to end. Hold one piece still and slide the other around the corner where they meet. Draw one arrow for a pull that bends the model and a second arrow for a pull that straightens it. What does your model show? It shows a change in direction around a joint. It does not show a real muscle, nerves or how several muscles can work together. Only move your own arm gently and stop if it hurts.",
+            "ps": "عضله چې لنډه شي، هډوکی راکاږي. د مټ مخکینۍ عضله لنډېږي او د څنګلې لاندې لاس پورته راکاږي. شاتنۍ عضله سستېږي. د لاس د نېغولو لپاره شاتنۍ عضله راکاږي او مخکینۍ سستېږي. دواړه عضلې په بېلو خواوو راکاږي. هډوکي نه ټېل وهي. له ښوونکي سره دوه د کاغذ ټوټې داسې کېږدئ چې سرونه یې لګېدلي وي. یوه ټوټه ونیسئ او بله د لګېدو پر ځای ورو وڅرخوئ. یوه نښه د کوږولو لپاره رسم کړئ او بله د نېغولو لپاره. په دې بېلګه کې د بند پر ځای حرکت ښکاري. اصلي عضله او نورې دنننۍ برخې پکې نه ښکاري. خپل لاس په نرمه وخوځوئ. که درد کوي، بس یې کړئ."
+          }
+        },
+        {
+          "id": "compare-animal-support",
+          "label": {
+            "en": "Classify animals by evidence",
+            "ps": "ژوي د نښو له مخې په ډلو ووېشئ"
+          },
+          "body": {
+            "en": "A backbone is a chain of bones inside the body. A fish, a cat and a bird have a backbone and belong among the vertebrates. A beetle has no backbone. Its hard outer covering is an exoskeleton which supports and protects it. An earthworm also lacks a backbone, but it has no hard outer skeleton. So the words invertebrate and animal with an exoskeleton are not interchangeable. Use photographs or diagrams to sort a lizard, a butterfly, a crab and a slug. First ask whether each has a backbone. Then, for the animals without one, ask whether there is a hard supporting outer covering. Explain why a crab and a slug can be in the same first group but in different subgroups.",
+            "ps": "د ملا هډوکي د بدن دننه یوه لړۍ ده. کب، پیشو او مرغۍ د ملا هډوکي لري. د ملا هډوکي لرونکو ژوو په ډله کې راځي. ګونګټه د ملا هډوکي نه لري. له بدنه بهر کلک پوښ لري چې ساتي یې او تکیه ورکوي. د خاورې چینجی هم د ملا هډوکي نه لري، خو له بدنه بهر کلک پوښ هم نه لري. نو له دې ډلې ځینې ژوي کلک پوښ لري او ځینې یې نه لري. د څرمښکۍ، تیتلي، چنګاښ او بې پوښه حلزون انځورونه وګورئ. لومړی وګورئ چې د ملا هډوکي لري که نه. بیا په هغو کې چې د ملا هډوکي نه لري، وګورئ کوم یو کلک پوښ لري. ووایئ چې چنګاښ او بې پوښه حلزون ولې په لومړۍ ډله کې یو ځای خو په دویمه کې بېل دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "skeleton-evidence-lab",
+          "type": "classification",
+          "title": {
+            "en": "Skeleton evidence lab",
+            "ps": "د هډوکو د پېژندلو لوبه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which bones make a cage around the lungs?",
+                "ps": "کوم هډوکي د سږو چاپېره دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ribs",
+                    "ps": "پښتۍ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Jaw",
+                    "ps": "زنه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hip bones",
+                    "ps": "د ورنونو پورته هډوکي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which bone group protects the brain?",
+                "ps": "کوم هډوکي ماغزه ساتي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Arm bones",
+                    "ps": "د لاس هډوکي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Skull",
+                    "ps": "د سر هډوکي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Leg bones",
+                    "ps": "د پښو هډوکي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "As the front arm muscle shortens, what can happen at the elbow?",
+                "ps": "چې د مټ مخکینۍ عضله لنډه شي، څنګله څه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The forearm bends upward",
+                    "ps": "د څنګلې لاندې لاس پورته راکاږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The jaw closes",
+                    "ps": "زنه بندېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The lung fills",
+                    "ps": "سږی ډکېږي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a limitation of the card model?",
+                "ps": "د کاغذ بېلګه څه نه شي ښودلای؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It cannot show real muscle tissue",
+                    "ps": "اصلي عضله نه شي ښودلای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It never shows a bend",
+                    "ps": "هېڅ کوږوالی نه ښيي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It contains real bones",
+                    "ps": "اصلي هډوکي لري"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which animal belongs in the backbone group?",
+                "ps": "کوم ژوی د ملا هډوکي لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Beetle",
+                    "ps": "ګونګټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Earthworm",
+                    "ps": "د خاورې چینجی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Fish",
+                    "ps": "کب"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which pair contains an animal with an outer skeleton and one without it?",
+                "ps": "په کومه جوړه کې د یوه ژوي بهر کلک پوښ شته او د بل نشته؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A fish and a cat",
+                    "ps": "کب او پیشو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A beetle and an earthworm",
+                    "ps": "ګونګټه او د خاورې چینجی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A crab and a beetle",
+                    "ps": "چنګاښ او ګونګټه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What evidence tells you a bird and a cat belong in the same first group?",
+                "ps": "څه ښيي چې مرغۍ او پیشو په لومړۍ ډله کې یو ځای دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Both have wings",
+                    "ps": "دواړه وزرونه لري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Both have a hard outer shell",
+                    "ps": "دواړه بهر کلک پوښ لري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Both have a backbone",
+                    "ps": "دواړه د ملا هډوکي لري"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the body structure and then name its job.",
+                "ps": "د بدن برخه پیدا کړئ، بیا یې کار ووایئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Skeleton model. One skull, two jaw, three rib cage, four spine, five hip, six arm bones, seven leg bones.",
+          "ps": "د بدن هډوکي. یو د سر هډوکي، دوه زنه، درې پښتۍ، څلور ملا، پنځه د ورنونو پورته هډوکي، شپږ د لاس او اووه د پښو هډوکي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 225\"><g fill=\"none\" stroke=\"#1f574a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"31\" rx=\"20\" ry=\"24\"/><path d=\"M108 48q12 13 24 0m-12 7v77m-32-66q32-14 64 0m-27 3q19 8 20 14q-10 9-25 4q-16 5-25-4q1-6 20-14m10 19q19 8 20 14q-10 9-25 4q-16 5-25-4q1-6 20-14m-24-20-12 35-15 33m84-68 12 35 15 33m-68-19q13 8 26 0l8 15-9 9-12-5-12 5-9-9zM108 140l-11 34-4 36m39-70 11 34 4 36\"/></g><g fill=\"none\" stroke=\"#963e26\" stroke-width=\"1.5\"><path d=\"M101 28H64m44 22H64m29 67H64m31 56H64m55-113h56m-31 25h31m-48 48h48\"/></g><g fill=\"#71301b\" font-size=\"13\" font-family=\"sans-serif\" text-anchor=\"middle\"><text x=\"54\" y=\"33\">1</text><text x=\"54\" y=\"55\">2</text><text x=\"188\" y=\"89\">3</text><text x=\"188\" y=\"64\">4</text><text x=\"188\" y=\"138\">5</text><text x=\"54\" y=\"121\">6</text><text x=\"54\" y=\"177\">7</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and label the skull, jaw, rib cage, spine, hip, arm bones and leg bones on a simple outline.",
+          "ps": "په ساده شکل کې د سر، زنې، پښتۍ، ملا، ورنونو پورته، لاس او پښو هډوکي وښیئ."
+        },
+        {
+          "en": "Explain how a rib cage can protect organs and still let the chest move. Use arrows on a drawing.",
+          "ps": "ووایئ چې پښتۍ دنننۍ برخې څنګه ساتي او سینه بیا هم خوځېږي. په شکل کې نښې وکاروئ."
+        },
+        {
+          "en": "Draw an elbow in two positions. Show which muscle pulls to bend it and which pulls to straighten it.",
+          "ps": "څنګله په دوو ځایونو رسم کړئ. وښیئ چې په کوږولو او نېغولو کې کومه عضله راکاږي."
+        },
+        {
+          "en": "List two things the card model can show and two that it cannot show. Explain how you would improve its labels.",
+          "ps": "دوه شیان ولیکئ چې د کاغذ بېلګه یې ښيي او دوه چې نه یې ښيي. د نومونو د ښه کولو لاره ووایئ."
+        },
+        {
+          "en": "Sort a frog, a crab, a spider and a worm by whether they have a backbone. Explain your evidence.",
+          "ps": "چونګښه، چنګاښ، غڼې او چینجی د ملا د هډوکو له مخې ووېشئ. دلیل ووایئ."
+        },
+        {
+          "en": "Compare the outer support of a crab with the internal support of a fish. Explain one way both are protected.",
+          "ps": "د چنګاښ بهرنی پوښ د کب د بدن دننه هډوکو سره پرتله کړئ. ووایئ چې هر یو څنګه ساتل کېږي."
+        },
+        {
+          "en": "Create a two-question classification key for a cat, a beetle and an earthworm. Test it with a family member.",
+          "ps": "د پیشو، ګونګټې او د خاورې چینجي د بېلولو لپاره دوه پوښتنې جوړې کړئ. له خپلوانو سره یې وازمویئ."
+        }
+      ]
+    }
+  ]
+}

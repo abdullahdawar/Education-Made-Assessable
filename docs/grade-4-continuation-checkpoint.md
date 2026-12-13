@@ -8,13 +8,20 @@ Grade 4 is under development on `feature/complete-grade-4-v2` from Grade 3 basel
 - [Mathematics](http://127.0.0.1:5198/courses/22)
 - [Numbers above and below zero](http://127.0.0.1:5198/units/1)
 - [Scale, round and estimate](http://127.0.0.1:5198/units/2) after two distinct valid final submissions in Unit 1.
+- [Unknowns, parity and patterns](http://127.0.0.1:5198/units/3) after the Unit 2 transition.
+- [First programs and loops](http://127.0.0.1:5198/units/4) in Computer Science.
+- [Reading between the lines](http://127.0.0.1:5198/units/5) in English.
+- [Skeletons and movement](http://127.0.0.1:5198/units/6) in Science.
+- [Citizenship, rights and responsibilities](http://127.0.0.1:5198/units/7) in Pakistan Studies.
+- [Urdu reading with understanding](http://127.0.0.1:5198/units/8).
+- [Simplicity and consideration](http://127.0.0.1:5198/units/9) in Islamiyat.
 - [Backend health](http://127.0.0.1:8198/api/health)
 
 Grade 4 uses the separate `grade4-review` development profile with its own MySQL data directory and Unix socket. Published resources, source hashes and audio live in ignored `output/local/grade4-review`. Private assessment definitions live in ignored `output/local/grade4-private`. Keep a secure local copy of that directory when moving worktrees. The Grade 1–3 classrooms and active narration workers retain their own profiles.
 
 ## Curriculum state
 
-Two Mathematics units are imported. The first has signed-number and place-value reasoning. The second has scaling, rounding, and exact-versus-estimated calculation. See the [inventory](grade-4-content-inventory.json), [coverage matrix](grade-4-curriculum-coverage-matrix.md) and [QA record](grade-4-v2-full-quality-assurance.md). Complete the remaining Mathematics units and both cumulative exams. Continue with English and Science from the located Stage 4 tables. Urdu, Islamiyat and Pakistan Studies still require exact Grade IV level crosswalks. Computing can start with an offline, bounded command interpreter and prerequisite bridge while the authorised Stage 4 table is confirmed.
+Three Mathematics units and one unit in each of the other six subjects are imported. Next in Mathematics is Multiplication and Division, followed by the remaining planned units and two cumulative exams. Computing now has a bounded visual-programming engine shared through the activity configuration. Continue with systematic debugging, varied input and output, offline data tasks, networks and physical-device evidence after authorised edition reconciliation. Advance English and Science against their available Stage 4 tables. Finish the provincial Grade IV crosswalks. The first Urdu unit maps four visible Reading outcomes. The first Islamiyat unit maps four non-quotation simplicity outcomes and retains qualified text and Nazra review. The first Pakistan Studies unit maps the initial Citizenship and Human Rights outcomes. See the [inventory](grade-4-content-inventory.json), [coverage matrix](grade-4-curriculum-coverage-matrix.md) and [QA record](grade-4-v2-full-quality-assurance.md).
 
 ## Resume workflow
 
@@ -30,7 +37,7 @@ EMA_BROWSER_GRADE=4 EMA_BROWSER_URL=http://127.0.0.1:5198 \
   node frontend/tests/browser/grade3-mathematics.mjs
 ```
 
-For changes to an existing unit use `--reprint UNIT_SLUG` for that unit only. Check the current narration worker and lock before resuming. Each renderer saves source-matched completed jobs. The Peshawari Pashto worker caches completed segments and registers finished eligible tracks. The English wrapper validates and imports a complete snapshot. During rendering, use its `import` mode to register the latest finished tracks.
+For changes to an existing unit use `--reprint UNIT_SLUG` for that unit only. Check the current narration worker and lock before resuming. Each renderer saves source-matched completed jobs. The Peshawari Pashto worker caches completed segments and registers finished eligible tracks. The English wrapper validates and imports a complete snapshot. During rendering, use its `import` mode to register the latest finished tracks. The local continuation processes rescan the latest bundle after the active locks clear, reusing valid tracks and saved segments.
 
 ```sh
 EMA_ENGLISH_REVIEW_GRADE=4 bash narration/grade3-english-review.sh generate

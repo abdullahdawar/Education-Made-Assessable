@@ -21,8 +21,10 @@ try {
     const firstSection = firstUnit.lessons[0].id
     const tracks = await context.request.get(origin + '/api/v2/units/' + first.id + '/narration').then(r => r.json())
     assert.ok(tracks.length >= 2)
-    const locked = await context.request.get(origin + '/api/v2/units/' + next.id + '/narration')
-    assert.equal(locked.status(), 403)
+    if (next) {
+      const locked = await context.request.get(origin + '/api/v2/units/' + next.id + '/narration')
+      assert.equal(locked.status(), 403)
+    }
     const page = await context.newPage()
     await page.goto(origin + '/units/' + first.id)
     const player = page.locator('.classroom-narration')
@@ -41,7 +43,7 @@ try {
       })
     }
     await context.close()
-    console.log(`PASS Bella and Adam actual playback and locked narration for ${subject} at ${width}px`)
+    console.log(`PASS Bella and Adam actual playback${next ? ' and locked narration' : ''} for ${subject} at ${width}px`)
   }
 } finally {
   await browser.close()

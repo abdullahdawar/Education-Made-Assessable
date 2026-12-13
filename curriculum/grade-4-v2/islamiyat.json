@@ -1,0 +1,378 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 1,
+      "slug": "simplicity-and-consideration",
+      "state": "published",
+      "label": {
+        "en": "Simplicity and consideration",
+        "ps": "سادګي او د نورو خیال"
+      },
+      "description": {
+        "en": "Use simple choices to serve a purpose and consider other people.",
+        "ps": "د کار د موخې او د نورو د خیال لپاره ساده لارې غوره کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Simplicity bullet 1, printed p. 36",
+          "label": {
+            "en": "Explain what simplicity means using an everyday example.",
+            "ps": "په ورځنۍ بېلګه کې ووایئ چې سادګي څه ده."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Simplicity bullet 2, printed p. 36",
+          "label": {
+            "en": "Distinguish simplicity from unnecessary show or expense.",
+            "ps": "سادګي له بې ځایه ځان ښودلو او لګښت نه جلا کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Simplicity bullet 4, printed p. 36",
+          "label": {
+            "en": "Explain a benefit of taking a simple approach.",
+            "ps": "د ساده لارې یوه ګټه بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Simplicity bullet 5, printed p. 36",
+          "label": {
+            "en": "Choose practical ways to live simply and avoid showing off.",
+            "ps": "د سادګۍ داسې لاره غوره کړئ چې ځان ښودنه پکې نه وي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "what-simplicity-means",
+          "label": {
+            "en": "What simplicity means",
+            "ps": "سادګي څه ده"
+          },
+          "body": {
+            "en": "In Islamiyat, simplicity is a way of choosing what serves a good purpose and avoiding unnecessary display. A simple choice can be clean, careful and kind. A pupil might use a well-kept schoolbag for another year because it still carries books safely. Choosing simplicity does not mean leaving a torn strap unrepaired or expecting everyone to use the same bag. Compare a needed replacement, a useful repair and a purchase made only to impress a classmate. Give a reason for your choices. Our classroom examples are invented situations for practising judgement.",
+            "ps": "په اسلامیاتو کې سادګي دا ده چې د ښه کار لپاره پکار شی وټاکو او بې ځایه ځان ونه ښیو. ساده کار پاک، سم او له مهربانۍ سره کېدای شي. که د ښوونځي بکس کتابونه ښه ساتي، یو زده کوونکی یې بل کال هم کارولای شي. که پټه یې شلېدلې وي، سادګي دا نه ده چې جوړه یې نه کړو. دا هم نه ده چې ټول دې هماغسې بکس ولري. د پکار شي اخیستل، د زاړه شي جوړول او یوازې د ځان ښودلو لپاره اخیستل سره پرتله کړئ. د هر یوه دلیل ووایئ. د ټولګي دا بېلګې د فکر کولو لپاره جوړې شوې دي."
+          }
+        },
+        {
+          "id": "benefits-for-others",
+          "label": {
+            "en": "Notice how choices affect others",
+            "ps": "وګورئ چې کار مو پر نورو څه اغېز کوي"
+          },
+          "body": {
+            "en": "Two pupils organise a reading circle. One wants expensive decorations. The other suggests borrowed mats and a clear sign. A third pupil needs a place near the reader to follow the story. Choose a plan that lets everyone hear and join. Explain which resources are needed and which can be left out. Simple plans can save time and materials and make it easier for others to join. A costly item can still be necessary. Consider the purpose before deciding. Write two possible plans and compare how each treats the pupils invited.",
+            "ps": "دوه زده کوونکي د لوست غونډه جوړوي. یو ګران سینګار غواړي. بل وايي چې پوزي په پور راوړئ او یوه روښانه نښه ولګوئ. درېیم زده کوونکی د لوستونکي مخې ته ځای غواړي چې کیسه ښه واوري. داسې لاره غوره کړئ چې ټول یې واوري او ګډون وکړای شي. ووایئ چې کوم سامان پکار دی او کوم پرېښودلای شو. ساده لاره وخت او سامان سپمولای شي او ګډون اسانه کولای شي. کله کله ګران شی هم پکار وي. له پرېکړې مخکې موخه وګورئ. دوې لارې ولیکئ او ووایئ چې په هره لاره کې د بلل شوو ماشومانو خیال څنګه ساتئ."
+          }
+        },
+        {
+          "id": "put-it-into-practice",
+          "label": {
+            "en": "Plan one simple action",
+            "ps": "د سادګۍ یو کار وټاکئ"
+          },
+          "body": {
+            "en": "Your class is making cards to thank the people who help at school. Choose the materials you already have, make the writing easy to read and leave time to give out the cards. The aim is to show thanks. Discuss how the plan would change if a recipient could not read the writing or if the class had no spare paper. Choose one change that helps the cards serve their purpose. After the work, ask what was useful, what was unnecessary and how someone felt included. Ask your teacher to guide any lessons that use religious texts or historical examples.",
+            "ps": "ټولګی مو د هغو خلکو د مننې لپاره کارتونه جوړوي چې په ښوونځي کې مرسته کوي. هغه سامان وکاروئ چې درسره شته. لیک روښانه کړئ او د کارتونو د ورکولو وخت پرېږدئ. موخه مننه ده. که کوم کس لیک نه شي لوستلای یا ټولګی اضافه کاغذ نه لري، لاره به څنګه بدلوئ؟ داسې یو بدلون وټاکئ چې مننه پرې وشي. له کار وروسته ووایئ چې څه ګټور وو، څه پکار نه وو او د چا ګډون اسانه شو. د دیني متنونو او پخوانیو پېښو په درس کې له ښوونکي لارښوونه واخلئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "purpose-and-choices",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Purpose and choices",
+            "ps": "موخه او لارې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A schoolbag is still safe and useful. Which is a simple approach?",
+                "ps": "بکس لا سم دی او کار کوي. ساده لاره کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Keep using it",
+                    "ps": "هماغه وکاروئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Replace it to impress friends",
+                    "ps": "د ملګرو د حیرانولو لپاره بل واخلئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hide it when someone asks",
+                    "ps": "که څوک پوښتنه کوي، پټ یې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is the main purpose of a thank-you card?",
+                "ps": "د مننې کارت اصلي موخه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To display the cost of paper",
+                    "ps": "د کاغذ بیه ښودل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To show thanks clearly",
+                    "ps": "په روښانه ډول مننه کول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To make classmates jealous",
+                    "ps": "ټولګیوال خفه کول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A pupil cannot hear in the reading circle. Which choice helps the purpose?",
+                "ps": "یو زده کوونکی لوست نه اوري. کوم کار له موخې سره مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Add more decorations",
+                    "ps": "نور سینګار وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Use the most expensive mat",
+                    "ps": "تر ټولو ګرانه پوزه وکاروئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Make a place near the reader",
+                    "ps": "لوستونکي ته نږدې ځای ورکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "When can paying for a replacement be sensible?",
+                "ps": "کله د نوي شي اخیستل سم کار دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "When the old item is unsafe and cannot be repaired",
+                    "ps": "چې زوړ شی خطر لري او جوړېدای نه شي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "When friends have a new colour",
+                    "ps": "چې ملګري نوی رنګ لري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Whenever an advert says so",
+                    "ps": "چې اعلان داسې وايي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How might a simple plan help the group?",
+                "ps": "ساده لاره څنګه له ډلې سره مرسته کولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "By making it harder for people to join",
+                    "ps": "خلکو ته ګډون ګرانوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "By saving materials for the parts that matter",
+                    "ps": "د پکار برخو لپاره سامان سپموي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "By making labels harder to read",
+                    "ps": "لوستل ګرانوي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which question helps choose between two plans?",
+                "ps": "د دوو لارو د پرتله کولو لپاره کومه پوښتنه ګټوره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Which one will look most costly?",
+                    "ps": "کومه لاره ډېره ګرانه ښکاري؟"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Which one will get the loudest reaction?",
+                    "ps": "کومه لاره به ډېر شور جوړ کړي؟"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Which one helps everyone take part?",
+                    "ps": "کومه لاره ټولو ته د ګډون مرسته کوي؟"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should the group check after giving the cards?",
+                "ps": "ډله د کارتونو له ورکولو وروسته څه وګوري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Whether people could understand and feel the thanks",
+                    "ps": "ایا خلکو مننه درک کړه او احساس یې کړه؟"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Whether all materials were brand new",
+                    "ps": "ایا ټول سامان نوی و؟"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Whether another group used more paper",
+                    "ps": "ایا بلې ډلې ډېر کاغذ کارولی؟"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the purpose and the people affected.",
+                "ps": "موخه او هغه خلک وګورئ چې کار پرې اغېز کوي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A clear message reaches two people.",
+          "ps": "روښانه پیغام دوو کسانو ته رسېږي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"30\" y=\"28\" width=\"118\" height=\"78\" rx=\"6\" fill=\"#dcebe7\" stroke=\"#315c51\" stroke-width=\"3\"/><path d=\"M49 48h78m-78 17h60m-60 17h71m54-15h42m-8-7 8 7-8 7\" fill=\"none\" stroke=\"#915329\" stroke-width=\"3\"/><g fill=\"#e7c78f\" stroke=\"#805528\" stroke-width=\"3\"><circle cx=\"252\" cy=\"53\" r=\"17\"/><circle cx=\"301\" cy=\"64\" r=\"17\"/></g><path d=\"M227 98q25-45 50 0m0 0q24-38 48 0\" fill=\"none\" stroke=\"#315c51\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "List two things a class needs for a reading circle and one thing it can leave out. Explain why.",
+          "ps": "د لوست غونډې لپاره دوه پکار شیان او یو بې ضرورته شی ولیکئ. دلیل ووایئ."
+        },
+        {
+          "en": "Draw a bag that can be repaired. Explain how you decide whether to repair it or replace it.",
+          "ps": "د جوړېدو وړ بکس رسم کړئ. ووایئ څنګه پرېکړه کوئ چې جوړ یې کړئ که بل واخلئ."
+        },
+        {
+          "en": "Plan a thank-you message for someone who cannot read a card. Describe how you can show thanks clearly.",
+          "ps": "د داسې کس د مننې لاره جوړه کړئ چې کارت نه شي لوستلای. روښانه مننه څنګه کوئ؟"
+        },
+        {
+          "en": "Compare two plans for sharing materials. Name the benefit of the simpler plan and a possible drawback.",
+          "ps": "د سامان د شریکولو دوې لارې پرتله کړئ. د ساده لارې یوه ګټه او یوه ستونزه ووایئ."
+        },
+        {
+          "en": "Write a short conversation in which a friend wants to impress others and another friend suggests a useful alternative.",
+          "ps": "لنډې خبرې ولیکئ. یو ملګری ځان ښودل غواړي او بل ورته ګټوره لاره وايي."
+        },
+        {
+          "en": "Find an everyday choice that uses more resources than necessary. Propose a smaller change that still meets the purpose.",
+          "ps": "ورځنی داسې کار پیدا کړئ چې تر اړتیا ډېر سامان غواړي. داسې وړوکی بدلون ووایئ چې موخه پوره کړي."
+        },
+        {
+          "en": "Choose one simple action you can try this week. Afterwards, report how it helped and what you would change.",
+          "ps": "د دې اوونۍ لپاره یو ساده کار وټاکئ. وروسته ووایئ چې څه ګټه یې وکړه او څه به بدل کړئ."
+        }
+      ]
+    }
+  ]
+}

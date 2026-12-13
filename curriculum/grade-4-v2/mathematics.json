@@ -775,6 +775,408 @@
           "ps": "دوه درې عددي شمېرې جوړې کړئ چې سمه جمع یې له ۶۰۰ کمه وي، خو نږدې سلګون یې ۶۰۰ وي. خپل حساب وښیئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "position": 3,
+      "slug": "unknowns-parity-and-patterns",
+      "state": "published",
+      "label": {
+        "en": "Unknowns, parity and patterns",
+        "ps": "ناڅرګند عددونه، جفت او طاق شمېرې او بڼې"
+      },
+      "description": {
+        "en": "Prove parity with pairs, find missing quantities and build square patterns.",
+        "ps": "په جوړو جفت او طاق وښیئ، ورک عددونه پیدا کړئ او د مربع بڼې جوړې کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nc.02",
+          "label": {
+            "en": "Explain how even and odd numbers behave under addition and subtraction.",
+            "ps": "ووایئ چې د جفت او طاق شمیرو په جمع او تفریق کې څه کېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nc.03",
+          "label": {
+            "en": "Use symbols and objects to represent an unknown in addition or subtraction.",
+            "ps": "په جمع او تفریق کې ناڅرګند عدد په نښه یا شي وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nc.04",
+          "label": {
+            "en": "Extend linear and non-linear sequences and describe how each term leads to the next.",
+            "ps": "د برابرو او بدلیدونکو قدمونو لړۍ وغځوئ او راتلونکی عدد پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nc.05",
+          "label": {
+            "en": "Draw and extend square-number arrays.",
+            "ps": "د مربع عددونو کتارونه رسم او زیات کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "pair-to-prove",
+          "label": {
+            "en": "Use pairs to explain parity",
+            "ps": "په جوړو جفت او طاق وښیئ"
+          },
+          "body": {
+            "en": "An even number of counters can be paired with none left. An odd number leaves one. Put an odd bag of counters with another odd bag. Each leaves one counter. Join those two leftovers into a pair and the combined number is even. One odd bag and one even bag still leave a single counter. To test subtraction, build twelve counters in pairs and remove five. Two whole pairs and one counter go. The other counter in that last pair is left alone, so seven is odd. Test even minus even, odd minus odd and odd minus even using larger numbers. Then explain each result with a picture. One successful example can support a guess, but a pair model tells you why the rule keeps working.",
+            "ps": "جفت شمېر داسې په جوړو وېشل کېږي چې هېڅ دانه پاتې نه شي. له طاق شمېر نه یوه دانه پاتې کېږي. دوه ډلې دانې واخلئ چې دواړه طاق وي. له هرې ډلې یوه دانه پاتې کېږي. دواړه پاتې دانې سره جوړه کړئ. اوس ټول شمېر جفت دی. که یوه ډله طاق او بله جفت وي، یوه دانه بیا هم پاتې کېږي. دولس دانې په جوړو کېږدئ او پنځه ترې لرې کړئ. دوه پوره جوړې او یوه دانه لرې کېږي. د وروستۍ جوړې بله دانه یوازې پاتې ده، نو اووه طاق دی. اوس جفت نه جفت، طاق نه طاق او طاق نه جفت کم کړئ. لوی عددونه وکاروئ. هر ځواب په شکل وښیئ. یوه بېلګه اټکل درښيي، خو جوړې ښيي چې دا قاعده ولې هر ځل سمه ده."
+          }
+        },
+        {
+          "id": "find-the-missing-part",
+          "label": {
+            "en": "Represent an unknown part",
+            "ps": "ناڅرګنده برخه په نښه وښیئ"
+          },
+          "body": {
+            "en": "There are fifty-four pupils in two teams. One team has twenty-nine. Draw a bar for all fifty-four and split it into twenty-nine and a box. The box is the second team. Subtract twenty-nine from fifty-four to get twenty-five, then check by adding the teams. A symbol can also stand for a starting number. If a jar has twelve counters after removing eight, the unknown is the starting amount. Add eight to twelve. Subtracting eight again checks the result. Draw bars for two examples where the same box sits in different positions. Explain how its position changes your method.",
+            "ps": "په دوو ډلو کې ټول څلور پنځوس زده کوونکي دي. په یوه ډله کې نهه ویشت دي. د ټول شمېر لپاره پټه رسم کړئ. یوه برخه یې نهه ویشت ده او بله برخه په تش بکس وښیئ. بکس د دویمې ډلې شمېر دی. له څلور پنځوسو نه نهه ویشت کم کړئ، پنځه ویشت پاتې کېږي. د کتلو لپاره دواړه ډلې جمع کړئ. نښه د پیل شمېر هم ښودلای شي. که له بوتل نه اته دانې وباسو او دولس پاتې شي، د پیل شمېر نه دی معلوم. له دولسو سره اته جمع کړئ. بیا اته کم کړئ او ځواب وګورئ. دوه پټې رسم کړئ چې تش بکس پکې په دوو بېلو ځایونو کې وي. ووایئ چې د بکس ځای مو حساب څنګه بدلوي."
+          }
+        },
+        {
+          "id": "grow-an-array",
+          "label": {
+            "en": "Compare fixed and growing steps",
+            "ps": "برابر او لویېدونکي قدمونه پرتله کړئ"
+          },
+          "body": {
+            "en": "In eight, thirteen, eighteen and twenty-three the difference is always five. This is a linear sequence. A sequence of square arrays starts with one, four, nine and sixteen dots. To grow from a square with three rows of three to four rows of four, add a column of three and a new row of four. Seven dots are added. The next new border has nine dots. The difference changes, so this sequence is non-linear. Use counters to extend the square pattern twice. Then compare it with a staircase that gains the same number of counters at each step. Explain why repeating the last gap in the square pattern would give the wrong result.",
+            "ps": "په اته، دیارلس، اتلس او درې ویشت کې فرق تل پنځه دی. قدمونه برابر دي. په مربعونو کې لومړی یوه دانه، بیا څلور، بیا نهه او بیا شپاړس دانې دي. چې د درې په درې مربع نه د څلور په څلور مربع جوړوئ، یو کتار د درېو او بل کتار د څلورو ورزیات کړئ. اووه نوې دانې کېږي. په ورپسې څنډه کې نهه دانې زیاتېږي. قدمونه برابر نه پاتې کېږي. په دانو دوه نور مربعونه جوړ کړئ. بیا یې له داسې زینې سره پرتله کړئ چې هر قدم ورته هماغومره دانې ورزیاتېږي. ووایئ چې د مربع وروستی فرق بېرته کارول ولې غلط ځواب ورکوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "pattern-table",
+          "type": "sequencing",
+          "title": {
+            "en": "Pattern table",
+            "ps": "د بڼو جدول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the missing totals after 11, 16 and 21 when every step is five.",
+                "ps": "له یوولسو، شپاړسو او یو ویشتو وروسته درې عددونه په ترتیب کړئ. قدم پنځه دی."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "31",
+                    "ps": "۳۱"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "36",
+                    "ps": "۳۶"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "26",
+                    "ps": "۲۶"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Starting with 30, pick the landings for steps of −2, then −4, then −6.",
+                "ps": "له دېرشو پیل وکړئ. لومړی دوه، بیا څلور او بیا شپږ قدمه شاته لاړ شئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "24",
+                    "ps": "۲۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "18",
+                    "ps": "۱۸"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "28",
+                    "ps": "۲۸"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Choose the totals for square arrays with three, four and five rows.",
+                "ps": "د درېو، څلورو او پنځو کتارونو مربع ټول شمېرې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "16",
+                    "ps": "۱۶"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "25",
+                    "ps": "۲۵"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Select the missing part of 36 when one part is 19. Then select the known part and the total.",
+                "ps": "د شپږ دېرشو یوه برخه نولس ده. لومړی ورکه برخه، بیا معلومه برخه او بیا ټول وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "19",
+                    "ps": "۱۹"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "36",
+                    "ps": "۳۶"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "17",
+                    "ps": "۱۷"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Pick the added borders when a two-by-two square grows to three, four and five rows.",
+                "ps": "چې د دوه په دوه مربع درې، څلور او پنځه کتارونه شي، ورزیاتې شوې څنډې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "7",
+                    "ps": "۷"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Start at 17, add seven, then subtract four. Select the start and both results.",
+                "ps": "له ۱۷ نه پیل وکړئ، اووه ورزیات او بیا څلور کم کړئ. پیل او دواړه ځوابونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "24",
+                    "ps": "۲۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "20",
+                    "ps": "۲۰"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "17",
+                    "ps": "۱۷"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Select three even totals, starting with the sum of eleven and three. Grow by four each time.",
+                "ps": "یوولس او درې جمع کړئ. له دې ځواب نه پیل وکړئ او هر ځل څلور ورزیات کړئ. درې جفت ځوابونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "18",
+                    "ps": "۱۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "22",
+                    "ps": "۲۲"
+                  }
+                },
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "14",
+                    "ps": "۱۴"
+                  }
+                }
+              ],
+              "answer": [
+                "option-1",
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Check the difference between adjacent terms or sketch the parts.",
+                "ps": "د دوو پرله پسې عددونو فرق وګورئ یا برخې رسم کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Growing square arrays with their new dots highlighted",
+          "ps": "د مربع نویو دانو ته بېل رنګ ورکړل شوی دی"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 110\"><circle cx=\"22\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"39\" cy=\"16\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"22\" cy=\"33\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"39\" cy=\"33\" r=\"6\" fill=\"#9b4b2f\"/><text x=\"41\" y=\"102\" text-anchor=\"middle\">2 × 2 = 4</text><circle cx=\"134\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"151\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"168\" cy=\"16\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"134\" cy=\"33\" r=\"6\" fill=\"#29766a\"/><circle cx=\"151\" cy=\"33\" r=\"6\" fill=\"#29766a\"/><circle cx=\"168\" cy=\"33\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"134\" cy=\"50\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"151\" cy=\"50\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"168\" cy=\"50\" r=\"6\" fill=\"#9b4b2f\"/><text x=\"153\" y=\"102\" text-anchor=\"middle\">3 × 3 = 9</text><circle cx=\"246\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"263\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"280\" cy=\"16\" r=\"6\" fill=\"#29766a\"/><circle cx=\"297\" cy=\"16\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"246\" cy=\"33\" r=\"6\" fill=\"#29766a\"/><circle cx=\"263\" cy=\"33\" r=\"6\" fill=\"#29766a\"/><circle cx=\"280\" cy=\"33\" r=\"6\" fill=\"#29766a\"/><circle cx=\"297\" cy=\"33\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"246\" cy=\"50\" r=\"6\" fill=\"#29766a\"/><circle cx=\"263\" cy=\"50\" r=\"6\" fill=\"#29766a\"/><circle cx=\"280\" cy=\"50\" r=\"6\" fill=\"#29766a\"/><circle cx=\"297\" cy=\"50\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"246\" cy=\"67\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"263\" cy=\"67\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"280\" cy=\"67\" r=\"6\" fill=\"#9b4b2f\"/><circle cx=\"297\" cy=\"67\" r=\"6\" fill=\"#9b4b2f\"/><text x=\"265\" y=\"102\" text-anchor=\"middle\">4 × 4 = 16</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Use paired counters to prove that the sum of two even numbers is always even. Test two examples and explain the common reason.",
+          "ps": "په جوړو وښیئ چې د دوو جفت عددونو جمع تل جفت وي. دوه بېلګې وازمویئ او ګډ دلیل یې ووایئ."
+        },
+        {
+          "en": "Draw a bar model for a class of 47 with 18 already in the hall. Find how many are still outside and check the result with addition.",
+          "ps": "ټول ۴۷ زده کوونکي دي. ۱۸ لا د ناستې په خونه کې دي. پټه رسم کړئ. بهر څو دي؟ ځواب په جمع وګورئ."
+        },
+        {
+          "en": "Choose a starting value and a fixed step. Write five terms, then hand the first three to a partner and ask for an explanation of the last two.",
+          "ps": "یو د پیل عدد او یو برابر قدم وټاکئ. پنځه عددونه ولیکئ. خپل ملګري ته لومړي درې ورکړئ او د وروستیو دوو دلیل ترې وغواړئ."
+        },
+        {
+          "en": "Draw square arrays with four, five and six rows. Colour each new border and explain why its size grows by two.",
+          "ps": "د څلورو، پنځو او شپږو کتارونو مربعونه رسم کړئ. هرې نوې څنډې ته رنګ ورکړئ او ووایئ چې ولې دوه دانې غټېږي."
+        },
+        {
+          "en": "The first three terms are 3, 7 and 11. Give the next two if the rule uses equal steps. Explain why a sequence with a different rule could share the same start.",
+          "ps": "لومړي درې عددونه ۳، ۷ او ۱۱ دي. که قدمونه برابر وي، دوه نور ولیکئ. ووایئ چې د بلې قاعدې لړۍ هم له دې عددونو ولې پیل کېدای شي."
+        },
+        {
+          "en": "A pupil claims that subtracting any odd number leaves an even result. Give a counterexample and state what you need to know about the starting number.",
+          "ps": "یو زده کوونکی وايي د طاق عدد له کمولو وروسته تل جفت عدد پاتې کېږي. یوه بېلګه ورکړئ چې دا خبره غلطه کړي. د پیل عدد په اړه څه پکار دي؟"
+        },
+        {
+          "en": "Explain how to work out the starting count when subtracting 26 leaves 39. Write a second equation that checks the result.",
+          "ps": "چې ۲۶ کم شي او ۳۹ پاتې شي، د پیل شمېر څنګه پیدا کوئ؟ د ځواب د کتلو لپاره بل حساب ولیکئ."
+        }
+      ]
     }
   ]
 }

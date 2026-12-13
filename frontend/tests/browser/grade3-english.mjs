@@ -6,8 +6,10 @@ import {setTimeout as delay} from 'node:timers/promises'
 
 const tools = process.env.EMA_PLAYWRIGHT_ROOT
 const {chromium} = createRequire(resolve(tools, 'package.json'))('playwright')
+const grade = Number(process.env.EMA_BROWSER_GRADE || 3)
+assert.ok([3, 4, 5, 6].includes(grade))
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
-const {units: authored} = JSON.parse(await readFile(new URL('../../../curriculum/grade-3-v2/english.json', import.meta.url)))
+const {units: authored} = JSON.parse(await readFile(new URL(`../../../curriculum/grade-${grade}-v2/english.json`, import.meta.url)))
 const browser = await chromium.launch({executablePath: process.env.EMA_CHROME_PATH})
 try {
   const learner = await browser.newContext()
@@ -35,15 +37,15 @@ try {
     const result = await api('/attempts/' + attempt.id + '/submit', 'POST', {responses})
     assert.equal(result.pendingMarks, attempt.questions.filter(q => q.type === "long_answer").reduce((sum, q) => sum + q.marks, 0))
   }
-  const {subjects} = await api('/grades/3/subjects')
+  const {subjects} = await api('/grades/' + grade + '/subjects')
   const course = '/courses/' + subjects.find(s => s.slug === 'english').id
   const {units} = await api(course)
   assert.deepEqual(units.map(u => u.slug), authored.map(u => u.slug))
   const exams = await api(course + '/examinations')
-  assert.equal(exams.length, 2)
+  if (grade === 3 || process.env.EMA_FULL_COURSE === '1') assert.equal(exams.length, 2)
   for (const exam of exams) {
     const attempt = await begin(exam)
-    assert.equal(attempt.questions.length, 12)
+    if (grade === 3) assert.equal(attempt.questions.length, 12)
     await submit(attempt)
   }
   assert.equal((await api(course)).units[0].completedCount, 0)
@@ -62,7 +64,12 @@ try {
     const forms = await api('/units/' + unit.id + '/assessments')
     assert.equal(forms.length, 3)
     const next = units[i + 1]
-    if (!next) continue
+    if (!next) {
+      if (grade >= 4) {
+        for (const form of forms) await submit(await begin(form))
+      }
+      continue
+    }
     const nextPath = '/units/' + next.id
     await api(nextPath, 'GET', undefined, 403)
     const lockedNote = await learner.request.get(origin + '/api/v2' + nextPath + '/resources/review-notes-en')
@@ -85,7 +92,7 @@ try {
   }
   const state = await learner.storageState()
   await learner.close()
-  for (const width of [390, 1440]) {
+  for (const width of grade === 3 ? [390, 1440] : [390, 768, 1440]) {
     const context = await browser.newContext({storageState: state, viewport: {width, height: 900}, hasTouch: width === 390})
     const page = await context.newPage()
     for (const [i, unit] of units.entries()) {
@@ -99,7 +106,7 @@ try {
         else await button.press('Space')
       }
       const first = activity.rounds[0]
-      const distractor = first.choices.find(choice => choice.id !== first.answer?.[0])
+      const distractor = first.choices.find(choice => choice.id !== [first.answer].flat()[0])
       await press(distractor.label.en)
       await press('Check response')
       await game.getByText('Try again.', {exact: true}).waitFor()

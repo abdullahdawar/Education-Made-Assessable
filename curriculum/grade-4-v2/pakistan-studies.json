@@ -1,0 +1,378 @@
+{
+  "units": [
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 1,
+      "slug": "citizenship-rights-and-responsibilities",
+      "state": "published",
+      "label": {
+        "en": "Citizenship, rights and responsibilities",
+        "ps": "تابعیت، حقونه او ذمه وارۍ"
+      },
+      "description": {
+        "en": "Explain essential rights and compare civic, global and online responsibilities.",
+        "ps": "بنسټیز حقونه وپېژنئ او د هېواد، نړۍ او انټرنېټ ذمه وارۍ پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Citizenship bullet 1",
+          "label": {
+            "en": "Distinguish national citizenship, global responsibility and responsible participation online.",
+            "ps": "تابعیت، د نړۍ د خلکو سره ذمه واري او پر انټرنېټ سم چلند بېل کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Human rights bullet 1",
+          "label": {
+            "en": "Explain what it means to have a human right.",
+            "ps": "ووایئ انساني حق څه ته وايي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Human rights bullet 2",
+          "label": {
+            "en": "Explain fundamental human rights through everyday examples.",
+            "ps": "بنسټیز انساني حقونه په ورځنیو بېلګو وښیئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Human rights bullet 3",
+          "label": {
+            "en": "Distinguish a right from a responsibility.",
+            "ps": "حق او ذمه واري سره بېل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "three-citizenship-contexts",
+          "label": {
+            "en": "Compare three citizenship contexts",
+            "ps": "د تابعیت او ذمه وارۍ درې بېلګې"
+          },
+          "body": {
+            "en": "A citizen belongs to a country under its laws. Citizenship connects people to legal rights and responsibilities. A person may help a neighbour or protect public places as part of participating in local life. Global citizenship refers to caring about people and issues that cross borders, such as protecting shared rivers and reducing waste. It does not give a person a new legal citizenship. Digital citizenship means acting responsibly when using devices and communicating online. Ask before sharing another person's photograph, check a claim before passing it on and tell a trusted adult if a message makes you feel unsafe. Sort an example for each meaning. Then find an example, such as sending a kind message to a school in another country, that fits two contexts.",
+            "ps": "تابع د قانون له مخې د یو هېواد وګړی وي. تابعیت له قانوني حقونو او ذمه وارۍ سره تړلی دی. یو څوک له ګاونډي سره مرسته کولای شي او د ټولو ګډ ځای ساتلای شي. د نړۍ د خلکو سره ذمه واري دا ده چې د نورو هېوادونو د خلکو او ګډو ستونزو خیال وساتو. لکه د ګډو سیندونو ساتل او کثافات کمول. دا چا ته د بل هېواد تابعیت نه ورکوي. پر انټرنېټ هم سم چلند پکار دی. د بل چا عکس له شریکولو مخکې ترې اجازه واخلئ. تر شریکولو مخکې خبر وګورئ چې سم دی که نه. که یو پیغام مو وارخطا کړي، باوري مشر ته یې ووایئ. د هر ډول لپاره یوه بېلګه پیدا کړئ. بیا داسې بېلګه ومومئ چې په دوو ډلو کې راځي، لکه د بل هېواد ښوونځي ته ښه پیغام لېږل."
+          }
+        },
+        {
+          "id": "basic-rights",
+          "label": {
+            "en": "Explain why basic rights matter",
+            "ps": "ووایئ چې بنسټیز حقونه ولې مهم دي"
+          },
+          "body": {
+            "en": "People have human rights because they are human. Children have a right to learn, to be protected from harm and to be treated with dignity. These rights apply to a child who is quiet or loud, to a child who uses a wheelchair and to a child who speaks another language. A school may need to make a change so that everybody can take part. At a reading club, a child who cannot see the small print might need a larger copy. Giving that child a larger copy helps them enjoy the same opportunity to learn. Name a situation where treating everyone fairly may require different materials or support. Explain whose access improves and why.",
+            "ps": "انساني حقونه هر انسان لري. ماشوم د زده کړې حق لري، باید له زیان نه وساتل شي او په درناوي ورسره چلند وشي. دا حقونه د هغه ماشوم هم دي چې غلی وي یا ډېرې خبرې کوي، په څرخېدونکې څوکۍ ګرځي یا بله ژبه وايي. ښوونځی کله کله څه بدلوي چې ټول ګډون وکړای شي. د لوست په ډله کې که یو ماشوم واړه توري نه شي لوستلای، په غټو تورو لیکل شوې پاڼه ورکړئ. په دې توګه هغه هم د نورو په شان زده کړه کولای شي. یوه بېلګه ووایئ چې د انصاف لپاره بېل سامان یا مرسته پکار وي. ووایئ چې له چا سره مرسته کېږي او ولې."
+          }
+        },
+        {
+          "id": "pair-rights-with-actions",
+          "label": {
+            "en": "Connect rights with responsible actions",
+            "ps": "حقونه د ذمه وارۍ له کارونو سره وتړئ"
+          },
+          "body": {
+            "en": "A right tells us what people should be able to have or do. A responsibility tells us what action we can take to respect people's rights or care for something shared. At school, everyone should be able to learn. Listening while a classmate speaks is one action that helps them learn. A child still has the right to learn even if they forget to listen once. Rights are not a prize for good behaviour. Consider this case. Two groups want the only quiet room during their project. List whom the decision affects. Propose a shared timetable and a different fair solution. Choose the better proposal and give a reason based on access, time and whose work is affected.",
+            "ps": "حق ښيي چې یو کس ته څه ورکول پکار دي یا د کوم کار حق لري. ذمه واري ښيي چې د بل چا د حق یا ګډ شي د ساتلو لپاره څه کار کولای شو. په ښوونځي کې د ټولو د زده کړې حق شته. چې ملګری خبرې کوي، غوږ ورته ونیسئ. دا د هغه په زده کړه کې مرسته کوي. که یو ماشوم یو ځل غوږ و نه نیسي، بیا هم د زده کړې حق لري. حق د ښه چلند انعام نه دی. فکر وکړئ چې دوه ډلې د خپل کار لپاره یوازینۍ غلې کوټه غواړي. ولیکئ چې پرېکړه په چا اغېز کوي. وختونه سره ووېشئ او یوه بله د انصاف لاره هم ووایئ. یوه لاره غوره کړئ او د وخت او د دواړو ډلو د کار له مخې دلیل ورکړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "community-decisions",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Community decisions",
+            "ps": "د خلکو ګډې پرېکړې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Identify the example of responsible online participation.",
+                "ps": "پر انټرنېټ د سم چلند بېلګه پیدا کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sharing a friend's photo without asking",
+                    "ps": "د ملګري عکس بې اجازې شریکول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Checking a claim before sharing it",
+                    "ps": "له شریکولو مخکې خبر کتل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Telling a rumour again",
+                    "ps": "افواه بیا ویل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which example connects people across countries?",
+                "ps": "کومه بېلګه د بېلو هېوادونو خلک سره تړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Reading a timetable",
+                    "ps": "مهالوېش لوستل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Lending a ruler in class",
+                    "ps": "په ټولګي کې خط کش ورکول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sharing ideas for cleaner rivers with a class abroad",
+                    "ps": "د پاکو سیندونو لارې له بل هېواد سره شریکول"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is a basic right?",
+                "ps": "کوم یو بنسټیز حق دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Being treated with dignity",
+                    "ps": "په درناوي چلند"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Having the best game every day",
+                    "ps": "هره ورځ تر ټولو ښه لوبه لرل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Always sitting nearest the door",
+                    "ps": "تل دروازې ته نږدې کېناستل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which action supports the right to learn?",
+                "ps": "کوم کار د زده کړې له حق سره مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Keeping shared books for yourself",
+                    "ps": "ګډ کتابونه ځان سره ساتل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Giving a learner a copy they can read",
+                    "ps": "زده کوونکي ته داسې پاڼه ورکول چې لوستلای یې شي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Stopping a pupil from asking",
+                    "ps": "زده کوونکی له پوښتنې منع کول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which statement describes a responsibility?",
+                "ps": "کومه خبره ذمه واري ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone deserves protection",
+                    "ps": "د ټولو ساتنه پکار ده"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Children can learn",
+                    "ps": "ماشومان د زده کړې حق لري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "We return shared materials for the next group",
+                    "ps": "ګډ سامان بلې ډلې ته بېرته ورکوو"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which is a fair first step when two groups need the same quiet room?",
+                "ps": "چې دوه ډلې یوه غلې کوټه غواړي، د انصاف لومړی ګام څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask both groups when and why they need it",
+                    "ps": "دواړه ډلې وپوښتئ چې څه وخت او ولې یې غواړي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Give the room to the louder group",
+                    "ps": "کوټه هغې ډلې ته ورکړئ چې غږ یې لوړ دی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hide the key",
+                    "ps": "کیلي پټه کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does being part of a global community mean here?",
+                "ps": "دلته د نړۍ له خلکو سره یو ځای والی څه مانا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "You automatically become a citizen of every country",
+                    "ps": "په خپله د هر هېواد تابع کېږئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "You consider how your choices affect people in other places",
+                    "ps": "ګورئ چې ستاسې کار پر نورو ځایونو خلکو څه اغېز کوي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "You can ignore local responsibilities",
+                    "ps": "د خپل ځای ذمه واري پرېښودلای شئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask who is affected and whether the statement describes access or an action.",
+                "ps": "وګورئ چې خبره د چا په اړه ده او حق ښيي که کار."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Home, globe and computer show three settings for responsible action.",
+          "ps": "کور، نړۍ او کمپیوټر د ذمه وارۍ درې ځایونه ښيي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 130\"><g fill=\"#dcece6\" stroke=\"#265b4e\" stroke-width=\"4\"><circle cx=\"74\" cy=\"65\" r=\"40\"/><circle cx=\"190\" cy=\"65\" r=\"40\"/><circle cx=\"306\" cy=\"65\" r=\"40\"/></g><g fill=\"none\" stroke=\"#2b6354\" stroke-width=\"3\"><path d=\"M54 61l20-17 20 17v19H54zm12 19V67h16v13\"/><circle cx=\"190\" cy=\"65\" r=\"20\"/><ellipse cx=\"190\" cy=\"65\" rx=\"9\" ry=\"20\"/><path d=\"M170 65h40m74-18h44v30h-44zm8 40h28m-14-10v10\"/></g><path d=\"M114 65h36m80 0h36\" stroke=\"#9a4d2e\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Describe one civic action you can take at school and one way it helps other learners.",
+          "ps": "په ښوونځي کې یو داسې کار ووایئ چې له نورو زده کوونکو سره مرسته کوي."
+        },
+        {
+          "en": "Write a short response to someone who wants to share a friend's photo without asking.",
+          "ps": "یو چا ته ځواب ولیکئ چې د ملګري عکس بې اجازې شریکول غواړي."
+        },
+        {
+          "en": "Draw three overlapping circles for national, global and digital contexts. Place an example in each and one in an overlap.",
+          "ps": "د هېواد، نړۍ او انټرنېټ لپاره درې یو پر بل راتلونکي ګردونه رسم کړئ. په هر یوه او په ګډ ځای کې بېلګه ولیکئ."
+        },
+        {
+          "en": "Explain how a student can keep the right to learn even after breaking a classroom rule.",
+          "ps": "ووایئ چې یو زده کوونکی د ټولګي قاعده ماته کړي، بیا هم د زده کړې حق ولې لري."
+        },
+        {
+          "en": "Find a classroom resource that some students have difficulty using. Propose a fair change and explain whom it helps.",
+          "ps": "د ټولګي داسې شی پیدا کړئ چې د ځینو زده کوونکو لپاره کارول یې ګران وي. یو سم بدلون او ګټه یې ووایئ."
+        },
+        {
+          "en": "Plan a fair timetable for two groups who need the same art table. Explain how you considered both groups.",
+          "ps": "د دوو ډلو لپاره د انځورګرۍ د ګډ مېز مهالوېش جوړ کړئ. ووایئ چې د دواړو خیال څنګه ساتئ."
+        },
+        {
+          "en": "Think of an action that affects people in more than one country. Explain one individual action and one group effort that can help.",
+          "ps": "داسې کار یاد کړئ چې د څو هېوادونو پر خلکو اغېز کوي. یوه شخصي او یوه ګډه د مرستې لاره بیان کړئ."
+        }
+      ]
+    }
+  ]
+}
