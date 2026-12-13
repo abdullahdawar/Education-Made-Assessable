@@ -6,7 +6,9 @@ import {resolve} from 'node:path'
 const tools = process.env.EMA_PLAYWRIGHT_ROOT
 const {chromium} = createRequire(resolve(tools, 'package.json'))('playwright')
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
-const {units: authored} = JSON.parse(await readFile(new URL('../../../curriculum/grade-3-v2/mathematics.json', import.meta.url)))
+const subjectSlug = process.argv[2] || 'mathematics'
+assert.ok(['mathematics', 'science', 'islamiyat', 'pakistan-studies'].includes(subjectSlug))
+const {units: authored} = JSON.parse(await readFile(new URL(`../../../curriculum/grade-3-v2/${subjectSlug}.json`, import.meta.url)))
 const browser = await chromium.launch({executablePath: process.env.EMA_CHROME_PATH})
 try {
   const learner = await browser.newContext()
@@ -25,7 +27,7 @@ try {
     return JSON.parse(body)
   }
   const {subjects} = await api('/grades/3/subjects')
-  const course = '/courses/' + subjects.find(subject => subject.slug === 'mathematics').id
+  const course = '/courses/' + subjects.find(subject => subject.slug === subjectSlug).id
   const {units} = await api(course)
   assert.deepEqual(units.map(unit => unit.slug), authored.map(unit => unit.slug))
   async function locked(path) {
@@ -123,14 +125,15 @@ try {
       assert.equal(await page.locator('html').getAttribute('dir'), locale === 'ps' ? 'rtl' : 'ltr')
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
       const first = activity.rounds[0]
-      await press(first.choices[0].label[locale])
+      const incorrect = first.choices.find(choice => choice.id !== [first.answer].flat()[0])
+      await press(incorrect.label[locale])
       await press(labels('Check response','ځواب وګورئ'))
       await game.getByText(labels('Try again.','بیا هڅه وکړئ.'),{exact:true}).waitFor()
       await press(labels('Hint','لارښوونه'))
       await game.getByText(first.hint[locale],{exact:true}).waitFor()
-      await press(labels('Undo selection','وروستی ټاکنه بېرته واخلئ'))
+      if (Array.isArray(first.answer)) await press(labels('Undo selection','وروستی ټاکنه بېرته واخلئ'))
       for (const [i, round] of activity.rounds.entries()) {
-        for (const [j, id] of round.answer.entries()) {
+        for (const [j, id] of [round.answer].flat().entries()) {
           const name = round.choices.find(choice => choice.id === id).label[locale]
           if (width === 1440 && i === 0 && j === 0 && activity.type === 'drag-and-drop') {
             await game.getByRole('button',{name,exact:true}).dragTo(game.locator('.activity-sequence'))

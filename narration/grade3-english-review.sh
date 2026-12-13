@@ -30,7 +30,7 @@ if [[ $mode == generate ]]; then
   generation_lock=true
   "$lab/.venv/bin/python" narration/generate.py "$assets/import.json" \
     --lab "$lab" --assets "$assets" --manifest "$manifest" \
-    --grade 3 --language en --subject mathematics --subject english
+    --grade 3 --language en --subject mathematics --subject english --subject science
 fi
 
 # The renderer replaces the manifest atomically. Use one immutable revision for

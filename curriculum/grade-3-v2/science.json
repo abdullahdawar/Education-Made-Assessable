@@ -1,0 +1,4585 @@
+{
+  "units": [
+    {
+      "grade": 3,
+      "subject": "science",
+      "slug": "living-once-alive-never-alive",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Living, once alive and never alive",
+        "ps": "ژوندي، پخوا ژوندي او هېڅکله نه ژوندي"
+      },
+      "description": {
+        "en": "Distinguish living, once-living and never-living things.",
+        "ps": "ژوندي، پخوا ژوندي او هېڅکله نه ژوندي شیان بېل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bp.01",
+          "label": {
+            "en": "Distinguish living, once-living and never-living things.",
+            "ps": "ژوندي، پخوا ژوندي او هېڅکله نه ژوندي شیان بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bp.02",
+          "label": {
+            "en": "Compare life processes in plants and animals.",
+            "ps": "په بوټو او ژوو کې د ژوند کارونه پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSc.01",
+          "label": {
+            "en": "Sort and group using observations.",
+            "ps": "شیان په کتلو په ډلو کې واچوئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Look for several clues",
+            "ps": "څو نښې وګورئ"
+          },
+          "body": {
+            "en": "A bean plant is living. It grows, needs water and makes seeds when mature. A dry wooden stick came from a tree, so its material was once alive. A stone was never alive. Look at the three pictures and name evidence for each. A car moves and needs fuel, but cannot grow or make young. Movement alone does not prove that something is alive.",
+            "ps": "د لوبیا بوټی ژوندی دی. وده کوي، اوبه غواړي او چې لوی شي تخمونه جوړوي. وچ لرګی له ونې راغلی، نو برخه یې پخوا ژوندۍ وه. کاڼی هېڅکله ژوندی نه و. درې شکلونه وګورئ او د هر یوه دلیل ووایئ. موټر خوځېږي او تېل غواړي خو وده نه کوي او بچي نه راوړي. یوازې خوځېدل د ژوند نښه نه ده."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "How plants and animals live",
+            "ps": "بوټي او ژوي څنګه ژوند کوي"
+          },
+          "body": {
+            "en": "A bird eats and moves from branch to branch. A plant makes its own food using light, and its shoots can bend towards a window. Both can grow and produce offspring. A bean seed can be alive while resting. Ask an adult to help observe two bean seeds on damp cotton over several days. Look for growth, and compare it with a pebble. Do not taste the samples.",
+            "ps": "مرغه خوراک کوي او له یوې څانګې بلې ته ځي. بوټی د رڼا په مرسته خپل خوراک جوړوي او ډډ یې کړکۍ ته کږېدای شي. دواړه وده کوي او بچي یا تخمونه ترې جوړېږي. د لوبیا تخم ژوندی کېدای شي که وده یې لا نه وي پیل کړې. له مشر سره دوه تخمونه پر لمده مالوچو څو ورځې وګورئ. وده یې له کاڼي سره پرتله کړئ. نمونه مه خورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Living, once alive and never alive",
+            "ps": "ژوندي، پخوا ژوندي او هېڅکله نه ژوندي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the examples: living, once alive, never alive.",
+                "ps": "ژوندی، پخوا ژوندی او هېڅکله نه ژوندی په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Dry stick",
+                    "ps": "وچ لرګی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Stone",
+                    "ps": "کاڼی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Tree",
+                    "ps": "ونه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Sort from never alive to once alive to living.",
+                "ps": "له هېڅکله نه ژوندي نه پخوا ژوندي او بیا ژوندي ته."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Dry leaf",
+                    "ps": "وچه پاڼه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Bird",
+                    "ps": "مرغه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Glass",
+                    "ps": "ښیښه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Arrange signs as feeding, growth and reproduction.",
+                "ps": "خوراک، وده او بچي په ترتیب وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Chick gets larger",
+                    "ps": "چرګوړی لویېږي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Adult lays eggs",
+                    "ps": "چرګه هګۍ اچوي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Hen eats grain",
+                    "ps": "چرګه دانه خوري"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Sequence what happens as a bean grows.",
+                "ps": "لوبیا څنګه لویېږي؟ په ترتیب یې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Root appears",
+                    "ps": "جرړه راووځي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leaves open",
+                    "ps": "پاڼې خلاصېږي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Seed rests",
+                    "ps": "تخم غلی وي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Sort a living object, a formerly living material and an object never alive.",
+                "ps": "یو ژوندی، یو پخوا ژوندی او یو هېڅکله نه ژوندی شی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Wooden spoon",
+                    "ps": "د لرګي کاشوغه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Metal pan",
+                    "ps": "فلزي لوښی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Live snail",
+                    "ps": "ژوندی حلزون"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build a check when a toy moves.",
+                "ps": "چې لوبتکه وخوځي څنګه یې ګورو؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Look for growth",
+                    "ps": "وده وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Check for young",
+                    "ps": "بچي وګورئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Notice movement",
+                    "ps": "خوځېدل وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Find a plant movement, an animal movement and a nonliving movement.",
+                "ps": "د بوټي، ژوي او بې ژونده شي خوځېدل په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Bird flies",
+                    "ps": "مرغه الوزي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Toy rolls",
+                    "ps": "لوبتکه رغړي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Shoot bends",
+                    "ps": "ډډ کږېږي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Living, once alive and never alive",
+          "ps": "ژوندي، پخوا ژوندي او هېڅکله نه ژوندي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><path d=\"M38 91V35m0 22Q12 34 18 22Q40 25 38 57m0-4Q63 20 68 30Q73 48 38 53M112 77L155 27m-25 29L112 36\" fill=\"none\" stroke=\"#347566\" stroke-width=\"6\"/><path d=\"M185 74L203 53L224 49L244 70L234 91H195Z\" fill=\"#83899b\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a live plant, a dry leaf and a pebble. Give one reason for each group.",
+          "ps": "ژوندی بوټی، وچه پاڼه او کاڼی رسم کړئ. د هرې ډلې دلیل ووایئ."
+        },
+        {
+          "en": "Make a table of four life processes for a plant and a bird.",
+          "ps": "د بوټي او مرغه څلور د ژوند کارونه په جدول کې ولیکئ."
+        },
+        {
+          "en": "Explain why a moving bicycle is not alive.",
+          "ps": "ووایئ خوځېدونکی بایسکل ولې ژوندی نه دی."
+        },
+        {
+          "en": "Draw two days of bean observation, using notes or class pictures.",
+          "ps": "د لوبیا د دوو ورځو کتنه رسم کړئ."
+        },
+        {
+          "en": "Sort bark, clay, a butterfly and a glass cup using evidence.",
+          "ps": "پوستکی، خټه، تیتلی او ښیښه په دلیل په ډلو کې واچوئ."
+        },
+        {
+          "en": "Compare a resting bean seed and a stone. Which observation might distinguish them later?",
+          "ps": "غلی تخم له کاڼي سره پرتله کړئ. وروسته کومه نښه توپیر ښيي؟"
+        },
+        {
+          "en": "Write an explanation correcting “All things that move are living.”",
+          "ps": "دا خبره سمه کړئ: هر خوځېدونکی شی ژوندی دی."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "slug": "flowering-plants-and-growth",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Flowering plants and growing conditions",
+        "ps": "ګل لرونکي بوټي او د ودې حالتونه"
+      },
+      "description": {
+        "en": "Explain how roots, stems, leaves and flowers help a plant.",
+        "ps": "جرړه، ډډ، پاڼې او ګل د بوټي څه کار کوي؟"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bs.01",
+          "label": {
+            "en": "Explain how roots, stems, leaves and flowers help a plant.",
+            "ps": "جرړه، ډډ، پاڼې او ګل د بوټي څه کار کوي؟"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bp.03",
+          "label": {
+            "en": "Explain suitable water, light and temperature for healthy growth.",
+            "ps": "د ودې لپاره مناسبې اوبه، رڼا او تودوخه ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSm.01",
+          "label": {
+            "en": "Recognise models as representations.",
+            "ps": "پوه شئ چې نمونه د اصلي شي بڼه ښيي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSm.02",
+          "label": {
+            "en": "Use models to show science ideas.",
+            "ps": "په نمونه ساینسي خبره وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSm.03",
+          "label": {
+            "en": "Draw and label a diagram.",
+            "ps": "شکل رسم او نومونه پرې ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSp.01",
+          "label": {
+            "en": "Ask a question that can be investigated.",
+            "ps": "د کتنې وړ پوښتنه وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSp.03",
+          "label": {
+            "en": "Make predictions using knowledge.",
+            "ps": "په پوهې اټکل وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSc.03",
+          "label": {
+            "en": "Take measurements in standard units.",
+            "ps": "په منل شوو واحدونو اندازه وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSc.06",
+          "label": {
+            "en": "Record observations and measurements.",
+            "ps": "کتنې او اندازې ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSa.01",
+          "label": {
+            "en": "Describe how results compare to predictions.",
+            "ps": "پایلې له اټکل سره پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Build a labelled plant model",
+            "ps": "د بوټي نمونه جوړه کړئ"
+          },
+          "body": {
+            "en": "Roots take in water and help hold a plant in place. The stem supports the leaves and carries water. Leaves make food using light. Flowers can help produce seeds. Draw and label a side view, then make a model with paper and string. Point to the roots and explain that the model cannot take in water like the real roots.",
+            "ps": "جرړې اوبه اخلي او بوټی پر ځای نیسي. ډډ پاڼې نیسي او اوبه وړي. پاڼې په رڼا خوراک جوړوي. ګلونه په تخم جوړېدو کې مرسته کوي. شکل رسم او نومونه پرې ولیکئ. بیا له کاغذ او تار نمونه جوړه کړئ. جرړې وښیئ او ووایئ چې نمونه د رښتینو جرړو په شان اوبه نه شي اخیستی."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Test one growing condition",
+            "ps": "د ودې یو حالت وګورئ"
+          },
+          "body": {
+            "en": "Ask how light affects the height or colour of seedlings. Begin with similar plants and equal water. Keep temperature similar but give one pot less light. Predict what you may see. Measure from the soil to the shoot tip in centimetres each day, and note colour. If a plant in low light grows taller at first, check whether it is also pale and weak before calling its growth healthy. Compare the table with your prediction and explain one limit of using just two pots.",
+            "ps": "پوښتنه وکړئ چې رڼا د بوټي پر لوړوالي یا رنګ څه اثر لري. ورته بوټي او برابرې اوبه وکاروئ. تودوخه برابره وساتئ، خو یوه ګلدانۍ لږې رڼا ته کېږدئ. اټکل ولیکئ. هره ورځ له خاورې تر څوکې په سانتي متر اندازه واخلئ او رنګ ولیکئ. که په لږه رڼا کې بوټی لومړی اوږد شي، وګورئ چې رنګ یې پیکه او ډډ یې کمزوری خو نه دی. جدول له اټکل سره پرتله کړئ. د دوو ګلدانیو یوه نیمګړتیا ووایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Flowering plants and growing conditions",
+            "ps": "ګل لرونکي بوټي او د ودې حالتونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Trace water from the soil to a leaf.",
+                "ps": "اوبه له خاورې تر پاڼې تعقیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Stem",
+                    "ps": "ډډ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leaf",
+                    "ps": "پاڼه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Roots",
+                    "ps": "جرړې"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order the stages of an investigation.",
+                "ps": "د پلټنې پړاوونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Prediction",
+                    "ps": "اټکل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Measurement",
+                    "ps": "اندازه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Comparison",
+                    "ps": "پرتله"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Question",
+                    "ps": "پوښتنه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2",
+                "c3"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Place the parts of a flowering plant in this order: below soil, upright support, food-making part, seed-making structure.",
+                "ps": "تر خاورې لاندې، نېغ نیوونکی، د خوراک برخه، د تخم مرسته کوونکې برخه."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Stem",
+                    "ps": "ډډ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leaf",
+                    "ps": "پاڼه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Flower",
+                    "ps": "ګل"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Root",
+                    "ps": "جرړه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2",
+                "c3"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Order the steps for measuring a shoot.",
+                "ps": "د ډډ د اندازې پړاوونه ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Find the tip",
+                    "ps": "څوکه وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Record centimetres",
+                    "ps": "سانتي متر ولیکئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Zero near soil",
+                    "ps": "صفر د خاورې پر سر"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Arrange readings from Day 1 to Day 3 when growth is steady.",
+                "ps": "که وده کېږي، د لومړۍ تر درېیمې ورځې اندازه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "4 cm",
+                    "ps": "۴ سانتي متر"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "7 cm",
+                    "ps": "۷ سانتي متر"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "2 cm",
+                    "ps": "۲ سانتي متر"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Choose the factor to change, one to match, then the observation in a light test.",
+                "ps": "د رڼا په تجربه کې بدل، برابر او د کتنې شی وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Leaf colour",
+                    "ps": "د پاڼې رنګ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Light",
+                    "ps": "رڼا"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a demonstration in order.",
+                "ps": "بېلګه په ترتیب جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Add part names",
+                    "ps": "نومونه ولیکئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Explain model limits",
+                    "ps": "د نمونې حد ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Sketch the plant",
+                    "ps": "بوټی رسم کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Flowering plants and growing conditions",
+          "ps": "ګل لرونکي بوټي او د ودې حالتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><path d=\"M130 72V30m0 42L111 95m19-23L145 95m-15-23V100m0-50Q106 31 88 43Q105 62 130 50m0-8Q154 24 171 36Q151 57 130 42\" fill=\"none\" stroke=\"#347566\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"23\" r=\"13\" fill=\"#e78750\"/><path d=\"M24 72H235\" stroke=\"#956a4c\" stroke-dasharray=\"7 4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw roots, stem, leaves and flowers. Give one job for each.",
+          "ps": "جرړې، ډډ، پاڼې او ګل رسم کړئ. د هر یوه کار ولیکئ."
+        },
+        {
+          "en": "Build a paper plant and explain one thing it cannot do.",
+          "ps": "کاغذي بوټی جوړ کړئ او یو کار ووایئ چې نه یې شي کولی."
+        },
+        {
+          "en": "Write a question about water and growth. Name one thing to hold constant.",
+          "ps": "د اوبو او ودې پوښتنه ولیکئ. یو شی برابر وساتئ."
+        },
+        {
+          "en": "Make a centimetre measurement table for three days and two pots.",
+          "ps": "د درې ورځو او دوو ګلدانیو لپاره جدول جوړ کړئ."
+        },
+        {
+          "en": "Compare heights 2, 3 and 5 centimetres. Draw a chart and say what changed.",
+          "ps": "۲، ۳ او ۵ سانتي متره پرتله کړئ. چارټ رسم کړئ."
+        },
+        {
+          "en": "Predict what happens when a plant stays very cold. Explain why light and water are still needed.",
+          "ps": "په ډېره یخه کې د بوټي اټکل وکړئ او د رڼا او اوبو اړتیا ووایئ."
+        },
+        {
+          "en": "Explain why a very tall pale plant might not be healthy.",
+          "ps": "ووایئ ډېر اوږد پیکه بوټی ولې ښايي روغ نه وي."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "slug": "animal-groups-and-life-cycles",
+      "position": 3,
+      "state": "published",
+      "label": {
+        "en": "Animal groups and life cycles",
+        "ps": "د ژوو ډلې او د ژوند پړاوونه"
+      },
+      "description": {
+        "en": "Distinguish fish, reptiles, mammals, birds, amphibians and insects.",
+        "ps": "کبان، خزنده ژوي، تي لرونکي، مرغان، دوه ژواکي او حشرې بېل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bs.02",
+          "label": {
+            "en": "Distinguish fish, reptiles, mammals, birds, amphibians and insects.",
+            "ps": "کبان، خزنده ژوي، تي لرونکي، مرغان، دوه ژواکي او حشرې بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bp.04",
+          "label": {
+            "en": "Compare growth to adulthood in humans, birds, frogs and butterflies.",
+            "ps": "د انسان، مرغه، چونګښې او تیتلي وده پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3TWSc.05",
+          "label": {
+            "en": "Use secondary sources to find and check information.",
+            "ps": "معلومات له باوري سرچینې پیدا او وګورئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Use features, not where animals live",
+            "ps": "د بدن نښې وګورئ"
+          },
+          "body": {
+            "en": "A fish uses gills and fins. A lizard is a reptile with dry scales. A cat is a mammal and feeds its young milk. A pigeon is a bird with feathers. A frog is an amphibian with moist skin. An adult butterfly is an insect with six legs. Some mammals live in water, so where an animal lives alone cannot tell its group. Use a labelled classroom guide to check a feature you cannot see in the picture.",
+            "ps": "کب د ساه لپاره ګېلونه او د لامبو لپاره وزرکي لري. کربوړی خزنده ژوی دی او وچ فلسونه لري. پیشو خپلو بچو ته شیدې ورکوي. کوتره مرغه ده او بڼکې لري. چونګښه دوه ژواک ده او پوستکی یې لوند وي. بالغ تیتلی حشره ده او شپږ پښې لري. ځینې تي لرونکي ژوي په اوبو کې اوسي. یوازې ځای د ډلې نښه نه ده. که نښه په شکل کې نه وي، د باوري کتاب پاڼه وګورئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Compare life histories",
+            "ps": "د ژوند لارې پرتله کړئ"
+          },
+          "body": {
+            "en": "A human baby grows into a child then an adult. A chick hatches, grows and becomes an adult bird. A tadpole hatches from a frog egg, grows legs and gradually loses its tail as it becomes an adult frog. A butterfly egg hatches into a caterpillar, which becomes a pupa, then an adult butterfly emerges. Describe a similarity and a difference. The tadpole and caterpillar are both young stages, but the caterpillar has a pupa stage and the tadpole does not.",
+            "ps": "ماشوم لویېږي، هلک یا نجلۍ شي او بیا بالغ شي. چرګوړی له هګۍ راوځي، لویېږي او بالغ مرغه شي. د چونګښې بچی له هګۍ راوځي، پښې پیدا کوي او ورو ورو لکۍ له لاسه ورکوي. د تیتلي له هګۍ چینجی راوځي، بیا پوپک ترې جوړېږي او ترې تیتلی راوځي. یو ورته والی او یو توپیر ووایئ. د تیتلي چینجی د پوپک پړاو لري؛ د چونګښې بچی یې نه لري."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Animal groups and life cycles",
+            "ps": "د ژوو ډلې او د ژوند پړاوونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange the pictured story of a frog from its earliest stage.",
+                "ps": "د چونګښې پړاوونه له پیله په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Tadpole",
+                    "ps": "د چونګښې بچی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Young frog with legs",
+                    "ps": "پښې لرونکې وړه چونګښه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Adult frog",
+                    "ps": "بالغه چونګښه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Egg",
+                    "ps": "هګۍ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2",
+                "c3"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a butterfly life history from the egg.",
+                "ps": "د تیتلي له هګۍ پیل وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Caterpillar",
+                    "ps": "چینجی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Pupa",
+                    "ps": "پوپک"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Butterfly",
+                    "ps": "تیتلی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Egg",
+                    "ps": "هګۍ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2",
+                "c3"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Place the human stages from youngest to oldest.",
+                "ps": "د انسان پړاوونه له وړوکي نه لوی ته."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Child",
+                    "ps": "ماشوم"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Adult",
+                    "ps": "بالغ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Baby",
+                    "ps": "وړوکی ماشوم"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Position three bird stages in order.",
+                "ps": "د مرغه درې پړاوونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Chick",
+                    "ps": "چرګوړی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Grown bird",
+                    "ps": "لوی مرغه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Egg",
+                    "ps": "هګۍ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the features of a fish, bird and insect in that order.",
+                "ps": "د کب، مرغه او حشرې نښې په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Feathers",
+                    "ps": "بڼکې"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Six legs",
+                    "ps": "شپږ پښې"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Gills",
+                    "ps": "ګېلونه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Match reptile, mammal and amphibian to the examples in order.",
+                "ps": "خزنده، تي لرونکی او دوه ژواکی په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Cat",
+                    "ps": "پیشو"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Frog",
+                    "ps": "چونګښه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Lizard",
+                    "ps": "کربوړی"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order an identification check.",
+                "ps": "د ژوي د پېژندلو کتنه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Check a guide",
+                    "ps": "کتاب وګورئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Explain the group",
+                    "ps": "د ډله دلیل ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Observe a feature",
+                    "ps": "نښه وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Animal groups and life cycles",
+          "ps": "د ژوو ډلې او د ژوند پړاوونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><ellipse cx=\"33\" cy=\"58\" rx=\"14\" ry=\"21\" fill=\"#ffda95\"/><path d=\"M66 59H91M127 59H157M192 59H215\" stroke=\"#347566\" stroke-width=\"2\"/><path d=\"M88 54L94 59L88 64M154 54L160 59L154 64M212 54L218 59L212 64\" fill=\"none\" stroke=\"#347566\" stroke-width=\"2\"/><ellipse cx=\"107\" cy=\"58\" rx=\"18\" ry=\"8\" fill=\"#68a276\"/><ellipse cx=\"176\" cy=\"56\" rx=\"9\" ry=\"17\" fill=\"#c88e63\"/><path d=\"M232 58Q209 30 229 35L238 52Q257 27 254 53Q253 70 238 60Q217 79 225 62Z\" fill=\"#e78750\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw an example of each animal group and label one feature.",
+          "ps": "د هرې ډلې ژوی رسم او یوه نښه پرې ولیکئ."
+        },
+        {
+          "en": "Compare a fish and frog using two visible features.",
+          "ps": "کب او چونګښه په دوو ښکاره نښو پرتله کړئ."
+        },
+        {
+          "en": "Make a four-picture butterfly life history.",
+          "ps": "د تیتلي ژوند په څلورو شکلونو وښیئ."
+        },
+        {
+          "en": "Compare a chick and a human baby as they grow.",
+          "ps": "د چرګوړي او ماشوم وده پرتله کړئ."
+        },
+        {
+          "en": "Draw a tadpole and adult frog. Label two changes.",
+          "ps": "د چونګښې بچی او بالغه چونګښه رسم کړئ. دوه بدلونونه ولیکئ."
+        },
+        {
+          "en": "Check a feature in a library book and write the title and page.",
+          "ps": "په کتاب کې نښه وګورئ او د کتاب نوم او پاڼه ولیکئ."
+        },
+        {
+          "en": "Explain why a water-living mammal is not a fish.",
+          "ps": "ووایئ په اوبو کې اوسېدونکی تي لرونکی ولې کب نه دی."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "slug": "human-organs",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Human organs",
+        "ps": "د انسان د بدن دننه برخې"
+      },
+      "description": {
+        "en": "Locate and describe brain, heart, lungs, stomach and intestines.",
+        "ps": "مغز، زړه، سږي، معده او کولمې وښیئ او کار یې ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 3, 3Bs.03",
+          "label": {
+            "en": "Locate and describe brain, heart, lungs, stomach and intestines.",
+            "ps": "مغز، زړه، سږي، معده او کولمې وښیئ او کار یې ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Brain, heart and lungs",
+            "ps": "مغز، زړه او سږي"
+          },
+          "body": {
+            "en": "The brain is in the head and helps control the body. The lungs sit in the chest and help oxygen move from the air into the blood. The heart sits between the lungs, slightly left of the centre, and pumps blood around the body. Point to the approximate positions over your clothes. The picture uses a simple front view, so your left is the right side of the picture. Compare it with a side view in your classroom guide.",
+            "ps": "مغز په سر کې دی او د بدن په چلولو کې مرسته کوي. سږي په سینه کې دي. د هوا اکسیجن وینې ته رسوي. زړه د سږو تر منځ، لږ چپ لور ته دی او وینه په بدن کې ګرځوي. پر خپلو جامو اټکلي ځایونه وښیئ. شکل له مخې دی: ستاسو چپ د شکل ښی لور ده. د اړخ له شکل سره یې پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Food and air take different paths",
+            "ps": "د خوراک او هوا لارې جلا دي"
+          },
+          "body": {
+            "en": "Swallowed food moves along a food pipe into the stomach, where it is mixed and broken down. Digestion continues in the intestines and the body takes in useful substances. Air goes down an airway to the lungs, not into the stomach. Draw two arrows on a body outline to trace the routes. Use a different colour for each, and label where both routes begin.",
+            "ps": "تېر شوی خوراک د خوراک د نل له لارې معدې ته ځي، هلته ګډ او ماتېږي. په کولمو کې هضم روان وي او بدن ګټور شیان اخلي. هوا د ساه په نل سږو ته ځي، معدې ته نه. چې د بدن شکل رسم کړئ، د دواړو لارو غشي په بېلو رنګونو وښیئ. د دواړو د پیل ځای پرې ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Human organs",
+            "ps": "د انسان د بدن دننه برخې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Trace swallowed food from the start through its next two destinations.",
+                "ps": "خوراک له پیل نه تر دوو نورو ځایونو تعقیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Stomach",
+                    "ps": "معده"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Intestines",
+                    "ps": "کولمې"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Mouth",
+                    "ps": "خوله"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order air from outside to the exchange point within the chest.",
+                "ps": "هوا له بهر نه تر سینې دننه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Airway",
+                    "ps": "د ساه نل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Lungs",
+                    "ps": "سږي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Nose",
+                    "ps": "پوزه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Locate these from highest to lowest on a simple body diagram.",
+                "ps": "له سر نه ښکته برخې په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Heart",
+                    "ps": "زړه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Intestines",
+                    "ps": "کولمې"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Brain",
+                    "ps": "مغز"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "For thinking, pumping and breathing, select organ names in order.",
+                "ps": "د سوچ، وینې ګرځولو او ساه لپاره نومونه په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Heart",
+                    "ps": "زړه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Lungs",
+                    "ps": "سږي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Brain",
+                    "ps": "مغز"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "For the blood leaving the heart, choose first organ, movement and destination.",
+                "ps": "د زړه نه د وتونکې وینې لپاره غړی، حرکت او د رسېدو ځای وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Pumping",
+                    "ps": "ټېل وهل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Body",
+                    "ps": "بدن"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Heart",
+                    "ps": "زړه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Arrange the steps for making a route diagram.",
+                "ps": "د لارې د رسم پړاوونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Add organs",
+                    "ps": "برخې ورزیاتې کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Trace arrows",
+                    "ps": "غشي رسم کړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Draw an outline",
+                    "ps": "چوکاټ رسم کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order the labelled organs for mixing food, taking useful substances, and controlling the body.",
+                "ps": "د خوراک ګډول، ګټور شیان اخیستل او د بدن چلول په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Intestines",
+                    "ps": "کولمې"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Brain",
+                    "ps": "مغز"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Stomach",
+                    "ps": "معده"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Human organs",
+          "ps": "د انسان د بدن دننه برخې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><circle cx=\"127\" cy=\"18\" r=\"13\" fill=\"#c99272\"/><path d=\"M102 36Q127 28 152 36L162 96H92Z\" fill=\"#f4d8c3\"/><path d=\"M121 43Q104 34 103 57Q108 66 120 59ZM132 43Q150 34 151 57Q146 66 133 59Z\" fill=\"#77a9cd\"/><path d=\"M126 57Q117 50 119 62L128 69Q139 59 133 55Z\" fill=\"#d35d50\"/><path d=\"M132 72Q145 65 144 78Q135 84 129 77Z\" fill=\"#eba452\"/><path d=\"M111 83h25v4h-21v4h21\" fill=\"none\" stroke=\"#8b5f86\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a body outline and label five organs.",
+          "ps": "د بدن چوکاټ رسم کړئ او پنځه دنننۍ برخې ونوموئ."
+        },
+        {
+          "en": "Describe where the heart is relative to the lungs.",
+          "ps": "ووایئ زړه د سږو په پرتله چرته دی."
+        },
+        {
+          "en": "Use different arrows to show food and air paths.",
+          "ps": "د هوا او خوراک لارې په بېلو غشو وښیئ."
+        },
+        {
+          "en": "Write one job for the brain and one for the heart.",
+          "ps": "د مغز او زړه یو یو کار ولیکئ."
+        },
+        {
+          "en": "Compare what happens in the stomach and intestines.",
+          "ps": "د معدې او کولمو کار پرتله کړئ."
+        },
+        {
+          "en": "Compare a front view and a side view. Explain one advantage of each.",
+          "ps": "د مخې او اړخ رسم پرتله کړئ. د هر یوه ګټه ووایئ."
+        },
+        {
+          "en": "Make a labelled diagram for a friend who thinks breathing sends air to the stomach.",
+          "ps": "هغه ملګري ته شکل رسم کړئ چې فکر کوي هوا معدې ته ځي."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 5,
+      "state": "published",
+      "slug": "food-chains",
+      "label": {
+        "en": "Food chains",
+        "ps": "د خوړو ځنځیرونه"
+      },
+      "description": {
+        "en": "Follow how food moves from plants to animals.",
+        "ps": "وګورئ چې خواړه له بوټو نه څارویو ته څنګه رسېږي۔"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Be.01",
+          "label": {
+            "en": "Trace food from a plant to animals.",
+            "ps": "د بوټي نه تر څارویو د خوړو لړۍ وښيئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3SIC.04",
+          "label": {
+            "en": "Use a feeding model to discuss a human change to a habitat.",
+            "ps": "د خوړو د لړۍ په مرسته ووایئ چې د خلکو کار استوګنځای څنګه بدلوي۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "who-eats",
+          "label": {
+            "en": "Producers and consumers",
+            "ps": "بوټي او خوړونکي"
+          },
+          "body": {
+            "en": "Green plants make their own food using light. A green plant is a producer. An animal is a consumer because it gets food by eating plants, animals or both. In one garden, a caterpillar eats a leaf, and a small bird can eat the caterpillar. To draw that route, begin with the leaf, then point the arrow from the leaf to the caterpillar, then from the caterpillar to the bird. Each arrow points toward the eater. It shows where food goes. The leaf does not eat the caterpillar. The Sun provides light, but it is not food for the plant.",
+            "ps": "شنه بوټي د رڼا په مرسته خپل خواړه پخپله جوړوي۔ بوټي ته د خوړو جوړوونکی وایو۔ څاروی له بوټو یا له نورو څارویو، یا له دواړو نه خواړه اخلي۔ دې ته خوړونکی وایو۔ په یوه باغ کې د پتنګ چینجی پاڼه خوري او وړوکی مرغه چینجی خوړلی شي۔ په رسم کې له پاڼې نه چینجي ته غشی وباسئ، بیا له چینجي نه مرغه ته۔ غشی خوړونکي ته مخ کوي او ښيي چې خواړه چېرته ځي۔ پاڼه چینجی نه خوري۔ لمر رڼا ورکوي، خو خپله د بوټي خواړه نه دي۔"
+          }
+        },
+        {
+          "id": "change-a-place",
+          "label": {
+            "en": "A change in the garden",
+            "ps": "په باغ کې بدلون"
+          },
+          "body": {
+            "en": "A grasshopper can eat grass. A frog can eat the grasshopper, and a grass snake can eat a frog. Start with grass and draw three arrows in the direction food moves. In a playground, adults may clear some grass to make a path. Predict what might happen to grasshoppers if there is less grass to eat. This could matter to the frogs too. It is a possibility, not a guarantee: animals may find food or shelter elsewhere. To check, compare observations of similar grassy places with and without paths. Watch from a distance and leave living things where you find them.",
+            "ps": "ملخ واښه خوړلی شي۔ چونګښه ملخ خوړلی شي او یو ډول مار چونګښه خوړلی شي۔ له واښو نه پیل وکړئ او درې غشي هغه خوا وباسئ چې خواړه ورځي۔ لویان په میدان کې کله کله د لارې جوړولو لپاره واښه لرې کوي۔ که د خوړو لپاره واښه کم شي، اټکل وکړئ چې ملخانو ته به څه پېښ شي۔ دا بدلون په چونګښو هم اغېز کولی شي، خو دا حتمي نه ده۔ څاروي بل ځای خواړه یا پناه موندلی شي۔ د لارې لرونکي او بې لارې ورته ځایونه له لرې وګورئ۔ ژوندي موجودات له خپل ځایه مه وړئ۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "food-chains-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Food chains",
+            "ps": "د خوړو ځنځیرونه"
+          },
+          "instructions": {
+            "en": "Choose a response and use the clue to check your reasoning.",
+            "ps": "ځواب وټاکئ او د دلیل د کتلو لپاره نښه وکاروئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Start a garden food route with its producer.",
+                "ps": "د باغ د خوړو لړۍ له جوړوونکي پیل کړئ۔"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Small bird",
+                    "ps": "وړوکی مرغه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Green leaves",
+                    "ps": "شنې پاڼې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look for the part that can make its own food.",
+                "ps": "هغه شی وګورئ چې خپل خواړه پخپله جوړوي۔"
+              },
+              "explanation": {
+                "en": "Look for the part that can make its own food.",
+                "ps": "هغه شی وګورئ چې خپل خواړه پخپله جوړوي۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Show where food goes when a caterpillar eats a leaf.",
+                "ps": "چینجی پاڼه خوري۔ غشی کومې خواته ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Leaf to caterpillar",
+                    "ps": "له پاڼې نه چینجي ته"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Caterpillar to leaf",
+                    "ps": "له چینجي نه پاڼې ته"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "An arrow points towards the eater.",
+                "ps": "غشی خوړونکي ته مخ کوي۔"
+              },
+              "explanation": {
+                "en": "An arrow points towards the eater.",
+                "ps": "غشی خوړونکي ته مخ کوي۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Complete grass, grasshopper, then a frog or a flower.",
+                "ps": "لړۍ بشپړه کړئ: واښه، ملخ، بیا چونګښه که ګل؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Flower",
+                    "ps": "ګل"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Frog",
+                    "ps": "چونګښه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Choose an animal that can eat the insect.",
+                "ps": "هغه څاروی وټاکئ چې ملخ خوړلی شي۔"
+              },
+              "explanation": {
+                "en": "Choose an animal that can eat the insect.",
+                "ps": "هغه څاروی وټاکئ چې ملخ خوړلی شي۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find a consumer that can eat a plant directly.",
+                "ps": "هغه خوړونکی پیدا کړئ چې بوټی سم له واره خوري۔"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Grasshopper eating grass",
+                    "ps": "ملخ چې واښه خوري"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Frog eating a grasshopper",
+                    "ps": "چونګښه چې ملخ خوري"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look at the first thing eaten.",
+                "ps": "وګورئ چې کوم شی خوړل کېږي۔"
+              },
+              "explanation": {
+                "en": "Look at the first thing eaten.",
+                "ps": "وګورئ چې کوم شی خوړل کېږي۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Find what provides light rather than food.",
+                "ps": "هغه شی ومومئ چې خواړه نه، بلکې رڼا ورکوي۔"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Leaf",
+                    "ps": "پاڼه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Sun",
+                    "ps": "لمر"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Light helps green plants make food.",
+                "ps": "رڼا له شنو بوټو سره د خوړو په جوړولو کې مرسته کوي۔"
+              },
+              "explanation": {
+                "en": "Light helps green plants make food.",
+                "ps": "رڼا له شنو بوټو سره د خوړو په جوړولو کې مرسته کوي۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Predict one possible result of removing much of the grass.",
+                "ps": "د ډېرو واښو له لرې کولو وروسته یوه ممکنه پایله وټاکئ۔"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Some grasshoppers may find less food.",
+                    "ps": "ځینو ملخانو ته ښايي لږ خواړه ورسېږي۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Frogs will start eating grass.",
+                    "ps": "چونګښې به واښه خوړل پیل کړي۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Start with the animals that eat grass.",
+                "ps": "له هغو څارویو پیل وکړئ چې واښه خوري۔"
+              },
+              "explanation": {
+                "en": "Start with the animals that eat grass.",
+                "ps": "له هغو څارویو پیل وکړئ چې واښه خوري۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Choose an observation that checks the path prediction.",
+                "ps": "د لارې د اټکل د ازموینې لپاره کومه کتنه غوره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Move all insects onto the path.",
+                    "ps": "ټول حشرات لارې ته یوسئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Compare similar patches with and without paths.",
+                    "ps": "له لارې سره او بې لارې ورته ځایونه پرتله کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Observe without moving the living things.",
+                "ps": "ژوندي موجودات له خپل ځایه مه خوځوئ۔"
+              },
+              "explanation": {
+                "en": "Observe without moving the living things.",
+                "ps": "ژوندي موجودات له خپل ځایه مه خوځوئ۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Illustration for Food chains",
+          "ps": "د لوست انځور: د خوړو ځنځیرونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 108\"><rect width=\"340\" height=\"108\" rx=\"9\" fill=\"#eaf4f2\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#173834\"><g transform=\"translate(58 34)\"><path d=\"M0 16V-15M0 5Q-20 3-15-8Q-6-9 0 1M0-4Q7-17 17-16Q20-6 0-2\" fill=\"#67ac67\" stroke=\"#295536\" stroke-width=\"2\"/></g><text x=\"58\" y=\"71\" text-anchor=\"middle\">Leaves</text><text x=\"58\" y=\"94\" text-anchor=\"middle\">پاڼې</text><path d=\"M98 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(170 34)\"><path d=\"M-17 13q10-30 18-10t17-8\" fill=\"none\" stroke=\"#6a873b\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><text x=\"170\" y=\"71\" text-anchor=\"middle\">Caterpillar</text><text x=\"170\" y=\"94\" text-anchor=\"middle\">چینجی</text><path d=\"M210 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(282 34)\"><ellipse rx=\"17\" ry=\"11\" fill=\"#64b9d1\"/><path d=\"M10-8l14-4-10 10M-13 1l-10 11\" fill=\"#efac58\"/></g><text x=\"282\" y=\"71\" text-anchor=\"middle\">Bird</text><text x=\"282\" y=\"94\" text-anchor=\"middle\">مرغه</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a plant-to-caterpillar arrow. Label which is the producer.",
+          "ps": "له بوټي نه چینجي ته غشی رسم کړئ۔ جوړوونکی په نوم وښيئ۔"
+        },
+        {
+          "en": "Build the garden chain with a bird and describe the two arrows.",
+          "ps": "د باغ لړۍ تر مرغه پورې رسم کړئ او دواړه غشي تشریح کړئ۔"
+        },
+        {
+          "en": "Make a four-link route using grass, frog, snake and grasshopper.",
+          "ps": "واښه، چونګښه، مار او ملخ په څلور کړۍ لرونکې لړۍ کې کېږدئ۔"
+        },
+        {
+          "en": "Explain why the Sun belongs near a plant model but is not an item of food in the chain.",
+          "ps": "ووایئ چې لمر ولې د بوټي په رسم کې وي خو په لړۍ کې خواړه نه دي۔"
+        },
+        {
+          "en": "Give one animal that eats plants and one that eats other animals. Show how you know.",
+          "ps": "یو بوټي خوړونکی او یو بل څاروی خوړونکی وښيئ او دلیل یې ووایئ۔"
+        },
+        {
+          "en": "Predict what might happen to frogs if some grasshoppers leave the park. Give a reason.",
+          "ps": "که ځینې ملخان له پارک نه لاړ شي، چونګښو ته ښايي څه پېښ شي؟ دلیل ووایئ۔"
+        },
+        {
+          "en": "Plan a safe observation of two grass patches. Record how you would keep the comparison fair.",
+          "ps": "د واښو د دوو ځایونو د خوندي کتنې پلان جوړ کړئ۔ ووایئ چې څنګه به پرتله سمه ساتئ۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 6,
+      "state": "published",
+      "slug": "states-and-mixtures",
+      "label": {
+        "en": "States and mixtures",
+        "ps": "جامد، مایع، ګاز او ګډ شیان"
+      },
+      "description": {
+        "en": "Compare solids, liquids and gases, then follow materials in a mixture.",
+        "ps": "جامد، مایع او ګاز پرتله کړئ او په ګډو شیانو کې مواد وګورئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cm.01",
+          "label": {
+            "en": "Identify solids, liquids and gases.",
+            "ps": "جامد، مایع او ګاز وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cm.02",
+          "label": {
+            "en": "Recognise materials that can be separated after mixing.",
+            "ps": "وښيئ چې ګډ شوي مواد بېرته جلا کېدای شي۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cp.01",
+          "label": {
+            "en": "Compare a solid shape with a liquid in a container.",
+            "ps": "د جامد بڼه او په لوښي کې مایع پرتله کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cp.02",
+          "label": {
+            "en": "Describe retained properties in a mixture.",
+            "ps": "ووایئ چې په ګډو موادو کې کوم خاصیت پاتې وي۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cc.01",
+          "label": {
+            "en": "Explain why dissolved solid is still present.",
+            "ps": "ووایئ چې ویلي شوی جامد ولې لا هم پکې وي۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "compare-states",
+          "label": {
+            "en": "Shape and movement",
+            "ps": "بڼه او خوځېدل"
+          },
+          "body": {
+            "en": "A block keeps its own shape when moved between containers. It is a solid. Water flows and takes the shape of the part of the container that holds it. It is a liquid. Air is a gas. It spreads to fill the space available. Air in a balloon pushes outward, although you cannot see the air. A pile of dry rice can be poured, but each grain has its own solid shape. Compare a single rice grain, a spoonful of water and the air inside a bag. Describe which holds its own shape and which spreads.",
+            "ps": "یو کلک بلاک چې له یوه لوښي نه بل ته یوسئ، خپله بڼه ساتي۔ دا جامد دی۔ اوبه بهېږي او د لوښي د هغې برخې بڼه اخلي چې پکې وي۔ اوبه مایع دي۔ هوا ګاز دی او هر خالي ځای ته خپرېږي۔ د بالون هوا دباندې ټېل وهي، که څه هم هوا نه ښکاري۔ وچې وریجې تویېدای شي خو هره دانه خپله کلکه بڼه ساتي۔ یوه دانه، یوه کاشوغه اوبه او په کڅوړه کې هوا پرتله کړئ۔"
+          }
+        },
+        {
+          "id": "still-there",
+          "label": {
+            "en": "Mixing does not make things vanish",
+            "ps": "ګډول شیان نه ورکوي"
+          },
+          "body": {
+            "en": "Mix paper squares with pebbles. You can still see the shapes and can sort them back into their groups. A mixture has two or more materials. They can be physically separated. Stir clean sand into water in an adult’s demonstration. Many pieces will settle. If the adult stirs salt into a separate cup, the crystals may disappear from view. They have dissolved, but the salt is still there in the liquid. An adult can let some salt water evaporate safely over time and show the salt left behind. Do not taste either cup. Describe evidence you could see rather than saying the salt vanished.",
+            "ps": "د کاغذ ټوټې له وړو تیږو سره ګډې کړئ۔ د دواړو بڼه لا ښکاري او بېرته جلا کېدای شي۔ مخلوط له دوو یا ډېرو موادو جوړېږي، چې په عادي لارو بېرته جلا کېدای شي۔ یو لوی کس دې پاکه شګه په اوبو کې ګډه کړي۔ ډېرې دانې به لاندې کښېني۔ که هغه په بلې پیالې کې مالګه ګډه کړي، دانې ښايي نورې ونه ښکاري۔ مالګه په اوبو کې ویلې شوې، خو لا هم پکې شته۔ لوی کس کولای شي لږې مالګینې اوبه پرېږدي چې ورو ورو وچې شي او پاتې مالګه دروښيي۔ له دې پیالو هېڅ مه څکئ۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "states-and-mixtures-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "States and mixtures",
+            "ps": "جامد، مایع، ګاز او ګډ شیان"
+          },
+          "instructions": {
+            "en": "Choose a response and use the clue to check your reasoning.",
+            "ps": "ځواب وټاکئ او د دلیل د کتلو لپاره نښه وکاروئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pick the thing that holds its own shape after you move it.",
+                "ps": "هغه شی وټاکئ چې له خوځولو وروسته خپله بڼه وساتي۔"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Cup of water",
+                    "ps": "د اوبو پیاله"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Wood block",
+                    "ps": "د لرګي بلاک"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Think about the material itself when you take it out.",
+                "ps": "له لوښي نه د شی په ایستلو فکر وکړئ۔"
+              },
+              "explanation": {
+                "en": "Think about the material itself when you take it out.",
+                "ps": "له لوښي نه د شی په ایستلو فکر وکړئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pick the material that takes the shape of the bottom of a bowl.",
+                "ps": "کوم مواد د کاسې د تل بڼه اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Stone",
+                    "ps": "تیږه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look for the liquid that flows.",
+                "ps": "هغه مایع وګورئ چې بهېږي۔"
+              },
+              "explanation": {
+                "en": "Look for the liquid that flows.",
+                "ps": "هغه مایع وګورئ چې بهېږي۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What fills a closed balloon?",
+                "ps": "تړلی بالون څه ډکوي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "A solid block",
+                    "ps": "کلک بلاک"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Air",
+                    "ps": "هوا"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "A gas spreads through available space.",
+                "ps": "ګاز خالي ځای ته خپرېږي۔"
+              },
+              "explanation": {
+                "en": "A gas spreads through available space.",
+                "ps": "ګاز خالي ځای ته خپرېږي۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Classify a single rice grain.",
+                "ps": "د وریجو یوه دانه په کومه ډله کې راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Solid",
+                    "ps": "جامد"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Liquid",
+                    "ps": "مایع"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Each grain holds its own shape.",
+                "ps": "هره دانه خپله بڼه ساتي۔"
+              },
+              "explanation": {
+                "en": "Each grain holds its own shape.",
+                "ps": "هره دانه خپله بڼه ساتي۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What feature stays visible when pebbles and paper squares mix?",
+                "ps": "په ګډو تیږو او د کاغذ ټوټو کې څه لا ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "A new common shape",
+                    "ps": "د دواړو یوه نوې بڼه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Their different shapes",
+                    "ps": "د دواړو بېلې بڼې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look at single pieces after mixing.",
+                "ps": "له ګډولو وروسته هره ټوټه جلا وګورئ۔"
+              },
+              "explanation": {
+                "en": "Look at single pieces after mixing.",
+                "ps": "له ګډولو وروسته هره ټوټه جلا وګورئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Stir salt into water and no crystals can be seen. What happened?",
+                "ps": "مالګه مو په اوبو کې ګډه کړه او دانې یې نه ښکاري۔ څه شوي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Salt dissolved and is still there.",
+                    "ps": "مالګه ویلې شوې خو لا پکې شته۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Salt stopped existing.",
+                    "ps": "مالګه نوره هېڅ نشته۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Some ingredients are hard to see when dissolved.",
+                "ps": "ځینې مواد چې ویلي شي، نه ښکاري۔"
+              },
+              "explanation": {
+                "en": "Some ingredients are hard to see when dissolved.",
+                "ps": "ځینې مواد چې ویلي شي، نه ښکاري۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Choose evidence showing salt can remain after dissolving.",
+                "ps": "کومه نښه ښيي چې مالګه له ویلي کېدو وروسته لا شته؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "The cup was clear at first",
+                    "ps": "پیاله په پیل کې روڼه وه"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Crystals left after water evaporates",
+                    "ps": "له وچېدو وروسته پاتې دانې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look for what remains when the water is gone.",
+                "ps": "وګورئ چې له وچېدو وروسته څه پاتې وي۔"
+              },
+              "explanation": {
+                "en": "Look for what remains when the water is gone.",
+                "ps": "وګورئ چې له وچېدو وروسته څه پاتې وي۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Illustration for States and mixtures",
+          "ps": "د لوست انځور: جامد، مایع، ګاز او ګډ شیان"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 108\"><rect width=\"340\" height=\"108\" rx=\"9\" fill=\"#eaf4f2\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#173834\"><g transform=\"translate(58 34)\"><path d=\"M-20-13h32l8 8v20h-40z\" fill=\"#cfad78\" stroke=\"#745d3b\"/><path d=\"M-20-13l7 8h33\" fill=\"none\" stroke=\"#745d3b\"/></g><text x=\"58\" y=\"71\" text-anchor=\"middle\">Keeps shape</text><text x=\"58\" y=\"94\" text-anchor=\"middle\">بڼه ساتي</text><path d=\"M98 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(170 34)\"><path d=\"M-18-15l5 30h26l5-30M-15 2h30\" fill=\"#88cde8\" stroke=\"#28607c\" stroke-width=\"2\"/></g><text x=\"170\" y=\"71\" text-anchor=\"middle\">Flows</text><text x=\"170\" y=\"94\" text-anchor=\"middle\">بهېږي</text><path d=\"M210 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(282 34)\"><circle r=\"16\" fill=\"#a3d2c8\"/><circle cx=\"-7\" cy=\"4\" r=\"2\" fill=\"#25756d\"/><circle cx=\"6\" cy=\"-6\" r=\"2\" fill=\"#25756d\"/><circle cx=\"9\" cy=\"9\" r=\"2\" fill=\"#25756d\"/></g><text x=\"282\" y=\"71\" text-anchor=\"middle\">Fills space</text><text x=\"282\" y=\"94\" text-anchor=\"middle\">خپورېږي</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw water in two different containers. Compare its outline with a block.",
+          "ps": "اوبه په دوو بېلو لوښو کې رسم کړئ۔ بڼه یې له یوه بلاک سره پرتله کړئ۔"
+        },
+        {
+          "en": "Name one solid, one liquid and one gas that you can observe around you.",
+          "ps": "له خپل شاوخوا یو جامد، یو مایع او یو ګاز وښيئ۔"
+        },
+        {
+          "en": "Explain why a handful of grains can pour while each grain is still a solid.",
+          "ps": "ووایئ چې ولې ټولې دانې تویېږي خو هره دانه لا جامده ده۔"
+        },
+        {
+          "en": "Sketch a sealed bag and show where air spreads inside it.",
+          "ps": "یوه تړلې کڅوړه رسم کړئ او وښيئ چې هوا پکې چېرته خپرېږي۔"
+        },
+        {
+          "en": "Design a table showing what you can still notice after paper and pebbles are mixed.",
+          "ps": "جدول جوړ کړئ او وښيئ چې د کاغذ او تیږو له ګډولو وروسته څه وینئ۔"
+        },
+        {
+          "en": "Predict what an adult will observe when sand settles and salt dissolves in two cups.",
+          "ps": "اټکل وکړئ چې یو لوی کس به په دوو پیالو کې د شګې له کښېناستو او د مالګې له ویلي کېدو وروسته څه وویني۔"
+        },
+        {
+          "en": "Explain how a leftover solid could show that a clear mixture once contained dissolved material.",
+          "ps": "ووایئ چې پاتې جامد څنګه ښيي چې په رڼه مایع کې څه ویلي وو۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 7,
+      "state": "published",
+      "slug": "separating-materials",
+      "label": {
+        "en": "Separating materials",
+        "ps": "د ګډو موادو جلا کول"
+      },
+      "description": {
+        "en": "Choose a tool by comparing the physical properties of the materials.",
+        "ps": "د موادو بڼې او خاصیتونه وګورئ او سمه اله وټاکئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cp.03",
+          "label": {
+            "en": "Separate two solids using different visible or testable properties.",
+            "ps": "د دوو جامدو موادو بېل خاصیتونه وکاروئ او جلا یې کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Cp.04",
+          "label": {
+            "en": "Separate an insoluble solid from a liquid.",
+            "ps": "په اوبو کې نه ویلي کېدونکی جامد له مایع جلا کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSp.04",
+          "label": {
+            "en": "Plan how to manage risks.",
+            "ps": "خطرونه وپېژنئ او د ځان ساتلو پلان جوړ کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSc.02",
+          "label": {
+            "en": "Select and use suitable equipment.",
+            "ps": "سمه اله وټاکئ او سمه یې وکاروئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSc.04",
+          "label": {
+            "en": "Follow safe investigation steps.",
+            "ps": "ازموینه په خوندي ډول ترسره کړئ۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "choose-a-tool",
+          "label": {
+            "en": "Sort by an observed property",
+            "ps": "د لیدلي خاصیت له مخې ترتیب"
+          },
+          "body": {
+            "en": "Suppose an adult gives you a tray of large smooth pebbles and dry sand. The materials differ in size. A sieve with holes bigger than the sand grains but smaller than the pebbles lets the sand through. The pebbles stay in the sieve. You could sort a few pieces by hand, but a sieve is useful for many grains. For big wooden cubes and metal washers of similar size, first test one of each. A magnet will work if it attracts the washers but not the wood. Do not assume all metals are magnetic. Watch the teacher handle small objects and keep them away from your mouth.",
+            "ps": "که لوی کس درته په پتنوس کې غټې نرمې تیږې او وچه شګه درکړي، ګورئ چې اندازه یې بېله ده۔ داسې غلبېل وکاروئ چې سوري یې د شګې له دانو غټ خو له تیږو واړه وي۔ شګه ترې وځي او تیږې پکې پاتې کېږي۔ څو ټوټې په ګوتو جلا کېدای شي، خو د ډېرو دانو لپاره غلبېل ګټور دی۔ که د لرګي او اوسپنې ټوټې یوه اندازه وي، لومړی له دواړو یوه وازمویئ۔ مقناطیس کار ورکوي که د فلز ټوټه راکاږي خو لرګی نه راکاږي۔ ټول فلزونه مقناطیس ته نه ورځي۔ وړې دانې خولې ته مه وړئ۔"
+          }
+        },
+        {
+          "id": "filter-and-record",
+          "label": {
+            "en": "Stop the solid, collect the liquid",
+            "ps": "جامد ونیسئ، مایع راټوله کړئ"
+          },
+          "body": {
+            "en": "Mix clean sand with water in a supervised demonstration. After the sand settles, an adult can carefully pour off some water. The water may still carry tiny grains. To filter it, put filter paper in a funnel over a clear cup. Pour slowly so the sand stays on the paper and water collects below. Make a record of what was above and below the filter. If the water contains dissolved salt, it can pass through the filter with the water. Clear filtered water is not automatically safe to drink. Keep your table dry, pour with an adult and do not taste any materials.",
+            "ps": "د لوی کس په مرسته پاکه شګه له اوبو سره ګډه کړئ۔ چې شګه کښېني، لوی کس دې ورو لږې اوبه ترې تویې کړي۔ په اوبو کې ښايي لا هم وړې دانې وي۔ د چاڼ لپاره په قیف کې د چاڼ کاغذ کېږدئ او لاندې یې روڼه پیاله کېږدئ۔ لږ لږ یې واچوئ۔ شګه په کاغذ پاتې کېږي او اوبه لاندې ټولېږي۔ ولیکئ چې د چاڼ پورته او لاندې څه وو۔ که په اوبو کې مالګه ویلې وي، له اوبو سره له چاڼ نه تېرېدای شي۔ چاڼ شوې روڼې اوبه ضرور د څښلو وړ نه وي۔ مېز وچ وساتئ او له اوبو هېڅ مه څکئ۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "separating-materials-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Separating materials",
+            "ps": "د ګډو موادو جلا کول"
+          },
+          "instructions": {
+            "en": "Choose a response and use the clue to check your reasoning.",
+            "ps": "ځواب وټاکئ او د دلیل د کتلو لپاره نښه وکاروئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which tool separates many large pebbles from dry sand?",
+                "ps": "کومه اله ډېرې لوې تیږې له وچې شګې بېلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Closed bottle",
+                    "ps": "تړلی بوتل"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Sieve",
+                    "ps": "غلبېل"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Choose holes sized between the two materials.",
+                "ps": "سوري د دواړو موادو د اندازې تر منځ وټاکئ۔"
+              },
+              "explanation": {
+                "en": "Choose holes sized between the two materials.",
+                "ps": "سوري د دواړو موادو د اندازې تر منځ وټاکئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What stays above a sieve with suitable holes?",
+                "ps": "د مناسبو سوریو په غلبېل کې څه پاتې کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Large pebbles",
+                    "ps": "لوې تیږې"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "The finest sand",
+                    "ps": "تر ټولو نرمه شګه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "The larger pieces cannot fit through.",
+                "ps": "غټې ټوټې نه شي تېرېدلی۔"
+              },
+              "explanation": {
+                "en": "The larger pieces cannot fit through.",
+                "ps": "غټې ټوټې نه شي تېرېدلی۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Choose a first check before relying on a magnet.",
+                "ps": "د مقناطیس له کارولو مخکې څه وګورئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Assume all metal is attracted.",
+                    "ps": "فکر وکړئ چې ټول فلز راکاږي۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Test whether it attracts one washer.",
+                    "ps": "وګورئ چې د فلز یوه ټوټه راکاږي که نه۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Check an example of both materials.",
+                "ps": "له دواړو موادو یوه یوه ټوټه وازمویئ۔"
+              },
+              "explanation": {
+                "en": "Check an example of both materials.",
+                "ps": "له دواړو موادو یوه یوه ټوټه وازمویئ۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Choose a tool for sandy water.",
+                "ps": "د شګلنو اوبو لپاره اله وټاکئ۔"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Filter paper and funnel",
+                    "ps": "د چاڼ کاغذ او قیف"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Magnet and string",
+                    "ps": "مقناطیس او رسۍ"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Tiny insoluble grains must be stopped.",
+                "ps": "وړې نه ویلي کېدونکې دانې باید ودرېږي۔"
+              },
+              "explanation": {
+                "en": "Tiny insoluble grains must be stopped.",
+                "ps": "وړې نه ویلي کېدونکې دانې باید ودرېږي۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Where do the sand grains collect?",
+                "ps": "د شګې دانې چېرته راټولېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Below the funnel in the water",
+                    "ps": "له قیف لاندې په اوبو کې"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "On the paper",
+                    "ps": "په کاغذ کې"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Picture the barrier between the cups.",
+                "ps": "د دوو لوښو تر منځ پرده په فکر کې رسم کړئ۔"
+              },
+              "explanation": {
+                "en": "Picture the barrier between the cups.",
+                "ps": "د دوو لوښو تر منځ پرده په فکر کې رسم کړئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should you do if water spills on the table?",
+                "ps": "که اوبه پر مېز تویې شي، څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Stop and tell an adult so it can be dried.",
+                    "ps": "کار ودروئ، لوی کس خبر کړئ او مېز وچ کړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Rush to finish pouring.",
+                    "ps": "ژر ژر نورې اوبه هم واچوئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Keep the workspace dry and stable.",
+                "ps": "ځای وچ او سم وساتئ۔"
+              },
+              "explanation": {
+                "en": "Keep the workspace dry and stable.",
+                "ps": "ځای وچ او سم وساتئ۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Does clear filtered water prove it is safe to drink?",
+                "ps": "که چاڼ شوې اوبه روڼې وي، د څښلو وړ دي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Yes. Clear water is always safe.",
+                    "ps": "هو۔ روڼې اوبه تل خوندي دي۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "No. Clarity does not show everything in the water.",
+                    "ps": "نه۔ روڼوالی ټول پټ مواد نه ښيي۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Some dissolved substances cannot be seen.",
+                "ps": "ځینې ویلي شوي مواد نه ښکاري۔"
+              },
+              "explanation": {
+                "en": "Some dissolved substances cannot be seen.",
+                "ps": "ځینې ویلي شوي مواد نه ښکاري۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Illustration for Separating materials",
+          "ps": "د لوست انځور: د ګډو موادو جلا کول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 108\"><rect width=\"340\" height=\"108\" rx=\"9\" fill=\"#eaf4f2\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#173834\"><g transform=\"translate(58 34)\"><path d=\"M-18-15l5 30h26l5-30M-15 2h30\" fill=\"#88cde8\" stroke=\"#28607c\" stroke-width=\"2\"/></g><text x=\"58\" y=\"71\" text-anchor=\"middle\">Mixture in</text><text x=\"58\" y=\"94\" text-anchor=\"middle\">ګډ مواد دننه</text><path d=\"M98 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(170 34)\"><path d=\"M-20-15h40l-15 18v13h-10V3z\" fill=\"#f8d490\" stroke=\"#7d6031\" stroke-width=\"2\"/><circle cx=\"-5\" cy=\"-7\" r=\"3\" fill=\"#695132\"/></g><text x=\"170\" y=\"71\" text-anchor=\"middle\">Filter</text><text x=\"170\" y=\"94\" text-anchor=\"middle\">چاڼ</text><path d=\"M210 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(282 34)\"><path d=\"M0-18Q-17 1-12 10Q0 22 12 10Q17 1 0-18\" fill=\"#63bbe3\"/></g><text x=\"282\" y=\"71\" text-anchor=\"middle\">Water out</text><text x=\"282\" y=\"94\" text-anchor=\"middle\">اوبه ښکته</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw the sieve and label what stays and what passes through.",
+          "ps": "غلبېل رسم کړئ او وښيئ چې څه پاتې کېږي او څه ترې تېرېږي۔"
+        },
+        {
+          "en": "Choose an appropriate hole size between two given grain sizes. Explain the choice.",
+          "ps": "د دوو معلومو دانو په منځنۍ اندازه سوري وټاکئ او دلیل ووایئ۔"
+        },
+        {
+          "en": "Compare hand sorting with a sieve for four pebbles and a whole tray of sand.",
+          "ps": "د څلورو تیږو لپاره د لاس کار او د ډېرې شګې لپاره غلبېل پرتله کړئ۔"
+        },
+        {
+          "en": "Draw and label how to place a funnel, collecting cup and filter paper.",
+          "ps": "قیف، پیاله او د چاڼ کاغذ په سم ځای رسم او په نوم وښيئ۔"
+        },
+        {
+          "en": "Make an observation table for sand and water before and after filtering.",
+          "ps": "له چاڼ نه مخکې او وروسته د شګې او اوبو د کتنې جدول جوړ کړئ۔"
+        },
+        {
+          "en": "Explain one reason to test a magnet on both materials before choosing it.",
+          "ps": "د مقناطیس تر ټاکلو مخکې یې په دواړو موادو ولې ازمویو؟"
+        },
+        {
+          "en": "Write a safe order for separating two solids and filtering a second mixture. Include how to handle a spill.",
+          "ps": "د دوو جامدو شیانو د بېلولو او د بل مخلوط د چاڼ خوندي ترتیب ولیکئ۔ د تویو اوبو خبره هم پکې وکړئ۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 8,
+      "state": "published",
+      "slug": "forces-and-surfaces",
+      "label": {
+        "en": "Forces and surfaces",
+        "ps": "زور او د شیانو مخونه"
+      },
+      "description": {
+        "en": "Compare force-meter readings and explain what changes when surfaces rub.",
+        "ps": "د زور شمېرې پرتله کړئ او د شیانو د رګېدو اغېز تشریح کړئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pf.01",
+          "label": {
+            "en": "Read a force meter in standard units.",
+            "ps": "د زور اندازه په ټاکلي واحد کې ولولئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pf.02",
+          "label": {
+            "en": "Explain where Earth’s gravity pulls.",
+            "ps": "ووایئ چې د ځمکې کشش کوم لوري ته وي۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pf.03",
+          "label": {
+            "en": "Describe what friction does to sliding.",
+            "ps": "ووایئ چې رګړ په ښوویېدو څه اغېز کوي۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pf.04",
+          "label": {
+            "en": "Compare friction on two surfaces.",
+            "ps": "په دوو مخونو کې رګړ پرتله کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSa.02",
+          "label": {
+            "en": "Describe a pattern in readings.",
+            "ps": "په شمیرو کې تکراري بڼه ووایئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSa.03",
+          "label": {
+            "en": "Use results to answer the question.",
+            "ps": "له پایلو نه د پوښتنې ځواب واخلئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSa.04",
+          "label": {
+            "en": "Read a table and make a labelled bar chart.",
+            "ps": "جدول ولولئ او نوم لرونکی ستنیز ګراف جوړ کړئ۔"
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3SIC.02",
+          "label": {
+            "en": "Explain the grip of familiar objects.",
+            "ps": "ووایئ چې د پېژندل شوو شیانو نیول څنګه کار کوي۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "measure-a-pull",
+          "label": {
+            "en": "Forces and the meter",
+            "ps": "زور او د اندازه کولو اله"
+          },
+          "body": {
+            "en": "A force is a push or a pull. Earth’s gravity pulls things toward Earth’s centre. A dropped eraser moves down because of that pull, not because it prefers one position. Holes or arrows drawn on a diagram can represent a direction. A force meter has a hook, a pointer and a marked scale. The scale may show newtons. With nothing pulling the hook, check that the reading is zero. When an adult pulls a low, stable block with the meter, read the line where the pointer rests. If the scale marks from zero to five are one newton apart and the pointer is at three, the reading is three newtons.",
+            "ps": "زور ټېل یا کش دی۔ د ځمکې کشش شیان د ځمکې مرکز ته راکاږي۔ ربړ چې وغورځي، لاندې خوا ته ځي ځکه د ځمکې کشش یې راکاږي۔ په شکل کې غشی لوری ښيي۔ د زور په اله کې چنګک، ستنه او نښې وي۔ زور په نیوټن ښودل کېدای شي۔ چې چنګک هېڅ نه راکاږي، وګورئ چې ستنه په صفر ده۔ یو لوی کس دې په اله یو ټیټ، ټینګ بلاک راکاږي۔ هغه نښه ولولئ چې ستنه ورته مخ کوي۔ که له صفر نه تر پنځو هره نښه یو نیوټن وي، په درې نښه درې نیوټن ولولئ۔"
+          }
+        },
+        {
+          "id": "same-block-different-surfaces",
+          "label": {
+            "en": "Compare surfaces fairly",
+            "ps": "سطحې په سمه توګه پرتله کړئ"
+          },
+          "body": {
+            "en": "Friction acts between surfaces rubbing against each other and makes sliding harder. Use the same block on smooth card and rough cloth. Keep the distance and pulling pace similar. Ask an adult to pull straight and record the steady reading from each of three trials. Suppose the card readings are one, one and two newtons, and the cloth readings are three, four and three newtons. The cloth needs more pull in these trials. Make a chart comparing the first readings, one and three. Label the vertical scale in newtons and the horizontal groups card and cloth. In this test the cloth produced more friction. The result does not prove that every rough surface always has more friction. Grip under a shoe can help stop sliding.",
+            "ps": "رګړ هغه زور دی چې دوه مخونه یو پر بل رګېږي او ښوویېدل سختوي۔ هماغه بلاک په نرم کاغذ او زیږ ټوکر وکاروئ۔ واټن او د راکښلو چټکتیا ورته وساتئ۔ لوی کس دې بلاک سم راکاږي۔ د درې ازموینو د زور شمېرې ولیکئ۔ که په کاغذ کې یو، یو او دوه نیوټن وي او په ټوکر کې درې، څلور او درې وي، په ټوکر کې ډېر زور پکار و۔ د لومړیو شمیرو لپاره دوه ستنې رسم کړئ، یو او درې۔ په یوه خوا نیوټن او په بله کاغذ او ټوکر ولیکئ۔ په دې ازموینه کې ټوکر ډېر رګړ جوړ کړ، خو د ټولو زیږو مخونو په اړه دا تل سمه نه وي۔ د بوټ لاندې نیول د ښوویېدو مخه نیولی شي۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "forces-and-surfaces-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Forces and surfaces",
+            "ps": "زور او د شیانو مخونه"
+          },
+          "instructions": {
+            "en": "Choose a response and use the clue to check your reasoning.",
+            "ps": "ځواب وټاکئ او د دلیل د کتلو لپاره نښه وکاروئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Read the pointer when it is exactly on three newtons.",
+                "ps": "ستنه پر درې نیوټن ده۔ اندازه ولولئ۔"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "5 N",
+                    "ps": "۵ نیوټن"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "3 N",
+                    "ps": "۳ نیوټن"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Use the pointer position, not the end of the scale.",
+                "ps": "د ستنې نښه ولولئ، د تلي وروستۍ نښه نه۔"
+              },
+              "explanation": {
+                "en": "Use the pointer position, not the end of the scale.",
+                "ps": "د ستنې نښه ولولئ، د تلي وروستۍ نښه نه۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What should the meter show when there is no pull?",
+                "ps": "چې هېڅ زور نه وي، اله څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Zero",
+                    "ps": "صفر"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Maximum reading",
+                    "ps": "تر ټولو غټه شمېره"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Check the starting point.",
+                "ps": "د پیل نښه وګورئ۔"
+              },
+              "explanation": {
+                "en": "Check the starting point.",
+                "ps": "د پیل نښه وګورئ۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where does gravity pull a falling rubber?",
+                "ps": "د ځمکې کشش لوېدونکی ربړ کوم لوري ته راکاږي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Away from Earth",
+                    "ps": "له ځمکې لرې"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Toward Earth’s centre",
+                    "ps": "د ځمکې مرکز ته"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Down on Earth means toward its centre.",
+                "ps": "په ځمکه کې لاندې د ځمکې مرکز ته وي۔"
+              },
+              "explanation": {
+                "en": "Down on Earth means toward its centre.",
+                "ps": "په ځمکه کې لاندې د ځمکې مرکز ته وي۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Choose what stays the same in the surface test.",
+                "ps": "د مخونو په ازموینه کې څه یو شان ساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "The block",
+                    "ps": "بلاک"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "The surface",
+                    "ps": "سطحه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Change only the surface you are comparing.",
+                "ps": "یوازې هغه مخ بدل کړئ چې پرتله کوئ۔"
+              },
+              "explanation": {
+                "en": "Change only the surface you are comparing.",
+                "ps": "یوازې هغه مخ بدل کړئ چې پرتله کوئ۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which example trial needed more pull?",
+                "ps": "په کومه ازموینه کې ډېر زور پکار و؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Card, 1 N",
+                    "ps": "کاغذ، ۱ نیوټن"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Cloth, 3 N",
+                    "ps": "ټوکر، ۳ نیوټن"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Compare the two numbers.",
+                "ps": "دواړه شمېرې پرتله کړئ۔"
+              },
+              "explanation": {
+                "en": "Compare the two numbers.",
+                "ps": "دواړه شمېرې پرتله کړئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Pick a vertical axis label for the bar chart.",
+                "ps": "د ګراف عمودي کرښې لپاره سم نوم وټاکئ۔"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Pull in newtons",
+                    "ps": "د کش اندازه په نیوټن"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Names of surfaces",
+                    "ps": "د مخونو نومونه"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "The height shows the measurement.",
+                "ps": "د ستنې لوړوالی اندازه ښيي۔"
+              },
+              "explanation": {
+                "en": "The height shows the measurement.",
+                "ps": "د ستنې لوړوالی اندازه ښيي۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why might a shoe have a sole that grips the ground?",
+                "ps": "د بوټ تل ولې ځمکه نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "To cancel Earth’s gravity",
+                    "ps": "چې د ځمکې کشش ختم کړي"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "To resist sliding",
+                    "ps": "چې ښووی نه شي"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Grip can make sliding harder.",
+                "ps": "نیول ښوویېدل سختوي۔"
+              },
+              "explanation": {
+                "en": "Grip can make sliding harder.",
+                "ps": "نیول ښوویېدل سختوي۔"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Illustration for Forces and surfaces",
+          "ps": "د لوست انځور: زور او د شیانو مخونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 108\"><rect width=\"340\" height=\"108\" rx=\"9\" fill=\"#eaf4f2\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#173834\"><g transform=\"translate(58 34)\"><rect x=\"-23\" y=\"-9\" width=\"46\" height=\"18\" rx=\"4\" fill=\"#7bc6b8\"/><path d=\"M-15-6v6m8-6v6m8-6v6m8-6v6m8-6v6\" stroke=\"#205952\"/><path d=\"M23 0q15 0 10 6\" fill=\"none\" stroke=\"#205952\"/></g><text x=\"58\" y=\"71\" text-anchor=\"middle\">Pull</text><text x=\"58\" y=\"94\" text-anchor=\"middle\">راکښل</text><path d=\"M98 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(170 34)\"><path d=\"M-20-13h32l8 8v20h-40z\" fill=\"#cfad78\" stroke=\"#745d3b\"/><path d=\"M-20-13l7 8h33\" fill=\"none\" stroke=\"#745d3b\"/></g><text x=\"170\" y=\"71\" text-anchor=\"middle\">Block</text><text x=\"170\" y=\"94\" text-anchor=\"middle\">بلاک</text><path d=\"M210 34h28l-5-4m5 4l-5 4\" fill=\"none\" stroke=\"#264750\"/><g transform=\"translate(282 34)\"><path d=\"M-25 9L-19 1l4 8 7-6 6 6 7-6 5 6 7-8 7 8\" fill=\"none\" stroke=\"#745d3b\" stroke-width=\"3\"/></g><text x=\"282\" y=\"71\" text-anchor=\"middle\">Surface</text><text x=\"282\" y=\"94\" text-anchor=\"middle\">مخ</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a force meter with its scale, pointer and hook. Label the newtons.",
+          "ps": "د زور اله له نښو، ستنې او چنګک سره رسم کړئ۔ د نیوټن نوم ولیکئ۔"
+        },
+        {
+          "en": "Show two gravity arrows for objects on opposite sides of a drawing of Earth.",
+          "ps": "د ځمکې په دواړو غاړو کې د دوو شیانو د کشش غشي رسم کړئ۔"
+        },
+        {
+          "en": "Predict which in your class might need more pull: a block on a smooth card or on a cloth. Give a reason.",
+          "ps": "اټکل وکړئ چې بلاک پر کاغذ ډېر زور غواړي که پر ټوکر۔ دلیل ووایئ۔"
+        },
+        {
+          "en": "Sketch a fair comparison. Explain why the same block and pull direction matter.",
+          "ps": "سمه پرتله رسم کړئ۔ ووایئ چې بلاک او د کش لوری ولې یو شان ساتئ۔"
+        },
+        {
+          "en": "Make a table with readings of 1, 1 and 2 newtons for card and 3, 4 and 3 for cloth. Describe the pattern.",
+          "ps": "د کاغذ ۱، ۱، ۲ او د ټوکر ۳، ۴، ۳ نیوټن په جدول کې ولیکئ او پایله ووایئ۔"
+        },
+        {
+          "en": "Draw and label a bar chart for the first reading on each surface. Answer which needed more pull.",
+          "ps": "په هر مخ کې د لومړۍ اندازې ګراف جوړ کړئ۔ ووایئ چې کوم یو ډېر زور غوښت۔"
+        },
+        {
+          "en": "Explain how grip helps a shoe on some ground and why one test cannot tell us about all surfaces.",
+          "ps": "ووایئ چې رګړ په ځینو ځایونو کې بوټ څنګه نیسي او یوه ازموینه ولې د ټولو مخونو ځواب نه شي ورکولی۔"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 9,
+      "state": "published",
+      "slug": "light-and-shadows",
+      "label": {
+        "en": "Light and shadows",
+        "ps": "رڼا او سیوري"
+      },
+      "description": {
+        "en": "Compare materials and test how a shadow changes.",
+        "ps": "توکي پرتله کړئ او وګورئ چې سیوری څنګه بدلېږي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Ps.01",
+          "label": {
+            "en": "Group materials by how well they let light through.",
+            "ps": "توکي د رڼا د تېرېدو له مخې په ډلو ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Ps.02",
+          "label": {
+            "en": "Explain what happens when an object blocks light.",
+            "ps": "ووایئ چې یو شی رڼا بنده کړي نو څه کېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Ps.03",
+          "label": {
+            "en": "Test how position affects shadow size.",
+            "ps": "وګورئ چې د شي ځای د سیوري اندازه څنګه بدلوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3TWSp.02",
+          "label": {
+            "en": "Tell enquiry types apart and choose a suitable type.",
+            "ps": "د پلټنې ډولونه بېل کړئ او سم ډول وټاکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "materials",
+          "label": {
+            "en": "What gets through?",
+            "ps": "څومره رڼا تېرېږي؟"
+          },
+          "body": {
+            "en": "With a teacher, place a sheet of clear plastic between a low-power torch and a white card. The torch still lights the card. Try thin tracing paper. Some light gets through, but an object behind it looks blurred. Thick card blocks most visible light. We call these transparent, translucent and opaque. Keep the torch fixed and swap only the material. Never shine the torch into eyes or look directly at the Sun.",
+            "ps": "له ښوونکي سره د کمزورې بطرۍ او سپین کاغذ ترمنځ روڼ پلاستیک کېږدئ. سپین کاغذ بیا هم رڼا کېږي. نری کاغذ وازمویئ. لږه رڼا ترې تېرېږي خو شاته شی خړ ښکاري. غټ کاغذ ډېره رڼا بندوي. په لومړي کې شی روښانه ښکاري، په دویم کې خړ او په درېیم کې نه ښکاري. بطرۍ هماغه ځای وساتئ، یوازې توکی بدل کړئ. بطرۍ سترګو ته مه نیسئ او لمر ته نېغ مه ګورئ."
+          }
+        },
+        {
+          "id": "test",
+          "label": {
+            "en": "Move the card, measure the shadow",
+            "ps": "کاغذ وخوځوئ او سیوری اندازه کړئ"
+          },
+          "body": {
+            "en": "A shadow appears when an object blocks light reaching a surface. Fix a torch and a white screen. Stand a small opaque card between them. First put it near the torch, then move it towards the screen. Measure the shadow width each time in centimetres. Record the two distances and widths. Repeat to check. The screen and torch stay put, so this is a fair test. Sorting materials is classification. Recording the same shadow at different times is observation over time.",
+            "ps": "چې یو شی رڼا بندوي، شاته یې سیوری جوړېږي. بطرۍ او سپین پرده په خپل ځای کلک کړئ. غټ کاغذ په منځ کې ودروئ. لومړی یې بطرۍ ته نږدې کړئ، بیا یې پردې ته نږدې کړئ. هر ځل د سیوري پلنوالی په سانتي متر کې وګورئ. واټنونه او پلنوالی ولیکئ. بیا یې وازمویئ. بطرۍ او پرده په خپل ځای وي، نو ازموینه سمه ده. توکي په ډلو وېشل جلا کار دی. په بېلابېلو وختونو کې سیوری کتل د وخت په تېرېدو کتل دي."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Torch, card and widening shadow",
+          "ps": "بطرۍ، کاغذ او غټېـدونکی سیوری"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\"><rect width=\"340\" height=\"115\" rx=\"10\" fill=\"#edf6f8\"/><path d=\"M55 58L292 12V102Z\" fill=\"#ffe385\"/><path d=\"M153 38L292 22V94L153 78Z\" fill=\"#466274\"/><rect x=\"147\" y=\"37\" width=\"10\" height=\"43\" fill=\"#173343\"/><rect x=\"292\" y=\"12\" width=\"8\" height=\"90\" fill=\"#173343\"/><circle cx=\"52\" cy=\"57\" r=\"10\" fill=\"#f4ad3d\"/></svg>"
+      },
+      "activities": [
+        {
+          "id": "light-and-shadows-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Light and shadows",
+            "ps": "رڼا او سیوري"
+          },
+          "instructions": {
+            "en": "Drag or select each piece in order. Undo to try a different arrangement.",
+            "ps": "هره ټوټه په وار وټاکئ یا یې راکاږئ. د بل ترتیب لپاره ټاکنه بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build the shadow setup from light to screen.",
+                "ps": "له رڼا نه تر پردې ترتیب جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Opaque card",
+                    "ps": "غټ کاغذ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Screen",
+                    "ps": "پرده"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Torch",
+                    "ps": "بطرۍ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order materials from most clear to least clear.",
+                "ps": "له ډېر روڼ نه تر لږ روڼ پورې ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Tracing paper",
+                    "ps": "نری کاغذ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Thick card",
+                    "ps": "غټ کاغذ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Clear plastic",
+                    "ps": "روڼ پلاستیک"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Plan to measure the shadow width.",
+                "ps": "د سیوري پلنوالی اندازه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Find the other edge",
+                    "ps": "بله څنډه پیدا کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Measure across",
+                    "ps": "له یوې څنډې تر بلې اندازه کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Find one edge",
+                    "ps": "یوه څنډه پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Change one thing in a fair test.",
+                "ps": "په سمه ازموینه کې یو شی بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Move the card",
+                    "ps": "کاغذ وخوځوئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Record the new width",
+                    "ps": "نوی پلنوالی ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Fix torch and screen",
+                    "ps": "بطرۍ او پرده کلکې کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Explain what the card does to the light.",
+                "ps": "ووایئ چې کاغذ له رڼا سره څه کوي."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Card blocks the beam",
+                    "ps": "کاغذ رڼا بندوي"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Shadow appears",
+                    "ps": "سیوری ښکاري"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Light travels",
+                    "ps": "رڼا ځي"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Check whether your result repeats.",
+                "ps": "وګورئ چې پایله بیا همداسې ده."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Measure again",
+                    "ps": "بیا اندازه کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Compare results",
+                    "ps": "پایلې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Return to first position",
+                    "ps": "لومړي ځای ته لاړ شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Plan an observation over time.",
+                "ps": "د وخت په تېرېدو کتنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Draw at two times",
+                    "ps": "په دوو وختونو کې رسم کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Compare the drawings",
+                    "ps": "رسمونه پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Mark a safe place",
+                    "ps": "خوندي ځای په نښه کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Sketch a torch, thick card and screen. Show where the shadow goes.",
+          "ps": "بطرۍ، غټ کاغذ او پرده رسم کړئ. د سیوري ځای وښیئ."
+        },
+        {
+          "en": "Sort a clear bottle, thin paper and wood by the light they let through.",
+          "ps": "روڼ بوتل، نری کاغذ او لرګی د رڼا له مخې په ډلو ووېشئ."
+        },
+        {
+          "en": "Explain why a torch beam does not pass through a heavy book easily.",
+          "ps": "ووایئ چې ولې د بطرۍ رڼا له غټ کتاب نه نه تېرېږي."
+        },
+        {
+          "en": "Make a two-row table for object distance and shadow width. Add units.",
+          "ps": "د شي د واټن او د سیوري د پلنوالي لپاره جدول جوړ کړئ. واحدونه ورزیات کړئ."
+        },
+        {
+          "en": "A pupil moved both the screen and the card. Rewrite the steps as a fair test.",
+          "ps": "یو زده کوونکي پرده او کاغذ دواړه وخوځول. سم ګامونه ولیکئ."
+        },
+        {
+          "en": "At two marked card positions, the shadow widths were nine and four centimetres. Explain how you would check the results.",
+          "ps": "په دوو ځایونو کې سیوری نهه او څلور سانتي متره پلن و. ووایئ چې پایله څنګه ګورئ."
+        },
+        {
+          "en": "Compare classifying desk materials with tracking a shadow over time. Explain which can test a change over time.",
+          "ps": "د مېز توکي په ډلو ووېشئ او د سیوري وختونه پرتله کړئ. کوم کار د وخت بدلون ښيي؟"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 10,
+      "state": "published",
+      "slug": "magnets",
+      "label": {
+        "en": "Magnets",
+        "ps": "مقناطیسونه"
+      },
+      "description": {
+        "en": "Test which materials magnets attract and how poles interact.",
+        "ps": "وګورئ چې مقناطیس کوم توکي راکاږي او سرونه یې څه کوي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pe.01",
+          "label": {
+            "en": "Recognise that a magnet has two poles.",
+            "ps": "د مقناطیس دوه سرونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pe.02",
+          "label": {
+            "en": "Explain when magnets attract and repel.",
+            "ps": "وښیئ چې مقناطیسونه کله یو بل راکاږي او کله یې ټېل وهي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3Pe.03",
+          "label": {
+            "en": "Classify materials by whether a magnet attracts them.",
+            "ps": "توکي په دې حساب بېل کړئ چې مقناطیس یې راکاږي که نه."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "poles",
+          "label": {
+            "en": "Two ends, two poles",
+            "ps": "دوه سرونه"
+          },
+          "body": {
+            "en": "A bar magnet has two poles, north and south. Bring the north ends of two classroom magnets towards each other. They push apart. Turn one magnet around. Now a north end faces a south end and they pull together. Two south ends also push apart. The magnets can act before they touch. Use a teacher-provided kit and keep magnets away from mouths and phones.",
+            "ps": "د اوږده مقناطیس دوه سرونه وي، شمال او جنوب. د دوو مقناطیسونو شمالي سرونه یو بل ته نږدې کړئ. یو بل ټېل وهي. یو مقناطیس واړوئ. اوس شمال او جنوب مخامخ دي او یو بل راکاږي. دوه جنوبي سرونه هم یو بل ټېل وهي. مقناطیسونه تر لګېدو مخکې هم دا کار کوي. د ښوونکي سامان وکاروئ. مقناطیس خولې او ټیلیفون ته مه نږدې کوئ."
+          }
+        },
+        {
+          "id": "materials",
+          "label": {
+            "en": "Test before sorting",
+            "ps": "لومړی یې وازمویئ"
+          },
+          "body": {
+            "en": "A steel paper clip moves towards the magnet. A wooden stick and a piece of aluminium foil generally do not. Shiny objects can react differently. Test each object with the same magnet and the same starting gap. Make a table with object, material and what happened. If you do not know what a spoon is made of, report your observation and mark its material unknown. Do not assume that every metal is magnetic.",
+            "ps": "د فولادو د کاغذ کلپ مقناطیس ته ورنږدې کېږي. د لرګي ټوټه او د المونیم پاڼه عموماً نه ورنږدې کېږي. ځلېدونکي شیان یو شان نه وي. هماغه مقناطیس او هماغه واټن وکاروئ. په جدول کې شی، توکی او پایله ولیکئ. که نه پوهېږئ چې کاشوغه له څه جوړه ده، څه چې مو ولیدل ولیکئ او توکی ناپېژندلی پرېږدئ. هر فلز مقناطیس ته نه ورځي."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Opposite poles facing across a gap",
+          "ps": "بېل سرونه یو بل ته مخامخ دي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\"><rect width=\"340\" height=\"115\" rx=\"10\" fill=\"#edf6f8\"/><rect x=\"35\" y=\"38\" width=\"114\" height=\"42\" rx=\"5\" fill=\"#5386aa\"/><rect x=\"92\" y=\"38\" width=\"57\" height=\"42\" fill=\"#cc7250\"/><rect x=\"191\" y=\"38\" width=\"114\" height=\"42\" rx=\"5\" fill=\"#cc7250\"/><rect x=\"191\" y=\"38\" width=\"57\" height=\"42\" fill=\"#5386aa\"/><g fill=\"white\" font-size=\"18\" font-family=\"sans-serif\"><text x=\"57\" y=\"64\">S</text><text x=\"111\" y=\"64\">N</text><text x=\"214\" y=\"64\">S</text><text x=\"268\" y=\"64\">N</text></g><path d=\"M156 56h26m-7-6 7 6-7 6\" fill=\"none\" stroke=\"#203941\" stroke-width=\"2\"/></svg>"
+      },
+      "activities": [
+        {
+          "id": "magnets-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Magnets",
+            "ps": "مقناطیسونه"
+          },
+          "instructions": {
+            "en": "Drag or select each piece in order. Undo to try a different arrangement.",
+            "ps": "هره ټوټه په وار وټاکئ یا یې راکاږئ. د بل ترتیب لپاره ټاکنه بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange an attraction model left to right.",
+                "ps": "د راکاږلو ماډل له چپ نه ښي لور ته جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Small gap",
+                    "ps": "لږ واټن"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "South pole facing left",
+                    "ps": "جنوبي سر چپ لور ته"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "North pole facing right",
+                    "ps": "شمالي سر ښي لور ته"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Set up a same-pole test left to right.",
+                "ps": "د یو شان سرونو ازموینه له چپ نه ښي ته جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Marked gap",
+                    "ps": "په نښه شوی واټن"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "South facing left",
+                    "ps": "جنوبي سر چپ ته"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "South facing right",
+                    "ps": "جنوبي سر ښي ته"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Test one classroom object fairly.",
+                "ps": "یو شی په سمه طریقه وازمویئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Move the magnet slowly",
+                    "ps": "مقناطیس ورو نږدې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Record any movement",
+                    "ps": "خوځښت ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Mark a start",
+                    "ps": "د پیل ځای وښیئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Show evidence that a steel clip is attracted.",
+                "ps": "وښیئ چې د فولادو کلپ راکاږل کېږي."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Bring the magnet close",
+                    "ps": "مقناطیس نږدې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Observe the clip move towards it",
+                    "ps": "کلپ ورځي، وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Place the steel clip",
+                    "ps": "کلپ کېږدئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Repeat with wood and compare.",
+                "ps": "لرګی بیا وازمویئ او پرتله یې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Keep the gap",
+                    "ps": "واټن هماغسې وساتئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Note no movement",
+                    "ps": "نه خوځېږي، ویې لیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Use the same magnet",
+                    "ps": "هماغه مقناطیس وکاروئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Report an object when its material is unknown.",
+                "ps": "د ناپېژندلي توکي پایله ولیکئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Record what moved",
+                    "ps": "وخوځېد که نه، ویې لیکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Mark material unknown",
+                    "ps": "توکی ناپېژندلی ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name the object",
+                    "ps": "د شي نوم ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Turn a repulsion setup into attraction.",
+                "ps": "د ټېل وهلو ماډل د راکاږلو ماډل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Turn one magnet",
+                    "ps": "یو مقناطیس واړوئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Bring opposite poles closer",
+                    "ps": "بېل سرونه نږدې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Find the matching poles",
+                    "ps": "یو شان سرونه پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw north and south ends on a bar magnet.",
+          "ps": "د مقناطیس شمالي او جنوبي سرونه رسم کړئ."
+        },
+        {
+          "en": "Draw two bars whose north ends face each other. Show the movement with arrows.",
+          "ps": "د دوو مقناطیسونو شمالي سرونه مخامخ رسم کړئ. په غشو خوځښت وښیئ."
+        },
+        {
+          "en": "Sketch what changes when one of two repelling magnets is turned around.",
+          "ps": "چې له دوو ټېل وهونکو مقناطیسونو یو واوړي، څه بدلېږي؟ رسم یې کړئ."
+        },
+        {
+          "en": "Make a table for a paper clip, wood and foil. Predict each result before testing with a teacher.",
+          "ps": "د کلپ، لرګي او د المونیم پاڼې جدول جوړ کړئ. له ازموینې مخکې اټکل ولیکئ."
+        },
+        {
+          "en": "Plan how to compare two metals without moving them to different starting distances.",
+          "ps": "وښیئ چې دوه فلزونه په یو شان واټن څنګه ازمویئ."
+        },
+        {
+          "en": "A spoon looks like steel but did not move. Write what you observed and what remains unknown.",
+          "ps": "کاشوغه د فولادو غوندې ښکاري خو ونه خوځېده. څه مو ولیدل او په څه نه پوهېږئ؟"
+        },
+        {
+          "en": "Write a short explanation of how a magnet can act without contact and give an observation that supports it.",
+          "ps": "ووایئ چې مقناطیس له لګېدو پرته څه کوي. یوه نښه ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 11,
+      "state": "published",
+      "slug": "rocks-resources-fossils",
+      "label": {
+        "en": "Rocks, resources and fossils",
+        "ps": "ډبرې، سرچینې او فوسیلونه"
+      },
+      "description": {
+        "en": "Connect products to Earth materials and look for evidence of past life.",
+        "ps": "توکي د ځمکې له سرچینو سره وتړئ او د پخواني ژوند نښې ولټوئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3ESp.01",
+          "label": {
+            "en": "Recognise that many useful materials come from Earth.",
+            "ps": "وپېژنئ چې ډېر ګټور توکي له ځمکې راځي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3ESp.02",
+          "label": {
+            "en": "Describe fossils as remains or traces of past life.",
+            "ps": "فوسیلونه د پخواني ژوند پاتې شوني یا نښې وبولئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3SIC.03",
+          "label": {
+            "en": "Describe how a person uses science in their work.",
+            "ps": "ووایئ چې یو کس په خپل کار کې ساینس څنګه کاروي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "sources",
+          "label": {
+            "en": "What is it made from?",
+            "ps": "له څه شي جوړ دی؟"
+          },
+          "body": {
+            "en": "A clay pot begins as clay dug from the ground. A potter shapes it and heats it in a kiln. Glass often starts with sand, but a window is not just loose sand. People heat and process its ingredients before shaping it. Stone can be cut into steps. Describe an object, its source material and one change a worker makes. Do not collect from a quarry or roadside.",
+            "ps": "خټین لوښی له هغې خټې جوړېږي چې له ځمکې راوباسي. کلال خټې ته شکل ورکوي او په بټۍ کې یې پخوي. ښیښه اکثر له شګې جوړېږي، خو کړکۍ یوازې شګه نه ده. خلک مواد تاوده کوي او شکل ورکوي. له ډبرې نه زینې هم جوړېږي. د یوه شي نوم، سرچینه او هغه بدلون ووایئ چې کارګر پکې راولي. له کان او سړک غاړې شیان مه راټولوئ."
+          }
+        },
+        {
+          "id": "evidence",
+          "label": {
+            "en": "A mark from the past",
+            "ps": "د پخوا نښه"
+          },
+          "body": {
+            "en": "A fossil can be an old bone or shell preserved in rock. A fossil can also show a trace left by a living thing, like a footprint. A clay stamp made today can copy a shape, but it is a model. A palaeontologist records where a find was seen and compares its details with other evidence. If a mark looks like a leaf, look for a middle line and smaller branching lines. Say that it might be a leaf trace until more evidence is available.",
+            "ps": "د پخوا هډوکی یا صدف کله په ډبره کې پاتې شي او فوسیل شي. فوسیل د ژوندي شي نښه هم کېدای شي، لکه د پښې پل. په خټه کې د نن ورځې ټاپه شکل نقلوي، خو هغه ماډل دی. د فوسیلونو څېړونکی د موندلو ځای لیکي او نښې له نورو شواهدو سره پرتله کوي. که نښه پاڼې ته ورته وي، منځنۍ او وړې څانګې یې وګورئ. تر نورو شواهدو مخکې ووایئ چې ښايي د پاڼې نښه وي."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A branching leaf impression inside rock",
+          "ps": "په ډبره کې د پاڼې نښه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\"><rect width=\"340\" height=\"115\" rx=\"10\" fill=\"#edf6f8\"/><path d=\"M53 30L94 16h166l40 35-20 42H69L45 65Z\" fill=\"#cbb79a\"/><path d=\"M104 78Q166 28 252 39M137 59l-5-19m26 10l0-21m24 16l8-21m-37 30l16 12m14-17l17 11m16-14l16 8\" fill=\"none\" stroke=\"#69573d\" stroke-width=\"3\"/></svg>"
+      },
+      "activities": [
+        {
+          "id": "rocks-resources-fossils-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Rocks, resources and fossils",
+            "ps": "ډبرې، سرچینې او فوسیلونه"
+          },
+          "instructions": {
+            "en": "Drag or select each piece in order. Undo to try a different arrangement.",
+            "ps": "هره ټوټه په وار وټاکئ یا یې راکاږئ. د بل ترتیب لپاره ټاکنه بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build the clay pot chain.",
+                "ps": "د خټین لوښي لړۍ جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Shape a pot",
+                    "ps": "لوښی جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Heat it in a kiln",
+                    "ps": "په بټۍ کې یې پوخ کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Collect clay safely",
+                    "ps": "خټه په خوندي ډول راواخلئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order the glass chain.",
+                "ps": "د ښیښې لړۍ په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Heat and process",
+                    "ps": "تاوده یې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Shape a window pane",
+                    "ps": "د کړکۍ ښیښه جوړه کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Sand and other ingredients",
+                    "ps": "شګه او نور مواد"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Order the stone step chain.",
+                "ps": "د ډبرینې زینې لړۍ جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Cut the stone",
+                    "ps": "ډبره پرې کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Fit it as a step",
+                    "ps": "د زینې لپاره یې ولګوئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Choose suitable stone",
+                    "ps": "سمه ډبره وټاکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Describe an ancient footprint trace.",
+                "ps": "د پخوا د پښې پل تشریح کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "A print is left",
+                    "ps": "پل پاتې کېږي"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "A trace survives in rock",
+                    "ps": "نښه په ډبره کې پاتې شي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Animal walks over soft ground",
+                    "ps": "حیوان پر نرمه ځمکه ځي"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Review a suspected leaf fossil.",
+                "ps": "د پاڼې په شان نښه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Look for branching lines",
+                    "ps": "څانګې لرونکې کرښې وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Compare with other evidence",
+                    "ps": "له نورو شواهدو سره یې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "See the outline",
+                    "ps": "باندنی شکل وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Record a possible find responsibly.",
+                "ps": "که نښه مو ولیده څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Note the location",
+                    "ps": "ځای ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Tell the teacher",
+                    "ps": "ښوونکي ته ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Leave it in place",
+                    "ps": "په خپل ځای یې پرېږدئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Use a clay imprint model.",
+                "ps": "د خټې د ټاپې ماډل وکاروئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Lift the shell",
+                    "ps": "صدف پورته کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Label it as a model",
+                    "ps": "ویې لیکئ چې ماډل دی"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Press a shell into soft clay",
+                    "ps": "صدف په نرمه خټه کې کېکاږئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a clay pot and connect it to its source with an arrow.",
+          "ps": "خټین لوښی رسم کړئ او په غشي یې سرچینه وښیئ."
+        },
+        {
+          "en": "Name one thing made from stone and a change made to the stone.",
+          "ps": "یو ډبرین شی او په ډبره کې یو بدلون ولیکئ."
+        },
+        {
+          "en": "Draw a model footprint and label whether it is a modern model or an ancient trace.",
+          "ps": "د پښې ماډل رسم کړئ او ولیکئ چې نوی دی که د پخوا نښه ده."
+        },
+        {
+          "en": "Compare a body fossil and a trace fossil with one example each.",
+          "ps": "پاتې شونی او فوسیل شوې نښه له بېلګو سره پرتله کړئ."
+        },
+        {
+          "en": "Sketch how a leaf impression might look and label two clues.",
+          "ps": "د پاڼې نښه رسم کړئ او دوه شواهد ولیکئ."
+        },
+        {
+          "en": "Write what a fossil scientist records before deciding what a mark might show.",
+          "ps": "د فوسیل څېړونکی له پرېکړې مخکې څه لیکي؟"
+        },
+        {
+          "en": "Explain one way a clay model helps and one thing it cannot show about a fossil.",
+          "ps": "ووایئ چې خټین ماډل څه ښيي او د فوسیل په اړه څه نه شي ښودلای."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "position": 12,
+      "state": "published",
+      "slug": "earth-sun-moon",
+      "label": {
+        "en": "Earth, Sun and Moon",
+        "ps": "ځمکه، لمر او سپوږمۍ"
+      },
+      "description": {
+        "en": "Track Moon changes and use a model to discuss movement and shape.",
+        "ps": "د سپوږمۍ بدلونونه وګورئ او په ماډل کې خوځښت او شکل وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3ESs.01",
+          "label": {
+            "en": "Describe changes in the appearance of the Moon.",
+            "ps": "ووایئ چې د سپوږمۍ ښکاره بڼه څنګه بدلېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3ESs.02",
+          "label": {
+            "en": "Model the movement of the Moon around Earth.",
+            "ps": "د ځمکې شاوخوا د سپوږمۍ خوځښت په ماډل وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3ESs.03",
+          "label": {
+            "en": "Recognise that Earth, the Sun and the Moon are approximately spherical.",
+            "ps": "پوه شئ چې ځمکه، لمر او سپوږمۍ نږدې د توپ غوندې ګرد دي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097 Stage 3 3SIC.01",
+          "label": {
+            "en": "Describe how scientific knowledge can change over time.",
+            "ps": "ووایئ چې ساینسي پوهه له وخت سره څنګه بدلېږي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "moon-log",
+          "label": {
+            "en": "Record what changes",
+            "ps": "بدلون ولیکئ"
+          },
+          "body": {
+            "en": "On clear evenings, look for the Moon with an adult from a safe place. Never look directly at the Sun. Draw the bright part of the Moon and write your date and time. The visible bright part can be a thin crescent, half a disk or a nearly full disk. Some days you may see no Moon because of its position, timing or clouds. Record what you saw rather than guessing. The Moon itself does not change shape. Compare drawings in date order and discuss what evidence a longer log would add.",
+            "ps": "په صفا ماښام کې له یوه مشر سره له خوندي ځایه سپوږمۍ وګورئ. لمر ته نېغ مه ګورئ. د سپوږمۍ روښانه برخه رسم او نېټه او وخت ولیکئ. روښانه برخه کله د نري هلال، کله د نیمې کړۍ او کله نږدې د پوره کړۍ په شان ښکاري. ځینې ورځې د ځای، وخت یا ورېځو له امله سپوږمۍ نه ښکاري. څه مو چې ولیدل هماغه ولیکئ. د سپوږمۍ خپله بڼه نه بدلېږي. رسمونه د نېټو په ترتیب وګورئ او ووایئ چې اوږده کتنه څه زیاتوي."
+          }
+        },
+        {
+          "id": "orbits",
+          "label": {
+            "en": "Use and improve a model",
+            "ps": "ماډل وکاروئ او سم یې کړئ"
+          },
+          "body": {
+            "en": "A ball can stand for Earth and a smaller ball for the Moon. Keep Earth in the centre of this model and move the Moon around it. A lamp can stand for the Sun. From Earth we see different amounts of the lit side as the Moon moves. Earth, the Sun and the Moon are each approximately spherical, like balls rather than flat discs. The model does not show true sizes or distances. Better observations, for example clearer telescope views of the Moon surface, can change explanations. Explain how an observation could help you improve a model.",
+            "ps": "یو توپ د ځمکې او وړوکی توپ د سپوږمۍ ماډل کېدای شي. په دې ماډل کې ځمکه په منځ کې کېږدئ او سپوږمۍ ترې چاپېره وګرځوئ. څراغ د لمر لپاره وکاروئ. چې سپوږمۍ وګرځي، له ځمکې یې د روښانه خوا بېلابېلې برخې وینو. ځمکه، لمر او سپوږمۍ نږدې د توپ په شان ګرد دي. دا ماډل اصلي اندازې او واټنونه نه ښيي. نوې کتنې، لکه په دوربین کې د سپوږمۍ د مخ روښانه کتنه، زموږ تشریح بدلولای شي. ووایئ چې یوه نوې کتنه څنګه ماډل ښه کوي."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Model of the Moon orbiting Earth, not to scale",
+          "ps": "د ځمکې شاوخوا د سپوږمۍ ماډل، په اصلي اندازه نه دی"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\"><rect width=\"340\" height=\"115\" rx=\"10\" fill=\"#edf6f8\"/><circle cx=\"45\" cy=\"56\" r=\"27\" fill=\"#eab947\"/><ellipse cx=\"227\" cy=\"57\" rx=\"90\" ry=\"39\" fill=\"none\" stroke=\"#678997\" stroke-dasharray=\"5 4\"/><circle cx=\"227\" cy=\"57\" r=\"24\" fill=\"#548caa\"/><circle cx=\"294\" cy=\"31\" r=\"10\" fill=\"#b1bbbf\"/><path d=\"M153 79l6 8-12 1\" fill=\"none\" stroke=\"#678997\" stroke-width=\"2\"/></svg>"
+      },
+      "activities": [
+        {
+          "id": "earth-sun-moon-lab",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Earth, Sun and Moon",
+            "ps": "ځمکه، لمر او سپوږمۍ"
+          },
+          "instructions": {
+            "en": "Drag or select each piece in order. Undo to try a different arrangement.",
+            "ps": "هره ټوټه په وار وټاکئ یا یې راکاږئ. د بل ترتیب لپاره ټاکنه بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Set up a Moon observation entry.",
+                "ps": "د سپوږمۍ د کتنې لیکنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Draw what was visible",
+                    "ps": "څه چې ښکارېدل رسم کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Note clouds or obstruction",
+                    "ps": "ورېځې یا خنډ ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Mark date and time",
+                    "ps": "نېټه او وخت ولیکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Compare drawings in time order.",
+                "ps": "رسمونه د وخت له مخې پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Middle drawing",
+                    "ps": "منځنی رسم"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Latest drawing",
+                    "ps": "وروستی رسم"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Earliest drawing",
+                    "ps": "لومړی رسم"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Model the Moon going around Earth.",
+                "ps": "د ځمکې شاوخوا د سپوږمۍ ګرځېدل وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Move the smaller ball around it",
+                    "ps": "وړوکی توپ ترې چاپېره وګرځوئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Describe its path",
+                    "ps": "لاره یې ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Set down the Earth ball",
+                    "ps": "د ځمکې توپ کېږدئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Explain the bright side in a model.",
+                "ps": "په ماډل کې روښانه خوا تشریح کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Light reaches one side",
+                    "ps": "رڼا یوې خوا ته رسېږي"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "The viewing angle changes",
+                    "ps": "د کتلو لوری بدلېږي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Switch on the lamp",
+                    "ps": "څراغ بل کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Interpret a blank observation.",
+                "ps": "تش ثبت تشریح کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Write that it was not visible",
+                    "ps": "ولیکئ چې نه ښکارېده"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Try a later observation",
+                    "ps": "وروسته بیا وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Check if clouds blocked the view",
+                    "ps": "وګورئ چې ورېځو پټه کړې وه که نه"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Use a better observation to review an idea.",
+                "ps": "نوې کتنه د یوې خبرې د بیا کتلو لپاره وکاروئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Compare with the old explanation",
+                    "ps": "له پخوانۍ تشریح سره یې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Revise if evidence differs",
+                    "ps": "که شواهد بدل وي، تشریح بدله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Record the clearer view",
+                    "ps": "روښانه کتنه ولیکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Describe why a small model is useful.",
+                "ps": "ووایئ چې وړوکی ماډل څه ګټه لري."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Show how the Moon moves",
+                    "ps": "د سپوږمۍ خوځښت وښیئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Explain the model is not to scale",
+                    "ps": "ووایئ چې اندازې اصلي نه دي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Point out the three bodies",
+                    "ps": "درې واړه اسماني جسمونه وښیئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Check the order or follow the evidence one step at a time.",
+                "ps": "ترتیب وګورئ او هره نښه په وار سره وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw three spherical objects labelled Earth, Sun and Moon.",
+          "ps": "درې ګرد شکلونه رسم کړئ او د ځمکې، لمر او سپوږمۍ نومونه پرې ولیکئ."
+        },
+        {
+          "en": "Prepare a Moon chart with date, time, sketch and viewing conditions.",
+          "ps": "د سپوږمۍ جدول د نېټې، وخت، رسم او د کتلو حال سره جوړ کړئ."
+        },
+        {
+          "en": "Draw two possible Moon appearances and explain what part of each is bright.",
+          "ps": "د سپوږمۍ دوه بڼې رسم او روښانه برخې وښیئ."
+        },
+        {
+          "en": "Use a ball model to sketch the Moon path about Earth.",
+          "ps": "په توپی ماډل د ځمکې شاوخوا د سپوږمۍ لاره رسم کړئ."
+        },
+        {
+          "en": "Explain why a cloudy night should be labelled as a missing observation.",
+          "ps": "ووایئ چې ولې د ورېځو شپه باید د نه لیدلو په توګه ولیکو."
+        },
+        {
+          "en": "Describe one thing a small model shows and one thing it cannot show accurately.",
+          "ps": "ووایئ کوچنی ماډل څه ښيي او کوم شی سم نه شي ښودلای."
+        },
+        {
+          "en": "Describe a new telescope observation that might lead someone to revise a Moon drawing.",
+          "ps": "ووایئ چې د دوربین کومه نوې کتنه د سپوږمۍ رسم بدلولای شي."
+        }
+      ]
+    }
+  ]
+}

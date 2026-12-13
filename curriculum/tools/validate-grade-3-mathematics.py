@@ -1,4 +1,4 @@
-"""Verify authored Stage 3 Mathematics and the generated private review bundle."""
+"""Verify Stage 3 Mathematics or Science and the generated private review bundle."""
 import argparse
 from collections import Counter
 from hashlib import sha256
@@ -9,8 +9,13 @@ import re
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[2]
-STRANDS = {"Nc": 6, "Ni": 10, "Nm": 2, "Np": 5, "Nf": 8,
-           "Gt": 4, "Gg": 11, "Gp": 2, "Ss": 3, "Sp": 2}
+STRANDS = {
+    "mathematics": {"Nc": 6, "Ni": 10, "Nm": 2, "Np": 5, "Nf": 8,
+                    "Gt": 4, "Gg": 11, "Gp": 2, "Ss": 3, "Sp": 2},
+    "science": {"TWSm": 3, "TWSp": 4, "TWSc": 6, "TWSa": 4, "Bs": 3, "Bp": 4,
+                "Be": 1, "Cm": 2, "Cp": 4, "Cc": 1, "Pf": 4, "Ps": 3,
+                "Pe": 3, "ESp": 2, "ESs": 3, "SIC": 4},
+}
 
 
 def load(path):
@@ -26,13 +31,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("review", type=Path)
     parser.add_argument("--complete", action="store_true")
+    parser.add_argument("--subject", choices=STRANDS, default="mathematics")
     args = parser.parse_args()
-    authored = load(ROOT / "curriculum/grade-3-v2/mathematics.json")["units"]
+    subject = args.subject
+    authored = load(ROOT / "curriculum/grade-3-v2" / f"{subject}.json")["units"]
     units = [unit for unit in load(args.review / "import.json")["units"]
-             if unit["grade"] == 3 and unit["subject"] == "mathematics"]
+             if unit["grade"] == 3 and unit["subject"] == subject]
     queue = [job for job in load(args.review / "narration-queue.json")
-             if job["grade"] == 3 and job["subject"] == "mathematics"]
-    expected = {f"3{strand}.{number:02}" for strand, total in STRANDS.items()
+             if job["grade"] == 3 and job["subject"] == subject]
+    expected = {f"3{strand}.{number:02}" for strand, total in STRANDS[subject].items()
                 for number in range(1, total + 1)}
     coverage = Counter(objective["reference"].split()[-1]
                        for unit in authored for objective in unit["objectives"])
@@ -73,11 +80,12 @@ def main():
     require(len(queue) == len(actual_hashes) and actual_hashes == expected_hashes,
             "Stale, missing or duplicate narration jobs")
     if args.complete:
-        matrix = (ROOT / "docs/grade-3-mathematics-coverage.md").read_text()
         require(len(units) == 12 and coverage.keys() == expected and exam_count == 2,
-                "Incomplete Mathematics course")
-        require(set(re.findall(r"TWM\.\d\d", matrix)) == {f"TWM.{i:02}" for i in range(1, 9)},
-                "Missing Thinking and Working Mathematically reference")
+                f"Incomplete {subject} course")
+        if subject == "mathematics":
+            matrix = (ROOT / "docs/grade-3-mathematics-coverage.md").read_text()
+            require(set(re.findall(r"TWM\.\d\d", matrix)) == {f"TWM.{i:02}" for i in range(1, 9)},
+                    "Missing Thinking and Working Mathematically reference")
     print(f"{len(units)} units · {len(coverage)} objectives · {round_count} rounds · "
           f"{pdf_count} PDFs · {3 * len(units)} unit forms · {exam_count} exams · {len(queue)} source hashes")
 

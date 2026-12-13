@@ -1,6 +1,6 @@
 # Grade 3 narration review
 
-Grade 3 Mathematics and English use the existing Kokoro FP32 Bella and Adam profiles in the independent Narration Lab. The upstream Kokoro model carries Apache-2.0 terms. Recordings are for local classroom review while listening and any applicable public distribution clearances remain pending. [Kokoro model card](https://huggingface.co/hexgrad/Kokoro-82M) · [EMA profile and rights notes](grade-1-narration-language-policy.md)
+Grade 3 Mathematics, English and Science use the existing Kokoro FP32 Bella and Adam profiles in the independent Narration Lab. The upstream Kokoro model carries Apache-2.0 terms. Recordings are for local classroom review while listening and any applicable public distribution clearances remain pending. [Kokoro model card](https://huggingface.co/hexgrad/Kokoro-82M) · [EMA profile and rights notes](grade-1-narration-language-policy.md)
 
 Run from the Grade 3 worktree with `EMA_NARRATION_LAB` set to the independent Lab directory and the Grade 3 review classroom running. Start that classroom with `EMA_EXPERIMENTAL_NARRATION=1` for private loopback playback of generated tracks.
 
@@ -10,7 +10,7 @@ bash narration/grade3-english-review.sh generate
 bash narration/grade3-english-review.sh import
 ```
 
-Generation filters to published Grade 3 Mathematics and English lessons and the English language only. The renderer saves entries per completed recording and checks matching source, configuration and audio hashes when resuming. The wrapper validates the completed manifest and registers it against the Grade 3 profile's local MySQL socket. Keep the manifest and audio under the ignored `output/local/grade3-review` directory. The wrapper lock prevents overlapping runs. After an interrupted process that could not release its lock, confirm there is no active recording process before moving the stale lock aside.
+Generation filters to published Grade 3 Mathematics, English and Science lessons and the English language only. The renderer saves entries per completed recording and checks matching source, configuration and audio hashes when resuming. The wrapper validates the completed manifest and registers it against the Grade 3 profile's local MySQL socket. Keep the manifest and audio under the ignored `output/local/grade3-review` directory. The wrapper lock prevents overlapping runs. After an interrupted process that could not release its lock, confirm there is no active recording process before moving the stale lock aside.
 
 ## Held workloads
 
