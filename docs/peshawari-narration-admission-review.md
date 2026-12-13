@@ -55,3 +55,7 @@ To reproduce this bounded review from the Grade 3 worktree, set `EMA_NARRATION_L
 ```
 
 Use `--subject mathematics`, `--subject science` or `--subject pakistan-studies` to repeat one excerpt. The evaluator verifies the pinned runtime and assets, reuses validated sentence WAVs, writes the Lab index after each completed excerpt, and records the generated audio digest. It has no connection to the classroom database or source-admission logic.
+
+All three private excerpts passed full-file decoding, served-hash comparison and Chromium playback. The three excerpts total 21.27 audio seconds and 172,356 bytes. The pinned CPU CLI took 440.78 logged seconds across the three excerpts. The full lesson scripts still await qualified native approval and separate admission.
+
+The three blocked Grade 3 Mathematics passages now have private, source-hashed speech drafts for decimal prices, calendar years and chart labels. All pass strict preprocessing. They remain held pending comparison with the written lesson and native review. [Speech drafts](http://127.0.0.1:8766/samples/grade3-pashto-normalization-review/index.html)

@@ -4,6 +4,7 @@ import fcntl
 import hashlib
 import html
 import json
+import os
 from pathlib import Path
 import tempfile
 import time
@@ -37,9 +38,10 @@ def selections(directory, subjects):
             raise ValueError(f"Unexpected unit for Grade 3 {subject}")
         lesson = unit["lessons"][0]
         source = lesson["body"]["ps"]
-        excerpt = " ".join(segments(source)[:2])
-        if not excerpt or excerpt == source.strip():
-            raise ValueError(f"Expected a bounded excerpt from {subject}")
+        parts = segments(source)
+        if len(parts) < 3:
+            raise ValueError(f"Expected at least three source segments for {subject}")
+        excerpt = " ".join(parts[:2])
         yield subject, unit["slug"], lesson["id"], source, excerpt
 
 
@@ -77,6 +79,7 @@ def main():
     parser.add_argument("--subject", action="append", choices=SUBJECTS, help="Defaults to all three subjects")
     args = parser.parse_args()
 
+    os.umask(0o077)
     root = Path(__file__).resolve().parents[1]
     lab = args.lab.resolve()
     # Fail before creating output if the pinned runtime or assets are unverified.
