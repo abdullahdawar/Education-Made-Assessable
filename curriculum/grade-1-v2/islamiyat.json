@@ -1,0 +1,1758 @@
+{
+  "sources": [
+    {
+      "title": "Punjab implementation listing",
+      "url": "https://pectaa.edu.pk/curriculum-compliance/",
+      "edition": "SNC 2020 and current Punjab textbook listing",
+      "scope": "The provincial listing links Islamiyat under SNC 2020. Use the full prescribed local book and a qualified instructor for recitation."
+    },
+    {
+      "title": "NCC National Curriculum Islamiyat Grades 1–10, Standards and SLOs",
+      "url": "https://www.ncc.gov.pk/SiteImage/Misc/files/%28link%29%20Islamiyat%20%281-10%29%20-%20Required%20Standards%20and%20SLOs.pdf",
+      "edition": "NCC Grades 1–10 published PDF, Grade I pp. 16–26",
+      "scope": "Crosswalk for named Grade I SLOs. The PECTAA listing and NCC grid serve different purposes."
+    },
+    {
+      "title": "Qur’an, Al-Ikhlas 112:1",
+      "url": "https://quran.com/112/1",
+      "edition": "Canonical reference",
+      "scope": "Only the opening verse is quoted, with an original plain-language gloss."
+    },
+    {
+      "title": "Qur’an, Ta-Ha 20:114",
+      "url": "https://quran.com/20/114",
+      "edition": "Canonical reference",
+      "scope": "The prayer for knowledge at the end of the verse."
+    },
+    {
+      "title": "Sahih Muslim 223",
+      "url": "https://sunnah.com/muslim:223",
+      "edition": "Hadith reference 223",
+      "scope": "Purification and faith. The teaching is paraphrased."
+    },
+    {
+      "title": "Presidency of Religious Affairs, The Life of the Prophet Muhammad",
+      "url": "https://dijital.diyanet.gov.tr/File/Download?id=5113&path=5113_1.pdf",
+      "edition": "English teaching reference hosted by Diyanet",
+      "scope": "Makkah and the family names in the early-life topic."
+    },
+    {
+      "title": "Qur’an, Al-Fatihah 1:1–7",
+      "url": "https://quran.com/1",
+      "edition": "Canonical reference",
+      "scope": "Guidance and praise themes in the memorization topic."
+    }
+  ],
+  "units": [
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "quran-reading",
+      "position": 1,
+      "state": "draft",
+      "label": {
+        "en": "Learning to read the Qur’an",
+        "ps": "د قرآن لوستل زده کوو"
+      },
+      "description": {
+        "en": "Explore learning to read the Qur’an with examples and an adult-guided activity.",
+        "ps": "«د قرآن لوستل زده کوو» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from letters, marks and sounds and use it in a simple example.",
+            "ps": "د «توري، نښې او غږونه» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-A-01–05"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Letters, marks and sounds",
+            "ps": "توري، نښې او غږونه"
+          },
+          "body": {
+            "en": "Arabic is read from right to left. Look at ب ت ث. Their shapes look alike, but the dots help you tell them apart. The small mark in بَ is above the letter and the one in بِ is below it. Ask a qualified adult to model each sound and hear you try it.",
+            "ps": "عربي له ښي لوري نه چپ ته لوستل کېږي. ب ت ث وګوره. بڼې یې ورته دي، خو ټکي یې توپیر ښيي. په بَ کې نښه پورته او په بِ کې نښه لاندې ده. له وړ ښوونکي وغواړه چې غږونه در وښيي او ستا لوست واوري."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Reading with care",
+            "ps": "په ادب لوستل"
+          },
+          "body": {
+            "en": "A Qur’anic primer gives small steps before full verses. Practise with a qualified adult and pause when your teacher shows you where to stop. The four final surahs are Al-Masad, Al-Ikhlas, Al-Falaq and An-Nas. Use an approved mushaf or primer for the actual recitation.\n\nYour teacher can model qalqalah, a slight release on certain Arabic letters, and ghunnah, a sound with nasal resonance. Listen and imitate one example with help.",
+            "ps": "قرآني قاعده د بشپړو آیتونو تر لوستلو مخکې لنډ ګامونه ښيي. له وړ ښوونکي سره تمرین وکړه او د هغه د لارښوونې له مخې ودرېږه. وروستي څلور سورتونه المسد، الاخلاص، الفلق او الناس دي. د تلاوت لپاره باوري مصحف یا قاعده وکاروه.\n\nښوونکی دې قلقلې، یعنې د ځینو عربي تورو د غږ سپک حرکت، او غنې، یعنې د پوزې له لارې غږ، بېلګې وښيي. یوه بېلګه واوره او له مرستې سره یې تکرار کړه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which feature distinguishes ب and ت?",
+                "ps": "ب او ت څه سره بېلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "The number and position of dots",
+                    "ps": "د ټکو شمېر او ځای"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "The colour of ink",
+                    "ps": "د رنګ ډول"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "The size of the page",
+                    "ps": "د پاڼې اندازه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look again at letters, marks and sounds.",
+                "ps": "د «توري، نښې او غږونه» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "The number and position of dots",
+                "ps": "د ټکو شمېر او ځای"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "The dots in ث look unclear in a picture. What could you do before saying the letter?",
+                "ps": "په انځور کې د ث ټکي روښانه نه ښکاري. تر لوستلو مخکې څه کولی شې؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Read the line backwards",
+                    "ps": "کرښه سرچپه ولوله"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Ask the instructor to show it on a clear card",
+                    "ps": "له ښوونکي وغواړه چې په روښانه کارت یې وښيي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Decide it has no dots",
+                    "ps": "پرېکړه وکړه چې ټکي نه لري"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "explanation": {
+                "en": "Ask the instructor to show it on a clear card",
+                "ps": "له ښوونکي وغواړه چې په روښانه کارت یې وښيي"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Letters, marks and sounds”. Add a label.",
+          "ps": "د «توري، نښې او غږونه» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Reading with care”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «په ادب لوستل» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: Which feature distinguishes ب and ت?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: ب او ت څه سره بېلوي؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Learning to read the Qur’an”. Include one idea you know and one question you want to ask.",
+          "ps": "د «د قرآن لوستل زده کوو» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Learning to read the Qur’an",
+          "ps": "د «د قرآن لوستل زده کوو» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Learning to read the Qur’an</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">ب</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">ت</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">ث</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "quran-meaning",
+      "position": 2,
+      "state": "draft",
+      "label": {
+        "en": "A short surah and its meaning",
+        "ps": "لنډ سورت او مانا"
+      },
+      "description": {
+        "en": "Explore a short surah and its meaning with examples and an adult-guided activity.",
+        "ps": "«لنډ سورت او مانا» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from one allah and use it in a simple example.",
+            "ps": "د «یو الله» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-A-06–10"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "One Allah",
+            "ps": "یو الله"
+          },
+          "body": {
+            "en": "Surah Al-Ikhlas teaches that Allah is One. Its first verse is قُلْ هُوَ ٱللَّهُ أَحَدٌ. In simple English: Say, He is Allah, the One. Ask a qualified adult to read the full surah with you from an approved mushaf. This activity asks about meaning; it cannot assess recitation.",
+            "ps": "سورة اخلاص راښيي چې الله یو دی. لومړی آیت یې قُلْ هُوَ ٱللَّهُ أَحَدٌ دی. ساده مانا یې دا ده: ووایه، الله یو دی. له وړ ښوونکي سره ټول سورت له باوري مصحف څخه ولوله. دا تمرین د مانا لپاره دی؛ تلاوت نه ارزوي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "From listening to recalling",
+            "ps": "له اورېدلو تر یادولو"
+          },
+          "body": {
+            "en": "Listen to a short line, repeat after the teacher, then look away and try to remember it. If a sound is hard, ask to hear it again. Tell the teacher one thing you understood before practising another line.\n\nAl-Fatihah is the opening surah. It praises Allah and asks Him to guide us. Learn Al-Fatihah and Al-Ikhlas with a qualified adult, a line at a time. Ask the adult to check your recall and pronunciation.",
+            "ps": "لنډه کرښه واوره، له ښوونکي وروسته یې ووایه، بیا له کتلو پرته د یادولو هڅه وکړه. که غږ سخت وي، بیا یې واوره. تر بلې کرښې مخکې یوه مانا ښوونکي ته ووایه.\n\nالفاتحه د قرآن لومړنی سورت دی. د الله ستاینه کوي او له هغه لارښوونه غواړي. الفاتحه او اخلاص له وړ ښوونکي سره کرښه په کرښه زده کړه. له ښوونکي وغواړه چې ستا یادونه او تلفظ وګوري."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does the first verse of Al-Ikhlas teach?",
+                "ps": "د اخلاص لومړی آیت څه راښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "It lists prayer times",
+                    "ps": "د لمانځه وختونه لیکي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Allah is One",
+                    "ps": "الله یو دی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "It is a map",
+                    "ps": "دا نخشه ده"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look again at one allah.",
+                "ps": "د «یو الله» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Allah is One",
+                "ps": "الله یو دی"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "You heard one line correctly with the teacher. Which next move could help you remember it?",
+                "ps": "له ښوونکي سره دې یوه کرښه سمه واورېده. کوم بل ګام د هغې په یادولو کې مرسته کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Change the words to make them shorter",
+                    "ps": "کلمې بدلې کړه چې لنډې شي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Say it once while talking about something else",
+                    "ps": "د بلې خبرې پر مهال یې یو ځل ووایه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Repeat it slowly with the teacher",
+                    "ps": "له ښوونکي سره ورو یې تکرار کړه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "explanation": {
+                "en": "Repeat it slowly with the teacher",
+                "ps": "له ښوونکي سره ورو یې تکرار کړه"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “One Allah”. Add a label.",
+          "ps": "د «یو الله» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “From listening to recalling”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «له اورېدلو تر یادولو» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: What does the first verse of Al-Ikhlas teach?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د اخلاص لومړی آیت څه راښيي؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “A short surah and its meaning”. Include one idea you know and one question you want to ask.",
+          "ps": "د «لنډ سورت او مانا» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for A short surah and its meaning",
+          "ps": "د «لنډ سورت او مانا» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>A short surah and its meaning</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">قُلْ</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">هُوَ</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">أَحَدٌ</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "daily-words",
+      "position": 3,
+      "state": "draft",
+      "label": {
+        "en": "Words for everyday life",
+        "ps": "د ورځني ژوند خبرې"
+      },
+      "description": {
+        "en": "Explore words for everyday life with examples and an adult-guided activity.",
+        "ps": "«د ورځني ژوند خبرې» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from starting and thanking and use it in a simple example.",
+            "ps": "د «پیل او شکر» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-A-11–14; I-01-B-12–14"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Starting and thanking",
+            "ps": "پیل او شکر"
+          },
+          "body": {
+            "en": "Muslims say بسم الله when starting a good task, such as opening a book. The words mean “in the name of Allah.” Muslims say الحمد لله to praise Allah, for example when thankful for a meal. Try choosing a phrase for each scene.",
+            "ps": "مسلمان د ښه کار د پیل پر وخت، لکه د کتاب د خلاصولو پر مهال، بسم الله وايي. مانا یې د الله په نوم ده. مسلمان د الله د ستاینې لپاره الحمد لله وايي، لکه د خوړو د شکر پر وخت. د هر حالت لپاره یوه وینا وټاکه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Plans and good news",
+            "ps": "پلان او ښه خبر"
+          },
+          "body": {
+            "en": "When talking about something you plan to do, Muslims can say إن شاء الله, meaning “if Allah wills.” When you see something good, ما شاء الله expresses appreciation. جزاك الله خيرًا is a prayer for someone who helped you. Learn the Kalimah Tayyibah with a qualified adult; it affirms that only Allah is worthy of worship and Muhammad is His messenger.",
+            "ps": "مسلمان د راتلونکي پلان په اړه إن شاء الله ویلای شي؛ مانا یې ده که الله وغواړي. د ښه شي په لیدلو ما شاء الله د خوښۍ څرګندونه کوي. جزاك الله خيرًا د هغه چا لپاره دعا ده چې مرسته یې کړې وي. کلمه طیبه له وړ ښوونکي سره زده کړه؛ د الله یووالی او د محمد ﷺ رسالت بیانوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which phrase fits a plan for tomorrow?",
+                "ps": "د سبا د پلان لپاره کومه وینا مناسبه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "A page number",
+                    "ps": "د پاڼې شمېره"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "A farewell only",
+                    "ps": "یوازې خدای پاماني"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "إن شاء الله",
+                    "ps": "إن شاء الله"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Look again at starting and thanking.",
+                "ps": "د «پیل او شکر» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "إن شاء الله",
+                "ps": "إن شاء الله"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A friend shows you a flower they grew. Which words from the lesson express appreciation?",
+                "ps": "ملګری درته خپل کرلی ګل ښيي. د درس کومې خبرې خوښي څرګندوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "ما شاء الله",
+                    "ps": "ما شاء الله"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "An instruction to put the book away",
+                    "ps": "د کتاب د ایښودلو لارښوونه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "The name of a pencil",
+                    "ps": "د پنسل نوم"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "explanation": {
+                "en": "ما شاء الله",
+                "ps": "ما شاء الله"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Starting and thanking”. Add a label.",
+          "ps": "د «پیل او شکر» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Plans and good news”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «پلان او ښه خبر» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: Which phrase fits a plan for tomorrow?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د سبا د پلان لپاره کومه وینا مناسبه ده؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Words for everyday life”. Include one idea you know and one question you want to ask.",
+          "ps": "د «د ورځني ژوند خبرې» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Words for everyday life",
+          "ps": "د «د ورځني ژوند خبرې» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Words for everyday life</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">بسم الله</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">الحمد لله</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"29.3\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">إن شاء الله</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "dua-for-learning",
+      "position": 4,
+      "state": "draft",
+      "label": {
+        "en": "Asking to learn more",
+        "ps": "د علم د زیاتوالي دعا"
+      },
+      "description": {
+        "en": "Explore asking to learn more with examples and an adult-guided activity.",
+        "ps": "«د علم د زیاتوالي دعا» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from a prayer for knowledge and use it in a simple example.",
+            "ps": "د «د علم دعا» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-A-18–22"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "A prayer for knowledge",
+            "ps": "د علم دعا"
+          },
+          "body": {
+            "en": "The Qur’an gives a short prayer: رَبِّ زِدْنِي عِلْمًا. Its meaning is “My Lord, increase me in knowledge” (Ta-Ha 20:114). Before a lesson, ask a qualified adult to help you say it. After studying, name one useful thing you learned.",
+            "ps": "قرآن یوه لنډه دعا راښيي: رَبِّ زِدْنِي عِلْمًا. مانا یې دا ده: «ای زما ربه، زما علم زیات کړه» (طه ۲۰:۱۱۴). تر درس مخکې یې له وړ ښوونکي سره ووایه. تر درس وروسته یو ګټور شی یاد کړه چې زده دې کړ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Names of Allah",
+            "ps": "د الله نومونه"
+          },
+          "body": {
+            "en": "Ar-Rahman and Ar-Rahim are names connected with Allah’s mercy. Al-Malik means the King. Make three cards with the names and ask an adult to read them with you before matching each name to its meaning.",
+            "ps": "الرحمن او الرحیم د الله له رحمت سره تړلي نومونه دي. الملک د پاچا مانا لري. د نومونو درې کارتونه جوړ کړه، له مشر سره یې ولوله او هر نوم له مانا سره برابر کړه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does this dua ask for?",
+                "ps": "دا دعا د څه غوښتنه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "More knowledge",
+                    "ps": "د لا ډېر علم"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "A new toy",
+                    "ps": "د نوې لوبتکې"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "A longer break",
+                    "ps": "د اوږدې دمې"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look again at a prayer for knowledge.",
+                "ps": "د «د علم دعا» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "More knowledge",
+                "ps": "د لا ډېر علم"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which plan joins the dua and learning?",
+                "ps": "کوم پلان دعا او زده کړه سره یوځای کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Close the book without trying the lesson",
+                    "ps": "له هڅې پرته کتاب وتړه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Say the dua with help, then practise the lesson",
+                    "ps": "په مرسته دعا ووایه، بیا درس تمرین کړه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Say the dua and tear the worksheet",
+                    "ps": "دعا ووایه او تمرینپاڼه وشلوه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "explanation": {
+                "en": "Say the dua with help, then practise the lesson",
+                "ps": "په مرسته دعا ووایه، بیا درس تمرین کړه"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “A prayer for knowledge”. Add a label.",
+          "ps": "د «د علم دعا» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Names of Allah”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «د الله نومونه» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: What does this dua ask for?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: دا دعا د څه غوښتنه کوي؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Asking to learn more”. Include one idea you know and one question you want to ask.",
+          "ps": "د «د علم د زیاتوالي دعا» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Asking to learn more",
+          "ps": "د «د علم د زیاتوالي دعا» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Asking to learn more</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">الرحمن</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">الرحيم</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">الملك</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "tawhid",
+      "position": 5,
+      "state": "draft",
+      "label": {
+        "en": "Tawhid and gratitude",
+        "ps": "توحید او شکر"
+      },
+      "description": {
+        "en": "Explore tawhid and gratitude with examples and an adult-guided activity.",
+        "ps": "«توحید او شکر» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from the creator and use it in a simple example.",
+            "ps": "د «خالق» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-B-01–05"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "The Creator",
+            "ps": "خالق"
+          },
+          "body": {
+            "en": "Tawhid means believing that Allah is One, the Creator and Owner of all things. A child can plant a seed and water it. In Islam, the ability of the seed to grow belongs to Allah’s creation. Give one example of something a person does and something in creation.",
+            "ps": "توحید دا باور دی چې الله یو، د ټولو شیانو خالق او مالک دی. ماشوم تخم کرلی او اوبه ورکولی شي. په اسلام کې د تخم د ودې وړتیا د الله د پیدایښت برخه ده. د انسان د کار او د پیدایښت یوه بېلګه ورکړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Notice and care",
+            "ps": "پام او ساتنه"
+          },
+          "body": {
+            "en": "Water, food and people who care for us are blessings. One way to show gratitude for water is to use only what we need and close the tap. Draw one blessing and show how you can care for it.",
+            "ps": "اوبه، خواړه او هغه کسان چې زموږ پالنه کوي نعمتونه دي. د اوبو د شکر یوه لاره دا ده چې یوازې د اړتیا هومره یې وکاروو او نل وتړو. یو نعمت رسم کړه او د ساتنې لاره یې وښیه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is one way to show gratitude for water?",
+                "ps": "د اوبو د شکر یوه لاره کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Pour away clean water for play",
+                    "ps": "پاکې اوبه د لوبې لپاره تویې کړه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Close the tap after using it",
+                    "ps": "له کارولو وروسته نل وتړه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Leave the tap running",
+                    "ps": "نل پرانیستی پرېږده"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look again at the creator.",
+                "ps": "د «خالق» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Close the tap after using it",
+                "ps": "له کارولو وروسته نل وتړه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "You have enough food for one snack. Which plan shows care for it?",
+                "ps": "د یوه مازدیګري خوراک لپاره کافي خواړه لرې. کوم پلان یې ساتنه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Drop the food on purpose",
+                    "ps": "خواړه قصداً وغورځوه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Throw it into a clean water jug",
+                    "ps": "د پاکو اوبو منګي ته یې واچوه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Take what you will eat and keep the rest safely",
+                    "ps": "هومره واخله چې خورې یې او پاتې برخه په خوندي ډول وساته"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "explanation": {
+                "en": "Take what you will eat and keep the rest safely",
+                "ps": "هومره واخله چې خورې یې او پاتې برخه په خوندي ډول وساته"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “The Creator”. Add a label.",
+          "ps": "د «خالق» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Notice and care”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «پام او ساتنه» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: What is one way to show gratitude for water?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د اوبو د شکر یوه لاره کومه ده؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Tawhid and gratitude”. Include one idea you know and one question you want to ask.",
+          "ps": "د «توحید او شکر» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Tawhid and gratitude",
+          "ps": "د «توحید او شکر» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Tawhid and gratitude</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Water</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Care</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Gratitude</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "prayer",
+      "position": 6,
+      "state": "draft",
+      "label": {
+        "en": "Prayer and the mosque",
+        "ps": "لمونځ او جومات"
+      },
+      "description": {
+        "en": "Explore prayer and the mosque with examples and an adult-guided activity.",
+        "ps": "«لمونځ او جومات» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from prayer, mosque and adhan and use it in a simple example.",
+            "ps": "د «لمونځ، جومات او اذان» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-B-15–20"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Prayer, mosque and adhan",
+            "ps": "لمونځ، جومات او اذان"
+          },
+          "body": {
+            "en": "A mosque is a place for prayer. The adhan is a call to prayer. Listen respectfully rather than trying to talk over it. When visiting a mosque with an adult, follow local guidance about cleanliness and leave room for people to pray.",
+            "ps": "جومات د لمانځه ځای دی. اذان د لمانځه بلنه ده. په ادب یې واوره او پرې خبرې مه کوه. له مشر سره په جومات کې د پاکوالي لارښوونې ومنه او لمونځ کوونکو ته ځای پرېږده."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Five names in order",
+            "ps": "پنځه نومونه په ترتیب"
+          },
+          "body": {
+            "en": "The five daily prayers are Fajr, Dhuhr, Asr, Maghrib and Isha, in that order. Fajr is at dawn; Dhuhr is around midday; Asr is in the afternoon; Maghrib is after sunset; Isha is at night. Match a drawing of the sky to each name. Exact local times are for an adult to check.",
+            "ps": "پنځه ورځني لمونځونه په ترتیب فجر، ظهر، عصر، مغرب او عشا دي. فجر سهار، ظهر له غرمې سره، عصر ماسپښین، مغرب له لمر لوېدو وروسته او عشا د شپې ده. هر نوم له مناسب اسمان سره برابر کړه. دقیق ځایي وختونه دې مشر وګوري."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which word means the call to prayer?",
+                "ps": "د لمانځه بلنې ته څه وايي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Mosque",
+                    "ps": "جومات"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Fajr",
+                    "ps": "فجر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Adhan",
+                    "ps": "اذان"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Look again at prayer, mosque and adhan.",
+                "ps": "د «لمونځ، جومات او اذان» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Adhan",
+                "ps": "اذان"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "On a mosque visit, someone is praying nearby. Which choice leaves space for them?",
+                "ps": "په جومات کې نږدې یو څوک لمونځ کوي. کوم انتخاب هغه ته ځای پرېږدي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Wait quietly at the side with your adult",
+                    "ps": "له مشر سره په څنګ کې غلی انتظار وباسه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Run past the person very close",
+                    "ps": "د هغه کس ډېر نږدې په منډه تېر شه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Spread a game across the passage",
+                    "ps": "لوبه په ټوله لاره وغوړوه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "explanation": {
+                "en": "Wait quietly at the side with your adult",
+                "ps": "له مشر سره په څنګ کې غلی انتظار وباسه"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Prayer, mosque and adhan”. Add a label.",
+          "ps": "د «لمونځ، جومات او اذان» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Five names in order”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «پنځه نومونه په ترتیب» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: Which word means the call to prayer?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د لمانځه بلنې ته څه وايي؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Prayer and the mosque”. Include one idea you know and one question you want to ask.",
+          "ps": "د «لمونځ او جومات» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Prayer and the mosque",
+          "ps": "د «لمونځ او جومات» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Prayer and the mosque</title><rect x=\"15.0\" y=\"22\" width=\"112.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"71.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Fajr</text><rect x=\"139.0\" y=\"22\" width=\"112.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"195.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Dhuhr</text><rect x=\"263.0\" y=\"22\" width=\"112.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Asr</text><rect x=\"387.0\" y=\"22\" width=\"112.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"443.0\" y=\"79\" text-anchor=\"middle\" font-size=\"25.6\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Maghrib</text><rect x=\"511.0\" y=\"22\" width=\"112.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"567.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Isha</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "prophets",
+      "position": 7,
+      "state": "draft",
+      "label": {
+        "en": "Prophets and messengers",
+        "ps": "پیغمبران او رسولان"
+      },
+      "description": {
+        "en": "Explore prophets and messengers with examples and an adult-guided activity.",
+        "ps": "«پیغمبران او رسولان» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from why prophets were sent and use it in a simple example.",
+            "ps": "د «پیغمبران ولې رالېږل شوي» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-B-06–11; I-01-E-01–04"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Why prophets were sent",
+            "ps": "پیغمبران ولې رالېږل شوي"
+          },
+          "body": {
+            "en": "Muslims believe Allah sent prophets to guide people to worship Him and to live rightly. They taught people to tell the truth and to do good. The first prophet was Adam, peace be upon him. Muhammad, peace and blessings be upon him, is the final prophet.",
+            "ps": "مسلمانان باور لري چې الله پیغمبران رالېږلي څو خلک د الله عبادت او سم ژوند ته لارښوونه کړي. هغوی خلکو ته رښتیا او نېک کار ورښودل. لومړی پیغمبر آدم علیه السلام او وروستی پیغمبر محمد ﷺ دی."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "What guidance looks like",
+            "ps": "لارښوونه په عمل کې"
+          },
+          "body": {
+            "en": "When a friend finds someone else’s pencil, good guidance is to return it instead of keeping it. Acting on guidance means choosing the right action when you have a choice. Tell an adult one example from your school. Use words for prophets’ names rather than pictures of them.",
+            "ps": "که ملګری د بل چا پنسل ومومي، ښه لار داده چې بېرته یې ورکړي. پر لارښوونه عمل یعنې د انتخاب پر وخت سم کار کول. له ښوونځي څخه یوه بېلګه مشر ته ووایه. د پیغمبرانو نومونه ولیکه، انځورونه یې مه جوړوه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "According to the lesson, who was the first prophet?",
+                "ps": "د درس له مخې لومړی پیغمبر څوک و؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Adam, peace be upon him",
+                    "ps": "آدم علیه السلام"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "A teacher in our school",
+                    "ps": "زموږ د ښوونځي ښوونکی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "A king in a story",
+                    "ps": "په کیسه کې پاچا"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look again at why prophets were sent.",
+                "ps": "د «پیغمبران ولې رالېږل شوي» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Adam, peace be upon him",
+                "ps": "آدم علیه السلام"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which makes a respectful notebook page about prophets?",
+                "ps": "کومه د کتابچې پاڼه د پیغمبرانو په اړه ادب ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Make names into jokes",
+                    "ps": "په نومونو ملنډې ووهه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Write their names and one quality in words",
+                    "ps": "نومونه او یو صفت یې په تورو ولیکه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Draw imagined faces for them",
+                    "ps": "د هغوی خیالي څېرې رسم کړه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "explanation": {
+                "en": "Write their names and one quality in words",
+                "ps": "نومونه او یو صفت یې په تورو ولیکه"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Why prophets were sent”. Add a label.",
+          "ps": "د «پیغمبران ولې رالېږل شوي» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “What guidance looks like”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «لارښوونه په عمل کې» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: According to the lesson, who was the first prophet?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د درس له مخې لومړی پیغمبر څوک و؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Prophets and messengers”. Include one idea you know and one question you want to ask.",
+          "ps": "د «پیغمبران او رسولان» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Prophets and messengers",
+          "ps": "د «پیغمبران او رسولان» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Prophets and messengers</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Guide</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Learn</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Act</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "seerah",
+      "position": 8,
+      "state": "draft",
+      "label": {
+        "en": "The Prophet’s early life and example",
+        "ps": "د نبي ﷺ لومړنی ژوند او بېلګه"
+      },
+      "description": {
+        "en": "Explore the Prophet’s early life and example with examples and an adult-guided activity.",
+        "ps": "«د نبي ﷺ لومړنی ژوند او بېلګه» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from a place and a family and use it in a simple example.",
+            "ps": "د «ځای او کورنۍ» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-C-01–08"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "A place and a family",
+            "ps": "ځای او کورنۍ"
+          },
+          "body": {
+            "en": "The Prophet Muhammad, peace and blessings be upon him, was born in Makkah. His father was Abdullah and his mother was Aminah. His grandfather was Abd al-Muttalib, his uncle was Abu Talib and his foster mother was Halimah al-Sa'diyyah. Make a word-only family chart with an adult.",
+            "ps": "حضرت محمد ﷺ په مکه کې زېږېدلی و. د پلار نوم یې عبدالله او د مور نوم یې آمنه و. نیکه یې عبدالمطلب، تره یې ابو طالب او رضاعي مور یې حلیمه سعدیه وه. له مشر سره یوازې په نومونو د کورنۍ جدول جوړ کړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Truthful and trustworthy",
+            "ps": "رښتینی او امانتدار"
+          },
+          "body": {
+            "en": "As-Sadiq means truthful, and Al-Amin means trustworthy. We can follow this example when we return something we borrowed and explain honestly if it was damaged. What would you say if a borrowed crayon broke? Practise saying it politely.",
+            "ps": "الصادق د رښتیني او الامین د امانتدار مانا لري. کله چې پور اخیستی شی بېرته ورکوو او د زیان په اړه رښتیا وایو، دا ښه بېلګه تعقیبوو. که پور اخیستی رنګ مات شي څه به ووایې؟ په ادب یې ووایه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where was the Prophet Muhammad born?",
+                "ps": "حضرت محمد ﷺ چېرته زېږېدلی و؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Islamabad",
+                    "ps": "اسلام اباد"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Makkah",
+                    "ps": "مکه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Lahore",
+                    "ps": "لاهور"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look again at a place and a family.",
+                "ps": "د «ځای او کورنۍ» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Makkah",
+                "ps": "مکه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "You return a classmate’s borrowed book on the agreed day. Which quality does that show?",
+                "ps": "د ټولګیوال پور اخیستی کتاب پر ټاکلې ورځ بېرته ورکوې. کوم صفت ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Carelessness",
+                    "ps": "بې‌پروايي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Lateness",
+                    "ps": "ناوخته کېدل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Trustworthiness",
+                    "ps": "امانتداري"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "explanation": {
+                "en": "Trustworthiness",
+                "ps": "امانتداري"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “A place and a family”. Add a label.",
+          "ps": "د «ځای او کورنۍ» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Truthful and trustworthy”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «رښتینی او امانتدار» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: Where was the Prophet Muhammad born?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: حضرت محمد ﷺ چېرته زېږېدلی و؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “The Prophet’s early life and example”. Include one idea you know and one question you want to ask.",
+          "ps": "د «د نبي ﷺ لومړنی ژوند او بېلګه» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for The Prophet’s early life and example",
+          "ps": "د «د نبي ﷺ لومړنی ژوند او بېلګه» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>The Prophet’s early life and example</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Makkah</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Truthful</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"29.3\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Trustworthy</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "cleanliness",
+      "position": 9,
+      "state": "draft",
+      "label": {
+        "en": "Cleanliness and good manners",
+        "ps": "پاکوالی او ښه اخلاق"
+      },
+      "description": {
+        "en": "Explore cleanliness and good manners with examples and an adult-guided activity.",
+        "ps": "«پاکوالی او ښه اخلاق» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from cleanliness in daily life and use it in a simple example.",
+            "ps": "د «په ورځني ژوند کې پاکوالی» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-A-15–17; I-01-D-01–02"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Cleanliness in daily life",
+            "ps": "په ورځني ژوند کې پاکوالی"
+          },
+          "body": {
+            "en": "A teaching reported in Sahih Muslim 223 connects purification with faith. Before eating, wash your hands with soap and water. Keep shared spaces tidy and use a bin. If you see broken glass or an unknown spill, tell an adult and leave it alone.",
+            "ps": "په صحیح مسلم ۲۲۳ کې پاکي له ایمان سره تړل شوې ده. تر خوړو مخکې لاسونه په صابون او اوبو ومینځه. ګډ ځایونه سم وساته او کثافات په ټوکرۍ کې واچوه. که مات ښیښه یا نااشنا توی شوی شی ووینې، مشر خبر کړه او لاس مه وروړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Good conduct",
+            "ps": "ښه چلند"
+          },
+          "body": {
+            "en": "Honesty, kindness and fairness are visible in small actions. If a visitor cannot find a seat, you might help them find one. When others share a book, wait your turn. Think of an action that makes your classroom a cleaner and kinder place.",
+            "ps": "رښتینولي، مهرباني او انصاف په وړو کارونو کې ښکاري. که مېلمه ځای نه مومي، د ځای په موندلو کې ورسره مرسته وکړه. چې نور کتاب سره شریکوي، خپل وار ته انتظار وکړه. داسې کار ووایه چې ټولګی پاک او ارام کړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What should you do if you see broken glass?",
+                "ps": "که مات ښیښه ووینې څه کوې؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Pick it up by hand",
+                    "ps": "په لاس یې پورته کړه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Hide it under paper",
+                    "ps": "تر کاغذ لاندې یې پټه کړه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Tell an adult and leave it alone",
+                    "ps": "مشر خبر کړه او لاس مه وروړه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Look again at cleanliness in daily life.",
+                "ps": "د «په ورځني ژوند کې پاکوالی» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "Tell an adult and leave it alone",
+                "ps": "مشر خبر کړه او لاس مه وروړه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which pair of actions helps a shared reading table?",
+                "ps": "کوم دوه کارونه د لوست ګډ مېز ته ګټه رسوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Put the books away and leave room for the next group",
+                    "ps": "کتابونه سم کېږده او بلې ډلې ته ځای پرېږده"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Push books onto the floor and leave",
+                    "ps": "کتابونه پر ځمکه وغورځوه او لاړ شه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Leave a wet spill on the pages",
+                    "ps": "لند توی شوی شی پر پاڼو پرېږده"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "explanation": {
+                "en": "Put the books away and leave room for the next group",
+                "ps": "کتابونه سم کېږده او بلې ډلې ته ځای پرېږده"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Cleanliness in daily life”. Add a label.",
+          "ps": "د «په ورځني ژوند کې پاکوالی» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Good conduct”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «ښه چلند» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: What should you do if you see broken glass?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: که مات ښیښه ووینې څه کوې؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Cleanliness and good manners”. Include one idea you know and one question you want to ask.",
+          "ps": "د «پاکوالی او ښه اخلاق» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Cleanliness and good manners",
+          "ps": "د «پاکوالی او ښه اخلاق» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Cleanliness and good manners</title><rect x=\"15.0\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"112.3\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Soap</text><rect x=\"221.7\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"319.0\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Wash</text><rect x=\"428.3\" y=\"22\" width=\"194.7\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"525.7\" y=\"79\" text-anchor=\"middle\" font-size=\"32.0\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">Rinse</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "islamiyat",
+      "slug": "salam",
+      "position": 10,
+      "state": "draft",
+      "label": {
+        "en": "Greeting people with salam",
+        "ps": "خلکو ته سلام کول"
+      },
+      "description": {
+        "en": "Explore greeting people with salam with examples and an adult-guided activity.",
+        "ps": "«خلکو ته سلام کول» له بېلګو او د مشر په لارښوونه له تمرین سره زده کړه."
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain an idea from beginning a greeting and use it in a simple example.",
+            "ps": "د «د سلام پیل» یو مطلب بیان کړه او په ساده بېلګه کې یې وکاروه."
+          },
+          "reference": "NCC Grade I Islamiyat I-01-D-03–06"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Beginning a greeting",
+            "ps": "د سلام پیل"
+          },
+          "body": {
+            "en": "Muslims greet one another with السَّلَامُ عَلَيْكُمْ, meaning “Peace be upon you.” It is a greeting and a wish for peace. In a safe setting, practise greeting a family member in a clear, friendly voice.",
+            "ps": "مسلمانان یو بل ته السَّلَامُ عَلَيْكُمْ وايي؛ مانا یې «پر تاسو دې سلام وي» ده. دا هم روغبړ او هم د سولې هیله ده. په خوندي ځای کې د کورنۍ یوه غړي ته په روښانه او مهربان غږ سلام تمرین کړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Reply and listen",
+            "ps": "ځواب او اورېدل"
+          },
+          "body": {
+            "en": "A common reply is وَعَلَيْكُمُ السَّلَامُ, meaning “And peace be upon you.” Take turns with a trusted adult. One person greets and the other replies. A person who cannot speak can show respect in other ways, such as a friendly gesture.",
+            "ps": "معمول ځواب وَعَلَيْكُمُ السَّلَامُ دی؛ یعنې «او پر تاسو دې سلام وي». له باوري مشر سره وار په وار تمرین وکړه. یو کس سلام کوي او بل ځواب ورکوي. څوک چې خبرې نه شي کولای په بل ډول ادب څرګندولی شي، لکه په دوستانه اشاره."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "recall",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose the best answer",
+            "ps": "غوره ځواب وټاکه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is a common reply to salam?",
+                "ps": "د سلام معمول ځواب څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "وَعَلَيْكُمُ السَّلَامُ",
+                    "ps": "وَعَلَيْكُمُ السَّلَامُ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "The name of a city",
+                    "ps": "د یوه ښار نوم"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "A prayer time",
+                    "ps": "د لمانځه وخت"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look again at beginning a greeting.",
+                "ps": "د «د سلام پیل» درس بیا وګوره."
+              },
+              "explanation": {
+                "en": "وَعَلَيْكُمُ السَّلَامُ",
+                "ps": "وَعَلَيْكُمُ السَّلَامُ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "You are practising salam with an adult. When is a good time to reply?",
+                "ps": "له مشر سره سلام تمرینوې. څه وخت ځواب ویل ښه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Only after leaving the room",
+                    "ps": "یوازې له کوټې تر وتلو وروسته"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "After the adult finishes the greeting",
+                    "ps": "کله چې مشر سلام پای ته ورسوي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Before you hear the greeting",
+                    "ps": "تر سلام اورېدو مخکې"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "explanation": {
+                "en": "After the adult finishes the greeting",
+                "ps": "کله چې مشر سلام پای ته ورسوي"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw or make a word card for one idea from “Beginning a greeting”. Add a label.",
+          "ps": "د «د سلام پیل» د یوه مطلب لپاره انځور یا د کلمې کارت جوړ کړه. نوم پرې ولیکه."
+        },
+        {
+          "en": "Use the lesson “Reply and listen”. Tell an adult one example from it and write or draw one detail.",
+          "ps": "د «ځواب او اورېدل» له درس څخه یوه بېلګه مشر ته ووایه او یوه برخه یې ولیکه یا رسم کړه."
+        },
+        {
+          "en": "Answer in a short sentence: What is a common reply to salam?",
+          "ps": "په لنډه جمله کې ځواب ورکړه: د سلام معمول ځواب څه دی؟"
+        },
+        {
+          "en": "Make two cards. Put one important word on each. Match each to a picture or a meaning.",
+          "ps": "دوه کارتونه جوړ کړه. پر هر یوه یوه مهمه کلمه ولیکه. هره یوه له انځور یا مانا سره برابره کړه."
+        },
+        {
+          "en": "Draw two boxes. In the first, show something you can practise. In the second, show where you could do it.",
+          "ps": "دوه چوکاټونه رسم کړه. په لومړي کې یو تمرین ښودلای شې. په دویم کې هغه ځای وښیه چې تمرین پکې کوې."
+        },
+        {
+          "en": "Pretend a friend is learning this lesson for the first time. Give one helpful tip and say why it helps.",
+          "ps": "فکر وکړه چې ملګری دا درس لومړی ځل زده کوي. یوه مرسته کوونکې لارښوونه ورکړه او دلیل یې ووایه."
+        },
+        {
+          "en": "Make a two-part recap of “Greeting people with salam”. Include one idea you know and one question you want to ask.",
+          "ps": "د «خلکو ته سلام کول» دوه برخې لنډیز جوړ کړه. یو زده شوی مطلب او یوه پوښتنه پکې ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reading cards for Greeting people with salam",
+          "ps": "د «خلکو ته سلام کول» د لوست کارتونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 144\" role=\"img\"><title>Greeting people with salam</title><rect x=\"15.0\" y=\"22\" width=\"298.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"164.0\" y=\"79\" text-anchor=\"middle\" font-size=\"23.8\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">السَّلَامُ عَلَيْكُمْ</text><rect x=\"325.0\" y=\"22\" width=\"298.0\" height=\"100\" rx=\"14\" fill=\"#e6efe2\" stroke=\"#4a735c\" stroke-width=\"2\"/><text x=\"474.0\" y=\"79\" text-anchor=\"middle\" font-size=\"21.7\" font-family=\"Geeza Pro, system-ui, sans-serif\" fill=\"#143d2d\">وَعَلَيْكُمُ السَّلَامُ</text></svg>"
+      }
+    }
+  ]
+}

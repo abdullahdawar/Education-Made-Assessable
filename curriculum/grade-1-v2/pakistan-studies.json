@@ -1,0 +1,1804 @@
+{
+  "sources": [
+    {
+      "title": "PECTAA curriculum and compliance",
+      "url": "https://pectaa.edu.pk/curriculum-compliance/",
+      "edition": "Punjab listing consulted 2026-11-27",
+      "scope": "Links the Grade I–III General Knowledge curriculum under SNC 2020 and lists the Class I Waqfiyat-e-Aama textbook."
+    },
+    {
+      "title": "Single National Curriculum General Knowledge Grade I–III",
+      "url": "https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/General_Knowledge_12th_August.pdf",
+      "edition": "2020",
+      "scope": "Grade I section 4.1, pp. 23–30. The V2 Pakistan Studies title covers the civic, social and health strands. Body and senses, plants and animals, Earth and sky are cross-curricular Science objectives and require cross-course verification."
+    },
+    {
+      "title": "NNCP 2026 notification",
+      "url": "https://ncc.gov.pk/SiteImage/Misc/files/Notification%2027%20October%202026.pdf",
+      "edition": "27 October 2026",
+      "scope": "Federal 2027–28 transition for ICT and Federal Government institutions. Provincial adoption requires separate confirmation."
+    },
+    {
+      "title": "Pakistan national flag design and use",
+      "url": "https://circular.pmd.gov.pk/new/assets/circulars/circular-instructions-on-the-design-and-use-of-pakistan-flag-2025-12-16-15-01.pdf",
+      "edition": "Gazette 21 October 2025",
+      "scope": "Flag construction and use."
+    },
+    {
+      "title": "National symbols of Pakistan",
+      "url": "https://www.mofa.gov.pk/profiles/ankara-national-symbols-of-pakistan",
+      "edition": "Ministry of Foreign Affairs, undated",
+      "scope": "Flag symbolism, adoption and independence context."
+    }
+  ],
+  "units": [
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "myself",
+      "position": 1,
+      "state": "draft",
+      "label": {
+        "en": "Who I am",
+        "ps": "زه څوک یم"
+      },
+      "description": {
+        "en": "A short introduction",
+        "ps": "لنډه پېژندنه"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Describe myself with an interest and a strength.",
+            "ps": "زه خپله خوښه او یو ښه صفت بیانولی شم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 23, My Self"
+        },
+        {
+          "label": {
+            "en": "Compare interests respectfully and identify good qualities.",
+            "ps": "زه د خلکو خوښې په درناوي پرتله کولی شم او ښه صفتونه پېژنم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 23, My Self"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "A short introduction",
+            "ps": "لنډه پېژندنه"
+          },
+          "body": {
+            "en": "A short introduction can tell your first name, your age and something you enjoy. Ali likes drawing birds. He says, ‘I am Ali. I am six. I like drawing birds.’ A child may prefer to keep an answer private. In a public space, keep your home address and phone number private.\n\nTell a trusted adult one activity you enjoy and something you want to learn. You can draw instead of speaking.",
+            "ps": "په لنډه پېژندنه کې خپل لومړی نوم، عمر او یو د خوښې کار ویلی شې. علي د مرغانو انځورول خوښوي. هغه وايي: «زه علي یم. شپږ کلن یم. د مرغانو انځورول مې خوښېږي.» ځینې ځوابونه شخصي ساتلای شې. په عام ځای کې د کور پته او د ټیلیفون شمېره مه شریکوه.\n\nیوه باوري مشر ته د خپلې خوښې یو کار او هغه څه ووایه چې زده کول یې غواړې. د وینا پر ځای انځور هم جوړولی شې."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Same, different and kind",
+            "ps": "ورته والی، توپیر او مهرباني"
+          },
+          "body": {
+            "en": "Mina likes mangoes, and Hamza likes apples. Both enjoy drawing. Drawing is an interest they share. Their favourite fruits are different. A quality is shown by an action: Sara tells the truth about a mistake, and Hamza listens when others talk.\n\nName one shared interest and one difference in the example. What action shows that Sara is honest?",
+            "ps": "مینې ته آم خوښ دی او حمزه مڼې خوښوي. دواړه انځورول خوښوي. دا یې ګډه خوښه ده، خو د خوښې مېوې یې بېلې دي. ښه صفت په عمل کې ښکاري: سارا د یوې تېروتنې په اړه رښتیا وايي او حمزه د نورو خبرو ته غوږ نیسي.\n\nپه مثال کې یوه ګډه خوښه او یو توپیر ووایه. د سارا کوم عمل رښتینولي ښيي؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is safe to share in a class introduction?",
+                "ps": "د ټولګي په پېژندنه کې د څه شریکول مناسب دي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A private phone number",
+                    "ps": "شخصي ټیلیفون شمېره"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "A favourite game",
+                    "ps": "د خوښې لوبه"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A house key code",
+                    "ps": "د کور د قلف شمېره"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "A favourite game",
+                "ps": "د خوښې لوبه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Two children both like drawing. What do they share?",
+                "ps": "دوه ماشومان انځورول خوښوي. ګډه خوښه یې څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Drawing",
+                    "ps": "انځورول"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "The same age",
+                    "ps": "یو شان عمر"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "The same address",
+                    "ps": "یو شان پته"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Drawing",
+                "ps": "انځورول"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What shows honesty?",
+                "ps": "کوم کار رښتینولي ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Hiding a mistake",
+                    "ps": "تېروتنه پټول"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Blaming a friend",
+                    "ps": "پر ملګري پړه اچول"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Admitting a mistake",
+                    "ps": "په تېروتنې اعتراف کول"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Admitting a mistake",
+                "ps": "په تېروتنې اعتراف کول"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw one game you enjoy and label it.",
+          "ps": "د خپلې خوښې یوه لوبه رسم کړه او نوم یې ولیکه."
+        },
+        {
+          "en": "Finish aloud or on paper: My name is … I like …",
+          "ps": "په خوله یا کاغذ کې بشپړ کړه: زما نوم … دی. زما … خوښېږي."
+        },
+        {
+          "en": "Draw a food you enjoy and a food a story character enjoys.",
+          "ps": "د خپلې خوښې خوراک او د کیسې د یو کس د خوښې خوراک رسم کړه."
+        },
+        {
+          "en": "Make a two-column chart of two shared and two different interests.",
+          "ps": "په دوو ستنو کې دوه ګډې او دوه بېلې خوښې رسم یا ولیکه."
+        },
+        {
+          "en": "Draw a child listening carefully. Add a speech bubble with a kind reply.",
+          "ps": "یو ماشوم رسم کړه چې په غور غوږ نیسي. د مهربان ځواب لپاره د خبرو کړۍ ورزیاته کړه."
+        },
+        {
+          "en": "Write or say one respectful reply when someone likes a different game.",
+          "ps": "کله چې بل څوک بله لوبه خوښوي، یو درناوی لرونکی ځواب ووایه یا ولیکه."
+        },
+        {
+          "en": "Record one thing you do well and one thing you want to practise.",
+          "ps": "یو کار چې ښه یې کوې او یو چې تمرین یې غواړې، ثبت کړه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Interest cards: reading, drawing and games",
+          "ps": "د خوښې کارتونه: لوستل، انځورول او لوبې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Interest cards: reading, drawing and games</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-39-25 H-5 L0-16 5-25 H39 V22 H8 L0 29-8 22 H-39Z\"/><path d=\"M0-16V27\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Reading</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-28 27 -19 8 19-30 32-17 -6 21Z\"/><path d=\"M12-23 25-10\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Drawing</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle r=\"32\"/><path d=\"M-30-9Q0-2 30-9M-30 9Q0 2 30 9M-6-31Q-22 0-6 31M6-31Q22 0 6 31\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Games</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "family-and-friends",
+      "position": 2,
+      "state": "draft",
+      "label": {
+        "en": "Families, friends and memories",
+        "ps": "کورنۍ، ملګري او یادونه"
+      },
+      "description": {
+        "en": "Families and caring friends",
+        "ps": "کورنۍ او پاملرونکي ملګري"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Identify family relationships and ways to respect friends.",
+            "ps": "کورنۍ اړیکې او د ملګرو د درناوي لارې پېژنم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 25, My Family and Friends"
+        },
+        {
+          "label": {
+            "en": "Give one example of change between past and present.",
+            "ps": "د پخوا او اوس د بدلون یو مثال وړاندې کوم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 25, My Family and Friends"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Families and caring friends",
+            "ps": "کورنۍ او پاملرونکي ملګري"
+          },
+          "body": {
+            "en": "Families can have different members and live in different homes. A grandparent is a parent's parent. An aunt or uncle may be a parent's sister or brother. A cousin can be an aunt's or uncle's child. At home or school, a friend shows care by sharing a turn or listening when someone feels sad.\n\nUse imaginary names to draw a small family tree. Tell how you can show care to a friend at school.",
+            "ps": "کورنۍ بېلابېل غړي لري او په بېلو کورونو کې اوسېدلی شي. نیکه یا انا د پلار یا مور پلار یا مور وي. ترور، خاله، تره یا ماما د مور او پلار خور یا ورور کېدای شي. د هغوی اولادونه د ترور، خالې، تره یا ماما زامن او لوڼې دي. په کور یا ښوونځي کې ملګری په وار شریکولو او د خواشیني ملګري په اورېدو پاملرنه ښيي.\n\nپه خیالي نومونو د کورنۍ یوه وړه ونه رسم کړه. ووایه په ښوونځي کې د ملګري خیال څنګه ساتلی شې."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Then and now",
+            "ps": "پخوا او اوس"
+          },
+          "body": {
+            "en": "An older person may remember sending news by letter. A letter takes time to travel. Today, some people also make a phone call. Both ways send news. Ask an older trusted adult about a skill they learned or a way they travelled as a child. People's experiences differ.\n\nDraw one way people sent a message then and one way they send messages now.",
+            "ps": "یو مشر ښايي په یاد ولري چې پخوا یې خبر په لیک لېږه. لیک رسېدو ته وخت غواړي. نن ځینې خلک ټیلیفون هم کوي. دواړه لارې خبر رسوي. له یوه باوري مشر څخه د هغه هنر یا د تګ لارې په اړه پوښتنه وکړه چې په ماشومتوب کې یې لرله. د خلکو تجربې بېلې وي.\n\nد پخواني وخت د پیغام رسولو یوه لاره او یوه اوسنۍ لاره رسم کړه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who is the mother of a parent?",
+                "ps": "د مور یا پلار مور څوک ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A school friend",
+                    "ps": "ټولګیوال"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "A grandmother",
+                    "ps": "انا"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A cousin",
+                    "ps": "د تره یا ماما اولاد"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "A grandmother",
+                "ps": "انا"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What can a letter and a call both do?",
+                "ps": "لیک او ټیلیفون دواړه څه کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Share news",
+                    "ps": "خبر رسول"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Cook a meal",
+                    "ps": "خوراک پخول"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Grow a plant",
+                    "ps": "بوټی روزل"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Share news",
+                "ps": "خبر رسول"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A friend has no partner. What is a caring action?",
+                "ps": "ملګری جوړه نه لري. مناسب عمل کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Take their seat.",
+                    "ps": "ځای یې ونیسه."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Pretend they are absent.",
+                    "ps": "ځان داسې کړه چې ګواکې نشته."
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Invite them to join.",
+                    "ps": "د ګډون بلنه ورکړه."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Invite them to join.",
+                "ps": "د ګډون بلنه ورکړه."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a family with imaginary names. Label two relationships.",
+          "ps": "یوه کورنۍ په خیالي نومونو رسم او دوه اړیکې ولیکه."
+        },
+        {
+          "en": "Place a grandparent and a child on a simple family tree.",
+          "ps": "په ساده کورنۍ ونه کې نیکه یا انا او ماشوم وښیه."
+        },
+        {
+          "en": "Write a kind invitation for a friend to join a game.",
+          "ps": "ملګري ته په مهربانۍ د لوبې بلنه ولیکه."
+        },
+        {
+          "en": "Ask a trusted adult one question about a childhood journey.",
+          "ps": "له یوه باوري مشر څخه د ماشومتوب د یوه سفر په اړه پوښتنه وکړه."
+        },
+        {
+          "en": "Draw a letter and a phone. Explain what both can do.",
+          "ps": "لیک او ټیلیفون رسم کړه. د دواړو ګډ کار بیان کړه."
+        },
+        {
+          "en": "Show how a child can include a friend who has no partner.",
+          "ps": "وښیه چې ماشوم څنګه بې جوړې ملګری ورګډولی شي."
+        },
+        {
+          "en": "Tell an adult one relationship and one change you learned about.",
+          "ps": "مشر ته یوه کورنۍ اړیکه او یو بدلون ووایه چې زده دې کړل."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Ways to keep in touch: greet, call or write",
+          "ps": "د اړیکې لارې: سلام، ټیلیفون یا لیک"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Ways to keep in touch: greet, call or write</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-34-20 H30 V16 H-4 L-18 29 V16 H-34Z\"/><circle cx=\"-17\" r=\"3\"/><circle r=\"3\"/><circle cx=\"17\" r=\"3\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Greet</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"-18\" y=\"-30\" width=\"36\" height=\"60\" rx=\"6\"/><path d=\"M-12 17H12\"/><circle cy=\"24\" r=\"2\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Call</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"-34\" y=\"-20\" width=\"68\" height=\"40\" rx=\"4\"/><path d=\"M-32-18 0 6 32-18\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Write</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "school-and-games",
+      "position": 3,
+      "state": "draft",
+      "label": {
+        "en": "School, teams and rules",
+        "ps": "ښوونځی، ډلې او اصول"
+      },
+      "description": {
+        "en": "The people at school",
+        "ps": "د ښوونځي خلک"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Identify school roles and reasons for shared rules.",
+            "ps": "د ښوونځي د خلکو کارونه او د ګډو اصولو لاملونه پېژنم."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 25, 27, Games and Rules; School"
+        },
+        {
+          "label": {
+            "en": "Use safe and fair rules when playing with others.",
+            "ps": "له نورو سره په لوبه کې خوندي او عادلانه اصول کاروم."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 25, 27, Games and Rules; School"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "The people at school",
+            "ps": "د ښوونځي خلک"
+          },
+          "body": {
+            "en": "A teacher helps children learn. The principal helps organise the school. Cleaning staff help keep the building ready for learning. Learners, staff and visitors can have different backgrounds and beliefs. Each person deserves respect. Zoya helps by returning a shared book so the next child can use it.\n\nTell an adult your school's name and general location. Name one person who helps there and explain how.",
+            "ps": "ښوونکی د ماشومانو په زده کړه کې مرسته کوي. مدیر د ښوونځي چارې سمبالوي. د پاکوالي کارکوونکي ودانۍ د زده کړې لپاره چمتو ساتي. زده کوونکي، کارکوونکي او مېلمانه بېلابېل شالیدونه او باورونه لري. هر کس د درناوي وړ دی. زویا ګډ کتاب بېرته ږدي چې بل ماشوم یې وکاروي.\n\nمشر ته د خپل ښوونځي نوم او عمومي ځای ووایه. یو مرسته کوونکی یاد کړه او د هغه کار بیان کړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Fair games",
+            "ps": "عادلانه لوبې"
+          },
+          "body": {
+            "en": "A rule tells people what to do so a game can be fair and safe. In a beanbag game, agree where to stand, take one throw each and retrieve bags only after throwing stops. Moving during play keeps us active. Children can play different roles so more friends can join.\n\nInvent a simple game with an adult. Say three rules and explain one safety rule.",
+            "ps": "اصول خلک خبروي چې د عادلانه او خوندي لوبې لپاره څه وکړي. د وړې بوجۍ په لوبه کې د درېدو ځای وټاکئ، هر کس یو وار بوجۍ غورځوي او له غورځولو وروسته یې راټولوي. په لوبه کې خوځېدل بدن فعال ساتي. ماشومان بېلابېل رولونه لوبولی شي چې ډېر ملګري ورګډ شي.\n\nله مشر سره یوه اسانه لوبه جوړه کړه. درې اصول ووایه او یو د خوندیتوب اصل بیان کړه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who helps organise the school?",
+                "ps": "د ښوونځي چارې څوک سمبالوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A bus passenger",
+                    "ps": "د بس سپرلۍ"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "The principal",
+                    "ps": "مدیر"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A visiting player",
+                    "ps": "مېلمه لوبغاړی"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "The principal",
+                "ps": "مدیر"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "When is it safe to retrieve a beanbag?",
+                "ps": "بوجۍ په کوم وخت کې په خوندي ډول راټولولی شو؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "After all throws stop",
+                    "ps": "د غورځولو تر بندېدو وروسته"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "During the next throw",
+                    "ps": "د بل وار پر مهال"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "While another child aims",
+                    "ps": "چې بل ماشوم نښه نیسي"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "After all throws stop",
+                "ps": "د غورځولو تر بندېدو وروسته"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How do players get equal turns?",
+                "ps": "لوبغاړي برابر وارونه څنګه ترلاسه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Let the fastest child throw every time.",
+                    "ps": "تل چټک ماشوم ته وار ورکړئ."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Hide the bags.",
+                    "ps": "بوجۍ پټې کړئ."
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Agree to one throw each.",
+                    "ps": "د هر کس لپاره په یو وار سلا وکړئ."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Agree to one throw each.",
+                "ps": "د هر کس لپاره په یو وار سلا وکړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a teacher helping a learner.",
+          "ps": "ښوونکی رسم کړه چې له زده کوونکي سره مرسته کوي."
+        },
+        {
+          "en": "List three things people do at school.",
+          "ps": "درې هغه کارونه ولیکه چې خلک یې په ښوونځي کې کوي."
+        },
+        {
+          "en": "Write five class rules with an adult.",
+          "ps": "له مشر سره د ټولګي پنځه اصول ولیکه."
+        },
+        {
+          "en": "Sketch where to stand before taking a turn.",
+          "ps": "د خپل وار تر مخه د درېدو ځای رسم کړه."
+        },
+        {
+          "en": "Show two roles a player can choose.",
+          "ps": "د لوبغاړي دوه د انتخاب وړ رولونه وښیه."
+        },
+        {
+          "en": "Explain why taking turns makes a game fair.",
+          "ps": "ووایه چې وار اخیستل لوبه څنګه عادلانه کوي."
+        },
+        {
+          "en": "Design a rule sign for a quiet learning corner.",
+          "ps": "د ارامې زده کړې د کونج لپاره د اصولو نښه جوړه کړه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Fair play: agree rules, take turns and include others",
+          "ps": "عادلانه لوبه: اصول ومنئ، وار واخلئ او نور شامل کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Fair play: agree rules, take turns and include others</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"-24\" y=\"-29\" width=\"48\" height=\"58\" rx=\"4\"/><path d=\"M-14-15H13M-14 0H13M-14 15H13\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Rules</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-26 0a26 26 0 0 1 48-13l6-8m-6 8 -10-2M26 0a26 26 0 0 1-48 13l-6 8m6-8 10 2\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Turns</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"-19\" cy=\"-12\" r=\"10\"/><circle cx=\"19\" cy=\"-12\" r=\"10\"/><path d=\"M-35 23Q-19-9-3 23M3 23Q19-9 35 23\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Include</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "neighbourhood",
+      "position": 4,
+      "state": "draft",
+      "label": {
+        "en": "My neighbourhood",
+        "ps": "زما ګاونډ"
+      },
+      "description": {
+        "en": "Places and paths",
+        "ps": "ځایونه او لارې"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Describe neighbourhood features and find places on a picture map.",
+            "ps": "د ګاونډ ځانګړتیاوې بیانوم او په انځوریزه نقشه کې ځایونه مومم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 26, Neighbourhood"
+        },
+        {
+          "label": {
+            "en": "Compare homes and plan a safe way to care for shared spaces.",
+            "ps": "کورونه پرتله کوم او د ګډو ځایونو د ساتنې خوندي لاره ټاکم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 26, Neighbourhood"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Places and paths",
+            "ps": "ځایونه او لارې"
+          },
+          "body": {
+            "en": "A neighbourhood is an area where people live near one another. Some have farms and lanes; others have apartments and busy streets. A picture map shows places from above. Draw a road between a school and a park. A shop next to the park is nearer to the park than a shop across two roads.\n\nMake a map key with symbols for a shop, a park and a home. Trace one path with a finger.",
+            "ps": "ګاونډ هغه سیمه ده چې خلک پکې یو بل ته نږدې اوسېږي. ځینې سیمې کروندې او کوڅې لري؛ ځینې اپارتمانونه او ګڼ سړکونه لري. انځوریزه نقشه ځایونه له پاسه ښيي. د ښوونځي او پارک تر منځ سړک رسم کړه. د پارک څنګ ته دوکان له هغه دوکان څخه نږدې دی چې دوه سړکونه ترمنځ لري.\n\nد دوکان، پارک او کور لپاره د نقشې نښې جوړې کړه. یوه لاره په ګوته تعقیب کړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Homes and shared spaces",
+            "ps": "کورونه او ګډ ځایونه"
+          },
+          "body": {
+            "en": "A neighbourhood may have mud-brick homes, huts, bungalows or apartment buildings. Apartment homes share a building. A bungalow usually has one storey. People make shared spaces safer by putting litter in a bin and leaving paths clear. Tell an adult about anything sharp that should be removed.\n\nCompare two homes without saying one is better. Name one thing both homes provide.",
+            "ps": "ګاونډ د خټو خښتو کورونه، کوډلې، یو پوړیز کورونه او اپارتمانونه لرلای شي. اپارتمانونه یوه ودانۍ شریکوي. بنګله عموماً یو پوړ لري. کثافات په سطل کې اچول او لارې تشې پرېښودل ګډ ځایونه خوندي کوي. د تېرو شیانو په اړه مشر خبر کړه.\n\nدوه کورونه پرتله کړه، بې له دې چې یو تر بل ښه وبولې. یو شی ووایه چې دواړه کورونه یې برابروي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does a picture map show?",
+                "ps": "انځوریزه نقشه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A list of prayers",
+                    "ps": "د دعاوو لړ"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Places from above",
+                    "ps": "له پاسه ځایونه"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A person's private number",
+                    "ps": "د کس شخصي شمېره"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Places from above",
+                "ps": "له پاسه ځایونه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which home shares a building with other homes?",
+                "ps": "کوم کور له نورو کورونو سره ودانۍ شریکوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "An apartment",
+                    "ps": "اپارتمان"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A detached bungalow",
+                    "ps": "جلا یو پوړیز کور"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A separate hut",
+                    "ps": "جلا کوډله"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "An apartment",
+                "ps": "اپارتمان"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "You spot broken glass on a path. What should you do?",
+                "ps": "په لاره کې ماته ښیښه وینې. څه کوې؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Pick it up with bare hands.",
+                    "ps": "په لوڅو لاسونو یې راواخله."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Kick it into the road.",
+                    "ps": "په لغته یې سړک ته وغورځوه."
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Tell a trusted adult.",
+                    "ps": "باوري مشر ته خبر ورکړه."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Tell a trusted adult.",
+                "ps": "باوري مشر ته خبر ورکړه."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Sketch an imaginary lane with three buildings.",
+          "ps": "یوه خیالي کوڅه له درې ودانیو سره رسم کړه."
+        },
+        {
+          "en": "Create a map key with three different symbols.",
+          "ps": "د نقشې لپاره درې بېلابېلې نښې جوړې کړه."
+        },
+        {
+          "en": "Draw a route from a home to a shop.",
+          "ps": "له کوره تر دوکانه لاره رسم کړه."
+        },
+        {
+          "en": "Compare an apartment and a bungalow in two pictures.",
+          "ps": "اپارتمان او بنګله په دوو انځورونو کې پرتله کړه."
+        },
+        {
+          "en": "Design a clean-path sign for a playground.",
+          "ps": "د لوبغالي د لارې د پاکوالي نښه جوړه کړه."
+        },
+        {
+          "en": "List two safe jobs for a family cleanup.",
+          "ps": "د کورنۍ د پاکۍ لپاره دوه خوندي کارونه ولیکه."
+        },
+        {
+          "en": "Explain what to do when you see broken glass on a shared path.",
+          "ps": "ووایه چې په ګډه لاره کې ماتې ښیښې ته په کتو څه کوې."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Picture map of a school, park and shop beside a road",
+          "ps": "د سړک څنګ ته د ښوونځي، پارک او دوکان نقشه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 160\"><rect width=\"360\" height=\"160\" rx=\"12\" fill=\"#f0f4ea\"/><path d=\"M15 84H345\" stroke=\"#66737b\" stroke-width=\"27\"/><path d=\"M15 84H345\" stroke=\"white\" stroke-dasharray=\"9 8\"/><g fill=\"#45749d\"><rect x=\"34\" y=\"22\" width=\"68\" height=\"38\"/><rect x=\"248\" y=\"105\" width=\"70\" height=\"36\"/></g><g fill=\"#499362\"><circle cx=\"188\" cy=\"30\" r=\"15\"/><circle cx=\"224\" cy=\"39\" r=\"16\"/></g><g fill=\"#182d48\" font-size=\"12\" font-family=\"sans-serif\"><text x=\"40\" y=\"19\">School</text><text x=\"250\" y=\"154\">Shop</text><text x=\"178\" y=\"62\">Park</text></g></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "faith-and-courtesy",
+      "position": 5,
+      "state": "draft",
+      "label": {
+        "en": "Places of worship and courtesy",
+        "ps": "د عبادت ځایونه او ادب"
+      },
+      "description": {
+        "en": "Different places of worship",
+        "ps": "د عبادت بېلابېل ځایونه"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Recognise different places of worship and ways to show respect.",
+            "ps": "د عبادت بېلابېل ځایونه او د درناوي لارې پېژنم."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 26, 28–29, Places of Worship; Good Manners"
+        },
+        {
+          "label": {
+            "en": "Practise greetings, courtesy, sharing and good eating habits.",
+            "ps": "سلام، ادب، شریکول او د خوړو ښه عادتونه تمرینوم."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 26, 28–29, Places of Worship; Good Manners"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Different places of worship",
+            "ps": "د عبادت بېلابېل ځایونه"
+          },
+          "body": {
+            "en": "Muslims worship in a mosque; Christians may worship in a church. A gurdwara is a Sikh place of worship, and many Hindus worship in a mandir, a Hindu temple. A neighbourhood can have some or none of these buildings. Speak respectfully about each community. While visiting with an adult, ask about local customs and follow them.\n\nTell a partner one way to act respectfully near any place of worship.",
+            "ps": "مسلمانان په جومات کې عبادت کوي. عیسویان په کلیسا کې عبادت کولی شي. ګوردواره د سیکانو د عبادت ځای دی او ډېر هندوان په مندر کې عبادت کوي. په یوه ګاونډ کې کېدای شي ځینې یا هېڅ یو ځای نه وي. د هرې ډلې په اړه په درناوي خبرې کوه. له مشر سره د ورتګ پر مهال د ځای دودونه وپوښته او رعایت یې کړه.\n\nملګري ته ووایه چې د عبادت هر ځای ته نږدې د درناوي یو عمل څه دی."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Good manners in action",
+            "ps": "په عمل کې ښه ادب"
+          },
+          "body": {
+            "en": "Greetings welcome people. ‘Hello’, ‘Good morning’ and ‘Assalamu alaikum’ are greetings people may use. When you need a crayon, say ‘please’. After someone helps, say ‘thank you’. If you spill water, say ‘sorry’ and ask how to help. Wash your hands before eating and start with a small portion so less food is wasted.\n\nAct out borrowing a pencil politely and returning it. Take turns being the borrower.",
+            "ps": "سلام خلک هرکلی کوي. «سلام»، «سهار مو پخیر» او «السلام علیکم» د روغبړ بېلګې دي. چې رنګ ته اړتیا لرې، «مهرباني وکړئ» ووایه. له مرستې وروسته «مننه» ووایه. که اوبه تویې کړې، بښنه وغواړه او د مرستې پوښتنه وکړه. له خوراک مخکې لاسونه ومینځه او لږ خواړه راواخله څو ضایع نه شي.\n\nد پنسل په ادب پور غوښتل او بېرته ورکول تمثیل کړه. د پور اخیستلو وارونه بدل کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which place is associated with Sikh worship?",
+                "ps": "کوم ځای د سیکانو د عبادت لپاره دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Church",
+                    "ps": "کلیسا"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Gurdwara",
+                    "ps": "ګوردواره"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Mosque",
+                    "ps": "جومات"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Gurdwara",
+                "ps": "ګوردواره"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What could you say before borrowing a pencil?",
+                "ps": "د پنسل د پور اخیستلو مخکې څه ویلای شې؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "May I borrow it, please?",
+                    "ps": "مهرباني وکړئ، پور یې راکوئ؟"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Give it to me now.",
+                    "ps": "همدا اوس یې راکړه."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "I will take it without asking.",
+                    "ps": "بې پوښتنې یې اخلم."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "May I borrow it, please?",
+                "ps": "مهرباني وکړئ، پور یې راکوئ؟"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How can you reduce food waste?",
+                "ps": "د خوړو ضایع څنګه کمولی شې؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Fill the plate before looking.",
+                    "ps": "تر کتلو مخکې بشقاب ډک کړه."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Throw away untouched food.",
+                    "ps": "نا خوړل شوي خواړه وغورځوه."
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Start with a small portion.",
+                    "ps": "په لږو خوړو پیل وکړه."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Start with a small portion.",
+                "ps": "په لږو خوړو پیل وکړه."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw two places of worship you learned about.",
+          "ps": "د عبادت دوه ځایونه رسم کړه چې زده دې کړل."
+        },
+        {
+          "en": "Write a polite greeting for a visitor.",
+          "ps": "مېلمه ته یو درناوی لرونکی سلام ولیکه."
+        },
+        {
+          "en": "Practise asking for a coloured pencil and thanking the lender.",
+          "ps": "د رنګین پنسل غوښتل او له پور ورکوونکي مننه تمرین کړه."
+        },
+        {
+          "en": "Sketch a lunch routine that reduces waste.",
+          "ps": "د غرمنۍ داسې کړنلاره رسم کړه چې ضایع کموي."
+        },
+        {
+          "en": "Make a speech bubble with an apology for a spill.",
+          "ps": "د تویېدلو لپاره د بښنې د خبرو کړۍ جوړه کړه."
+        },
+        {
+          "en": "Explain why quiet voices can show respect near a worship space.",
+          "ps": "ووایه چې ټیټ غږ د عبادت ځای ته نږدې څنګه درناوی ښيي."
+        },
+        {
+          "en": "Use two polite words in a conversation with a trusted adult.",
+          "ps": "له یوه باوري مشر سره په خبرو کې دوه ادبي کلمې وکاروه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Courteous words: ask, listen and thank",
+          "ps": "ادبي خبرې: غوښتنه، اورېدل او مننه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Courteous words: ask, listen and thank</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-36-21H34V19H-7l-17 12v-12H-36Z\"/><path d=\"M-4-10Q15-13 9 0L2 4v5\"/><circle cx=\"2\" cy=\"14\" r=\"1\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Ask</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-14 12Q-19-21 0-23q23 0 20 21-2 9-12 15-8 6-9 13-6 3-11-5\"/><path d=\"M-7-2q10-15 17-3Q11 3 0 9\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Listen</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-32-21H34V16H-3l-17 13v-13H-32Z\"/><path d=\"M-13-5 -3 5 14-10\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Thank</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "pakistan-and-flag",
+      "position": 6,
+      "state": "draft",
+      "label": {
+        "en": "Our country and its flag",
+        "ps": "زموږ هېواد او بیرغ"
+      },
+      "description": {
+        "en": "Pakistan is our country",
+        "ps": "پاکستان زموږ هېواد دی"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Name the country and identify Independence Day.",
+            "ps": "د هېواد نوم او د خپلواکۍ ورځ پېژنم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 27, Our Country Pakistan"
+        },
+        {
+          "label": {
+            "en": "Draw Pakistan's flag and describe its parts respectfully.",
+            "ps": "د پاکستان بیرغ رسموم او برخې یې په درناوي بیانوم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 27, Our Country Pakistan"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Pakistan is our country",
+            "ps": "پاکستان زموږ هېواد دی"
+          },
+          "body": {
+            "en": "Pakistan is a country in South Asia. Its official name today is the Islamic Republic of Pakistan. Pakistan celebrates Independence Day on 14 August. The year of independence was 1947. Countries have their own flags. At a flag-raising on Independence Day, people can stand quietly and respectfully.\n\nSay the country's name and mark 14 August on a practice calendar.",
+            "ps": "پاکستان د سویلي اسیا یو هېواد دی. اوسنی رسمي نوم یې د پاکستان اسلامي جمهوریت دی. پاکستان د اګست په ۱۴مه د خپلواکۍ ورځ لمانځي. د خپلواکۍ کال ۱۹۴۷ و. هېوادونه خپل بیرغونه لري. د خپلواکۍ په ورځ د بیرغ د پورته کېدو پر مهال خلک په درناوي ارام درېدای شي.\n\nد هېواد نوم ووایه او د اګست ۱۴مه په تمریني جنتري کې نښه کړه."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Draw the flag",
+            "ps": "بیرغ رسم کړه"
+          },
+          "body": {
+            "en": "Our flag is a rectangle. The strip beside the pole is white and the larger area is dark green. A white crescent and a five-pointed white star lie on the green field. The white strip represents religious minorities; the green represents the Muslim majority. People of every faith deserve respect. The crescent and star stand for progress and light.\n\nDraw a rectangle three equal steps long and two steps high. Compare your drawing to the example before colouring.",
+            "ps": "زموږ بیرغ مستطیل دی. ستنې ته څېرمه پټۍ سپینه ده او لویه برخه تیاره شنه ده. په شنه برخه کې سپینه هلالي سپوږمۍ او پنځه څوکې لرونکی سپین ستوری دی. سپینه پټۍ د لږکيو مذهبونو او شنه د مسلمان اکثریت نښه ده. د هر دین خلک د درناوي وړ دي. هلال او ستوری د پرمختګ او رڼا نښې دي.\n\nدرې مساوي ګامه اوږد او دوه ګامه لوړ مستطیل رسم کړه. تر رنګولو مخکې انځور له مثال سره پرتله کړه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "On what date is Pakistan's Independence Day?",
+                "ps": "د پاکستان د خپلواکۍ ورځ په کومه نېټه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "10 May",
+                    "ps": "د مې ۱۰مه"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "14 August",
+                    "ps": "د اګست ۱۴مه"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "14 March",
+                    "ps": "د مارچ ۱۴مه"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "14 August",
+                "ps": "د اګست ۱۴مه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What two white shapes are on the green field?",
+                "ps": "په شنه برخه کې کومې دوه سپینې بڼې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "A crescent and a star",
+                    "ps": "هلال او ستوری"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A square and a circle",
+                    "ps": "مربع او دایره"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Two stripes",
+                    "ps": "دوه پټۍ"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "A crescent and a star",
+                "ps": "هلال او ستوری"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does the white strip represent?",
+                "ps": "سپینه پټۍ د څه نښه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Only school buildings",
+                    "ps": "یوازې ښوونځي"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "The days of the week",
+                    "ps": "د اونۍ ورځې"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Religious minorities",
+                    "ps": "مذهبي لږکي"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Religious minorities",
+                "ps": "مذهبي لږکي"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write Pakistan's official name with help.",
+          "ps": "د پاکستان رسمي نوم په مرسته ولیکه."
+        },
+        {
+          "en": "Circle 14 August on a copied calendar.",
+          "ps": "د اګست ۱۴مه په کاپي شوې جنتري کې راچاپېره کړه."
+        },
+        {
+          "en": "Colour the flag using the lesson illustration.",
+          "ps": "بیرغ د درس د انځور په مرسته رنګ کړه."
+        },
+        {
+          "en": "Draw a five-pointed star next to a crescent on practice paper.",
+          "ps": "په تمریني کاغذ کې پنځه څوکې لرونکی ستوری له هلال سره رسم کړه."
+        },
+        {
+          "en": "Identify the flag's white strip and explain whom it represents.",
+          "ps": "د بیرغ سپینه پټۍ وښیه او د چا نښه ده ووایه."
+        },
+        {
+          "en": "Draw a safe, respectful classroom flag-raising scene.",
+          "ps": "په ټولګي کې د بیرغ پورته کولو درناوی لرونکی انځور جوړ کړه."
+        },
+        {
+          "en": "Tell a trusted adult the date and year of independence and name two flag shapes.",
+          "ps": "باوري مشر ته د خپلواکۍ نېټه او کال ووایه او د بیرغ دوه بڼې وښیه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Pakistan flag with a white hoist, crescent and star",
+          "ps": "د پاکستان بیرغ له سپینې پټۍ، هلال او ستوري سره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 160\"><rect width=\"360\" height=\"160\" rx=\"12\" fill=\"#f0f4ea\"/><rect x=\"72\" y=\"8\" width=\"216\" height=\"144\" fill=\"#fff\" stroke=\"#bcc9b8\"/><rect x=\"126\" y=\"8\" width=\"162\" height=\"144\" fill=\"#01411c\"/><circle cx=\"207\" cy=\"80\" r=\"43.2\" fill=\"#fff\"/><circle cx=\"216.77\" cy=\"71.31\" r=\"39.6\" fill=\"#01411c\"/><polygon points=\"242.03,49.74 236.49,58.62 243.21,66.63 233.06,64.10 227.52,72.97 226.79,62.54 216.64,60.00 226.34,56.09 225.61,45.65 232.33,53.66\" fill=\"#fff\"/></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "getting-around",
+      "position": 7,
+      "state": "draft",
+      "label": {
+        "en": "Travel and road safety",
+        "ps": "سفر او د سړک خوندیتوب"
+      },
+      "description": {
+        "en": "Where journeys begin",
+        "ps": "سفر له کوم ځایه پیلېږي"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Match transport to travel places and compare likely speeds.",
+            "ps": "د سفر وسیلې له اړوندو ځایونو سره سموم او اټکلي چټکتیا پرتله کوم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 28, Transportation and Traffic Rules"
+        },
+        {
+          "label": {
+            "en": "Explain safe actions when walking, crossing or riding.",
+            "ps": "د پلی تګ، سړک اوښتو او سپرلۍ خوندي کارونه بیانوم."
+          },
+          "reference": "SNC 2020 GK §4.1 p. 28, Transportation and Traffic Rules"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Where journeys begin",
+            "ps": "سفر له کوم ځایه پیلېږي"
+          },
+          "body": {
+            "en": "A bus picks up passengers at a bus stop. A train uses a railway station. Travellers go to an airport to board an aeroplane. Boats and ships can leave a harbour. An aeroplane usually covers a long distance faster than a bus. Local traffic and waiting time can change how long a journey takes.\n\nMatch four transport pictures to the places where passengers wait.",
+            "ps": "بس په بس تمځي کې سپرلۍ اخلي. اورګاډی د رېل تمځای کاروي. مسافر د الوتکې لپاره هوايي ډګر ته ځي. کښتۍ له بندره وتلی شي. الوتکه عموماً اوږده فاصله تر بس ژر وهي. ګڼه ګوڼه او انتظار د سفر وخت بدلولای شي.\n\nد سفر د څلورو وسیلو انځورونه له هغو ځایونو سره برابر کړه چې مسافر پکې انتظار کوي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "A safe crossing",
+            "ps": "خوندي اوښتل"
+          },
+          "body": {
+            "en": "Cross a road only with a trusted adult. Stop back from the edge at a suitable crossing. Look and listen in both directions with your adult. Wait until it is safe, then walk across together. On a bus, wait for it to stop fully before boarding. Sit if you can and keep the aisle clear.\n\nUse a paper model to practise stop, look, listen and walk with an adult. Practise away from roads.",
+            "ps": "له سړکه یوازې له باوري مشر سره واوړه. د اوښتو په مناسب ځای کې له غاړې شاته ودرېږه. له مشر سره دواړو خواوو ته وګوره او غوږ ونیسه. تر خوندي کېدو انتظار وکړه، بیا یو ځای په پښو واوړئ. بس ته تر ختلو مخکې د پوره درېدو انتظار وکړه. که کېدای شي کښېنه او منځ لاره تشه وساته.\n\nله مشر سره په کاغذي بڼه درېدل، کتل، اورېدل او تګ تمرین کړه. له سړکونو لرې تمرین وکړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where do aeroplane passengers board?",
+                "ps": "د الوتکې سپرلۍ چېرې الوتکې ته خېژي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "A harbour",
+                    "ps": "بندر"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "An airport",
+                    "ps": "هوايي ډګر"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "A bus stop",
+                    "ps": "د بس تمځای"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "An airport",
+                "ps": "هوايي ډګر"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Who should cross a road with a young child?",
+                "ps": "له کوچني ماشوم سره څوک باید له سړکه واوړي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "A trusted adult",
+                    "ps": "باوري مشر"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "An imaginary character",
+                    "ps": "خیالي کس"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Nobody",
+                    "ps": "هېڅوک"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "A trusted adult",
+                "ps": "باوري مشر"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "When should you board the bus?",
+                "ps": "کله بس ته خېژې؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "As it slows down",
+                    "ps": "چې ورو کېږي"
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Before it reaches the stop",
+                    "ps": "تمځای ته له رسېدو مخکې"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "After it stops fully",
+                    "ps": "چې پوره ودرېږي"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "After it stops fully",
+                "ps": "چې پوره ودرېږي"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw four transport vehicles and give each a label.",
+          "ps": "د سفر څلور وسیلې رسم او نوم یې ولیکه."
+        },
+        {
+          "en": "Draw where a train and a plane stop.",
+          "ps": "د اورګاډي او الوتکې تمځایونه رسم کړه."
+        },
+        {
+          "en": "Compare likely speeds on a long journey and give a reason.",
+          "ps": "په اوږده سفر کې چټکتیا پرتله او یو دلیل ووایه."
+        },
+        {
+          "en": "Draw a safe crossing as a paper model with an adult.",
+          "ps": "له مشر سره د خوندي اوښتو کاغذي نمونه رسم کړه."
+        },
+        {
+          "en": "Show two ways to wait safely for a bus.",
+          "ps": "بس ته د خوندي انتظار دوه لارې وښیه."
+        },
+        {
+          "en": "Explain why running between parked vehicles is risky.",
+          "ps": "تشریح کړه چې د ولاړو موټرو تر منځ منډه ولې خطر لري."
+        },
+        {
+          "en": "Make a picture reminder for walking across a road with an adult.",
+          "ps": "له مشر سره د سړک اوښتو د یادونې انځور جوړ کړه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Crossing with an adult: stop, look and cross when safe",
+          "ps": "له مشر سره د سړک تېرېدل: ودرېږئ، وګورئ، په خوندي وخت کې واوړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Crossing with an adult: stop, look and cross when safe</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-13-32H13L32-13V13L13 32H-13L-32 13V-13Z\"/><path d=\"M-15 0H15\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Stop</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-34 0Q0-34 34 0Q0 34-34 0Z\"/><circle r=\"10\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Look</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-36-26H36M-36 26H36M-29-15H29M-29-5H29M-29 5H29M-29 15H29\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Cross</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "pakistan-studies",
+      "slug": "clean-and-healthy",
+      "position": 8,
+      "state": "draft",
+      "label": {
+        "en": "Clean habits and shared spaces",
+        "ps": "پاک عادتونه او ګډ ځایونه"
+      },
+      "description": {
+        "en": "Hands and germs",
+        "ps": "لاسونه او جراثیم"
+      },
+      "objectives": [
+        {
+          "label": {
+            "en": "Explain how hygiene helps reduce the spread of germs.",
+            "ps": "بیانوم چې پاکوالی د جراثیمو خپرېدل څنګه کموي."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 24, 26–29, Keeping Ourselves Clean; Good Manners"
+        },
+        {
+          "label": {
+            "en": "Practise safe personal habits and protect a shared space.",
+            "ps": "خوندي شخصي عادتونه تمرینوم او ګډ ځای ساتم."
+          },
+          "reference": "SNC 2020 GK §4.1 pp. 24, 26–29, Keeping Ourselves Clean; Good Manners"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Hands and germs",
+            "ps": "لاسونه او جراثیم"
+          },
+          "body": {
+            "en": "Many germs are too small to see. Some germs can cause illness and spread when dirty hands touch food. Wet your hands, use soap, rub the palms, backs and between fingers, rinse and dry. Wash before food and after using the toilet. Ask an adult for help with trimming nails. Brush teeth every day.\n\nMime the handwashing steps in order and explain when you use them.",
+            "ps": "ډېر جراثیم دومره واړه دي چې نه لیدل کېږي. ځینې ناروغي پیدا کوي او له چټلو لاسونو خوړو ته رسېږي. لاسونه لامده کړه، صابون وکاروه، ورغوي، شا او د ګوتو منځونه وموښه، بیا یې پرېمنځئ او وچ یې کړه. له خوراک مخکې او له تشنابه وروسته لاسونه پرېمنځئ. د نوکانو په لنډولو کې له مشر مرسته وغواړه. هره ورځ غاښونه برس کړه.\n\nد لاس مینځلو پړاوونه په وار تمثیل کړه او ووایه چې کله یې کاروې."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "A clean space for everyone",
+            "ps": "د ټولو لپاره پاک ځای"
+          },
+          "body": {
+            "en": "Clean tables and clothes are easier to use. In a shared washroom, leave the area clean and report spills to an adult. At lunch, use clean hands, take what you can finish and put litter in a bin. If you feel unwell, tell an adult. Clean habits reduce risk, though people can still get ill.\n\nDraw a reminder sign for a clean desk and choose one action you can do today.",
+            "ps": "پاک مېزونه او جامې کارول اسانه وي. په ګډ تشناب کې ځای پاک پرېږده او مشر ته د تویېدو خبر ورکړه. په غرمنۍ کې پاک لاسونه وکاروه، دومره خواړه واخله چې خوړلی شې او کثافات سطل ته واچوه. که ناروغ احساس کوې، مشر ته ووایه. پاک عادتونه خطر کموي، خو خلک بیا هم ناروغېدای شي.\n\nد پاک مېز لپاره د یادونې نښه رسم کړه او یو کار وټاکه چې نن یې کولی شې."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "apply",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Make a choice and explain it",
+            "ps": "یو انتخاب وکړئ او دلیل یې ووایئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Why wash before eating?",
+                "ps": "له خوراک مخکې لاسونه ولې مینځو؟"
+              },
+              "choices": [
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "To change the taste of food",
+                    "ps": "د خوړو خوند بدلولو لپاره"
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "To remove germs from hands",
+                    "ps": "له لاسونو د جراثیمو لرې کولو لپاره"
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "To cool the food",
+                    "ps": "د خوړو سړولو لپاره"
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "To remove germs from hands",
+                "ps": "له لاسونو د جراثیمو لرې کولو لپاره"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What should you do after using the toilet?",
+                "ps": "له تشناب وروسته څه کوې؟"
+              },
+              "choices": [
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Wash hands with soap.",
+                    "ps": "لاسونه په صابون مینځه."
+                  }
+                },
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Touch food first.",
+                    "ps": "لومړی خواړه لمس کړه."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Skip washing if hands look clean.",
+                    "ps": "که لاسونه پاک ښکاري مه یې مینځه."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Wash hands with soap.",
+                "ps": "لاسونه په صابون مینځه."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How can children handle a slippery spill?",
+                "ps": "ماشومان سُرېدونکی توی شی څنګه سمبالوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c-1",
+                  "label": {
+                    "en": "Run across it.",
+                    "ps": "پر سر یې منډه کړه."
+                  }
+                },
+                {
+                  "id": "c-2",
+                  "label": {
+                    "en": "Cover it with a book.",
+                    "ps": "په کتاب یې پټ کړه."
+                  }
+                },
+                {
+                  "id": "c-0",
+                  "label": {
+                    "en": "Tell an adult and keep others clear.",
+                    "ps": "مشر خبر کړه او نور ترې لرې وساته."
+                  }
+                }
+              ],
+              "answer": "c-0",
+              "hint": {
+                "en": "Read the related lesson example again, then try this situation.",
+                "ps": "د درس اړوند مثال بیا ولولئ او دا حالت بیا وازمویئ."
+              },
+              "explanation": {
+                "en": "Tell an adult and keep others clear.",
+                "ps": "مشر خبر کړه او نور ترې لرې وساته."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a soap bar and label one time to use it.",
+          "ps": "صابون رسم کړه او د کارولو یو وخت ولیکه."
+        },
+        {
+          "en": "Put the washing and drying steps in order.",
+          "ps": "د مینځلو او وچولو پړاوونه په ترتیب کړه."
+        },
+        {
+          "en": "Plan a safe routine after using the toilet.",
+          "ps": "له تشناب وروسته خوندي عادتونه ترتیب کړه."
+        },
+        {
+          "en": "Make a clean classroom reminder sign.",
+          "ps": "د پاک ټولګي د یادونې نښه جوړه کړه."
+        },
+        {
+          "en": "Draw a lunch tray with only what you think you can finish.",
+          "ps": "د غرمنۍ پتنوس له دومره خوړو سره رسم کړه چې خوړلی یې شې."
+        },
+        {
+          "en": "Write why we wash hands even if they look clean.",
+          "ps": "ولیکه چې ولې له پاکو ښکاره کېدونکو لاسونو سره هم مینځل کوو."
+        },
+        {
+          "en": "With an adult, make a two-job checklist for keeping your desk tidy.",
+          "ps": "له مشر سره د خپل مېز د سم ساتلو دوه کارونه ولیکه."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Handwashing: wet hands, use soap and rinse",
+          "ps": "د لاس مینځل: لاسونه لامده کړئ، صابون وکاروئ او پرې یې مینځئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 134\" role=\"img\"><title>Handwashing: wet hands, use soap and rinse</title><rect x=\"12\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(109 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0-30Q26 0 25 10a25 25 0 0 1-50 0Q-26 0 0-30Z\"/></g><text x=\"109\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Wet</text><rect x=\"213\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(310 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"-30\" y=\"-13\" width=\"60\" height=\"32\" rx=\"9\"/><circle cx=\"-22\" cy=\"-22\" r=\"4\"/><circle cx=\"7\" cy=\"-24\" r=\"4\"/><circle cx=\"24\" cy=\"-22\" r=\"4\"/></g><text x=\"310\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Soap</text><rect x=\"414\" y=\"8\" width=\"194\" height=\"118\" rx=\"12\" fill=\"#e9f1e5\" stroke=\"#678070\"/><g transform=\"translate(511 52)\" fill=\"none\" stroke=\"#234e3b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M-20-29v36m20-36v36m20-36v36M-29 19q16 22 29 0 13 22 29 0\"/></g><text x=\"511\" y=\"110\" text-anchor=\"middle\" font-size=\"17\" font-family=\"sans-serif\" fill=\"#173b2b\">Rinse</text></svg>"
+      }
+    }
+  ]
+}

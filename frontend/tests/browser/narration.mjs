@@ -1,0 +1,101 @@
+import assert from 'node:assert/strict'
+import { mkdir } from 'node:fs/promises'
+import { createRequire } from 'node:module'
+import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = fileURLToPath(new URL('../../..', import.meta.url))
+const tools = process.env.EMA_PLAYWRIGHT_ROOT || resolve(root, 'output/local/browser-tools')
+const { chromium } = createRequire(resolve(tools, 'package.json'))('playwright')
+const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5186'
+const shots = resolve(root, process.env.EMA_SCREENSHOTS_DIR || 'output/local/narration-review/screenshots')
+await mkdir(shots, { recursive: true })
+const browser = await chromium.launch({ executablePath: process.env.EMA_CHROME_PATH })
+try {
+  for (const width of [390, 1440]) {
+    const context = await browser.newContext({ viewport: { width, height: 920 }, hasTouch: width < 600 })
+    const get = async (path) => {
+      const value = await context.request.get(origin + '/api/v2' + path)
+      assert.ok(value.ok(), path + ' ' + value.status())
+      return value.json()
+    }
+    const { subjects } = await get('/grades/1/subjects')
+    const science = subjects.find(subject => subject.slug === 'science')
+    const english = subjects.find(subject => subject.slug === 'english')
+    const maths = subjects.find(subject => subject.slug === 'mathematics')
+    const progress = await get(`/courses/${science.id}`)
+    const cookie = (await context.cookies()).find(item => item.name === 'ema_learner')?.value
+    const unit = progress.units.find(item => item.slug === 'science-01')
+    const page = await context.newPage()
+    page.setDefaultTimeout(20_000)
+    const errors = []
+    page.on('pageerror', error => errors.push(String(error)))
+    const player = page.locator('.classroom-narration')
+    const audio = player.locator('audio')
+    const play = name => player.getByRole('button', { name, exact: true })
+    const active = () => page.waitForFunction(() => {
+      const element = document.querySelector('.classroom-narration audio')
+      return element && !element.paused && element.duration > 0
+    })
+    await page.goto(`${origin}/units/${unit.id}`)
+    await player.getByLabel('Narrator').selectOption('adam')
+    assert.equal(await audio.count(), 0)
+    await play('Play complete lecture').click()
+    await active()
+    await player.getByLabel('Speed').selectOption('1.25')
+    assert.equal(await audio.evaluate(element => element.playbackRate), 1.25)
+    await audio.evaluate(element => { element.currentTime = 8 })
+    await page.waitForFunction(() => document.querySelector('audio')?.currentTime >= 8)
+    await play('Restart section').press('Space')
+    await page.waitForFunction(() => document.querySelector('audio')?.currentTime < 1)
+    await play('Mute').click()
+    assert.ok(await audio.evaluate(element => element.muted))
+    await player.screenshot({ path: resolve(shots, `science-${width}-english.png`) })
+    await audio.evaluate(element => { element.currentTime = element.duration - 0.1 })
+    await page.waitForFunction(() => document.querySelector('.classroom-narration select')?.value === 'lesson-2')
+    await active()
+    const old = await audio.elementHandle()
+    await page.getByRole('button', { name: 'پښتو', exact: true }).click()
+    await player.getByLabel('ویاند').waitFor()
+    assert.equal(await player.getByLabel('برخه').inputValue(), 'lesson-2')
+    assert.equal(await page.locator('html').getAttribute('dir'), 'rtl')
+    assert.equal(await audio.count(), 0)
+    assert.ok(await old.evaluate(element => element.paused && !element.hasAttribute('src')))
+    await play('برخه واورئ').click()
+    await active()
+    assert.ok(await audio.evaluate(element => element.currentTime >= 0))
+    await player.screenshot({ path: resolve(shots, `science-${width}-pashto.png`) })
+    await page.getByRole('button', { name: 'EN', exact: true }).click()
+    assert.equal(await player.getByLabel('Narrator').inputValue(), 'adam')
+    assert.equal(await player.getByLabel('Section').inputValue(), 'lesson-2')
+    assert.equal(await audio.count(), 0)
+    await page.reload()
+    assert.equal(await player.getByLabel('Narrator').inputValue(), 'adam')
+    assert.equal((await context.cookies()).find(item => item.name === 'ema_learner')?.value, cookie)
+    const currentJourney = await get(`/courses/${science.id}`)
+    assert.deepEqual(currentJourney, progress)
+    await page.route(/\/api\/v2\/units\/\d+\/narration\/\d+$/, route => route.fulfill({ status: 404 }))
+    await play('Play section').click()
+    await player.getByText('This recording could not be played.', { exact: false }).waitFor()
+    assert.ok(await page.locator('#lessons article p').first().isVisible())
+    await page.unroute(/\/api\/v2\/units\/\d+\/narration\/\d+$/)
+
+    const englishUnit = (await get(`/courses/${english.id}`)).units.find(item => item.slug === 'english-01')
+    await page.goto(`${origin}/units/${englishUnit.id}`)
+    await play('Play section').click()
+    await active()
+    await page.getByRole('button', { name: 'پښتو', exact: true }).click()
+    await player.getByText('د دې برخې غږ نشته.', { exact: true }).waitFor()
+    assert.match(await page.locator('#lessons article').first().innerText(), /توري/)
+    const mathUnit = (await get(`/courses/${maths.id}`)).units.find(item => item.slug === 'counting')
+    await page.goto(`${origin}/units/${mathUnit.id}`)
+    await play('برخه واورئ').click()
+    await active()
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth))
+    assert.deepEqual(errors, [])
+    console.log(`Chromium ${width}px: three real subjects, continuous and individual audio, seek, keyboard restart, speed, mute, locale/section, preference, progress, missing and corrupt audio passed`)
+    await context.close()
+  }
+} finally {
+  await browser.close()
+}

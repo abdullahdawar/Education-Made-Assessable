@@ -1,0 +1,112 @@
+[
+  {
+    "id": "vocab-01",
+    "subject": "mathematics",
+    "unit": "counting",
+    "section": "lesson-1",
+    "title": "Counting",
+    "previous": "زه یوه ډله شیان شمېرلی شم. که هماغه شیان بل ځای ته کېږدم، شمېر یې نه بدلېږي.",
+    "simplified": "دانې وشمېرئ. ځای یې بدل کړئ. شمېر یې هماغه دی.",
+    "sourceRevision": "4a88ca366611da3b6aa96e10218741bf68a77332662ba10c79ca77c71ca7dc3d",
+    "speechHash": "28fc59a860c4e81bafcaadc2f21b24bc69d41a012bbb23a04d070c09a995a294"
+  },
+  {
+    "id": "vocab-02",
+    "subject": "mathematics",
+    "unit": "maths-05",
+    "section": "lesson-1",
+    "title": "Addition",
+    "previous": "چې دوه ډلې یو ځای کړو، جمع یې کوو.",
+    "simplified": "دوه ډلې سره یو ځای کړئ. دې ته جمع وايي.",
+    "sourceRevision": "2e0acf6daf750139ec468b66df729365a4a031dfb5b3b224f8a87c6ceeee7c00",
+    "speechHash": "a41488174df931c4bdc525432dac97808a1f1a6397218a94e3f7e1cc3eaa8751"
+  },
+  {
+    "id": "vocab-03",
+    "subject": "mathematics",
+    "unit": "maths-05",
+    "section": "lesson-2",
+    "title": "Subtraction",
+    "previous": "چې شیان کم کړو، پاتې شیان شمېرو. دې حساب ته تفریق هم وايي.",
+    "simplified": "څو دانې لرې کړئ. پاتې دانې وشمېرئ. دې حساب ته تفریق وايي.",
+    "sourceRevision": "8e025f269d51e1ed15e37625e62e4532194271de715c1fcccd005201b524f0c7",
+    "speechHash": "65cfbf9bb843c356f0a4adb5869b1b12f7d060830ccb9a847284fb97fd2c1d99"
+  },
+  {
+    "id": "vocab-04",
+    "subject": "science",
+    "unit": "science-01",
+    "section": "lesson-1",
+    "title": "Living things",
+    "previous": "وزه، انسان او لویېدونکی بوټی ژوندي دي. کاڼی او ښیښه هېڅکله ژوندي نه وو.",
+    "simplified": "وزه، انسان او بوټی ژوندي دي. کاڼی او ښیښه هېڅکله ژوندي نه وو.",
+    "sourceRevision": "6d3a010e2a7f2049b43d518d1cd546db44ac24da4f8da25df19fc575c4d453e8",
+    "speechHash": "559c192da20283159c38fcd1f0d6696ac72bc100cb3d510f3d947a04faddbe6f"
+  },
+  {
+    "id": "vocab-05",
+    "subject": "science",
+    "unit": "science-02",
+    "section": "topic-1",
+    "title": "Roots",
+    "previous": "ریښې یې زیاتره په خاوره کې ټینګ ساتي او اوبه اخلي.",
+    "simplified": "ریښې اکثر بوټی په خاوره کې ټینګ ساتي. له خاورې اوبه اخلي.",
+    "sourceRevision": "2ee4c2ad68f2d8600523f1eafe74210987ff3e4860039c2d3730c8260e615bf9",
+    "speechHash": "9f04a0c39ce34fba5957e5378c8d6ca56fd3ccbd4a2351459e94ff3e6873339a"
+  },
+  {
+    "id": "vocab-06",
+    "subject": "science",
+    "unit": "science-05",
+    "section": "topic-2",
+    "title": "Push and pull",
+    "previous": "ټېل ورکول او راکاږل دواړه د قوې بېلګې دي.",
+    "simplified": "ټېل ورکول قوه ده. ځان ته راکاږل هم قوه ده.",
+    "sourceRevision": "30e0095dd4812b3961755b1e68b0d621e52feeb32517cc54e5b783fa4dced787",
+    "speechHash": "fbdf8c52958967cb20500398282ced04f4aeb9c34020b4d680bfbae58798aa31"
+  },
+  {
+    "id": "vocab-07",
+    "subject": "pakistan-studies",
+    "unit": "neighbourhood",
+    "section": "topic-1",
+    "title": "Neighbours",
+    "previous": "چې خلک یو بل ته نږدې اوسېږي، هغه ځای ته ګاونډ وایو.",
+    "simplified": "خلک چې یو بل ته نږدې اوسېږي، دا یې ګاونډ دی.",
+    "sourceRevision": "42c9b9d54296419795481166460a6e5228534d484887dc7e5ffa3d4b948bc23a",
+    "speechHash": "c25e44e6985cf739ad84671b5fe20c39a9daf76b0f013fcb7d99c86c45a49f3c"
+  },
+  {
+    "id": "vocab-08",
+    "subject": "pakistan-studies",
+    "unit": "myself",
+    "section": "topic-1",
+    "title": "Introducing yourself",
+    "previous": "چې ځان ورپېژنئ، خپل نوم، عمر او د خوښې یو کار ویلی شئ.",
+    "simplified": "که غواړئ، خپل لومړی نوم ووایئ. عمر او د خوښې کار هم ویلی شئ.",
+    "sourceRevision": "d51dad99a2c9787413c5d5142f7d3b548ad0cea1088823a8151e0d9f588c41ae",
+    "speechHash": "73dbe22f43554d0fb0f9d7fe36cbc7fd8bd31ecbc14625a18489b6ef30116f21"
+  },
+  {
+    "id": "vocab-09",
+    "subject": "islamiyat",
+    "unit": "prayer",
+    "section": "topic-1",
+    "title": "The mosque",
+    "previous": "جومات د لمانځه ځای دی. اذان خلکو ته د لمانځه بلنه ده.",
+    "simplified": "په جومات کې لمونځ کوو. اذان چې وشي، خلک خبرېږي چې د لمانځه وخت دی.",
+    "sourceRevision": "e8b3741504390330929bc2359dcaf220bfd6b6abeba98460be5eb873be91aa7c",
+    "speechHash": "14bd840c824354f8e1e4866010e8aaa85d343318f155b333f6c18fe6ca6360da"
+  },
+  {
+    "id": "vocab-10",
+    "subject": "islamiyat",
+    "unit": "prophets",
+    "section": "topic-2",
+    "title": "Doing the right thing",
+    "previous": "که ملګری مو د بل چا پنسل پیدا کړي، ښه کار دا دی چې بېرته یې خپل خاوند ته ورکړي.",
+    "simplified": "که ملګری مو د بل چا پنسل پیدا کړي، بېرته دې هغه چا ته ورکړي چې پنسل یې دی.",
+    "sourceRevision": "819655fec555a11b2a2724df6636cf2ba69d87639c1a53310284040240a772ed",
+    "speechHash": "bf53490fc02e40fdedb47b95e672dd01e62dfcf41f0bf38dd2e3d62c8817d201"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "narrators": [
+    "mangal-paktika",
+    "pakhtovoice-orpheus"
+  ],
+  "providers": [
+    "hussain",
+    "pakhtovoice-orpheus"
+  ],
+  "modelVersions": [
+    "0a83ffa8edeed033975f5d84a69f19b1d2585cbca99366d946049661f99cf149",
+    "6d28737a37a5d7378ea5cdda622c1cd377111fabef27b39c368b9a9a30a13c5e"
+  ]
+}

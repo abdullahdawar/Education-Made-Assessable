@@ -1,0 +1,6 @@
+.part-whole-lab button { min-height:44px; min-width:44px; margin:.2rem; }
+.part-whole-lab fieldset { min-inline-size:0; margin:.5rem 0; border:1px solid #a3b5ac; border-radius:.55rem; }
+.part-whole-bar { display:flex; block-size:2rem; overflow:hidden; border:1px solid #315744; border-radius:.35rem; }
+.part-whole-bar .known-part { flex-shrink:0; background:#519876; }
+.part-whole-bar .built-part { flex-shrink:0; background:#ffd481; }
+.part-whole-bars { margin:.75rem 0; }

@@ -1,75 +1,37 @@
-# Education-Made-Assessable
-A comprehensive digital learning platform for Grades 1–6, featuring Cambridge-based coursework, interactive assessments, illustrated notes, and educational resources.
+# Education Made Assessable
 
-## Go API and MySQL
+For the current private Grade 1 Peshawari Pashto classroom, local URLs and resumption commands, see the [OmniVoice integration checkpoint](docs/grade-1-omnivoice-integration-checkpoint.md).
 
-Run the API with `cd backend && go run ./cmd/api`. The React development server
-already proxies `/api` to port 8080.
 
-Set `DB_USER=ema_app` for the dedicated application account and inject `DB_PASSWORD`
-through your runtime's secret configuration. Set exactly one connection endpoint:
+EMA gives primary learners a guided path from a lesson and activity to practice, feedback and the next unit. It is designed for children learning through English and Pashto written presentations, including Pakistani learners, with subject-specific narration. The classroom uses React, TypeScript and Vite, a Go REST API, and MySQL 8.
 
-- `DB_SOCKET`, the absolute path of the local MySQL Unix socket.
-- `DB_ADDR`, a TCP address such as `mysql.example.org:3306`. TCP uses TLS with
-  certificate and hostname verification against the system trust store.
+The curriculum registry supports Grades 1–6. The current complete local review is Grade 1 across Mathematics, English, Science, Urdu, Pakistan Studies and Islamiyat. Computer Science begins in the Grade 4 registry. Coursework development beyond Grade 1 is planned.
 
-The API uses the existing `education_made_assessable` database. With no database
-settings, the health route still serves its existing response and curriculum
-requests return HTTP 503.
+## Run the technical demonstration
 
-### Proposed database permissions
+From the existing V2 worktree on macOS, run `bash scripts/ema-demo.sh start` and open [Grade 1](http://127.0.0.1:5193/grades/1). Read the [meeting quick reference](presentation/00_START_HERE.md) for the workspace, learner profiles and speaking order.
 
-A MySQL administrator can review the following SQL for a **new local socket
-account**. Check that the account name is unused before creating it. Run the
-account creation in a private admin session and transfer the generated password
-directly to the runtime secret store.
+The launcher requires Go as specified in `backend/go.mod`, Node/npm compatible with `frontend/package.json`, MySQL 8, and the prepared local review files. Set `EMA_MYSQL_BIN` if MySQL is outside `/usr/local/mysql/bin`. It starts a dedicated MySQL socket and imports Grade 1 into `ema-presentation`. The Lab uses the sibling project's Python environment and cached weights. `bash scripts/ema-demo.sh stop` stops the platform and any Lab instance owned by the launcher.
 
-```sql
-CREATE USER 'ema_app'@'localhost' IDENTIFIED BY RANDOM PASSWORD;
-GRANT SELECT ON education_made_assessable.grades TO 'ema_app'@'localhost';
-GRANT SELECT ON education_made_assessable.subjects TO 'ema_app'@'localhost';
-GRANT SELECT ON education_made_assessable.grade_subjects TO 'ema_app'@'localhost';
-GRANT SELECT ON education_made_assessable.chapters TO 'ema_app'@'localhost';
-GRANT SELECT ON education_made_assessable.chapter_content TO 'ema_app'@'localhost';
-SHOW GRANTS FOR 'ema_app'@'localhost';
-```
+Use `bash scripts/dev.sh start` for ordinary development and see [configuration examples](.env.example). Local databases, assessment manuscripts, media, credentials and models belong outside tracked source. Review the [database guide](docs/DATABASE_GUIDE.md) before using a different profile.
 
-For a TCP deployment, scope the MySQL account to the application's source host
-and include `REQUIRE SSL` when creating it.
+## Repository guide
 
-### Local live verification
-
-After provisioning, start the backend from `backend` in a private zsh session.
-Use the socket path reported by the local MySQL server. The prompt below reads
-the password without echoing it or putting it in shell history.
-
-```zsh
-export DB_USER=ema_app DB_SOCKET=/tmp/mysql.sock
-unset DB_ADDR
-read -rs 'DB_PASSWORD?MySQL application password: '
-printf '\n'
-export DB_PASSWORD
-go run ./cmd/api
-unset DB_PASSWORD
-```
-
-From another terminal, request `/api/health` and `/api/grades` at
-`http://localhost:8080`. Use an ID returned by grades to list subjects, then
-use a returned subject ID to list chapters. Request content for a chapter
-with both English (`en`) and Pashto (`ps`) entries and verify that each stored translation
-appears under its language code.
-
-### Curriculum routes
-
-| GET route | JSON response |
+| Path | Responsibility |
 | --- | --- |
-| `/api/grades` | Array of grades with `id` and `name` |
-| `/api/grades/{gradeID}/subjects` | Array of subjects with `id` and `name` |
-| `/api/subjects/{subjectID}/chapters` | Array of chapters across grades with `id`, `name`, `gradeId`, and `chapterNumber` |
-| `/api/chapters/{chapterID}/content` | Array of translations with `languageCode`, `title`, and nullable `content` |
+| `frontend/src/platform` | Classroom routing, units, activities, assessment UI and narrator |
+| `backend/cmd/api` | HTTP routes, marking, access rules and SQL migrations |
+| `curriculum` | Authored lessons, objectives, validators and asset build inputs |
+| `narration` | Offline generation and review manifests |
+| `scripts` | Local provisioning, isolated tests and live presentation |
+| `docs`, `presentation` | Engineering references and meeting guides |
 
-Empty results return `[]`. Invalid IDs return HTTP 400.
+[Architecture](docs/ARCHITECTURE.md) · [Codebase guide](docs/CODEBASE_GUIDE.md) · [API reference](docs/API_REFERENCE.md) · [TTS architecture](docs/TTS_ARCHITECTURE.md)
 
-Chapter content returns one entry per stored language. A chapter can have
-entries for English (`en`) and Pashto (`ps`), and the response preserves the database language
-codes.
+## Verify changes
+
+Run `npm --prefix frontend test`, `npm --prefix frontend run lint`, `npm --prefix frontend run build`, and `bash scripts/test-db.sh`. The database script runs Go tests and vet with a disposable instance. See [browser setup](frontend/tests/browser/README.md) and [Grade 1 acceptance](docs/grade-1-v2-completion-report.md).
+
+Classroom playback reads source-matched, pre-rendered MP3s. Kokoro Bella and Adam run locally on CPU. Urdu voices are private experimental excerpts. The Peshawari written direction is approved, with 14 draft comparisons and curriculum-wide application pending. Rejected Pashto recordings are Lab-only. [Model and pipeline details](docs/TTS_ARCHITECTURE.md)
+
+Contributors should preserve curriculum objectives, assessment privacy and the two-distinct-assessments progression rule. Open a focused development branch and test changes in an isolated profile. See the [roadmap](presentation/06_DEVELOPMENT_ROADMAP.md) and [synchronisation and release constraints](docs/presentation-synchronisation.md).

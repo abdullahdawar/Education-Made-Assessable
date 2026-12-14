@@ -1,0 +1,4172 @@
+{
+  "units": [
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 1,
+      "state": "published",
+      "slug": "pakistan-map-flag",
+      "label": {
+        "en": "Pakistan, Its Regions and Flag",
+        "ps": "پاکستان، سیمې او بیرغ"
+      },
+      "description": {
+        "en": "Explore pakistan, its regions and flag through familiar examples.",
+        "ps": "پاکستان، سیمې او بیرغ د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 31, Country 1",
+          "label": {
+            "en": "Recognise Pakistan’s outline",
+            "ps": "د پاکستان نقشه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Country 2",
+          "label": {
+            "en": "Name four provinces, AJK, GB and ICT",
+            "ps": "څلور صوبې، آزاد کشمیر، ګلګت بلتستان او اسلام آباد ونوموئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Country 3",
+          "label": {
+            "en": "Show examples of cultural diversity",
+            "ps": "د کلتورونو بېلګې وښایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Country 4",
+          "label": {
+            "en": "Explain the flag’s significance",
+            "ps": "د بیرغ ارزښت ووایئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Read a simple map",
+            "ps": "ساده نقشه ولولئ"
+          },
+          "body": {
+            "en": "A map shows where places are. The outline in our diagram is a simplified map of Pakistan. The arrow points north. Point 1 is Balochistan in the west, 2 Sindh in the south, 3 Punjab in the east, and 4 Khyber Pakhtunkhwa in the north-west. Point 5 is Islamabad Capital Territory. Points 6 and 7 identify Gilgit-Baltistan and Azad Jammu and Kashmir. These are Pakistan-administered areas in the disputed Kashmir region. The points are reference locations, not borders. Use the Survey of Pakistan map with your teacher to see boundaries and labels in detail.",
+            "ps": "نقشه ښيي چې ځایونه چېرته دي. په شکل کې د پاکستان ساده نقشه ده. غشی شمال ته دی. ۱ بلوچستان په لوېدیځ کې، ۲ سند په سوېل کې، ۳ پنجاب په ختیځ کې او ۴ خیبر پښتونخوا په شمال لوېدیځ کې دی. ۵ د اسلام آباد د پلازمېنې سیمه ده. ۶ ګلګت بلتستان او ۷ آزاد جمو او کشمیر دي. دا د کشمیر په لانجمنه سیمه کې د پاکستان تر ادارې لاندې سیمې دي. دا شمیرې ځایونه ښيي، پولې نه دي. له ښوونکي سره رسمي نقشه وګورئ چې نومونه او پولې پکې په تفصیل ووینئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Our flag and many ways of life",
+            "ps": "زموږ بیرغ او بېلابېل دودونه"
+          },
+          "body": {
+            "en": "Pakistan’s flag has a green field and a white stripe. Green represents the Muslim majority and the white stripe represents religious minorities. The crescent represents progress and the star represents light and knowledge. People make and share culture in many ways. Examples to look for include Balochi embroidery, Sindhi ajrak, Punjabi folk songs, Pashto poetry, languages such as Shina in Gilgit-Baltistan, local crafts in AJK, and people from many regions living in Islamabad. Each place has many communities and languages. With your teacher choose one example for each place, name who or where it comes from, and explain one shared feature without assuming all families have the same practices.",
+            "ps": "د پاکستان بیرغ شین دی او سپینه پټۍ لري. شین رنګ د مسلمانانو د اکثریت او سپینه پټۍ د دیني لږکیو نښه ده. نوې سپوږمۍ د پرمختګ او ستوری د رڼا او پوهې نښه ده. د بېلګو لپاره بلوڅي ګنډل، د سند اجرک، پنجابي ولسي سندرې، پښتو شاعري، په ګلګت بلتستان کې د شینا په شان ژبې، د آزاد کشمیر ځايي لاسي کارونه او په اسلام آباد کې د بېلو سیمو خلک وګورئ. هر ځای ډېرې ډلې او ژبې لري. له ښوونکي سره د هر ځای یوه بېلګه پیدا کړئ، سرچینه یې ووایئ او یو ګډ ټکی پیدا کړئ. د ټولو کورنیو دود یو شان نه وي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Label the four province points on the outline.",
+          "ps": "په نقشه کې د څلورو صوبو نومونه ولیکئ."
+        },
+        {
+          "en": "Mark the capital territory and say how you used the key.",
+          "ps": "پلازمېنه وښایئ او ووایئ چې نښې څنګه مو وکارولې."
+        },
+        {
+          "en": "Draw the flag and label the white stripe and its meaning.",
+          "ps": "بیرغ رسم کړئ، سپینه پټۍ او مانا یې ولیکئ."
+        },
+        {
+          "en": "Choose a community craft from Sindh and record who told you about it.",
+          "ps": "د سند یو لاسي کار وټاکئ او د معلوماتو سرچینه ولیکئ."
+        },
+        {
+          "en": "Find a name of a language heard in GB and say where you found it.",
+          "ps": "په ګلګت بلتستان کې د یوې ژبې نوم او سرچینه ولیکئ."
+        },
+        {
+          "en": "Make a display card connecting two different regions with an example from each.",
+          "ps": "د دوو سیمو لپاره یوه یوه کلتوري بېلګه په کارت کې وښایئ."
+        },
+        {
+          "en": "Explain why the numbered dots on the diagram do not show exact borders.",
+          "ps": "ووایئ چې شمېرې ولې دقیقې پولې نه ښيي."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Numbered places in Pakistan and the national flag. Dashed circles identify the two Pakistan-administered areas in the disputed Kashmir region.",
+          "ps": "د پاکستان شمېرې لرونکې سیمې او ملي بیرغ. پرې شوې ګردې کرښې د کشمیر په لانجمنه سیمه کې د پاکستان تر ادارې لاندې دوه ځایونه ښيي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 246\"><rect width=\"520\" height=\"246\" rx=\"12\" fill=\"#e8f3ed\"/><path fill=\"#9ed1b5\" stroke=\"#2c574b\" stroke-width=\"2\" d=\"M387.9 52.6 L369.6 63.5 L348.4 65.4 L319.6 62.3 L310.2 67.9 L317.0 79.3 L323.6 88.1 L338.9 94.5 L322.7 102.0 L323.0 111.3 L304.6 124.3 L292.7 137.5 L272.8 151.1 L250.7 150.1 L229.8 163.8 L242.2 169.6 L244.4 179.6 L255.0 186.2 L258.8 197.4 L217.0 197.3 L204.4 206.0 L190.4 202.7 L184.8 193.4 L170.1 183.5 L135.1 185.9 L104.2 186.2 L77.4 188.0 L84.6 172.9 L112.0 166.2 L110.4 160.2 L101.4 158.1 L100.8 146.6 L82.7 140.9 L75.0 133.1 L65.6 126.2 L97.4 132.9 L116.5 130.9 L127.8 132.6 L131.7 129.7 L144.9 130.9 L169.6 125.5 L170.2 114.4 L180.8 107.0 L195.0 107.1 L197.1 103.4 L211.6 101.7 L218.6 102.9 L226.0 99.3 L225.0 91.5 L233.1 83.6 L245.1 80.3 L237.7 71.7 L255.8 72.1 L261.0 67.5 L260.2 62.5 L269.6 57.0 L267.5 50.5 L263.0 45.0 L274.1 39.4 L294.5 36.6 L316.3 35.1 L325.9 32.7 L337.0 31.3 L351.0 37.3 L356.7 47.3 L387.9 52.6 Z\"/><path d=\"M41 62V25m-7 9 7-9 7 9\" fill=\"none\" stroke=\"#264b44\" stroke-width=\"2\"/><path d=\"M151.6 146.1L141.6 168.1\" stroke=\"#2b5448\"/><circle cx=\"141.6\" cy=\"168.1\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" /><text x=\"141.6\" y=\"172.1\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">1</text><path d=\"M204.8 179.9L214.8 195.9\" stroke=\"#2b5448\"/><circle cx=\"214.8\" cy=\"195.9\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" /><text x=\"214.8\" y=\"199.9\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">2</text><path d=\"M277.0 121.4L292.0 129.4\" stroke=\"#2b5448\"/><circle cx=\"292.0\" cy=\"129.4\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" /><text x=\"292.0\" y=\"133.4\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">3</text><path d=\"M256.1 69.4L240.1 61.4\" stroke=\"#2b5448\"/><circle cx=\"240.1\" cy=\"61.4\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" /><text x=\"240.1\" y=\"65.4\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">4</text><path d=\"M296.9 75.9L321.9 96.9\" stroke=\"#2b5448\"/><circle cx=\"321.9\" cy=\"96.9\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" /><text x=\"321.9\" y=\"100.9\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">5</text><path d=\"M334.0 49.9L352.0 41.9\" stroke=\"#2b5448\"/><circle cx=\"352.0\" cy=\"41.9\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" stroke-dasharray=\"2 2\"/><text x=\"352.0\" y=\"45.9\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">6</text><path d=\"M313.1 66.1L351.1 67.1\" stroke=\"#2b5448\"/><circle cx=\"351.1\" cy=\"67.1\" r=\"9\" fill=\"#fff\" stroke=\"#2b5448\" stroke-dasharray=\"2 2\"/><text x=\"351.1\" y=\"71.1\" font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"11\" fill=\"#142f2a\">7</text><g transform=\"translate(383 111)\"><rect width=\"110\" height=\"73\" fill=\"#01411c\"/><rect width=\"27.5\" height=\"73\" fill=\"white\"/><circle cx=\"69\" cy=\"40\" r=\"18\" fill=\"white\"/><circle cx=\"76\" cy=\"34\" r=\"16\" fill=\"#01411c\"/><path d=\"M88 20l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z\" fill=\"white\"/></g></svg>"
+      },
+      "activities": [
+        {
+          "id": "pakistan-map-flag-activity",
+          "type": "matching",
+          "title": {
+            "en": "Map and Symbols Workshop",
+            "ps": "نقشه او نښې"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair the western map point with its province.",
+                "ps": "لوېدیځه شمېره له خپلې صوبې سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Sindh",
+                    "ps": "سند"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "Balochistan",
+                    "ps": "بلوچستان"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "1",
+                    "ps": "۱"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "1 · Balochistan",
+                "ps": "۱ · بلوچستان"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair the southern map point with its province.",
+                "ps": "سوېلي شمېره له خپلې صوبې سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Punjab",
+                    "ps": "پنجاب"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Sindh",
+                    "ps": "سند"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "2 · Sindh",
+                "ps": "۲ · سند"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build the eastern and north-western province pairs, in that order.",
+                "ps": "لومړی د ختیځ او بیا د شمال لوېدیځ صوبې شمېرې او نومونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Sindh",
+                    "ps": "سند"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Khyber Pakhtunkhwa",
+                    "ps": "خیبر پښتونخوا"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Punjab",
+                    "ps": "پنجاب"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5",
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "3 · Punjab · 4 · Khyber Pakhtunkhwa",
+                "ps": "۳ · پنجاب · ۴ · خیبر پښتونخوا"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Place the capital territory number before its name.",
+                "ps": "د پلازمېنې د سیمې شمېره او بیا نوم وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Punjab",
+                    "ps": "پنجاب"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "Islamabad",
+                    "ps": "اسلام آباد"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "5 · Islamabad",
+                "ps": "۵ · اسلام آباد"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build labels for both northern reference points, 6 then 7.",
+                "ps": "لومړی د ۶ او بیا د ۷ شمالي ځای نوم وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "Punjab",
+                    "ps": "پنجاب"
+                  }
+                },
+                {
+                  "id": "card-13",
+                  "label": {
+                    "en": "Azad Jammu and Kashmir",
+                    "ps": "آزاد جمو او کشمیر"
+                  }
+                },
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "7",
+                    "ps": "۷"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "Gilgit-Baltistan",
+                    "ps": "ګلګت بلتستان"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11",
+                "card-12",
+                "card-13"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "6 · Gilgit-Baltistan · 7 · Azad Jammu and Kashmir",
+                "ps": "۶ · ګلګت بلتستان · ۷ · آزاد جمو او کشمیر"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Connect the white stripe to what it represents.",
+                "ps": "سپینه پټۍ له خپلې مانا سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Khyber Pakhtunkhwa",
+                    "ps": "خیبر پښتونخوا"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "card-15",
+                  "label": {
+                    "en": "religious minorities",
+                    "ps": "دیني لږکي"
+                  }
+                },
+                {
+                  "id": "card-14",
+                  "label": {
+                    "en": "white stripe",
+                    "ps": "سپینه پټۍ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-14",
+                "card-15"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "white stripe · religious minorities",
+                "ps": "سپینه پټۍ · دیني لږکي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Place the flag’s star before what it represents.",
+                "ps": "لومړی ستوری او بیا مانا یې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Khyber Pakhtunkhwa",
+                    "ps": "خیبر پښتونخوا"
+                  }
+                },
+                {
+                  "id": "card-17",
+                  "label": {
+                    "en": "knowledge",
+                    "ps": "پوهه"
+                  }
+                },
+                {
+                  "id": "card-16",
+                  "label": {
+                    "en": "star",
+                    "ps": "ستوری"
+                  }
+                }
+              ],
+              "answer": [
+                "card-16",
+                "card-17"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "star · knowledge",
+                "ps": "ستوری · پوهه"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 2,
+      "state": "published",
+      "slug": "villages-cities-work",
+      "label": {
+        "en": "Villages, Cities and Occupations",
+        "ps": "کلي، ښارونه او کارونه"
+      },
+      "description": {
+        "en": "Explore villages, cities and occupations through familiar examples.",
+        "ps": "کلي، ښارونه او کارونه د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 1",
+          "label": {
+            "en": "Recognise village and city settlements",
+            "ps": "د کلي او ښار استوګنځایونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 2",
+          "label": {
+            "en": "Identify village features",
+            "ps": "د کلي ځانګړنې ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 3",
+          "label": {
+            "en": "Identify city features",
+            "ps": "د ښار ځانګړنې ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 4",
+          "label": {
+            "en": "Compare village and city life",
+            "ps": "د کلي او ښار ژوند پرتله کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 5",
+          "label": {
+            "en": "Justify a preferred place to live",
+            "ps": "د خوښې ځای دلیل ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Settlements 6",
+          "label": {
+            "en": "Identify jobs in villages and cities",
+            "ps": "د کلي او ښار کارونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Occupations 1",
+          "label": {
+            "en": "Identify occupations in pictures",
+            "ps": "په انځورونو کې کارونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Occupations 2",
+          "label": {
+            "en": "Explain a job’s role",
+            "ps": "د کار ګټه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Occupations 3",
+          "label": {
+            "en": "Give a reason for a preferred occupation",
+            "ps": "د خوښې کار دلیل ووایئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Compare places and jobs",
+            "ps": "ځایونه او کارونه پرتله کړئ"
+          },
+          "body": {
+            "en": "People in Pakistan live in villages and cities, as well as towns and other communities. Picture a settlement near a canal with a primary school, fields and small shops. Picture a busy city street with flats, a hospital and a bus stop. People in both places need food, learning, transport and care. Some villages have busy markets and some city streets are quiet. A farmer grows crops, a cobbler repairs shoes, a tailor makes and repairs clothes, a butcher prepares meat for sale, a teacher helps pupils learn and a health worker cares for patients. Most jobs are not limited to one kind of place. Compare the two pictures and give a reason for the place you would choose to live.",
+            "ps": "د پاکستان خلک په کلیو، ښارونو، وړو ښارګوټو او نورو سیمو کې اوسېږي. د نهر ترڅنګ کلی تصور کړئ چې ښوونځی، پټي او واړه دوکانونه لري. په ښار کې یوه ګڼه کوڅه تصور کړئ چې فلېټونه، روغتون او د بس تمځای لري. په دواړو ځایونو کې خلک خوراک، زده کړې، تګ راتګ او پالنې ته اړتیا لري. د ځینو کلیو بازارونه هم ګڼه ګوڼه لري او د ښار ځینې کوڅې ارامې دي. کروندګر فصل کري، موچي بوټان سموي، خیاط جامې ګنډي، قصاب غوښه خرڅوي، ښوونکی درس ورکوي او روغتیايي کارکوونکی د ناروغانو پالنه کوي. ډېر کارونه په یوه ډول ځای پورې تړلي نه دي. دواړه انځورونه پرتله کړئ او د خپلې خوښې ځای یو دلیل ووایئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Plan a safe school journey",
+            "ps": "ښوونځي ته د خوندي لارې پلان"
+          },
+          "body": {
+            "en": "Look at a fictional street map with a footpath, a bus stop and a marked crossing. With a trusted adult, stay on the footpath, stop before the kerb, look both ways, listen, and cross only when the adult confirms it is safe. A zebra crossing shows a place intended for crossing. Check that traffic has stopped before entering. Use a footbridge if the adult chooses it. When travelling by bus, queue back from the kerb and wait for the vehicle to stop before boarding. Use a seat belt where fitted. Do not act out the task on a real road. Draw the safest route on paper, explain the signs, then tell a partner which route you would choose and why.",
+            "ps": "د خیالي کوڅې نقشه وګورئ چې پلې لار، تمځای او د تېرېدو نښه لري. له باوري مشر سره په پلې لار ځئ. د سړک غاړې ته له رسېدو مخکې ودرېږئ، دواړو خواوو ته وګورئ، آواز واورئ او هغه وخت واوړئ چې مشر یې خوندي وبولي. سپینې کرښې د تېرېدو ځای ښيي. لومړی وګورئ چې ګاډي درېدلي وي. که مشر پُل غوره کړي، په پُل واوړئ. د بس لپاره د سړک له غاړې لرې په کتار کې ودرېږئ او تر درېدو یې تم شئ. چې کمربند وي، وتړئ. دا تمرین په رښتیني سړک مه کوئ. په کاغذ خوندي لار وکاږئ او دلیل یې ووایئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw two features from the canal village in the lesson.",
+          "ps": "د نهر د کلي دوه شیان رسم کړئ."
+        },
+        {
+          "en": "Draw two features from the city street and compare one with a village.",
+          "ps": "د ښار دوه شیان رسم او له کلي سره یو پرتله کړئ."
+        },
+        {
+          "en": "Name a job found in both places and say what it provides.",
+          "ps": "په دواړو ځایونو کې یو کار او ګټه یې ولیکئ."
+        },
+        {
+          "en": "Give your preferred place to live and two reasons.",
+          "ps": "د اوسېدو د خوښې ځای او دوه دلیلونه ولیکئ."
+        },
+        {
+          "en": "Sketch the work of a tailor and someone who uses it.",
+          "ps": "د خیاط کار او یو ګټه اخیستونکی رسم کړئ."
+        },
+        {
+          "en": "Draw a marked crossing and show where to stop with an adult.",
+          "ps": "د تېرېدو نښه او له مشر سره د درېدو ځای رسم کړئ."
+        },
+        {
+          "en": "Tell a partner how to board a bus safely and write two steps.",
+          "ps": "ملګري ته بس ته د خوندي ختلو لار ووایئ او دوه کارونه ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 village homes, 2 city buildings, 3 marked pedestrian crossing",
+          "ps": "۱ د کلي کورونه، ۲ د ښار ودانۍ، ۳ د پلو خلکو د تېرېدو نښه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-24 4l14-13 14 13v17h-28zM9 2l11-10 10 10v19H9z\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-23-11h22v34h-22zM3-20h20v43H3zM-17-2h10m-10 9h10m16-16h9m-9 9h9\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-26-9h52V18h-52zM-18-2h8m6 0h8m6 0h8M-18 8h8m6 0h8m6 0h8\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "villages-cities-work-activity",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Settlement and Safe Route Explorer",
+            "ps": "د ځایونو او خوندي لارې پلټنه"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Match the village picture with the features described in the lesson.",
+                "ps": "د کلي انځور د درس له نښو سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "cobbler",
+                    "ps": "موچي"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "flats and bus stop",
+                    "ps": "فلېټونه او تمځای"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "fields and a canal",
+                    "ps": "پټي او نهر"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "village picture",
+                    "ps": "د کلي انځور"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "village picture · fields and a canal",
+                "ps": "د کلي انځور · پټي او نهر"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Match the city picture with its described features.",
+                "ps": "د ښار انځور له نښو سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "repair school shoes",
+                    "ps": "د ښوونځي بوټان سمول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "cobbler",
+                    "ps": "موچي"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "flats and bus stop",
+                    "ps": "فلېټونه او تمځای"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "city picture",
+                    "ps": "د ښار انځور"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "city picture · flats and bus stop",
+                "ps": "د ښار انځور · فلېټونه او تمځای"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Identify who can repair a shoe and the work they do.",
+                "ps": "هغه کس او کار وټاکئ چې بوټ سمولی شي."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "teacher",
+                    "ps": "ښوونکی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "flats and bus stop",
+                    "ps": "فلېټونه او تمځای"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "repair school shoes",
+                    "ps": "د ښوونځي بوټان سمول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "cobbler",
+                    "ps": "موچي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "cobbler · repair school shoes",
+                "ps": "موچي · د ښوونځي بوټان سمول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Match a teaching picture to the work it shows.",
+                "ps": "د ښوونکي انځور د هغه له کار سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "repair school shoes",
+                    "ps": "د ښوونځي بوټان سمول"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "cobbler",
+                    "ps": "موچي"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "help pupils learn",
+                    "ps": "له شاګردانو سره په زده کړه کې مرسته"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "teacher",
+                    "ps": "ښوونکی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "teacher · help pupils learn",
+                "ps": "ښوونکی · له شاګردانو سره په زده کړه کې مرسته"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the first two points on a walking route.",
+                "ps": "په پلې لار کې لومړي دوه کارونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "teacher",
+                    "ps": "ښوونکی"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "repair school shoes",
+                    "ps": "د ښوونځي بوټان سمول"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "stop at kerb",
+                    "ps": "په غاړه ودرېږئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "footpath",
+                    "ps": "پلې لار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "footpath · stop at kerb",
+                "ps": "پلې لار · په غاړه ودرېږئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Sequence the safe last actions at a crossing.",
+                "ps": "د سړک تېرېدو خوندي وروستي کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "help pupils learn",
+                    "ps": "له شاګردانو سره په زده کړه کې مرسته"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "teacher",
+                    "ps": "ښوونکی"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "cross if safe",
+                    "ps": "که خوندي وي واوړئ"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "look and listen with adult",
+                    "ps": "له مشر سره وګورئ او واورئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "stop at kerb",
+                    "ps": "په غاړه ودرېږئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-9",
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "stop at kerb · look and listen with adult · cross if safe",
+                "ps": "په غاړه ودرېږئ · له مشر سره وګورئ او واورئ · که خوندي وي واوړئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a safe bus boarding plan.",
+                "ps": "بس ته د خوندي ختلو پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "footpath",
+                    "ps": "پلې لار"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "help pupils learn",
+                    "ps": "له شاګردانو سره په زده کړه کې مرسته"
+                  }
+                },
+                {
+                  "id": "card-13",
+                  "label": {
+                    "en": "board the bus",
+                    "ps": "بس ته وخېژئ"
+                  }
+                },
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "wait for bus to stop",
+                    "ps": "د بس درېدو ته تم شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-12",
+                "card-13"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "wait for bus to stop · board the bus",
+                "ps": "د بس درېدو ته تم شئ · بس ته وخېژئ"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 3,
+      "state": "published",
+      "slug": "government-rights-services",
+      "label": {
+        "en": "Government, Services, Rights and Responsibilities",
+        "ps": "حکومت، خدمتونه، حقونه او ذمه وارۍ"
+      },
+      "description": {
+        "en": "Explore government, services, rights and responsibilities through familiar examples.",
+        "ps": "حکومت، خدمتونه، حقونه او ذمه وارۍ د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 31, Government 1",
+          "label": {
+            "en": "Explain government",
+            "ps": "حکومت تشریح کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 31, Government 2",
+          "label": {
+            "en": "Identify goods and services it provides",
+            "ps": "د حکومت شیان او خدمتونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Government 3",
+          "label": {
+            "en": "Name three rights",
+            "ps": "درې حقونه ونوموئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Government 4",
+          "label": {
+            "en": "Recognise freedom to practise religion",
+            "ps": "د دین ازادي وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Government 5",
+          "label": {
+            "en": "Relate rights and responsibilities",
+            "ps": "حقونه له ذمه واریو سره وتړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Government 6",
+          "label": {
+            "en": "Value community and wider responsibilities",
+            "ps": "د ټولنې او نورو خلکو حقونو او ذمه واریو ته ارزښت ورکړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "What public services do",
+            "ps": "عام خدمتونه څه کوي؟"
+          },
+          "body": {
+            "en": "Government is the system through which public decisions are made and services organised. In Pakistan, different levels of government help provide public schools, clinics, roads, water and safety services. A public service is organised for people to use. If a street light fails, a child can tell a trusted adult and the adult can contact the responsible office. Use a fictional street picture. Match a school, clinic, water point and bus stop to needs people may have. Decide which adult could help report a broken fixture.",
+            "ps": "حکومت هغه نظام دی چې عامې پرېکړې او د خلکو خدمتونه سمبالوي. په پاکستان کې د حکومت بېلې برخې له خلکو سره په ښوونځیو، کلینیکونو، لارو، اوبو او خوندي خدمتونو کې مرسته کوي. عام خدمت د خلکو د کار لپاره وي. که د کوڅې څراغ خراب شي، ماشوم دې باوري مشر خبر کړي او مشر دې اړوند دفتر ته خبر ورکړي. خیالي کوڅه وګورئ. ښوونځی، کلینیک، د اوبو ځای او تمځای د خلکو له اړتیاوو سره وتړئ. ووایئ څوک د خراب شي په خبرولو کې مرسته کولی شي."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Rights and what we can do",
+            "ps": "حقونه او زموږ کارونه"
+          },
+          "body": {
+            "en": "Every person has dignity. In this course food, education, protection, equality and health care help us discuss rights and community needs. People have the right to practise their religion freely. We can act responsibly by learning regularly, caring for shared property, conserving food and water, treating people equally and following safety rules. A child’s rights still matter even when the child makes a mistake. Write and act out a short dialogue in which one person notices a leaking tap and another helps report it. Explain one thing the public service does and one thing you can do.",
+            "ps": "هر انسان عزت لري. په دې درس کې خوراک، زده کړه، ساتنه، برابري او روغتیا د حقونو او د ټولنې د اړتیاوو د خبرو بېلګې دي. خلک حق لري چې په خپل دین ازاد عمل وکړي. موږ منظم درس، د ګډو شیانو خیال، د خوراک او اوبو سپما، برابر چلند او د خوندیتوب قاعدې خپله ذمه واري ګڼو. د ماشوم حقونه هغه وخت هم ارزښت لري چې تېروتنه وکړي. داسې خبرې تمرین کړئ چې یو کس څڅېدونکې نلکه وویني او بل یې په خبرولو کې مرسته وکړي. د عام خدمت او خپل کار یوه یوه بېلګه ووایئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Sketch a public school and name the service it gives.",
+          "ps": "عام ښوونځی رسم او خدمت یې ولیکئ."
+        },
+        {
+          "en": "List a public service used when someone is ill and a question you could ask an adult.",
+          "ps": "د ناروغۍ یو عام خدمت او مشر ته پوښتنه ولیکئ."
+        },
+        {
+          "en": "Design a reminder to save water at a shared tap.",
+          "ps": "په ګډه نلکه کې د اوبو د سپما یادښت جوړ کړئ."
+        },
+        {
+          "en": "Name three rights or community needs and explain one.",
+          "ps": "درې حقونه یا اړتیاوې ونوموئ او یوه تشریح کړئ."
+        },
+        {
+          "en": "Write a respectful response to a neighbour’s different worship practice.",
+          "ps": "د ګاونډي د بېل عبادت لپاره د ادب ځواب ولیکئ."
+        },
+        {
+          "en": "Write one classroom responsibility and how it preserves a shared benefit.",
+          "ps": "د ټولګي یوه ذمه واري او د ګډې ګټې ساتل یې ولیکئ."
+        },
+        {
+          "en": "Write a short dialogue about reporting a broken street lamp.",
+          "ps": "د کوڅې د خراب څراغ د خبرولو لنډې خبرې ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 school, 2 health service, 3 water service",
+          "ps": "۱ ښوونځی، ۲ د روغتیا خدمت، ۳ د اوبو خدمت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-28-1L0-21 28-1M-22-1v22h44V-1h-44zM-5 21V7h10v14\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-18-16h36v36h-36zM0-10v24m-12-12h24\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-20-10h30v14h12m-8 0q0 13 6 13t6-13\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "government-rights-services-activity",
+          "type": "classification",
+          "title": {
+            "en": "Community Services Desk",
+            "ps": "د ټولنې د خدمتونو مېز"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair an education service with the need it meets.",
+                "ps": "د زده کړې خدمت له اړتیا سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "leaking tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "care when ill",
+                    "ps": "د ناروغ پالنه"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "learning",
+                    "ps": "زده کړه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "school",
+                    "ps": "ښوونځی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "school · learning",
+                "ps": "ښوونځی · زده کړه"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair a health service with the need it meets.",
+                "ps": "روغتیايي خدمت له اړتیا سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "report with an adult",
+                    "ps": "له مشر سره خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "leaking tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "care when ill",
+                    "ps": "د ناروغ پالنه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "clinic",
+                    "ps": "کلینیک"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "clinic · care when ill",
+                "ps": "کلینیک · د ناروغ پالنه"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a safe response to a leaking public tap.",
+                "ps": "د عامې نلکې د څڅېدو خوندي حل وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "road service",
+                    "ps": "د سړک خدمت"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "care when ill",
+                    "ps": "د ناروغ پالنه"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "report with an adult",
+                    "ps": "له مشر سره خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "leaking tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "leaking tap · report with an adult",
+                "ps": "څڅېدونکې نلکه · له مشر سره خبر ورکړئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Match the public road service to a task.",
+                "ps": "د سړک خدمت له کار سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "report with an adult",
+                    "ps": "له مشر سره خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "leaking tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "repair a pothole",
+                    "ps": "کنده ډکول"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "road service",
+                    "ps": "د سړک خدمت"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "road service · repair a pothole",
+                "ps": "د سړک خدمت · کنده ډکول"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Connect freedom of religion to a respectful action.",
+                "ps": "د دین ازادي له درناوي سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "road service",
+                    "ps": "د سړک خدمت"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "report with an adult",
+                    "ps": "له مشر سره خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "respect a neighbour’s practice",
+                    "ps": "د ګاونډي د دین درناوی"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "freedom of religion",
+                    "ps": "د دین ازادي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "freedom of religion · respect a neighbour’s practice",
+                "ps": "د دین ازادي · د ګاونډي د دین درناوی"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Show a classroom example of treating people equally.",
+                "ps": "په ټولګي کې د برابر چلند بېلګه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "repair a pothole",
+                    "ps": "کنده ډکول"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "road service",
+                    "ps": "د سړک خدمت"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "take turns fairly",
+                    "ps": "په انصاف وار واخلئ"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "equal treatment",
+                    "ps": "برابر چلند"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "equal treatment · take turns fairly",
+                "ps": "برابر چلند · په انصاف وار واخلئ"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two service pairs for learning and medical care in that order.",
+                "ps": "لومړی د زده کړې او بیا د روغتیا دوې جوړې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "leaking tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "take turns fairly",
+                    "ps": "په انصاف وار واخلئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "care when ill",
+                    "ps": "د ناروغ پالنه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "clinic",
+                    "ps": "کلینیک"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "learning",
+                    "ps": "زده کړه"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "school",
+                    "ps": "ښوونځی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "school · learning · clinic · care when ill",
+                "ps": "ښوونځی · زده کړه · کلینیک · د ناروغ پالنه"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 4,
+      "state": "published",
+      "slug": "festivals-shared-respect",
+      "label": {
+        "en": "Festivals and Shared Respect",
+        "ps": "اخترونه او ګډ درناوی"
+      },
+      "description": {
+        "en": "Explore festivals and shared respect through familiar examples.",
+        "ps": "اخترونه او ګډ درناوی د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 32, Festivals 1",
+          "label": {
+            "en": "Explain why Muslims celebrate the two Eids",
+            "ps": "د دوو اخترونو سببونه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Festivals 2",
+          "label": {
+            "en": "Describe ways to mark both Eids",
+            "ps": "دواړه اخترونه څنګه لمانځل کېږي؟"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 32, Festivals 3",
+          "label": {
+            "en": "Recognise festivals of other faiths in Pakistan",
+            "ps": "په پاکستان کې د نورو دینونو ورځې وپېژنئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Calendars and celebrations",
+            "ps": "کلیزې او لمانځنې"
+          },
+          "body": {
+            "en": "Many Muslims celebrate Eid al-Fitr at the end of Ramadan. Families may offer Eid prayers, greet neighbours and share food or help. Eid al-Adha comes in Dhu al-Hijjah and reminds Muslims of sacrifice and sharing. Local routines can vary. Compare two calendar cards and two family accounts. A date and a story about what a family did are different kinds of evidence. Keep the dates in the Islamic calendar instead of assuming they come in the same month of the school calendar every year.",
+            "ps": "ډېر مسلمانان د رمضان له ختمېدو وروسته وړوکی اختر لمانځي. کورنۍ د اختر لمونځ کوي، ګاونډیانو ته مبارکي ورکوي، خوراک او مرسته شریکوي. لوی اختر په ذوالحجه کې وي او قرباني او شریکول را یادوي. د خلکو دودونه بېل کېدای شي. د کلیزې دوه کارتونه او د کورنیو دوه کیسې پرتله کړئ. نېټه او د کورنۍ کیسه د معلوماتو بېل ډولونه دي. اسلامي میاشتې ولیکئ؛ د ښوونځي په کلیزه کې وخت هر کال بدلېدای شي."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Respect different observances",
+            "ps": "د بېلو لمانځنو درناوی"
+          },
+          "body": {
+            "en": "Some Pakistani Christians celebrate Christmas, some Hindus celebrate Diwali, and Sikh communities may mark Vaisakhi. A family can describe its own celebrations if it wishes. We can say a kind greeting, listen, and avoid guessing what everyone does. Group a short account by its evidence: which occasion it describes, what the speaker did and what you still need to ask. Make an invitation to a class display that welcomes visitors of any faith without asking anyone to join a religious practice.",
+            "ps": "په پاکستان کې ځینې عیسویان کرسمس، هندوان دیوالي او سکهان وېساکي لمانځي. کورنۍ که وغواړي د خپلې لمانځنې په اړه خبرې کولی شي. نرمه مبارکي ورکړئ او واورئ؛ دا مه ګڼئ چې ټول خلک یو شان کار کوي. په کیسه کې ورځ، لیدلی کار او خپله پاتې پوښتنه بېل کړئ. د ټولګي نندارې ته داسې بلنه ولیکئ چې هر چا ته ښه راغلاست ووايي، خو په دیني عمل کې ګډون ترې ونه غواړي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Make a two-card calendar showing the Eids.",
+          "ps": "د اخترونو دوه د کلیزې کارتونه جوړ کړئ."
+        },
+        {
+          "en": "Describe a way a person can help others on Eid.",
+          "ps": "ووایئ چې څوک په اختر کې له نورو سره څنګه مرسته کولی شي."
+        },
+        {
+          "en": "Write one way the timing of the two Eids differs.",
+          "ps": "د دوو اخترونو د وخت یو توپیر ولیکئ."
+        },
+        {
+          "en": "Write a question you could ask a family about a celebration without guessing its customs.",
+          "ps": "له کورنۍ د هغې د لمانځنې په اړه د ادب پوښتنه ولیکئ."
+        },
+        {
+          "en": "Name a festival discussed in the lesson and its example community.",
+          "ps": "د درس یوه ورځ او د هغې د ټولنې بېلګه ولیکئ."
+        },
+        {
+          "en": "Write a welcoming sign for a class display of festivals.",
+          "ps": "د لمانځنو د ټولګي نندارې ته د ښه راغلاست نښه ولیکئ."
+        },
+        {
+          "en": "Compare an observed activity with a question you still have about it.",
+          "ps": "یو لیدلی کار او د هغه په اړه پاتې پوښتنه ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 check the calendar, 2 share food, 3 listen to a different account",
+          "ps": "۱ کلیزه وګورئ، ۲ خوراک شریک کړئ، ۳ بېله کیسه واورئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-22-14h44v35h-44zM-22-4h44m-33-15v10m22-10v10\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-24 13q0-15 14-15h20q14 0 14 15zM-12 3q3-12 12-12q9 0 12 12\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-26-12h52v25H7l-11 9v-9h-22z\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "festivals-shared-respect-activity",
+          "type": "matching",
+          "title": {
+            "en": "Festival Evidence Board",
+            "ps": "د لمانځنو د معلوماتو تختې"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Sequence the end of Ramadan and the celebration that follows.",
+                "ps": "د رمضان ختمېدل او ترې وروسته اختر په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "share food",
+                    "ps": "خوراک شریکول"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "Eid al-Fitr",
+                    "ps": "وړوکی اختر"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "Ramadan ends",
+                    "ps": "رمضان ختمېږي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "Ramadan ends · Eid al-Fitr",
+                "ps": "رمضان ختمېږي · وړوکی اختر"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Match the Islamic month to the second Eid.",
+                "ps": "اسلامي میاشت له لوی اختر سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet neighbours",
+                    "ps": "ګاونډیانو ته مبارکي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "share food",
+                    "ps": "خوراک شریکول"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "Dhu al-Hijjah",
+                    "ps": "ذوالحجه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "Dhu al-Hijjah · Eid al-Adha",
+                "ps": "ذوالحجه · لوی اختر"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Show two possible ways a family greets and supports others on Eid.",
+                "ps": "په اختر کې لومړی مبارکي او بیا د خوراک شریکول وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Christmas",
+                    "ps": "کرسمس"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "Eid al-Adha",
+                    "ps": "لوی اختر"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "share food",
+                    "ps": "خوراک شریکول"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet neighbours",
+                    "ps": "ګاونډیانو ته مبارکي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "greet neighbours · share food",
+                "ps": "ګاونډیانو ته مبارکي · خوراک شریکول"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Match a Christmas account to the community named in the lesson.",
+                "ps": "کرسمس د درس له یادې ټولنې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet neighbours",
+                    "ps": "ګاونډیانو ته مبارکي"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "share food",
+                    "ps": "خوراک شریکول"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Christian community",
+                    "ps": "عیسوي ټولنه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Christmas",
+                    "ps": "کرسمس"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "Christmas · Christian community",
+                "ps": "کرسمس · عیسوي ټولنه"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Match a Diwali account to the community named in the lesson.",
+                "ps": "دیوالی د درس له یادې ټولنې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Christmas",
+                    "ps": "کرسمس"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "greet neighbours",
+                    "ps": "ګاونډیانو ته مبارکي"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "Hindu community",
+                    "ps": "هندو ټولنه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Diwali",
+                    "ps": "دیوالی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "Diwali · Hindu community",
+                "ps": "دیوالی · هندو ټولنه"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Match the Vaisakhi card to a community named in the lesson.",
+                "ps": "وېساکي د درس له یادې ټولنې سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Christian community",
+                    "ps": "عیسوي ټولنه"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "Christmas",
+                    "ps": "کرسمس"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "Sikh community",
+                    "ps": "سکه ټولنه"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "Vaisakhi",
+                    "ps": "وېساکي"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "Vaisakhi · Sikh community",
+                "ps": "وېساکي · سکه ټولنه"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a respectful conversation about an unfamiliar family celebration.",
+                "ps": "د نااشنا کورنۍ د لمانځنې په اړه د ادب خبرې جوړې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "Diwali",
+                    "ps": "دیوالی"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "Christian community",
+                    "ps": "عیسوي ټولنه"
+                  }
+                },
+                {
+                  "id": "card-13",
+                  "label": {
+                    "en": "listen to the reply",
+                    "ps": "ځواب واورئ"
+                  }
+                },
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "ask politely",
+                    "ps": "په ادب وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-12",
+                "card-13"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "ask politely · listen to the reply",
+                "ps": "په ادب وپوښتئ · ځواب واورئ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 5,
+      "state": "published",
+      "slug": "resources-crops-products",
+      "label": {
+        "en": "Resources, Crops and Products",
+        "ps": "سرچینې، فصلونه او جوړ شوي شیان"
+      },
+      "description": {
+        "en": "Explore resources, crops and products through familiar examples.",
+        "ps": "سرچینې، فصلونه او جوړ شوي شیان د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 33, Natural resources 2",
+          "label": {
+            "en": "Name examples of land, water and air resources",
+            "ps": "د ځمکې، اوبو او هوا سرچینې ونوموئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Natural resources 3",
+          "label": {
+            "en": "Explain why resources matter",
+            "ps": "د سرچینو ګټې ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Natural resources 4",
+          "label": {
+            "en": "Name how people use resources",
+            "ps": "د سرچینو کارونه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Resource uses 1",
+          "label": {
+            "en": "Explain their importance for survival",
+            "ps": "ژوند ته د سرچینو ارزښت ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Resource uses 2",
+          "label": {
+            "en": "Distinguish a natural material from an object",
+            "ps": "طبیعي مواد او جوړ شوی شی بېل کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Resource uses 3",
+          "label": {
+            "en": "Explain making useful products from resources",
+            "ps": "له سرچینو ګټور شیان جوړول تشریح کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Agriculture 1",
+          "label": {
+            "en": "Identify major crops",
+            "ps": "لوی فصلونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Agriculture 2",
+          "label": {
+            "en": "Explain crop processing",
+            "ps": "له فصل نه شی جوړول ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Agriculture 3",
+          "label": {
+            "en": "Explain the importance of livestock",
+            "ps": "د څارویو ارزښت ووایئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "What people use from nature",
+            "ps": "خلک له طبیعت نه څه کاروي؟"
+          },
+          "body": {
+            "en": "Natural resources include soil, water, air and trees. Soil supports farming. Rivers and the sea can support fishing. Air is needed for breathing, and clean water supports people, plants and animals. Natural materials can be made into useful objects. Wood from a tree can become a desk, and cotton fibre can become a shirt. Compare the natural material and the finished object. A drawing of a tree and a desk can show the change from source to use.",
+            "ps": "خاوره، اوبه، هوا او ونې طبیعي سرچینې دي. په خاوره کې فصلونه کرل کېږي. په سیند او سمندر کې کبان نیول کېږي. د ساه لپاره هوا پکار ده او پاکې اوبه د خلکو، بوټو او ژوو لپاره مهمې دي. له طبیعي موادو ګټور شیان جوړېږي. لرګی له ونې راځي او مېز ترې جوړېږي. له مالوچو کمیس جوړېږي. طبیعي مواد او جوړ شوی شی سره پرتله کړئ. د ونې او مېز انځور د سرچینې او کار توپیر ښيي."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Crops and livestock",
+            "ps": "فصلونه او څاروي"
+          },
+          "body": {
+            "en": "Pakistan grows crops including wheat, rice, maize, cotton, sugarcane and pulses. Wheat can become flour and flour can be made into roti. Cotton fibres are spun into thread, woven into cloth and sewn into garments. Livestock such as cattle, buffaloes, sheep and goats are cared for on many farms. Different animals may provide milk, fibre or meat and contribute to livelihoods. With an adult, sketch a supply chain for a familiar item. Label a natural source, the processing stage and how the product is used. Keep a safe distance from unfamiliar animals and machinery.",
+            "ps": "په پاکستان کې غنم، وریجې، جوار، مالوچ، ګني او دالونه کرل کېږي. له غنمو اوړه او له اوړو ډوډۍ جوړېږي. له مالوچو تار جوړېږي، له تار ټوکر او له ټوکر جامې ګنډل کېږي. په ډېرو فارمونو کې د غواوو، مېښو، پسونو او وزو پالنه کېږي. بېلابېل څاروي شیدې، وړۍ یا غوښه ورکوي او د خلکو د روزۍ برخه دي. له مشر سره د یو پېژندل شوي شي لاره رسم کړئ. سرچینه، د جوړولو پړاو او کار یې ولیکئ. له نابلده څارویو او ماشینونو لرې اوسئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw a product that starts with wood and label the source.",
+          "ps": "له لرګي جوړ شوی شی او سرچینه یې رسم کړئ."
+        },
+        {
+          "en": "Name three crops and use a drawing to show one.",
+          "ps": "درې فصلونه ولیکئ او یو رسم کړئ."
+        },
+        {
+          "en": "Create a picture chain showing wheat, flour and roti.",
+          "ps": "د غنمو، اوړو او ډوډۍ پړاوونه رسم کړئ."
+        },
+        {
+          "en": "Explain what changes between cotton fibre and a shirt.",
+          "ps": "له مالوچو تر کمیسه څه بدلون راځي؟"
+        },
+        {
+          "en": "Give an example of livestock and its importance to a family.",
+          "ps": "د څاروي او یوې کورنۍ ته د ګټې بېلګه ورکړئ."
+        },
+        {
+          "en": "List a land, air or water resource and one way you rely on each.",
+          "ps": "د ځمکې، هوا او اوبو سرچینې او کارونه یې ولیکئ."
+        },
+        {
+          "en": "Find an object at home made from a natural material and draw both stages.",
+          "ps": "په کور کې له طبیعي موادو جوړ شی پیدا کړئ او دواړه پړاوونه رسم کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 crop source, 2 processed fibres, 3 garment",
+          "ps": "۱ فصل، ۲ جوړ شوي تارونه، ۳ جامه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M0 18v-26m0 16q-20 0-24-18q17 0 24 18m0-5Q15-21 25-18Q23 0 0 3\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-17-13h34v27h-34zM-17-6h34m-34 7h34m-34 7h34\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-13-16l-12 9 7 11 6-4v20h24V0l6 4 7-11-12-9z\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "resources-crops-products-activity",
+          "type": "sequencing",
+          "title": {
+            "en": "From Field to Product",
+            "ps": "له پټي نه تر جوړ شوي شي"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Pair a land resource with a way people use it.",
+                "ps": "د ځمکې سرچینه د هغې له کار سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "fishing",
+                    "ps": "کبان نیول"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "grow crops",
+                    "ps": "فصل کرل"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "soil",
+                    "ps": "خاوره"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "soil · grow crops",
+                "ps": "خاوره · فصل کرل"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair a water resource with the livelihood described in the lesson.",
+                "ps": "د اوبو سرچینه د درس له روزۍ سره یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "desk",
+                    "ps": "مېز"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "fishing",
+                    "ps": "کبان نیول"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "river",
+                    "ps": "سیند"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "river · fishing",
+                "ps": "سیند · کبان نیول"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Connect a natural material with a manufactured classroom object.",
+                "ps": "طبیعي مواد له جوړ شوي درسي شي سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "cotton",
+                    "ps": "مالوچ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "fishing",
+                    "ps": "کبان نیول"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "desk",
+                    "ps": "مېز"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "wood · desk",
+                "ps": "لرګی · مېز"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build the cotton supply chain in order.",
+                "ps": "له مالوچو تر جامې پړاوونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "desk",
+                    "ps": "مېز"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "wood",
+                    "ps": "لرګی"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "garment",
+                    "ps": "جامه"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "cloth",
+                    "ps": "ټوکر"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "thread",
+                    "ps": "تار"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "cotton",
+                    "ps": "مالوچ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7",
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "cotton · thread · cloth · garment",
+                "ps": "مالوچ · تار · ټوکر · جامه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build the wheat supply chain in order.",
+                "ps": "له غنمو تر ډوډۍ پړاوونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "cotton",
+                    "ps": "مالوچ"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "desk",
+                    "ps": "مېز"
+                  }
+                },
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "roti",
+                    "ps": "ډوډۍ"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "flour",
+                    "ps": "اوړه"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "wheat",
+                    "ps": "غنم"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11",
+                "card-12"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "wheat · flour · roti",
+                "ps": "غنم · اوړه · ډوډۍ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Pair an example of livestock with a product it can provide.",
+                "ps": "د څاروي بېلګه له یو محصول سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "thread",
+                    "ps": "تار"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "cotton",
+                    "ps": "مالوچ"
+                  }
+                },
+                {
+                  "id": "card-14",
+                  "label": {
+                    "en": "milk",
+                    "ps": "شیدې"
+                  }
+                },
+                {
+                  "id": "card-13",
+                  "label": {
+                    "en": "buffalo",
+                    "ps": "مېښه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-13",
+                "card-14"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "buffalo · milk",
+                "ps": "مېښه · شیدې"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two resource-use pairs for farming and fishing.",
+                "ps": "لومړی د کروندې او بیا د کب نیولو جوړې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "roti",
+                    "ps": "ډوډۍ"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "flour",
+                    "ps": "اوړه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "fishing",
+                    "ps": "کبان نیول"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "river",
+                    "ps": "سیند"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "grow crops",
+                    "ps": "فصل کرل"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "soil",
+                    "ps": "خاوره"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "soil · grow crops · river · fishing",
+                "ps": "خاوره · فصل کرل · سیند · کبان نیول"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 6,
+      "state": "published",
+      "slug": "water-land-conservation",
+      "label": {
+        "en": "Water, Land and Conservation",
+        "ps": "اوبه، ځمکه او ساتنه"
+      },
+      "description": {
+        "en": "Explore water, land and conservation through familiar examples.",
+        "ps": "اوبه، ځمکه او ساتنه د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 33, Water 1",
+          "label": {
+            "en": "Recognise the essential role of water",
+            "ps": "د ژوند لپاره د اوبو ارزښت وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 2",
+          "label": {
+            "en": "Explain why living things need water",
+            "ps": "ژوندي شیان ولې اوبه غواړي؟"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 3",
+          "label": {
+            "en": "Name natural sources",
+            "ps": "طبیعي سرچینې ونوموئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 4",
+          "label": {
+            "en": "Identify a local source",
+            "ps": "یوه ځایي سرچینه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 5",
+          "label": {
+            "en": "Trace source-to-tap delivery",
+            "ps": "له سرچینې تر نلکې لار وښایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 6",
+          "label": {
+            "en": "Name daily uses",
+            "ps": "د اوبو ورځني کارونه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 7",
+          "label": {
+            "en": "Recognise the need for clean water",
+            "ps": "د پاکو اوبو اړتیا وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 8",
+          "label": {
+            "en": "Recognise adult-led purification methods",
+            "ps": "د مشرانو د اوبو د پاکولو لارې وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 9",
+          "label": {
+            "en": "Recognise persistent local shortages",
+            "ps": "د اوبو اوږدمهاله کمی وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 33, Water 10",
+          "label": {
+            "en": "Value water resources",
+            "ps": "د اوبو سرچینو ته ارزښت ورکړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 1",
+          "label": {
+            "en": "Identify waste of water",
+            "ps": "د اوبو بېځایه تګ وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 2",
+          "label": {
+            "en": "Describe a consequence of waste",
+            "ps": "د اوبو د ضایع کېدو پایله ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 3",
+          "label": {
+            "en": "Suggest saving measures",
+            "ps": "د اوبو د سپما لارې ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 4",
+          "label": {
+            "en": "Explain why forests matter",
+            "ps": "د ځنګل ګټه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 5",
+          "label": {
+            "en": "Identify harms to land from deforestation",
+            "ps": "د ونو د پرې کولو زیان وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 36, Conservation 6",
+          "label": {
+            "en": "Suggest ways to reduce deforestation",
+            "ps": "د ونو د ساتلو لارې ووایئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "From source to safe supply",
+            "ps": "له سرچینې تر خوندي رسولو پورې"
+          },
+          "body": {
+            "en": "Water is necessary for people, plants and animals. Sources can include rivers, rainfall, lakes, springs and groundwater from wells. Local sources differ. Ask an adult which source supplies your area. In one public supply model, water goes from a river to an intake, then a treatment plant, storage and pipes to taps. Well and tanker supplies can follow different routes. Communities use water for drinking, cooking, washing, growing food and caring for animals. Use drinking water that a responsible adult or authority confirms is safe. Treatment can include filtration and disinfection. Boiling can kill many germs when authorities advise it, but it cannot remove harmful chemicals. A child should not try to treat unknown water or use boiling equipment for this task.",
+            "ps": "اوبه د خلکو، بوټو او ژوو لپاره ضروري دي. سرچینې سیند، باران، جهیل، چینه او د کوهي اوبه کېدای شي. د سیمو سرچینې بېلې دي. له مشر وپوښتئ چې ستاسو سیمې ته اوبه له کومه راځي. په یوه نمونه کې اوبه له سیند نه د راټولولو ځای، د پاکولو مرکز، زېرمه، نلونه او بیا نلکې ته ځي. د کوهي او ټانکر لارې بېلې کېدای شي. خلک اوبه د څښلو، خوراک، وینځلو، فصل او ژوو لپاره کاروي. یوازې هغه اوبه وڅښئ چې مشر یا اداره یې خوندي بولي. اوبه په مرکز کې چاڼ او پاکېدای شي. اېشول ډېر جراثیم وژلی شي خو ضرري کیمیاوي مواد نه وباسي. ماشوم دې د نااشنا اوبو د پاکولو یا اېشولو کار نه کوي."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Protect shared resources",
+            "ps": "ګډې سرچینې وساتئ"
+          },
+          "body": {
+            "en": "Some places face shortages for long periods. A poor supply, dry seasons and waste can make less water available to people. Closing taps, using only what is needed and asking an adult to report leaks can protect supplies. Forests help protect soil, provide materials and shelter living things. Removing many trees can expose soil to erosion and harm habitats. Caring for existing trees, planting appropriate local trees with guidance and wasting less paper are useful ways to reduce pressure on forests. With a partner, examine the worked report: a tap is dripping at school, and bare soil near a path washes away during rain. Make separate proposals and explain how each one helps.",
+            "ps": "ځینې سیمې ډېر وخت د اوبو له کمي سره مخ وي. کمزورې رسونه، وچ موسم او بېځایه مصرف د خلکو اوبه کموي. نلکه بنده کړئ، هومره اوبه واخلئ چې اړتیا وي او مشر ته د څڅېدلو خبر ورکړئ. ځنګل خاوره ساتي، مواد ورکوي او ژوو ته کور برابروي. د ډېرو ونو پرې کول خاوره بې پوښه کوي او د ژوو کور ته زیان رسوي. ولاړې ونې وساتئ، په لارښوونه مناسبې ځایي ونې کېنوئ او کاغذ مه ضایع کوئ. له ملګري سره فکر وکړئ: په ښوونځي کې نلکه څڅېږي او باران د لارې بې پوښه خاوره وړي. د دواړو لپاره بېلې لارې او ګټې ووایئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Ask an adult the name of one local source and draw it.",
+          "ps": "له مشر د یو ځایي سرچینې نوم واخلئ او رسم یې کړئ."
+        },
+        {
+          "en": "Sketch a source-to-tap supply route using at least three steps.",
+          "ps": "له سرچینې تر نلکې درې پړاوونه رسم کړئ."
+        },
+        {
+          "en": "Record three daily uses of water and mark which need safe drinking water.",
+          "ps": "د اوبو درې کارونه ولیکئ او د خوندي اوبو اړتیا وښایئ."
+        },
+        {
+          "en": "Describe one difficulty when a place has too little water.",
+          "ps": "د اوبو د کمی یو مشکل ووایئ."
+        },
+        {
+          "en": "Design a safe reminder about a dripping tap.",
+          "ps": "د څڅېدونکې نلکې لپاره خوندي یادښت جوړ کړئ."
+        },
+        {
+          "en": "Compare the soil under trees with soil left bare after rain.",
+          "ps": "د باران وروسته د ونو لاندې او بې پوښه خاوره پرتله کړئ."
+        },
+        {
+          "en": "Propose two ways to protect trees and explain one benefit.",
+          "ps": "د ونو د ساتلو دوه لارې او یوه ګټه ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 river source, 2 water treatment, 3 trees protect land",
+          "ps": "۱ سیند، ۲ د اوبو پاکول، ۳ ونې ځمکه ساتي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-23-12q12-10 24 0t24 0M-23-1q12-10 24 0t24 0M-23 10q12-10 24 0t24 0\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-21 14v-32h42v32H-21zM-11-7h22m-22 8h22\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-25 17h50M0 17v-12m-13 0L0-21l13 26z\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "water-land-conservation-activity",
+          "type": "drag-and-drop",
+          "title": {
+            "en": "Water Route and Resource Choices",
+            "ps": "د اوبو لار او د سرچینو ساتنه"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Trace one school water-supply model from river to tap.",
+                "ps": "له سیند تر نلکې د اوبو نمونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "trees removed",
+                    "ps": "ونې پرې شوې"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "close or report",
+                    "ps": "بنده یا خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "pipes and tap",
+                    "ps": "نلونه او نلکه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "storage",
+                    "ps": "زېرمه"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "treatment plant",
+                    "ps": "د اوبو پاکولو مرکز"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "river source",
+                    "ps": "د سیند سرچینه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "river source · treatment plant · storage · pipes and tap",
+                "ps": "د سیند سرچینه · د اوبو پاکولو مرکز · زېرمه · نلونه او نلکه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pair a waste observation with a suitable response.",
+                "ps": "د اوبو بېځایه تګ له مناسب حل سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "pipes and tap",
+                    "ps": "نلونه او نلکه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "storage",
+                    "ps": "زېرمه"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "close or report",
+                    "ps": "بنده یا خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "dripping tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "dripping tap · close or report",
+                "ps": "څڅېدونکې نلکه · بنده یا خبر ورکړئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Connect the removal of trees with a possible result.",
+                "ps": "د ونو پرې کول له یوې پایلې سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "dripping tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "pipes and tap",
+                    "ps": "نلونه او نلکه"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "bare soil washes away",
+                    "ps": "بې پوښه خاوره اوبه وړي"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "trees removed",
+                    "ps": "ونې پرې شوې"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "trees removed · bare soil washes away",
+                "ps": "ونې پرې شوې · بې پوښه خاوره اوبه وړي"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Pair caring for trees with a benefit to land.",
+                "ps": "د ونو خیال د ځمکې له ګټې سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "close or report",
+                    "ps": "بنده یا خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "dripping tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "protect soil",
+                    "ps": "خاوره وساتئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "care for trees",
+                    "ps": "د ونو خیال"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "care for trees · protect soil",
+                "ps": "د ونو خیال · خاوره وساتئ"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the safe supply, then its household uses.",
+                "ps": "خوندي اوبه او بیا یې کورني کارونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "trees removed",
+                    "ps": "ونې پرې شوې"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "close or report",
+                    "ps": "بنده یا خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "drink and cook",
+                    "ps": "څښل او خوراک"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "trusted safe supply",
+                    "ps": "باوري خوندي اوبه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-10",
+                "card-11"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "trusted safe supply · drink and cook",
+                "ps": "باوري خوندي اوبه · څښل او خوراک"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order the last two stages of the public supply model.",
+                "ps": "د عامو اوبو د رسولو وروستي دوه کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "protect soil",
+                    "ps": "خاوره وساتئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "care for trees",
+                    "ps": "د ونو خیال"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "pipes and tap",
+                    "ps": "نلونه او نلکه"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "storage",
+                    "ps": "زېرمه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "storage · pipes and tap",
+                "ps": "زېرمه · نلونه او نلکه"
+              },
+              "resourceId": "review-illustration"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build two problem-response pairs: water waste and removal of trees.",
+                "ps": "لومړی د اوبو بېځایه تګ، بیا د ونو پرې کول او حلونه یې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "river source",
+                    "ps": "د سیند سرچینه"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "drink and cook",
+                    "ps": "څښل او خوراک"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "care for trees",
+                    "ps": "د ونو خیال"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "trees removed",
+                    "ps": "ونې پرې شوې"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "close or report",
+                    "ps": "بنده یا خبر ورکړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "dripping tap",
+                    "ps": "څڅېدونکې نلکه"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5",
+                "card-6",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "dripping tap · close or report · trees removed · care for trees",
+                "ps": "څڅېدونکې نلکه · بنده یا خبر ورکړئ · ونې پرې شوې · د ونو خیال"
+              },
+              "resourceId": "review-illustration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 7,
+      "state": "published",
+      "slug": "helping-respecting",
+      "label": {
+        "en": "Helping and Respecting Others",
+        "ps": "له نورو مرسته او درناوی"
+      },
+      "description": {
+        "en": "Explore helping and respecting others through familiar examples.",
+        "ps": "له نورو مرسته او درناوی د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 37, Helping 1",
+          "label": {
+            "en": "Explain sharing",
+            "ps": "شریکول بیان کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 37, Helping 2",
+          "label": {
+            "en": "Identify things people can share",
+            "ps": "شریکېدونکي شیان وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 37, Helping 3",
+          "label": {
+            "en": "Recognise ways of helping",
+            "ps": "د مرستې لارې وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 37, Helping 4",
+          "label": {
+            "en": "Explain how people rely on each other",
+            "ps": "د خلکو د یو بل اړتیا ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 1",
+          "label": {
+            "en": "Recognise everyone’s equal value",
+            "ps": "د هر انسان ارزښت ومنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 2",
+          "label": {
+            "en": "Appreciate similarity and difference",
+            "ps": "ورته والی او توپیر ومنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 3",
+          "label": {
+            "en": "Explain why everyone deserves respect",
+            "ps": "د هر چا د درناوي دلیل ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 4",
+          "label": {
+            "en": "Show practical respect",
+            "ps": "درناوی په عمل کې وکړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 5",
+          "label": {
+            "en": "Take turns when appropriate",
+            "ps": "په مناسب وخت وار واخلئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 38, Respect 6",
+          "label": {
+            "en": "Respect differences in ideas, needs and feelings",
+            "ps": "د نورو اړتیا او نظر ته درناوی وکړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "Different strengths, shared needs",
+            "ps": "بېل کارونه، ګډې اړتیاوې"
+          },
+          "body": {
+            "en": "People rely on one another. A farmer grows food, a shopkeeper makes it available and a family prepares it. In class we can share a storybook, pencils or a space to work if doing so is safe and agreed. In a flood or another emergency, children get to a safe place and follow instructions from trusted adults. They can help later with a supervised activity, such as sorting donated notebooks. We can ask what is needed before we offer help. Look at the three-part diagram and give a different example of people depending on one another.",
+            "ps": "خلک یو بل ته اړتیا لري. کروندګر خوراک کري، دوکاندار یې خلکو ته رسوي او کورنۍ ترې پخلی کوي. په ټولګي کې په رضا او خوندي ډول کتاب، پنسل او د کار ځای شریکولی شو. په سېلاب یا بل بیړني وخت کې ماشوم خوندي ځای ته ځي او د باوري مشر خبره مني. وروسته د مشر تر څار لاندې د بسپنې کتابچې بېلولی شي. له مرستې مخکې پوښتنه کولی شو چې څه پکار دي. شکل وګورئ او د یو بل د اړتیا بله بېلګه ورکړئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Respect and turn-taking",
+            "ps": "درناوی او وار"
+          },
+          "body": {
+            "en": "Everyone deserves equal respect. Families may differ in language, faith, habits, work and resources. People may have different feelings, ideas and ways of taking part. In a discussion, listen until the other person finishes. In a queue, wait your turn. When someone has an access need, ask how they would like to take part. An agreed adjustment can let everyone participate. Pair up and practise asking, listening and deciding together. Afterwards identify a place where the same actions would help, such as a library desk or bus stop.",
+            "ps": "هر څوک د برابر درناوي حق لري. د کورنیو ژبې، دینونه، دودونه، کارونه او وسایل بېل کېدای شي. احساسونه، خیالونه او د ګډون لارې هم بېلې دي. په خبرو کې د بل خبره تر پایه واورئ. په کتار کې خپل وار ته تم شئ. که څوک د ګډون لپاره مرستې ته اړتیا لري، ترې وپوښتئ چې څنګه ګډون غواړي. په ګډه بدلون راوستل د ټولو ګډون اسانه کوي. له ملګري سره پوښتنه، اورېدل او ګډه پرېکړه تمرین کړئ. بیا ووایئ چې دا کارونه په کوم بل ځای کې ګټه لري، لکه کتابتون یا تمځای."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Name two things you can share with a classmate by agreement.",
+          "ps": "دوه شیان ولیکئ چې په رضا یې شریکولی شئ."
+        },
+        {
+          "en": "Draw how two neighbours can help each other safely.",
+          "ps": "د دوو ګاونډیانو خوندي مرسته رسم کړئ."
+        },
+        {
+          "en": "Write a question to find out what help somebody wants.",
+          "ps": "د چا د مرستې اړتیا معلومولو پوښتنه ولیکئ."
+        },
+        {
+          "en": "Give two examples of people depending on one another for food or services.",
+          "ps": "د خوراک یا خدمت لپاره د یو بل اړتیا دوه بېلګې ووایئ."
+        },
+        {
+          "en": "Write a reminder for a respectful library queue.",
+          "ps": "د کتابتون قطار ته د ادب یادښت ولیکئ."
+        },
+        {
+          "en": "Explain how to include a child who needs the game rules read aloud.",
+          "ps": "هغه ماشوم څنګه شریکوئ چې قاعدې ورته په آواز لوستل پکار دي؟"
+        },
+        {
+          "en": "Give two ways to respect a classmate who disagrees with you.",
+          "ps": "له مخالف نظر سره د درناوي دوه لارې ووایئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 ask, 2 offer help, 3 agree on a shared rule",
+          "ps": "۱ پوښتنه، ۲ مرسته، ۳ په ګډه قاعده سلا"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-25-14h50v28h-24l-10 7v-7h-16z\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-25 8q4-16 25-17q21 1 25 17zM-9-2q9-17 18 0\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-20 22V-11h40v33M-12-5h24m-24 9h24m-24 9h24\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "helping-respecting-activity",
+          "type": "classification",
+          "title": {
+            "en": "Shared Classroom Decisions",
+            "ps": "د ټولګي ګډې پرېکړې"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Trace a simple food chain between community members.",
+                "ps": "د درېیو خلکو د خوراک ساده لړۍ جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "safe place",
+                    "ps": "خوندي ځای"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "offer suitable help",
+                    "ps": "مناسبه مرسته"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "family",
+                    "ps": "کورنۍ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "shopkeeper",
+                    "ps": "دوکاندار"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "farmer",
+                    "ps": "کروندګر"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "farmer · shopkeeper · family",
+                "ps": "کروندګر · دوکاندار · کورنۍ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build an offer of help beginning with a question.",
+                "ps": "لومړی اړتیا وپوښتئ او بیا مرسته وړاندې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "safe place",
+                    "ps": "خوندي ځای"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "family",
+                    "ps": "کورنۍ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "offer suitable help",
+                    "ps": "مناسبه مرسته"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask what is needed",
+                    "ps": "اړتیا وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "ask what is needed · offer suitable help",
+                "ps": "اړتیا وپوښتئ · مناسبه مرسته"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Put safety first when an emergency happens.",
+                "ps": "په بیړني حالت کې لومړی خوندیتوب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "offer suitable help",
+                    "ps": "مناسبه مرسته"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask what is needed",
+                    "ps": "اړتیا وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "follow trusted adult",
+                    "ps": "د باوري مشر خبره"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "safe place",
+                    "ps": "خوندي ځای"
+                  }
+                }
+              ],
+              "answer": [
+                "card-5",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "safe place · follow trusted adult",
+                "ps": "خوندي ځای · د باوري مشر خبره"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Pair listening and replying during a discussion.",
+                "ps": "په خبرو کې اورېدل او نرم ځواب یو ځای کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "safe place",
+                    "ps": "خوندي ځای"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "offer suitable help",
+                    "ps": "مناسبه مرسته"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "reply kindly",
+                    "ps": "نرم ځواب"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-8"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "listen · reply kindly",
+                "ps": "واورئ · نرم ځواب"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Show how to join a bus queue respectfully.",
+                "ps": "د بس په کتار کې د ادب لار وښایئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "follow trusted adult",
+                    "ps": "د باوري مشر خبره"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "safe place",
+                    "ps": "خوندي ځای"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "wait your turn",
+                    "ps": "وار ته تم شئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "join at the end",
+                    "ps": "له اخره کتار ته ننوځئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-9",
+                "card-10"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "join at the end · wait your turn",
+                "ps": "له اخره کتار ته ننوځئ · وار ته تم شئ"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Make a plan so a classmate can take part in a game.",
+                "ps": "د ټولګیوال د ګډون لپاره پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "follow trusted adult",
+                    "ps": "د باوري مشر خبره"
+                  }
+                },
+                {
+                  "id": "card-12",
+                  "label": {
+                    "en": "agree on an adjustment",
+                    "ps": "په بدلون سره سلا شئ"
+                  }
+                },
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "ask about access",
+                    "ps": "د ګډون لار وپوښتئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-11",
+                "card-12"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "ask about access · agree on an adjustment",
+                "ps": "د ګډون لار وپوښتئ · په بدلون سره سلا شئ"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a three-action plan for joining a group discussion and offering help.",
+                "ps": "د ډلې خبرو او مرستې درې کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-11",
+                  "label": {
+                    "en": "ask about access",
+                    "ps": "د ګډون لار وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-10",
+                  "label": {
+                    "en": "wait your turn",
+                    "ps": "وار ته تم شئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "offer suitable help",
+                    "ps": "مناسبه مرسته"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "ask what is needed",
+                    "ps": "اړتیا وپوښتئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "listen",
+                    "ps": "واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-7",
+                "card-3",
+                "card-4"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "listen · ask what is needed · offer suitable help",
+                "ps": "واورئ · اړتیا وپوښتئ · مناسبه مرسته"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "subject": "pakistan-studies",
+      "position": 8,
+      "state": "published",
+      "slug": "repair-and-fairness",
+      "label": {
+        "en": "Repairing Harm and Acting Fairly",
+        "ps": "زیان سمول او انصاف کول"
+      },
+      "description": {
+        "en": "Explore repairing harm and acting fairly through familiar examples.",
+        "ps": "زیان سمول او انصاف کول د پېژندل شوو بېلګو له لارې زده کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 1",
+          "label": {
+            "en": "Recognise and repair hurt",
+            "ps": "زیان وپېژنئ او سم یې کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 2",
+          "label": {
+            "en": "Understand forgiveness",
+            "ps": "د بښنې مانا ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 3",
+          "label": {
+            "en": "Recognise mistakes as part of learning",
+            "ps": "تېروتنه د زده کړې برخه وګڼئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 4",
+          "label": {
+            "en": "Identify the harm caused by ridicule",
+            "ps": "د ملنډو زیان وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 5",
+          "label": {
+            "en": "Recognise hurtful words and actions",
+            "ps": "زیان رسوونکې خبرې او کارونه وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Forgiveness 6",
+          "label": {
+            "en": "Recount a verified example of restraint",
+            "ps": "د زغم منل شوې بېلګه ووایئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Fairness 1",
+          "label": {
+            "en": "Identify fairness and unfairness",
+            "ps": "انصاف او بې انصافي وپېژنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Fairness 2",
+          "label": {
+            "en": "Make an unfair situation fairer",
+            "ps": "بې انصافي په انصاف بدله کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Fairness 3",
+          "label": {
+            "en": "Take responsibility for unfair treatment",
+            "ps": "د خپلې بې انصافۍ ذمه واري ومنئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Fairness 4",
+          "label": {
+            "en": "Change an unfair rule",
+            "ps": "ناسمه قاعده بدله کړئ"
+          }
+        },
+        {
+          "reference": "SNC GK 2020 p. 39, Fairness 5",
+          "label": {
+            "en": "Deal fairly with people of different backgrounds",
+            "ps": "له ټولو سره انصاف وکړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "model",
+          "label": {
+            "en": "When something hurts",
+            "ps": "چې څوک زیانمن شي"
+          },
+          "body": {
+            "en": "Words and actions can hurt. Laughing at a learning mistake can upset somebody. Learning mistakes are normal. If you hurt someone, listen, say what you did, apologise sincerely and offer a practical repair. If someone hurts you, you can forgive when you are ready and still ask a trusted adult for help, especially when harm continues. The following is a paraphrased religious example: in Sahih al-Bukhari 3231, after rejection at Ta’if, the Prophet chose restraint and hoped for a better future for the people. Discuss restraint without acting out the life of the Prophet or treating forgiveness as permission for harm.",
+            "ps": "خبرې او کارونه نورو ته زیان رسولی شي. په تېروتنه خندا یو کس خپه کولی شي. په زده کړه کې تېروتنه عادي ده. که مو څوک خپه کړ، خبره یې واورئ، خپل کار ومنئ، بښنه وغواړئ او د سمولو مرسته وکړئ. که څوک زیان دررسوي، چې تیار وئ بښنه کولی شئ او له باوري مشر نه مرسته هم وغواړئ، په تېره چې زیان روان وي. د صحیح بخاري ۳۲۳۱ د کیسې لنډ مطلب دا دی: په طایف کې له رد وروسته نبي کریم له غچ نه تېر شو او د خلکو د ښه راتلونکي هیله یې وکړه. د زغم په اړه خبرې وکړئ. د پیغمبر د ژوند اداکاري مه کوئ او بښنه د زیان اجازه مه ګڼئ."
+          }
+        },
+        {
+          "id": "practice",
+          "label": {
+            "en": "Make a fair rule",
+            "ps": "د انصاف قاعده جوړه کړئ"
+          },
+          "body": {
+            "en": "At a game table, four pupils want to use one board. A fair rule could give each person a time-limited turn. If one pupil cannot read the cards, read the instructions aloud with their agreement. Fairness can mean changing a rule so more children can take part, while keeping respect for everyone. If your first rule leaves someone out, admit it, ask for ideas and change it. Practise using equal turns for one round and an adapted rule for another. Explain how your group knows who was included and what still needs to change.",
+            "ps": "څلور شاګردان یوه تخته کارول غواړي. په انصاف هر کس ته له ټاکلي وخت سره وار ورکړئ. که یو شاګرد کارت نشي لوستلی، په رضا یې لارښوونه په آواز ولولئ. انصاف دا هم دی چې قاعده بدله کړو څو ډېر ماشومان ګډون وکړي او د ټولو درناوی وشي. که لومړۍ قاعده څوک بهر پرېږدي، خپله تېروتنه ومنئ، نظرونه واورئ او بدلون ورکړئ. لومړی د برابرو وارو او بیا د بدلې قاعدې تمرین وکړئ. ووایئ څوک شریک وو او څه لا بدلول پکار دي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write a calm response after accidentally knocking a picture down.",
+          "ps": "د انځور له غورځولو وروسته ارام ځواب ولیکئ."
+        },
+        {
+          "en": "Draw two panels that show an unfair rule and a fairer rule.",
+          "ps": "بې انصافي او ښه قاعده په دوو انځورونو کې وښایئ."
+        },
+        {
+          "en": "Write one sentence that respects a learner making a mistake.",
+          "ps": "د تېروتونکي شاګرد د درناوي جمله ولیکئ."
+        },
+        {
+          "en": "Show two steps a child can take if playground teasing continues.",
+          "ps": "که د لوبې په ځای کې ملنډې روانې وي دوه کارونه ولیکئ."
+        },
+        {
+          "en": "Explain the restraint in the verified example in your own words.",
+          "ps": "په منل شوې بېلګه کې زغم په خپلو خبرو ووایئ."
+        },
+        {
+          "en": "List one adaptation that helps more children play fairly.",
+          "ps": "د ډېرو ماشومانو د ګډون لپاره د انصاف یو بدلون ولیکئ."
+        },
+        {
+          "en": "Describe a fair way to change a rule you chose that left someone out.",
+          "ps": "هغه قاعده په انصاف څنګه بدلوئ چې یو کس ترې پاتې شو؟"
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "1 listen, 2 repair, 3 check the rule",
+          "ps": "۱ واورئ، ۲ سم یې کړئ، ۳ قاعده وګورئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 112\"><rect width=\"480\" height=\"112\" rx=\"12\" fill=\"#e8f3ed\"/><circle cx=\"90\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(90 43)\" d=\"M-24-14h48v29H0l-12 7v-7h-12zM-11-4h22m-22 9h17\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">1</text><circle cx=\"240\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(240 43)\" d=\"M-20 0l10 11L18-17\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">2</text><circle cx=\"390\" cy=\"43\" r=\"31\" fill=\"#c9e4d6\"/><path transform=\"translate(390 43)\" d=\"M-22-18h44v35h-44zM-14-10h28m-28 9h28m-28 9h28\" fill=\"none\" stroke=\"#25564a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#25564a\">3</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "repair-and-fairness-activity",
+          "type": "sequencing",
+          "title": {
+            "en": "Fair Rules Workshop",
+            "ps": "د انصاف قاعدې"
+          },
+          "instructions": {
+            "en": "Select the evidence in the order requested. Undo a choice to try again.",
+            "ps": "شواهد په ورکړل شوي ترتیب وټاکئ. د بیا هڅې لپاره پخوانی انتخاب بېرته واخلئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the first actions after making a hurtful comment.",
+                "ps": "له زیان رسوونکې خبرې وروسته لومړي کارونه ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "get to safety",
+                    "ps": "خوندي ځای ته لاړ شئ"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "admit the mistake",
+                    "ps": "تېروتنه ومنئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "listen to what happened",
+                    "ps": "خبره واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-2"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "listen to what happened · admit the mistake · apologise",
+                "ps": "خبره واورئ · تېروتنه ومنئ · بښنه وغواړئ"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Put an apology before a useful repair.",
+                "ps": "لومړی بښنه وغواړئ او بیا د سمولو کار وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "get to safety",
+                    "ps": "خوندي ځای ته لاړ شئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "offer repair",
+                    "ps": "د سمولو مرسته"
+                  }
+                },
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-2",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "apologise · offer repair",
+                "ps": "بښنه وغواړئ · د سمولو مرسته"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Choose two steps when harm keeps happening.",
+                "ps": "که زیان روان وي دوه کارونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "each pupil gets a turn",
+                    "ps": "هر شاګرد ته وار"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "offer repair",
+                    "ps": "د سمولو مرسته"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "get to safety",
+                    "ps": "خوندي ځای ته لاړ شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-4",
+                "card-5"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "get to safety · tell a trusted adult",
+                "ps": "خوندي ځای ته لاړ شئ · باوري مشر خبر کړئ"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Build a rule that includes a pupil who cannot read the cards.",
+                "ps": "د کارت نه لوستونکي شاګرد لپاره یوه د ګډون قاعده جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-4",
+                  "label": {
+                    "en": "get to safety",
+                    "ps": "خوندي ځای ته لاړ شئ"
+                  }
+                },
+                {
+                  "id": "card-7",
+                  "label": {
+                    "en": "read the rules aloud",
+                    "ps": "قاعدې په آواز ولولئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "each pupil gets a turn",
+                    "ps": "هر شاګرد ته وار"
+                  }
+                }
+              ],
+              "answer": [
+                "card-6",
+                "card-7"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "each pupil gets a turn · read the rules aloud",
+                "ps": "هر شاګرد ته وار · قاعدې په آواز ولولئ"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Show an evidence check and a fairer response.",
+                "ps": "د ګډون کتنه او د انصاف بدلون وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "each pupil gets a turn",
+                    "ps": "هر شاګرد ته وار"
+                  }
+                },
+                {
+                  "id": "card-5",
+                  "label": {
+                    "en": "tell a trusted adult",
+                    "ps": "باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "change the rule",
+                    "ps": "قاعده بدله کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "notice who was left out",
+                    "ps": "وګورئ څوک پاتې شو"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "notice who was left out · change the rule",
+                "ps": "وګورئ څوک پاتې شو · قاعده بدله کړئ"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order listening, responsibility and action when a mistake hurt someone.",
+                "ps": "له زیانمنې تېروتنې وروسته اورېدل، منل او سمول ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "card-2",
+                  "label": {
+                    "en": "apologise",
+                    "ps": "بښنه وغواړئ"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "change the rule",
+                    "ps": "قاعده بدله کړئ"
+                  }
+                },
+                {
+                  "id": "card-3",
+                  "label": {
+                    "en": "offer repair",
+                    "ps": "د سمولو مرسته"
+                  }
+                },
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "admit the mistake",
+                    "ps": "تېروتنه ومنئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "listen to what happened",
+                    "ps": "خبره واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "card-0",
+                "card-1",
+                "card-3"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "listen to what happened · admit the mistake · offer repair",
+                "ps": "خبره واورئ · تېروتنه ومنئ · د سمولو مرسته"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show how a group can notice exclusion, repair the rule and give everyone a turn.",
+                "ps": "ډله دې پاتې کس وویني، قاعده سمه کړي او ټولو ته وار ورکړي."
+              },
+              "choices": [
+                {
+                  "id": "card-1",
+                  "label": {
+                    "en": "admit the mistake",
+                    "ps": "تېروتنه ومنئ"
+                  }
+                },
+                {
+                  "id": "card-0",
+                  "label": {
+                    "en": "listen to what happened",
+                    "ps": "خبره واورئ"
+                  }
+                },
+                {
+                  "id": "card-6",
+                  "label": {
+                    "en": "each pupil gets a turn",
+                    "ps": "هر شاګرد ته وار"
+                  }
+                },
+                {
+                  "id": "card-9",
+                  "label": {
+                    "en": "change the rule",
+                    "ps": "قاعده بدله کړئ"
+                  }
+                },
+                {
+                  "id": "card-8",
+                  "label": {
+                    "en": "notice who was left out",
+                    "ps": "وګورئ څوک پاتې شو"
+                  }
+                }
+              ],
+              "answer": [
+                "card-8",
+                "card-9",
+                "card-6"
+              ],
+              "hint": {
+                "en": "Use the example or picture from the lesson.",
+                "ps": "د درس بېلګه یا انځور وګورئ."
+              },
+              "explanation": {
+                "en": "notice who was left out · change the rule · each pupil gets a turn",
+                "ps": "وګورئ څوک پاتې شو · قاعده بدله کړئ · هر شاګرد ته وار"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

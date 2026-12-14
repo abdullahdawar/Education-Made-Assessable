@@ -1,0 +1,2395 @@
+{
+  "sources": [
+    {
+      "title": "Punjab Education Curriculum Training and Assessment Authority curriculum and compliance",
+      "url": "https://pectaa.edu.pk/curriculum-compliance/",
+      "edition": "Punjab SNC 2020 listing and Class I e-book index",
+      "scope": "Provincial Urdu I–V listing. Course sequence and examples are independently authored, and the Punjab listing does not establish province-wide adoption of every federal update."
+    },
+    {
+      "title": "National Curriculum Council Urdu progression grid, Grade 1 column",
+      "url": "https://ncc.gov.pk/SiteImage/Misc/files/2_%20Urdu%20-%20Progression%20Grid.pdf",
+      "edition": "NCP 2022–23 cycle; NCC curriculum site Urdu Required Standards and SLOs download",
+      "scope": "Federal learning outcomes crosswalk, including listening, speaking, reading, writing and language use. The PDF’s Grade 1 column is the source of references. Written submissions do not verify oral performance or handwriting mechanics."
+    },
+    {
+      "title": "New National Curriculum of Pakistan notification, 27 October 2026",
+      "url": "https://ncc.gov.pk/SiteImage/Misc/files/Notification%2027%20October%202026.pdf",
+      "edition": "NNCP 2026",
+      "scope": "Notification specifies implementation in Islamabad Capital Territory and federal institutions from academic year 2027–28. The notification is not cited as evidence of equivalent Punjab adoption."
+    }
+  ],
+  "units": [
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-01-listen",
+      "position": 1,
+      "state": "draft",
+      "label": {
+        "en": "Listen, talk and meet",
+        "ps": "واورئ، خبرې او پېژندنه وکړئ"
+      },
+      "description": {
+        "en": "Follow a short instruction, take a turn, and introduce yourself in Urdu.",
+        "ps": "لنډه لارښوونه تعقیب کړئ، خپل وار ته په تمه شئ او ځان په اردو وروپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-A-01",
+          "label": {
+            "en": "Follow one- and two-step spoken directions.",
+            "ps": "یوه یا دوه ګامه شفاهي لارښوونې تعقیب کړئ."
+          }
+        },
+        {
+          "reference": "U-01-A-02",
+          "label": {
+            "en": "Answer aloud after hearing a short exchange.",
+            "ps": "لنډې خبرې واورئ او په خوله ځواب ورکړئ."
+          }
+        },
+        {
+          "reference": "U-01-B-04",
+          "label": {
+            "en": "Listen while another person speaks and wait for a turn.",
+            "ps": "د بل چا خبرې واورئ او خپل وار ته په تمه شئ."
+          }
+        },
+        {
+          "reference": "U-01-B-06",
+          "label": {
+            "en": "Say a sentence about yourself and one about your household.",
+            "ps": "د ځان او د کور د غړو په اړه یوه یوه جمله ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "spoken-directions",
+          "label": {
+            "en": "Hear the action",
+            "ps": "د عمل کلمه واورئ"
+          },
+          "body": {
+            "en": "Ask an adult to read the first direction once. Listen for the object and the action before moving. Pointing means using a finger; handing over means giving the object. On the second try listen for first and then. Put a pencil on a table to practise.\n\nقلم کی طرف اشارہ کرو۔\nپہلے قلم اٹھاؤ، پھر قلم میز پر رکھو۔",
+            "ps": "له مشر څخه وغواړئ چې لومړۍ لارښوونه یو ځل ولولي. له حرکت مخکې د شي او عمل کلمې واورئ. اشاره په ګوته کېږي؛ ورکول یعنې شی بل ته سپارل. په دویم وار د لومړي او بیا کلمو ته پام وکړئ. د تمرین لپاره پنسل پر مېز کېږدئ.\n\nقلم کی طرف اشارہ کرو۔\nپہلے قلم اٹھاؤ، پھر قلم میز پر رکھو۔"
+          }
+        },
+        {
+          "id": "turns-and-introductions",
+          "label": {
+            "en": "Introduce yourself and respond",
+            "ps": "ځان وروپېژنئ او ځواب ورکړئ"
+          },
+          "body": {
+            "en": "Take turns as Zara and Sami. When your partner finishes, say your own name and name one person who lives with or cares for you. Next ask the partner to tell you one thing they enjoy. Repeat it back in Urdu. The adult observes listening and speaking.\n\nزارا: میرا نام زارا ہے۔ تمہارا نام کیا ہے؟\nسمی: میرا نام سمی ہے۔ مجھے کھیل پسند ہے۔",
+            "ps": "د زارا او سمي رولونه په وار ولوبوئ. کله چې ملګری مو خبرې پای ته ورسوي، خپل نوم او د هغه کس نوم ووایئ چې له تاسې سره اوسېږي یا مو پالنه کوي. بیا د ملګري د خوښې پوښتنه وکړئ. ځواب یې په اردو تکرار کړئ. مشر دې اورېدل او خبرې وڅاري.\n\nزارا: میرا نام زارا ہے۔ تمہارا نام کیا ہے؟\nسمی: میرا نام سمی ہے۔ مجھے کھیل پسند ہے۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which Urdu word tells you to give something?",
+                "ps": "په اردو کې کومه کلمه د شي د ورکولو لپاره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "دو",
+                    "ps": "دو"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "رکو",
+                    "ps": "رکو"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "دیکھو",
+                    "ps": "دیکھو"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Think of moving something into another hand.",
+                "ps": "فکر وکړئ چې شی د بل چا لاس ته ورکوئ."
+              },
+              "explanation": {
+                "en": "دو asks you to give.",
+                "ps": "«دو» د ورکولو غوښتنه ده."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Choose the Urdu line you can use to give your name.",
+                "ps": "هغه اردو جمله وټاکئ چې خپل نوم پرې ویلای شئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "قلم کہاں ہے؟",
+                    "ps": "قلم کہاں ہے؟"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "میرا نام سمی ہے۔",
+                    "ps": "میرا نام سمی ہے۔"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "آج بارش ہے۔",
+                    "ps": "آج بارش ہے۔"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look for نام.",
+                "ps": "«نام» ولټوئ."
+              },
+              "explanation": {
+                "en": "میرا نام starts an introduction.",
+                "ps": "«میرا نام» د پېژندنې پیل دی."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Ask a helper to say قلم اٹھاؤ۔ Draw what you did.",
+          "ps": "له مرستندوی څخه وغواړئ چې «قلم اٹھاؤ۔» ووایي. خپل عمل رسم کړئ."
+        },
+        {
+          "en": "Ask a helper to say پہلے بیٹھو، پھر ہاتھ اٹھاؤ۔ Show both actions in order.",
+          "ps": "له مرستندوی څخه وغواړئ چې «پہلے بیٹھو، پھر ہاتھ اٹھاؤ۔» ووایي. دواړه کارونه په ترتیب وکړئ."
+        },
+        {
+          "en": "Draw two people talking. Tell a helper who should speak first and who waits.",
+          "ps": "د دوو کسانو خبرې رسم کړئ. مرستندوی ته ووایئ چې څوک لومړی خبرې کوي او څوک تم کېږي."
+        },
+        {
+          "en": "Listen to the lesson exchange. Say what Sami likes, then draw it.",
+          "ps": "د درس خبرې واورئ. ووایئ چې سمي څه خوښوي، بیا یې رسم کړئ."
+        },
+        {
+          "en": "Read or copy میرا نام ___ ہے۔ Add your name and say the sentence aloud.",
+          "ps": "«میرا نام ___ ہے۔» ولولئ یا یې ولیکئ. خپل نوم ورزیات او جمله په لوړ غږ ووایئ."
+        },
+        {
+          "en": "Draw a person who cares for you. Tell a helper one thing you do together, in Urdu.",
+          "ps": "هغه کس رسم کړئ چې ستاسې پالنه کوي. مرستندوی ته په اردو ووایئ چې یو ځای څه کوئ."
+        },
+        {
+          "en": "Ask a partner what they like. Draw their answer, then tell it back in Urdu.",
+          "ps": "له ملګري د خوښې پوښتنه وکړئ. ځواب یې رسم او بیا یې په اردو تکرار کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Words that signal an action",
+          "ps": "هغه کلمې چې عمل ښيي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">سنو</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">دیکھو</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">اٹھاؤ</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">رکھو</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-02-first-letters",
+      "position": 2,
+      "state": "draft",
+      "label": {
+        "en": "First letter families",
+        "ps": "د تورو لومړۍ کورنۍ"
+      },
+      "description": {
+        "en": "Connect familiar first sounds to letter shapes and identify letters by their dots.",
+        "ps": "اشنا لومړني غږونه له تورو سره وتړئ او توري د ټکو له مخې وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-01",
+          "label": {
+            "en": "Identify and match letter shapes and first sounds.",
+            "ps": "توري او لومړني غږونه وپېژنئ او سره یې وتړئ."
+          }
+        },
+        {
+          "reference": "U-01-C-02",
+          "label": {
+            "en": "Read the first fourteen alphabet letters in order.",
+            "ps": "د الفبا لومړي څوارلس توري په ترتیب ولولئ."
+          }
+        },
+        {
+          "reference": "U-01-D-01",
+          "label": {
+            "en": "Copy letter bodies and place the dots clearly.",
+            "ps": "د تورو بڼې نقل کړئ او ټکي په روښانه ډول کېږدئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-the-row",
+          "label": {
+            "en": "Read from the right",
+            "ps": "له ښي لوري ولولئ"
+          },
+          "body": {
+            "en": "Start at the right edge and point to one Urdu letter at a time. An adult can name each letter and read the example words. Hear the first sound in each word. In the first group, compare the dots on ب and پ. In the second group, look for the dot inside or above the bowl.\n\nا، ب، پ، ت، ٹ، ث\nج، چ، ح، خ، د، ڈ، ذ، ر\nانار، بکری، پانی، تالا، ٹوپی، ثمر\nجوتا، چابی، حلوہ، خرگوش، دروازہ، ڈبہ، ذخیرہ، رسی",
+            "ps": "له ښي اړخه پیل وکړئ او هر اردو توري ته جلا اشاره وکړئ. مشر دې توري او بېلګې ولولي. د هرې کلمې لومړنی غږ واورئ. په لومړۍ ډله کې د «ب» او «پ» ټکي پرتله کړئ. په دویمه ډله کې د کاسې دننه یا پورته ټکي وګورئ.\n\nا، ب، پ، ت، ٹ، ث\nج، چ، ح، خ، د، ڈ، ذ، ر\nانار، بکری، پانی، تالا، ٹوپی، ثمر\nجوتا، چابی، حلوہ، خرگوش، دروازہ، ڈبہ، ذخیرہ، رسی"
+          }
+        },
+        {
+          "id": "write-the-dots",
+          "label": {
+            "en": "Draw and check the dots",
+            "ps": "توری او ټکي رسم او وګورئ"
+          },
+          "body": {
+            "en": "Copy a big ب first, then a پ. Keep the body and change only the number of dots. Write ت next. The two dots belong above this letter. Circle a letter you can identify without help. An adult should check pencil movement and spacing on paper.\n\nب  پ  ت  ث\nج  چ  ح  خ",
+            "ps": "لومړی لوی «ب» او بیا «پ» ولیکئ. بڼه هماغسې وساتئ او یوازې د ټکو شمېر بدل کړئ. بیا «ت» ولیکئ. د دې توري دوه ټکي پورته دي. هغه توری په دایره کې کړئ چې پخپله یې پېژنئ. مشر دې پر کاغذ د پنسل حرکت او واټن وګوري.\n\nب  پ  ت  ث\nج  چ  ح  خ"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which letter starts چادر?",
+                "ps": "د «چادر» لومړی توری کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "ح",
+                    "ps": "ح"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "چ",
+                    "ps": "چ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "ت",
+                    "ps": "ت"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Read from the right. Look at the three dots below the bowl.",
+                "ps": "له ښي لوري ولولئ. تر کاسې لاندې درې ټکي وګورئ."
+              },
+              "explanation": {
+                "en": "چ begins چادر.",
+                "ps": "«چادر» په «چ» پیلېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which letter has one dot below this bowl shape?",
+                "ps": "د دې کاسې بڼې لاندې یو ټکی د کوم توري دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "ب",
+                    "ps": "ب"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "ت",
+                    "ps": "ت"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "پ",
+                    "ps": "پ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look at both the side and the number of dots.",
+                "ps": "د ټکو لوری او شمېر دواړه وګورئ."
+              },
+              "explanation": {
+                "en": "ب has one dot below.",
+                "ps": "«ب» لاندې یو ټکی لري."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Copy ا، ب، پ from right to left and say each name.",
+          "ps": "«ا، ب، پ» له ښي لوري ولیکئ او نومونه یې ووایئ."
+        },
+        {
+          "en": "Draw one letter body, then add the dots for ت.",
+          "ps": "د توري تنه رسم کړئ او د «ت» ټکي پرې کېږدئ."
+        },
+        {
+          "en": "In پانی and بکری, circle only the first letter.",
+          "ps": "په «پانی» او «بکری» کې یوازې لومړنی توری په دایره کې کړئ."
+        },
+        {
+          "en": "Draw a جوتا and label its first letter.",
+          "ps": "«جوتا» رسم کړئ او لومړنی توری یې ولیکئ."
+        },
+        {
+          "en": "Copy خ، ح، ج and circle the letter without a dot.",
+          "ps": "«خ، ح، ج» نقل کړئ او بې‌ټکي توری په دایره کې کړئ."
+        },
+        {
+          "en": "Find a safe household object whose Urdu name begins with د. Draw it and say the word.",
+          "ps": "په کور کې یو خوندي شی پیدا کړئ چې اردو نوم یې په «د» پیلېږي. رسم یې کړئ او نوم یې ووایئ."
+        },
+        {
+          "en": "Write two letters that share a body but differ in their dots. Show the pair to an adult.",
+          "ps": "دوه توري ولیکئ چې تنه یې یوه خو ټکي یې بېل وي. دواړه مشر ته وښیئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Compare letter shapes and dots",
+          "ps": "د تورو بڼې او ټکي پرتله کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ب</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">پ</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ت</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ث</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-03-later-letters",
+      "position": 3,
+      "state": "draft",
+      "label": {
+        "en": "More alphabet letters",
+        "ps": "د الفبا نور توري"
+      },
+      "description": {
+        "en": "Read the remaining alphabet in small groups and practise distinguishing familiar shapes.",
+        "ps": "د الفبا پاتې توري په وړو ډلو کې ولولئ او ورته بڼې سره توپیر کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-02",
+          "label": {
+            "en": "Recognize and sequence the remaining alphabet.",
+            "ps": "د الفبا پاتې توري وپېژنئ او په ترتیب یې ووایئ."
+          }
+        },
+        {
+          "reference": "U-01-C-01",
+          "label": {
+            "en": "Hear first sounds in familiar Urdu words.",
+            "ps": "د اردو اشنا کلمو لومړني غږونه واورئ."
+          }
+        },
+        {
+          "reference": "U-01-D-01",
+          "label": {
+            "en": "Copy later letters with clear dots and line placement.",
+            "ps": "وروستي توري له څرګندو ټکو سره پر کرښه نقل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "middle-groups",
+          "label": {
+            "en": "Compare the middle letter groups",
+            "ps": "منځنۍ ډلې پرتله کړئ"
+          },
+          "body": {
+            "en": "Read each row from the right with an adult. Point to the first letter of each example before you say the word. Compare س and ش. These letters differ in their dots. Find the line above ک that distinguishes گ. Some letter sounds overlap in standard Urdu. Learn their spellings from the example, using an adult reader.\n\nڑ، ز، ژ، س، ش، ص، ض\nط، ظ، ع، غ، ف، ق، ک، گ\nزرد، سیاہ، شیر، صابن، طوطا، عینک، غبارہ، فاختہ، قلم، کتاب، گائے",
+            "ps": "هره کتار له ښي لوري له مشر سره ولولئ. د کلمې له ویلو مخکې لومړني توري ته اشاره وکړئ. «س» او «ش» پرتله کړئ. دا توري په ټکو کې توپیر لري. هغه کرښه وګورئ چې «گ» له «ک» بېلوي. په معیاري اردو کې ځینې توري ورته غږ لري. د مشر په مرسته یې لیکدود له بېلګې زده کړئ.\n\nڑ، ز، ژ، س، ش، ص، ض\nط، ظ، ع، غ، ف، ق، ک، گ\nزرد، سیاہ، شیر، صابن، طوطا، عینک، غبارہ، فاختہ، قلم، کتاب، گائے"
+          }
+        },
+        {
+          "id": "last-letters",
+          "label": {
+            "en": "Recognize the last letters",
+            "ps": "وروستي توري وپېژنئ"
+          },
+          "body": {
+            "en": "Read the row and copy two letters at a time. In گاڑی, a middle letter is ڑ. It normally does not start a native Urdu word. The mark ں can be heard in ماں. Ask an adult to say کیا and کیسے slowly. Notice that the two words end differently.\n\nل، م، ن، ں، و، ہ، ھ، ء، ی، ے\nلیموں، مٹر، ناک، ماں، ورق، ہوا، بھائی، مسئلہ، یاد، کیسے",
+            "ps": "کتار ولولئ او هر ځل دوه توري نقل کړئ. په «گاڑی» کې «ڑ» منځنی توری دی. دا عموماً د اصلي اردو کلمې په پیل کې نه راځي. په «ماں» کې د «ں» غږ اورېدل کېږي. له مشر څخه وغواړئ چې «کیا» او «کیسے» ورو ووایي. د دواړو کلمو پای ته پام وکړئ.\n\nل، م، ن، ں، و، ہ، ھ، ء، ی، ے\nلیموں، مٹر، ناک، ماں، ورق، ہوا، بھائی، مسئلہ، یاد، کیسے"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which letter begins شیر?",
+                "ps": "«شیر» په کوم توري پیلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "س",
+                    "ps": "س"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "ش",
+                    "ps": "ش"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "ق",
+                    "ps": "ق"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look for three dots above the teeth.",
+                "ps": "د توري له غاښونو پورته درې ټکي وګورئ."
+              },
+              "explanation": {
+                "en": "ش starts شیر.",
+                "ps": "«شیر» په «ش» پیلېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which letter comes next? ل، م، ___",
+                "ps": "بل توری کوم دی؟ «ل، م، ___»"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "ن",
+                    "ps": "ن"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "ر",
+                    "ps": "ر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "ک",
+                    "ps": "ک"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Say the last row aloud.",
+                "ps": "وروستی کتار په لوړ غږ ووایئ."
+              },
+              "explanation": {
+                "en": "ن follows م.",
+                "ps": "له «م» وروسته «ن» راځي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Copy س then ش; add the three dots only to the second letter.",
+          "ps": "«س» او بیا «ش» نقل کړئ؛ درې ټکي یوازې دویم توري ته ورزیات کړئ."
+        },
+        {
+          "en": "Put ص a little to the left of ش and read both in order.",
+          "ps": "«ص» د «ش» لږ چپ لوري ته ولیکئ او دواړه په ترتیب ولولئ."
+        },
+        {
+          "en": "Draw a pencil and write the first letter of its Urdu name قلم.",
+          "ps": "پنسل رسم کړئ او د اردو نوم «قلم» لومړی توری یې ولیکئ."
+        },
+        {
+          "en": "Copy کتاب and گائے. Circle ک or گ at the beginning of each.",
+          "ps": "«کتاب» او «گائے» نقل کړئ. په لومړي توري «ک» یا «گ» دایره راچاپېره کړئ."
+        },
+        {
+          "en": "Find ڑ in گاڑی and ں in ماں; mark each one with a small line below.",
+          "ps": "په «گاڑی» کې «ڑ» او په «ماں» کې «ں» ومومئ؛ تر هر یوه لاندې کرښه وکاږئ."
+        },
+        {
+          "en": "Copy the last letters ی and ے; read یاد and کیسے with help.",
+          "ps": "وروستي توري «ی» او «ے» نقل کړئ؛ «یاد» او «کیسے» په مرسته ولولئ."
+        },
+        {
+          "en": "Make four little letter cards and ask an adult to say which letter to point at.",
+          "ps": "څلور واړه د تورو کارتونه جوړ کړئ او له مشر څخه وغواړئ چې د اشارې لپاره توری ووایي."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Four distinct alphabet shapes",
+          "ps": "د الفبا څلور بېلې بڼې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ش</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ق</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">ک</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">گ</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-04-joining",
+      "position": 4,
+      "state": "draft",
+      "label": {
+        "en": "Joining and handwriting",
+        "ps": "د تورو نښلول او لیکدود"
+      },
+      "description": {
+        "en": "Compare separated letters with their joined forms and write short familiar words.",
+        "ps": "بېل توري له نښلول شوو بڼو سره پرتله کړئ او لنډې اشنا کلمې ولیکئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-02",
+          "label": {
+            "en": "Recognize partial or changing letter forms in words.",
+            "ps": "په کلمو کې نیمګړې یا بدلېدونکې بڼې وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-C-03",
+          "label": {
+            "en": "Build one- or two-part words with familiar sounds.",
+            "ps": "له اشنا غږونو یو یا دوه برخې لرونکې کلمې جوړې کړئ."
+          }
+        },
+        {
+          "reference": "U-01-D-01",
+          "label": {
+            "en": "Copy joined forms and place dots accurately.",
+            "ps": "نښلېدلې بڼې نقل او ټکي سم ځای پر ځای کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "joined-shapes",
+          "label": {
+            "en": "Follow the join",
+            "ps": "نښلونکی ځای تعقیب کړئ"
+          },
+          "body": {
+            "en": "Compare the separated letters with the word. Move a finger along پُل from right to left. At the start, پ has a shorter body, but the three dots are still below. In بَس the shape of ب changes before س. Ask an adult to model where to pick up the pencil.\n\nپ + ل ← پُل\nب + س ← بَس\nک + ل + م ← کَلَم",
+            "ps": "بېل توري له کلمې سره پرتله کړئ. په «پُل» کې ګوته له ښي څخه چپ ته بوځئ. په پیل کې د «پ» تنه لنډه ده خو درې ټکي یې لاندې دي. په «بَس» کې د «ب» بڼه له «س» مخکې بدلېږي. له مشر څخه وغواړئ چې د پنسل د پورته کولو ځای دروښيي.\n\nپ + ل ← پُل\nب + س ← بَس\nک + ل + م ← کَلَم"
+          }
+        },
+        {
+          "id": "broken-joins",
+          "label": {
+            "en": "Leave a joining break",
+            "ps": "د نښلولو ځای پرېږدئ"
+          },
+          "body": {
+            "en": "Look carefully at د in دال. A letter such as د or ا does not connect to the following letter on its left. The word stays together with a small gap. Compare دال and کَلَم; then cover each model and try writing it. Handwriting needs an adult to watch.\n\nد + ا + ل ← دال\nب + ا + ل ← بال",
+            "ps": "په «دال» کې «د» ته پام وکړئ. «د» او «ا» په چپ لوري له بل توري سره نه نښلي. کلمه له لږ واټن سره یوه پاتې کېږي. «دال» او «کَلَم» پرتله کړئ، بېلګه پټه او د لیکلو هڅه وکړئ. مشر دې لیکدود وګوري.\n\nد + ا + ل ← دال\nب + ا + ل ← بال"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put پ and ل together to read bridge.",
+                "ps": "«پ» او «ل» سره یو ځای کړئ چې د پل کلمه ولوستل شي."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "بُل",
+                    "ps": "بُل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پُل",
+                    "ps": "پُل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "گُل",
+                    "ps": "گُل"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Keep three dots on the first letter.",
+                "ps": "پر لومړي توري درې ټکي وساتئ."
+              },
+              "explanation": {
+                "en": "پ and ل make پُل.",
+                "ps": "«پ» او «ل» «پُل» جوړوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which letter does not connect to its next letter on the left?",
+                "ps": "کوم توری خپل چپ لوري توري ته نه نښلي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "ب",
+                    "ps": "ب"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پ",
+                    "ps": "پ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "د",
+                    "ps": "د"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Find it at the beginning of دال.",
+                "ps": "د «دال» په پیل کې یې ومومئ."
+              },
+              "explanation": {
+                "en": "د leaves a small joining break.",
+                "ps": "له «د» وروسته د نښلولو لږ واټن پاتې کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Copy ب and س apart, then copy بَس as one word.",
+          "ps": "«ب» او «س» بېل ولیکئ، بیا «بَس» یوه کلمه ولیکئ."
+        },
+        {
+          "en": "Trace پُل with your finger and circle its three dots.",
+          "ps": "«پُل» په ګوته تعقیب کړئ او درې ټکي یې په دایره کې کړئ."
+        },
+        {
+          "en": "Copy the word کَلَم twice with the same spacing.",
+          "ps": "«کَلَم» دوه ځله په یوه اندازه واټن ولیکئ."
+        },
+        {
+          "en": "Mark the small gaps in دال.",
+          "ps": "په «دال» کې د لږ واټن ځایونه په نښه کړئ."
+        },
+        {
+          "en": "Draw a ball and copy بال below it.",
+          "ps": "توپ رسم کړئ او لاندې یې «بال» ولیکئ."
+        },
+        {
+          "en": "Look at پُل, hide it and try writing it. Compare your letters and dots.",
+          "ps": "«پُل» وګورئ، پټ یې کړئ او ویې لیکئ. توري او ټکي یې پرتله کړئ."
+        },
+        {
+          "en": "Read بَس and دال aloud to an adult, then copy the one that starts with a joining break.",
+          "ps": "«بَس» او «دال» مشر ته په لوړ غږ ولولئ، بیا هغه ولیکئ چې په پیل کې د نښلولو واټن لري."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read the joined whole words",
+          "ps": "نښلېدلې بشپړې کلمې ولولئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">پُل</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">بَس</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">کَلَم</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">دال</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-05-vowels",
+      "position": 5,
+      "state": "draft",
+      "label": {
+        "en": "Short vowels and heavy sounds",
+        "ps": "لنډ خپلواک غږونه او درانه غږونه"
+      },
+      "description": {
+        "en": "Use زبر، زیر، پیش and listen for the extra air in pairs such as پ and پھ.",
+        "ps": "زبر، زیر، پیش وکاروئ او په «پ» او «پھ» غوندې جوړو کې اضافي هوا واورئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-04",
+          "label": {
+            "en": "Recognize the three short vowel marks.",
+            "ps": "د لنډو خپلواکو غږونو درې نښې وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-C-05",
+          "label": {
+            "en": "Distinguish ordinary sounds from aspirated pairs.",
+            "ps": "عادي غږونه له هغو غږونو بېل کړئ چې ورسره اضافي هوا وځي."
+          }
+        },
+        {
+          "reference": "U-01-E-09",
+          "label": {
+            "en": "Distinguish مد from زبر، زیر، پیش.",
+            "ps": "مد له زبر، زیر او پیش څخه بېل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "vowel-marks",
+          "label": {
+            "en": "Find the vowel mark",
+            "ps": "د خپلواک غږ نښه ومومئ"
+          },
+          "body": {
+            "en": "Read the chart with a helper. زبر is a short stroke above a consonant, زیر is below it, and پیش is curled above it. Point to the changed mark as the adult reads. The wave above آ is مد; hear the long opening sound in آم. Copy one example of each mark.\n\nبَ، بِ، بُ، آ\nبَس، دِل، پُل، آم",
+            "ps": "جدول له مرستندوی سره ولولئ. زبر تر توري پورته لنډه کرښه ده، زیر لاندې دی او پیش پورته کږه نښه ده. د مشر د لوستلو پر مهال بدلې نښې ته اشاره وکړئ. پر «آ» څپه مد ده؛ په «آم» کې اوږد لومړنی غږ واورئ. د هرې نښې یوه بېلګه ولیکئ.\n\nبَ، بِ، بُ، آ\nبَس، دِل، پُل، آم"
+          }
+        },
+        {
+          "id": "heavy-sounds",
+          "label": {
+            "en": "Hear the extra air",
+            "ps": "اضافي هوا واورئ"
+          },
+          "body": {
+            "en": "Ask an adult to say پَل and پَھل slowly. Hold your own hand near your mouth as you repeat each word. The second begins with more air. Look at ھ beside the first letter in پَھل. Try ب and بھ, then say the words in the row. Have the adult listen; a click cannot check pronunciation.\n\nپَل، پَھل\nبھالو، تھالی، ٹھیلا، کھانا، گھڑی",
+            "ps": "له مشر څخه وغواړئ چې «پَل» او «پَھل» ورو ووایي. د ویلو پر مهال خپل لاس خولې ته نږدې ونیسئ. د دویمې کلمې په پیل کې زیاته هوا وځي. په «پَھل» کې د لومړي توري تر څنګ «ھ» وګورئ. «ب» او «بھ» وازمویئ او د کتار کلمې ووایئ. مشر دې تلفظ واوري.\n\nپَل، پَھل\nبھالو، تھالی، ٹھیلا، کھانا، گھڑی"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which example has زیر?",
+                "ps": "په کومه بېلګه کې زیر دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "دِل",
+                    "ps": "دِل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پُل",
+                    "ps": "پُل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "بَس",
+                    "ps": "بَس"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Find the stroke below.",
+                "ps": "تر توري لاندې کرښه ومومئ."
+              },
+              "explanation": {
+                "en": "The stroke under د marks the short vowel in دِل.",
+                "ps": "د «د» لاندې کرښه د «دِل» لنډ غږ ښيي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pick the word that begins with پھ.",
+                "ps": "هغه کلمه وټاکئ چې په «پھ» پیلېږي."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "پُل",
+                    "ps": "پُل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پَھل",
+                    "ps": "پَھل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "پانی",
+                    "ps": "پانی"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Look for ھ beside پ.",
+                "ps": "د «پ» تر څنګ «ھ» وګورئ."
+              },
+              "explanation": {
+                "en": "پَھل begins with the heavy sound پھ.",
+                "ps": "«پَھل» په درانه «پھ» غږ پیلېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Copy بَ and circle the mark above it.",
+          "ps": "«بَ» ولیکئ او پورته نښه یې په دایره کې کړئ."
+        },
+        {
+          "en": "Copy دِل and mark the place of زیر with an arrow.",
+          "ps": "«دِل» ولیکئ او د زیر ځای په غشي وښیئ."
+        },
+        {
+          "en": "Read پُل aloud with a helper. Draw what it names.",
+          "ps": "«پُل» له مرستندوی سره په لوړ غږ ولولئ او مانا یې رسم کړئ."
+        },
+        {
+          "en": "Copy آ twice, then draw what آم names.",
+          "ps": "«آ» دوه ځله ولیکئ او بیا «آم» رسم کړئ."
+        },
+        {
+          "en": "Ask a helper to read پَل and پَھل. Point at the word where you hear more air.",
+          "ps": "له مرستندوی د «پَل» او «پَھل» د لوستلو غوښتنه وکړئ. ډېرې هوا لرونکې کلمې ته اشاره وکړئ."
+        },
+        {
+          "en": "Copy بھالو and گھڑی; underline ھ in each.",
+          "ps": "«بھالو» او «گھڑی» ولیکئ او تر «ھ» لاندې کرښه وکاږئ."
+        },
+        {
+          "en": "Make four small cards for بَ، بِ، بُ، آ. Point to the mark a helper names.",
+          "ps": "د «بَ، بِ، بُ، آ» څلور کارتونه جوړ کړئ. هغه نښې ته اشاره وکړئ چې مرستندوی یې نوم وایي."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three short vowel marks and مد",
+          "ps": "د لنډو غږونو درې نښې او مد"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">بَ</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">بِ</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">بُ</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">آ</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-06-blend",
+      "position": 6,
+      "state": "draft",
+      "label": {
+        "en": "Build and read words",
+        "ps": "کلمې جوړې او ولولئ"
+      },
+      "description": {
+        "en": "Blend syllables, read common words and notice special spelling patterns.",
+        "ps": "هجاوې سره ونښلوئ، عامې کلمې ولولئ او د لیکدود ځانګړو بڼو ته پام وکړئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-03",
+          "label": {
+            "en": "Blend one- and two-syllable words from sounds.",
+            "ps": "له غږونو یوه یا دوه هجاوې لرونکې کلمې جوړې کړئ."
+          }
+        },
+        {
+          "reference": "U-01-C-06",
+          "label": {
+            "en": "Recognize frequent words in context.",
+            "ps": "عامې کلمې په جمله کې وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-C-08",
+          "label": {
+            "en": "Hear parts in simple and compound words.",
+            "ps": "د ساده او مرکبو کلمو برخې واورئ."
+          }
+        },
+        {
+          "reference": "U-01-C-09",
+          "label": {
+            "en": "Read selected words with special vowel, nasal and doubling forms with a model.",
+            "ps": "ځانګړي خپلواک، پوزني او دوه‌ګوني غږ لرونکې کلمې له نمونې سره ولولئ."
+          }
+        },
+        {
+          "reference": "U-01-E-10",
+          "label": {
+            "en": "Use playful words that end with the same sound.",
+            "ps": "په ورته وروستي غږ پای ته رسېدونکې کلمې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "blend-and-point",
+          "label": {
+            "en": "Blend sounds and look for known words",
+            "ps": "غږونه سره ونښلوئ او اشنا کلمې ومومئ"
+          },
+          "body": {
+            "en": "Say the pieces پا and نی, then put them together without a long pause. Clap twice for پانی. Clap once for دِل. Match each piece of ریل گاڑی to the full word pair. Read the little sentence and point to ہے and اور each time they appear in your reading.\n\nپا + نی ← پانی\nدِل\nریل + گاڑی ← ریل گاڑی\nیہ آم ہے اور یہ کیلا ہے۔",
+            "ps": "«پا» او «نی» ووایئ او بې له اوږده ځنډه یې یو ځای کړئ. د «پانی» لپاره دوه ځله او د «دِل» لپاره یو ځل لاسونه ووهئ. د «ریل گاڑی» برخې له بشپړې جوړې سره وتړئ. لنډه جمله ولولئ او هر ځای «ہے» او «اور» ته اشاره وکړئ.\n\nپا + نی ← پانی\nدِل\nریل + گاڑی ← ریل گاڑی\nیہ آم ہے اور یہ کیلا ہے۔"
+          }
+        },
+        {
+          "id": "notice-special-forms",
+          "label": {
+            "en": "Listen to the special spellings",
+            "ps": "ځانګړي لیکدودونه واورئ"
+          },
+          "body": {
+            "en": "Ask a fluent Urdu reader to model the rows. In ماں the end sound is nasal. In بچّہ the marked consonant is held slightly longer. In خوش the written و does not make a separate syllable. Listen to the vowel differences in دُور and دَور, and in تِیر and سَیر. Hear the ending in پانی and کہانی. A fluent reader should model the additional written forms in the final row before you attempt to copy them.\n\nماں، بچّہ، خوش\nدُور، دَور؛ تِیر، سَیر\nپانی، کہانی\nاعلاناً، موسیٰ",
+            "ps": "له روان اردو لوستونکي څخه وغواړئ چې کتارونه ولولي. په «ماں» کې وروستی غږ پوزنی دی. په «بچّہ» کې نښه شوی بېواک غږ لږ اوږد ادا کېږي. په «خوش» کې لیکل شوی «و» بېله هجا نه جوړوي. په «دُور» او «دَور»، او «تِیر» او «سَیر» کې د خپلواکو غږونو توپیر واورئ. د «پانی» او «کہانی» پای واورئ. تر نقل مخکې دې روان لوستونکی وروستي کتار کې پاتې بڼې دروښيي.\n\nماں، بچّہ، خوش\nدُور، دَور؛ تِیر، سَیر\nپانی، کہانی\nاعلاناً، موسیٰ"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which two pieces make پانی?",
+                "ps": "کومې دوې برخې «پانی» جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "پا + نی",
+                    "ps": "پا + نی"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پی + نا",
+                    "ps": "پی + نا"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "پن + آ",
+                    "ps": "پن + آ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Say the beginning and the ending without a long gap.",
+                "ps": "پیل او پای له اوږده ځنډ پرته ووایئ."
+              },
+              "explanation": {
+                "en": "پا and نی make پانی.",
+                "ps": "«پا» او «نی» «پانی» جوړوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word ends with the same sound as پانی?",
+                "ps": "کومه کلمه د «پانی» په څېر غږ سره پای ته رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "کتاب",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "ماں",
+                    "ps": "ماں"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "کہانی",
+                    "ps": "کہانی"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Listen to the final sound in نی.",
+                "ps": "د «نی» وروستی غږ واورئ."
+              },
+              "explanation": {
+                "en": "پانی and کہانی end alike.",
+                "ps": "«پانی» او «کہانی» په ورته غږ پای ته رسېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Say پا and نی; clap once per piece and write the whole word.",
+          "ps": "«پا» او «نی» ووایئ؛ د هرې برخې لپاره یو ځل لاسونه ووهئ او کلمه ولیکئ."
+        },
+        {
+          "en": "Circle ہے twice in یہ آم ہے اور یہ کیلا ہے۔",
+          "ps": "په «یہ آم ہے اور یہ کیلا ہے۔» کې «ہے» دوه ځله دایره کړئ."
+        },
+        {
+          "en": "Draw ریل گاڑی. Write the two Urdu words below their picture.",
+          "ps": "«ریل گاڑی» رسم کړئ. دواړه اردو کلمې تر انځور لاندې ولیکئ."
+        },
+        {
+          "en": "Ask a reader to say ماں and بچّہ. Underline the special mark or letter in each.",
+          "ps": "له لوستونکي څخه د «ماں» او «بچّہ» د ویلو غوښتنه وکړئ. ځانګړی توری یا نښه تر کرښې لاندې ونیسئ."
+        },
+        {
+          "en": "Copy the pair دُور and دَور; ask a reader to model them.",
+          "ps": "«دُور» او «دَور» ولیکئ او له لوستونکي د نمونې غوښتنه وکړئ."
+        },
+        {
+          "en": "Add another Urdu word with the ending sound in کہانی, with help.",
+          "ps": "د مرستندوی په مرسته د «کہانی» د پای په شان بله اردو کلمه ورزیاته کړئ."
+        },
+        {
+          "en": "Read یہ پانی ہے۔ Draw what the sentence names, then write your own یہ ___ ہے۔ label.",
+          "ps": "«یہ پانی ہے۔» ولولئ. د جملې شی رسم کړئ او خپله «یہ ___ ہے۔» جمله ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Two parts combine to form one word",
+          "ps": "دوې برخې یوه کلمه جوړوي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"432.66666666666663\" y=\"28\" width=\"201.33333333333334\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"533.3333333333333\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">پا</text><rect x=\"219.33333333333331\" y=\"28\" width=\"201.33333333333334\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"320.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">نی</text><rect x=\"6.0\" y=\"28\" width=\"201.33333333333334\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"106.66666666666667\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">پانی</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-07-word-meanings",
+      "position": 7,
+      "state": "draft",
+      "label": {
+        "en": "Word meanings and pairs",
+        "ps": "د کلمو ماناوې او جوړې"
+      },
+      "description": {
+        "en": "Use familiar words in context; compare opposites, plurals and masculine/feminine examples.",
+        "ps": "اشنا کلمې په جمله کې وکاروئ؛ ضدې، جمع او مذکر او مؤنث بېلګې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-B-01",
+          "label": {
+            "en": "Use a familiar word in a spoken sentence.",
+            "ps": "اشنا کلمه په شفاهي جمله کې وکاروئ."
+          }
+        },
+        {
+          "reference": "U-01-C-07",
+          "label": {
+            "en": "Use a sentence clue to explain a harder everyday word.",
+            "ps": "د جملې له نښې د سختې ورځنۍ کلمې مانا ووایئ."
+          }
+        },
+        {
+          "reference": "U-01-E-01",
+          "label": {
+            "en": "Recognize the plural ending ے in selected nouns.",
+            "ps": "په ټاکلو نومونو کې د جمع پای «ے» وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-E-02",
+          "label": {
+            "en": "Recognize familiar masculine and feminine pairs.",
+            "ps": "د مذکر او مؤنث اشنا جوړې وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-E-03",
+          "label": {
+            "en": "Recognize everyday opposites.",
+            "ps": "ورځنۍ ضدې کلمې وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "one-many",
+          "label": {
+            "en": "Change one to many",
+            "ps": "یو په څو بدل کړئ"
+          },
+          "body": {
+            "en": "Show one pencil and two pencils, then compare these Urdu examples for a shoe and shoes. Some nouns change from ا to ے when there is more than one. Say the pair جوتا and جوتے. Compare لڑکا and لڑکی as two different nouns. Use the example pairs rather than guessing a rule for every word.\n\nایک جوتا، دو جوتے\nایک کپڑا، دو کپڑے\nلڑکا، لڑکی؛ مرغا، مرغی",
+            "ps": "یو پنسل او بیا دوه پنسلونه وښیئ. د یوه بوټ او څو بوټونو اردو بېلګې پرتله کړئ. په ځینو نومونو کې چې شمېر له یوه ډېر شي، «ا» په «ے» بدلېږي. «جوتا» او «جوتے» ووایئ. «لڑکا» او «لڑکی» دوه بېل نومونه دي. له بېلګو کار واخلئ او قاعده پر هرې کلمې مه تپئ.\n\nایک جوتا، دو جوتے\nایک کپڑا، دو کپڑے\nلڑکا، لڑکی؛ مرغا، مرغی"
+          }
+        },
+        {
+          "id": "opposite-clues",
+          "label": {
+            "en": "Use clues and opposites",
+            "ps": "نښې او ضدې کلمې وکاروئ"
+          },
+          "body": {
+            "en": "Read the model and act it out with an empty cup and a cup of water. بھرا is the opposite of خالی. The next example shows what نرم means: it is easy to press. Tell a partner about an object using one word from the examples. Let them guess which object you mean.\n\nیہ کپ خالی ہے۔ وہ کپ بھرا ہے۔\nتکیہ نرم ہے۔ پتھر سخت ہے۔",
+            "ps": "بېلګه ولولئ او په تشه پیاله او د اوبو په پیاله یې وښیئ. «بھرا» د «خالی» ضد دی. بله بېلګه د «نرم» مانا ښيي: په اسانه کېکاږل کېږي. ملګري ته د بېلګو په یوې کلمې یو شی تشریح کړئ. ملګری دې د شي اټکل وکړي.\n\nیہ کپ خالی ہے۔ وہ کپ بھرا ہے۔\nتکیہ نرم ہے۔ پتھر سخت ہے۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Choose the opposite of خالی.",
+                "ps": "د «خالی» ضد وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "بھرا",
+                    "ps": "بھرا"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کم",
+                    "ps": "کم"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "اوپر",
+                    "ps": "اوپر"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Imagine a cup with water inside.",
+                "ps": "په پیاله کې د اوبو خیال وکړئ."
+              },
+              "explanation": {
+                "en": "بھرا is the opposite of خالی.",
+                "ps": "«بھرا» د «خالی» ضد دی."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word tells you there are several shoes?",
+                "ps": "کومه کلمه څو بوټونه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "جوتا",
+                    "ps": "جوتا"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "جوتے",
+                    "ps": "جوتے"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "موزہ",
+                    "ps": "موزہ"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Check the ے ending.",
+                "ps": "د «ے» پای وګورئ."
+              },
+              "explanation": {
+                "en": "جوتے is the many form here.",
+                "ps": "دلته «جوتے» جمع ده."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw one shoe and two shoes; label them جوتا and جوتے.",
+          "ps": "یو بوټ او دوه بوټونه رسم کړئ؛ «جوتا» او «جوتے» پرې ولیکئ."
+        },
+        {
+          "en": "Complete ایک کپڑا، دو ___ with the matching word.",
+          "ps": "«ایک کپڑا، دو ___» په سمه کلمه بشپړ کړئ."
+        },
+        {
+          "en": "Draw a hen and a rooster and match them to مرغی and مرغا.",
+          "ps": "چرګه او چرګ رسم کړئ او له «مرغی» او «مرغا» سره یې برابر کړئ."
+        },
+        {
+          "en": "Draw an empty cup and a full cup. Label each in Urdu.",
+          "ps": "تشه او ډکه پیاله رسم او په اردو یې نومونه ولیکئ."
+        },
+        {
+          "en": "Look for a soft and a hard object at home. Write نرم or سخت beneath each drawing.",
+          "ps": "په کور کې نرم او کلک شی ومومئ. تر هر انځور لاندې «نرم» یا «سخت» ولیکئ."
+        },
+        {
+          "en": "Say two different sentences to a helper, one with خالی and one with بھرا.",
+          "ps": "مرستندوی ته دوې بېلې جملې ووایئ، یوه له «خالی» او بله له «بھرا» سره."
+        },
+        {
+          "en": "Make a two-box opposite poster using a new pair such as بڑا and چھوٹا.",
+          "ps": "د «بڑا» او «چھوٹا» غوندې د نوې جوړې لپاره د دوو خانې لرونکی انځور جوړ کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read examples for one and many",
+          "ps": "د یو او څو بېلګې ولولئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"486.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"560.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"25\" fill=\"#18372c\">ایک جوتا</text><rect x=\"326.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"400.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"25\" fill=\"#18372c\">دو جوتے</text><rect x=\"166.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"240.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"25\" fill=\"#18372c\">ایک کپڑا</text><rect x=\"6.0\" y=\"28\" width=\"148.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"80.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"25\" fill=\"#18372c\">دو کپڑے</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-08-sentences",
+      "position": 8,
+      "state": "draft",
+      "label": {
+        "en": "Names, actions and sentences",
+        "ps": "نومونه، عملونه او جملې"
+      },
+      "description": {
+        "en": "Build clear Urdu sentences and distinguish statements from questions.",
+        "ps": "روښانه اردو جملې جوړې کړئ او خبري جملې له پوښتنو بېلې کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-D-02",
+          "label": {
+            "en": "Write simple sentences using familiar two- or three-part words.",
+            "ps": "له دوو یا درېیو برخو لرونکو اشنا کلمو ساده جملې ولیکئ."
+          }
+        },
+        {
+          "reference": "U-01-E-05",
+          "label": {
+            "en": "Use ۔ and ؟ appropriately.",
+            "ps": "«۔» او «؟» په مناسب ځای کې وکاروئ."
+          }
+        },
+        {
+          "reference": "U-01-E-06",
+          "label": {
+            "en": "Use میں، مجھے and familiar possessive pronouns.",
+            "ps": "«میں، مجھے» او د ملکیت اشنا ضمیرونه وکاروئ."
+          }
+        },
+        {
+          "reference": "U-01-E-07",
+          "label": {
+            "en": "Identify and use a naming word and an action word.",
+            "ps": "نوم او د عمل کلمه وپېژنئ او وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "name-action",
+          "label": {
+            "en": "Say who and what happens",
+            "ps": "ووایئ چې څوک څه کوي"
+          },
+          "body": {
+            "en": "In the first sentence علی is a name and پڑھتا ہے tells what he does. Change the named person or the action. Use میں to speak about yourself. Read the two ownership examples. Notice میرا in one and میری in the other. Say another true sentence using مجھے, then write it.\n\nعلی کتاب پڑھتا ہے۔\nمیرا قلم۔ میری کتاب۔ میرے جوتے۔\nمیں کتاب پڑھتا ہوں۔ مجھے کہانی پسند ہے۔",
+            "ps": "په لومړۍ جمله کې «علی» نوم دی او «پڑھتا ہے» د هغه عمل ښيي. کس یا عمل بدل کړئ. د ځان په اړه «میں» وکاروئ. د ملکیت دوې بېلګې ولولئ. په یوه کې «میرا» او په بله کې «میری» وګورئ. د «مجھے» په کارولو بله رښتینې جمله ووایئ او بیا یې ولیکئ.\n\nعلی کتاب پڑھتا ہے۔\nمیرا قلم۔ میری کتاب۔ میرے جوتے۔\nمیں کتاب پڑھتا ہوں۔ مجھے کہانی پسند ہے۔"
+          }
+        },
+        {
+          "id": "end-marks",
+          "label": {
+            "en": "Choose the mark at the end",
+            "ps": "د پای نښه وټاکئ"
+          },
+          "body": {
+            "en": "Read the two examples aloud with a partner. The question asks for a reply and ends with ؟. The statement gives the reply and ends with ۔. Build one question about a safe object near you. Ask the partner to answer, then write both lines in Urdu.\n\nآپ کی کتاب کہاں ہے؟\nمیری کتاب بستے میں ہے۔",
+            "ps": "دواړه بېلګې له ملګري سره په لوړ غږ ولولئ. پوښتنه ځواب غواړي او په «؟» پای ته رسېږي. خبري جمله ځواب ورکوي او په «۔» پای ته رسېږي. د خپل شاوخوا د خوندي شي په اړه پوښتنه جوړه کړئ. له ملګري ځواب وغواړئ او بیا دواړه کرښې په اردو ولیکئ.\n\nآپ کی کتاب کہاں ہے؟\nمیری کتاب بستے میں ہے۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Choose the action in علی کتاب پڑھتا ہے۔",
+                "ps": "په «علی کتاب پڑھتا ہے۔» کې عمل وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "علی",
+                    "ps": "علی"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کتاب",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "پڑھتا ہے",
+                    "ps": "پڑھتا ہے"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "What is Ali doing?",
+                "ps": "علي څه کوي؟"
+              },
+              "explanation": {
+                "en": "پڑھتا ہے tells what Ali does.",
+                "ps": "«پڑھتا ہے» د علي عمل بیانوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which mark ends آپ کہاں ہیں",
+                "ps": "«آپ کہاں ہیں» په کومه نښه پای ته رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "۔",
+                    "ps": "۔"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "؟",
+                    "ps": "؟"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "،",
+                    "ps": "،"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "This line asks for a reply.",
+                "ps": "دا کرښه ځواب غواړي."
+              },
+              "explanation": {
+                "en": "The question uses ؟.",
+                "ps": "پوښتنه «؟» اخلي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Circle علی and underline پڑھتا ہے in the lesson model.",
+          "ps": "د درس په بېلګه کې «علی» دایره کړئ او د «پڑھتا ہے» لاندې کرښه وکاږئ."
+        },
+        {
+          "en": "Write one true sentence beginning with میں.",
+          "ps": "یوه رښتینې جمله په «میں» پیل کړئ."
+        },
+        {
+          "en": "Match میرا to قلم and میری to کتاب. Then say both phrases.",
+          "ps": "«میرا» له «قلم» او «میری» له «کتاب» سره ونښلوئ. دواړه ووایئ."
+        },
+        {
+          "en": "Draw something you like and write مجھے ___ پسند ہے۔",
+          "ps": "د خپلې خوښې شی رسم او «مجھے ___ پسند ہے۔» ولیکئ."
+        },
+        {
+          "en": "Put the correct mark after یہ میرا بستہ ہے",
+          "ps": "له «یہ میرا بستہ ہے» وروسته سمه نښه کېږدئ."
+        },
+        {
+          "en": "Ask a helper آپ کی کتاب کہاں ہے؟ Write or dictate the answer.",
+          "ps": "له مرستندوی وپوښتئ «آپ کی کتاب کہاں ہے؟» ځواب ولیکئ یا یې ورته ووایئ."
+        },
+        {
+          "en": "Write one statement and one question about your pencil. Check both end marks.",
+          "ps": "د خپل پنسل په اړه یوه خبري جمله او یوه پوښتنه ولیکئ. دواړه وروستۍ نښې وګورئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A question and its reply",
+          "ps": "پوښتنه او ځواب یې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 138\" role=\"img\"><rect width=\"640\" height=\"138\" fill=\"#fffdfa\"/><rect x=\"326.0\" y=\"28\" width=\"308.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"480.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"32\" fill=\"#18372c\">کہاں؟</text><rect x=\"6.0\" y=\"28\" width=\"308.0\" height=\"82\" rx=\"13\" fill=\"#f0f6e5\" stroke=\"#315c49\" stroke-width=\"2\"/><text x=\"160.0\" y=\"79\" text-anchor=\"middle\" direction=\"rtl\" lang=\"ur\" font-family=\"Geeza Pro,Noto Sans Arabic,Arial,sans-serif\" font-size=\"25\" fill=\"#18372c\">بستے میں۔</text></svg>"
+      }
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-09-picture-story",
+      "position": 9,
+      "state": "draft",
+      "label": {
+        "en": "Picture clues and story order",
+        "ps": "د انځور نښې او د کیسې ترتیب"
+      },
+      "description": {
+        "en": "Use a picture and a short Urdu story to find who, where and what happened.",
+        "ps": "د انځور او لنډې اردو کیسې په مرسته څوک، ځای او پېښه ومومئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-C-06",
+          "label": {
+            "en": "Read and understand familiar words and simple sentences.",
+            "ps": "اشنا کلمې او ساده جملې ولولئ او پرې پوه شئ."
+          }
+        },
+        {
+          "reference": "U-01-D-02",
+          "label": {
+            "en": "Write a short sentence about a familiar scene.",
+            "ps": "د یوې اشنا منظرې په اړه لنډه جمله ولیکئ."
+          }
+        },
+        {
+          "reference": "U-01-C-12",
+          "label": {
+            "en": "Answer comprehension questions after reading or looking at a picture.",
+            "ps": "له لوست یا انځور کتلو وروسته د پوهېدنې پوښتنې ځواب کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "picture-clues",
+          "label": {
+            "en": "Find the picture clue",
+            "ps": "د انځور نښه ومومئ"
+          },
+          "body": {
+            "en": "Look from right to left at the three pictures. Before reading, name the seed, the pot and the plant. Read the caption for each. Point to the picture named in the second caption.\n\nیہ بیج ہے۔ یہ گملا ہے۔ یہ پودا ہے۔",
+            "ps": "درې واړه انځورونه له ښي نه چپ ته وګورئ. له لوست مخکې تخم، ګلدان او بوټی نوم کړئ. د هر انځور جمله ولولئ او په دویمه جمله کې نومول شوی انځور وښیئ.\n\nیہ بیج ہے۔ یہ گملا ہے۔ یہ پودا ہے۔"
+          }
+        },
+        {
+          "id": "story-order",
+          "label": {
+            "en": "Put the events in order",
+            "ps": "پېښې په ترتیب کړئ"
+          },
+          "body": {
+            "en": "Read the story one line at a time. Point to the picture for each action. Tell a partner what Hina did first and what appeared later. Draw and write one line about the last event.\n\nحنا نے گملے میں بیج بویا۔\nحنا نے مٹی کو پانی دیا۔\nکچھ دن بعد ایک ننھا پودا نکلا۔",
+            "ps": "کیسه کرښه په کرښه ولولئ. د هر عمل انځور وښیئ. ملګري ته ووایئ چې حنا لومړی څه وکړل او وروسته څه راووتل. د وروستۍ پېښې انځور وباسئ او یوه کرښه ولیکئ.\n\nحنا نے گملے میں بیج بویا۔\nحنا نے مٹی کو پانی دیا۔\nکچھ دن بعد ایک ننھا پودا نکلا۔"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw and label a seed using بیج.",
+          "ps": "تخم رسم کړئ او «بیج» پرې ولیکئ."
+        },
+        {
+          "en": "Copy یہ گملا ہے۔ and draw the object.",
+          "ps": "«یہ گملا ہے۔» نقل کړئ او شی رسم کړئ."
+        },
+        {
+          "en": "Draw the first and last events in two boxes.",
+          "ps": "لومړۍ او وروستۍ پېښه په دوو چوکاټونو کې رسم کړئ."
+        },
+        {
+          "en": "Complete the line: حنا نے مٹی کو ___ دیا۔",
+          "ps": "کرښه بشپړه کړئ: «حنا نے مٹی کو ___ دیا۔»"
+        },
+        {
+          "en": "Tell a partner where Hina sowed the seed. Write the place in Urdu.",
+          "ps": "ملګري ته ووایئ چې حنا تخم چېرته وکاره. ځای په اردو ولیکئ."
+        },
+        {
+          "en": "Write a caption for a picture of two plants.",
+          "ps": "د دوو بوټو د انځور لپاره لنډه جمله ولیکئ."
+        },
+        {
+          "en": "Draw one event and write its Urdu sentence. Read it aloud.",
+          "ps": "یوه پېښه رسم کړئ او اردو جمله یې ولیکئ. په لوړ غږ یې ولولئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read the Urdu picture labels from right to left: seed, pot, plant.",
+          "ps": "د اردو انځورونو نومونه له ښي نه چپ ته ولولئ: تخم، ګلدان او بوټی."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 137\" role=\"img\">\n<title>Seed, pot and young plant from right to left</title>\n<g fill=\"#eef5e8\" stroke=\"#365947\"><rect x=\"240\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\"/><rect x=\"136\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\"/><rect x=\"32\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\"/></g>\n<path d=\"M277 66c-11-16 4-27 21-26 0 14-6 28-21 26z\" fill=\"#8a562a\" stroke=\"#603d23\"/>\n<path d=\"M164 54h37l-5 22h-27z M159 48h47v7h-47z M60 65h38l-5 14H65z\" fill=\"#a96549\" stroke=\"#664031\"/>\n<path d=\"M79 66V41\" fill=\"none\" stroke=\"#365947\" stroke-width=\"3\"/>\n<path d=\"M79 53c-13 0-17-6-18-13 11 0 17 5 18 13z M79 48c2-12 10-16 18-14-1 8-8 13-18 14z\" fill=\"#64884b\"/>\n<g font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#203d32\"><text x=\"287\" y=\"100\">بیج</text><text x=\"183\" y=\"100\">گملا</text><text x=\"79\" y=\"100\">پودا</text></g></svg>"
+      },
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who sowed the seed?",
+                "ps": "تخم چا وکاره؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "حنا",
+                    "ps": "حنا"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "علی",
+                    "ps": "علی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "سارا",
+                    "ps": "سارا"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Read the first line.",
+                "ps": "لومړۍ کرښه ولولئ."
+              },
+              "explanation": {
+                "en": "حنا sowed the seed.",
+                "ps": "حنا تخم وکاره."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What appeared at the end?",
+                "ps": "په پای کې څه راووتل؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "پتھر",
+                    "ps": "پتھر"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "پودا",
+                    "ps": "پودا"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "کتاب",
+                    "ps": "کتاب"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Read نکلا in the last line.",
+                "ps": "په وروستۍ کرښه کې «نکلا» وګورئ."
+              },
+              "explanation": {
+                "en": "A small plant appeared.",
+                "ps": "یو کوچنی بوټی راووت."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-10-read-aloud",
+      "position": 10,
+      "state": "draft",
+      "label": {
+        "en": "Read prose and poetry aloud",
+        "ps": "نثر او شعر په لوړ غږ ولولئ"
+      },
+      "description": {
+        "en": "Notice repeated sounds and pauses, then say how a short text made you feel.",
+        "ps": "تکراري غږونو او تمځایونو ته پام وکړئ، بیا ووایئ لنډ متن څنګه احساس درکړ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-A-03",
+          "label": {
+            "en": "Express an opinion after listening.",
+            "ps": "تر اورېدو وروسته خپل نظر څرګند کړئ."
+          }
+        },
+        {
+          "reference": "U-01-C-11",
+          "label": {
+            "en": "Read simple prose with understanding.",
+            "ps": "ساده نثر په پوهېدنه ولولئ."
+          }
+        },
+        {
+          "reference": "U-01-C-12",
+          "label": {
+            "en": "Answer questions about a short text.",
+            "ps": "د لنډ متن پوښتنې ځواب کړئ."
+          }
+        },
+        {
+          "reference": "U-01-C-14",
+          "label": {
+            "en": "Read a simple riddle and explain the clue as an extension.",
+            "ps": "د پراختیا لپاره ساده معما ولولئ او نښه تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "poem",
+          "label": {
+            "en": "Hear the sound at the end",
+            "ps": "وروستی غږ واورئ"
+          },
+          "body": {
+            "en": "Listen while an adult reads this original verse. Read it together. Pause briefly at each line end. Find the repeated ending آئی and talk about what the rain changed.\n\nبارش آئی، بوند بھی آئی۔\nپیاسی مٹی نے خوشبو پائی۔",
+            "ps": "د یوه مشر له خولې دا نوی شعر واورئ. په ګډه یې ولولئ او د هرې کرښې په پای کې لنډ تم شئ. تکراري پای «آئی» ومومئ او د باران د اغېز په اړه وغږېږئ.\n\nبارش آئی، بوند بھی آئی۔\nپیاسی مٹی نے خوشبو پائی۔"
+          }
+        },
+        {
+          "id": "prose",
+          "label": {
+            "en": "Read a short account",
+            "ps": "لنډ بیان ولولئ"
+          },
+          "body": {
+            "en": "Read this account aloud. Stop at each full stop. Tell a partner what Amina heard and where she stood. Say which of the two texts you liked and give a reason.\n\nآمنہ نے بوندوں کی آواز سنی۔ وہ کھڑکی کے پاس کھڑی تھی۔ باہر مٹی گیلی تھی۔",
+            "ps": "دا بیان په لوړ غږ ولولئ. په هره پوره نښه تم شئ. ملګري ته ووایئ آمینې څه واورېدل او چېرته ولاړه وه. ووایئ کوم یو متن مو خوښ شو او ولې.\n\nآمنہ نے بوندوں کی آواز سنی۔ وہ کھڑکی کے پاس کھڑی تھی۔ باہر مٹی گیلی تھی۔"
+          }
+        },
+        {
+          "id": "riddle",
+          "label": {
+            "en": "Solve a little riddle",
+            "ps": "یوه کوچنۍ معما حل کړئ"
+          },
+          "body": {
+            "en": "Read the clues aloud. Draw one possible answer and point to the clue that helped. Say your answer in Urdu before checking it with an adult.\n\nمیرے بہت سے صفحے ہیں۔ ہر صفحے پر الفاظ ہیں۔ تم مجھے پڑھتے ہو۔ میں کیا ہوں؟",
+            "ps": "نښې په لوړ غږ ولولئ. یو ممکن ځواب رسم کړئ او هغه نښه وښیئ چې مرسته یې درسره وکړه. له مشر سره تر کتنې مخکې ځواب په اردو ووایئ.\n\nمیرے بہت سے صفحے ہیں۔ ہر صفحے پر الفاظ ہیں۔ تم مجھے پڑھتے ہو۔ میں کیا ہوں؟"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Underline the words with similar endings in the verse.",
+          "ps": "په شعر کې ورته پای لرونکې کلمې لاندې کرښه کړئ."
+        },
+        {
+          "en": "Draw one picture for the verse and label it بارش.",
+          "ps": "د شعر لپاره انځور وباسئ او «بارش» پرې ولیکئ."
+        },
+        {
+          "en": "Read the account with a partner. Mark the places where you paused.",
+          "ps": "بیان له ملګري سره ولولئ. د تم ځایونه نښه کړئ."
+        },
+        {
+          "en": "Write where Amina stood.",
+          "ps": "ولیکئ چې آمینه چېرته ولاړه وه."
+        },
+        {
+          "en": "Write one word that describes the soil.",
+          "ps": "یوه کلمه ولیکئ چې خاوره بیانوي."
+        },
+        {
+          "en": "Say which text you liked. Write its first word.",
+          "ps": "ووایئ کوم متن مو خوښ شو. لومړۍ کلمه یې ولیکئ."
+        },
+        {
+          "en": "Read both texts again and draw a detail from each.",
+          "ps": "دواړه متنونه بیا ولولئ او له هر یوه یوه نښه رسم کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read prose and poetry aloud",
+          "ps": "نثر او شعر په لوړ غږ ولولئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 137\" role=\"img\"><title>Read prose and poetry aloud</title><rect x=\"240\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"287\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">☁</text><text x=\"287\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">بادل</text><rect x=\"136\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"183\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">☔</text><text x=\"183\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">بارش</text><rect x=\"32\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"79\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">●</text><text x=\"79\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">بوند</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What fell in the verse?",
+                "ps": "په شعر کې څه راوورېدل؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "بارش",
+                    "ps": "بارش"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "ریت",
+                    "ps": "ریت"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "پتے",
+                    "ps": "پتے"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Find بارش.",
+                "ps": "«بارش» ومومئ."
+              },
+              "explanation": {
+                "en": "The verse begins with rain.",
+                "ps": "شعر له باران پیلېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Where was Amina?",
+                "ps": "آمینه چېرته وه؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "باغ میں",
+                    "ps": "باغ میں"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کھڑکی کے پاس",
+                    "ps": "کھڑکی کے پاس"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "سڑک پر",
+                    "ps": "سڑک پر"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Read the second sentence.",
+                "ps": "دویمه جمله ولولئ."
+              },
+              "explanation": {
+                "en": "She stood near the window.",
+                "ps": "هغه کړکۍ ته نږدې ولاړه وه."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-11-signs-and-numbers",
+      "position": 11,
+      "state": "draft",
+      "label": {
+        "en": "Read signs and write numbers",
+        "ps": "نښې ولولئ او شمېرې ولیکئ"
+      },
+      "description": {
+        "en": "Read familiar practical Urdu words and write one to ten in words and digits.",
+        "ps": "اشنا ورځنۍ اردو کلمې ولولئ او له یوه تر لسو په عدد او تورو ولیکئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-D-03",
+          "label": {
+            "en": "Write one to ten using Urdu digits and words.",
+            "ps": "له یوه تر لسو اردو شمېرې په عدد او تورو ولیکئ."
+          }
+        },
+        {
+          "reference": "U-01-C-15",
+          "label": {
+            "en": "Read simple everyday Urdu words on familiar media.",
+            "ps": "د ورځني ژوند ساده اردو کلمې په اشنا رسنیو کې ولولئ."
+          }
+        },
+        {
+          "reference": "U-01-C-13",
+          "label": {
+            "en": "Infer a familiar borrowed word from its context in Urdu.",
+            "ps": "د اردو له متن څخه د اشنا پور شوې کلمې مانا اټکل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "signs",
+          "label": {
+            "en": "Read a sign",
+            "ps": "یوه نښه ولولئ"
+          },
+          "body": {
+            "en": "Read the signs as if you were in a school. Say which sign helps a visitor enter and which tells a visitor where books may be found. Make a sign for your own reading corner.\n\nداخلہ\nباہر\nکتب خانہ",
+            "ps": "دا نښې داسې ولولئ لکه په ښوونځي کې چې یاست. ووایئ کومه نښه مېلمه ته د ننوتلو لار ښيي او کومه د کتابونو ځای. د خپل لوست کونج لپاره یوه نښه جوړه کړئ.\n\nداخلہ\nباہر\nکتب خانہ"
+          }
+        },
+        {
+          "id": "number-words",
+          "label": {
+            "en": "Link the digit and the word",
+            "ps": "عدد له کلمې سره ونښلوئ"
+          },
+          "body": {
+            "en": "Point to ۱ and say ایک. Work through the chart with a partner. Then cover the words, choose a digit and write its Urdu name. Check against the chart.\n\n۱ ایک، ۲ دو، ۳ تین، ۴ چار، ۵ پانچ\n۶ چھ، ۷ سات، ۸ آٹھ، ۹ نو، ۱۰ دس",
+            "ps": "«۱» وښیئ او «ایک» ووایئ. جدول له ملګري سره بشپړ کړئ. کلمې پټې کړئ، یو عدد وټاکئ او اردو نوم یې ولیکئ. له جدول سره یې وګورئ.\n\n۱ ایک، ۲ دو، ۳ تین، ۴ چار، ۵ پانچ\n۶ چھ، ۷ سات، ۸ آٹھ، ۹ نو، ۱۰ دس"
+          }
+        },
+        {
+          "id": "context",
+          "label": {
+            "en": "Read familiar words in context",
+            "ps": "اشنا کلمې په متن کې ولولئ"
+          },
+          "body": {
+            "en": "Read the lines. Find بس, a word Urdu uses from another language. The seat and journey tell you what it means. Draw what the children ride in. Read your drawing’s label to a partner.\n\nہم بس میں بیٹھے۔ بس میں بہت سی سیٹیں تھیں۔ بس ہمیں اسکول لے گئی۔",
+            "ps": "کرښې ولولئ. «بس» ومومئ، دا کلمه اردو له بلې ژبې کاروي. څوکۍ او سفر یې مانا څرګندوي. هغه وسیله رسم کړئ چې ماشومان پکې سپرېږي. د انځور نوم ملګري ته ولولئ.\n\nہم بس میں بیٹھے۔ بس میں بہت سی سیٹیں تھیں۔ بس ہمیں اسکول لے گئی۔"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Copy the sign that names a place for books.",
+          "ps": "د کتابونو د ځای نښه نقل کړئ."
+        },
+        {
+          "en": "Draw a door and make your own entry sign.",
+          "ps": "دروازه رسم کړئ او د ننوتلو نښه جوړه کړئ."
+        },
+        {
+          "en": "Copy and read the Urdu words for one, two and three.",
+          "ps": "د یوه، دوو او درېیو اردو کلمې نقل او ولولئ."
+        },
+        {
+          "en": "Write the Urdu digits and names for four, five and six.",
+          "ps": "څلور، پنځه او شپږ په اردو عدد او تورو ولیکئ."
+        },
+        {
+          "en": "Make three cards for سات، آٹھ and نو. Match them to their digits.",
+          "ps": "د «سات، آٹھ، نو» لپاره کارتونه جوړ او له عددونو سره ونښلوئ."
+        },
+        {
+          "en": "Write the word for ten. Add an example of ten objects.",
+          "ps": "د لسو کلمه ولیکئ او د لسو شیانو بېلګه ورسره رسم کړئ."
+        },
+        {
+          "en": "Design a sign and label three items with Urdu digits.",
+          "ps": "یوه نښه جوړه کړئ او درې توکي په اردو عددونو ونوموئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read signs and write numbers",
+          "ps": "نښې ولولئ او شمېرې ولیکئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 137\" role=\"img\"><title>Read signs and write numbers</title><rect x=\"240\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"287\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">۱</text><text x=\"287\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">ایک</text><rect x=\"136\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"183\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">۴</text><text x=\"183\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">چار</text><rect x=\"32\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"79\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">۱۰</text><text x=\"79\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">دس</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which sign names a place to read books?",
+                "ps": "کومه نښه د کتاب لوستلو ځای ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "داخلہ",
+                    "ps": "داخلہ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کتب خانہ",
+                    "ps": "کتب خانہ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "باہر",
+                    "ps": "باہر"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Find کتاب or کتب.",
+                "ps": "«کتاب» یا «کتب» ومومئ."
+              },
+              "explanation": {
+                "en": "A library is a place for books.",
+                "ps": "کتابتون د کتابونو ځای دی."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word matches ۷?",
+                "ps": "کومه کلمه له «۷» سره سمه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "نو",
+                    "ps": "نو"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "چھ",
+                    "ps": "چھ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "سات",
+                    "ps": "سات"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Look at the second line.",
+                "ps": "دویمه کرښه وګورئ."
+              },
+              "explanation": {
+                "en": "The word for ۷ is سات.",
+                "ps": "د «۷» کلمه «سات» ده."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 1,
+      "subject": "urdu",
+      "slug": "urdu-12-write-and-share",
+      "position": 12,
+      "state": "draft",
+      "label": {
+        "en": "Write and share a short text",
+        "ps": "لنډ متن ولیکئ او شریک یې کړئ"
+      },
+      "description": {
+        "en": "Speak about a familiar experience, then write and check a short Urdu text.",
+        "ps": "د یوې اشنا تجربې په اړه وغږېږئ، بیا لنډ اردو متن ولیکئ او وګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "U-01-B-02",
+          "label": {
+            "en": "Describe everyday experiences aloud.",
+            "ps": "ورځنۍ تجربې په لوړ غږ بیان کړئ."
+          }
+        },
+        {
+          "reference": "U-01-D-04",
+          "label": {
+            "en": "Write at least one sentence from a picture or scene.",
+            "ps": "له انځور یا منظرې لږ تر لږه یوه جمله ولیکئ."
+          }
+        },
+        {
+          "reference": "U-01-D-05",
+          "label": {
+            "en": "Write three to five simple sentences on one topic.",
+            "ps": "پر یوه موضوع له درېیو تر پنځو ساده جملې ولیکئ."
+          }
+        },
+        {
+          "reference": "U-01-E-04",
+          "label": {
+            "en": "Use linking and location words in simple phrases.",
+            "ps": "په ساده عبارتونو کې د تړاو او ځای کلمې وکاروئ."
+          }
+        },
+        {
+          "reference": "U-01-E-08",
+          "label": {
+            "en": "Recognize simple markers of time in verbs.",
+            "ps": "د فعل د وخت ساده نښې وپېژنئ."
+          }
+        },
+        {
+          "reference": "U-01-C-10",
+          "label": {
+            "en": "Read an original passage of at least 100 words with appropriate support.",
+            "ps": "لږ تر لږه سل کلمې لرونکی نوی متن په مناسبه مرسته ولولئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "time",
+          "label": {
+            "en": "Say when it happened",
+            "ps": "ووایئ چې کله وشول"
+          },
+          "body": {
+            "en": "Read the three lines and notice which words tell the time. Point to the book picture. Say where the book is using میں or پر. Talk about something you did yesterday and something you will do tomorrow.\n\nکل میں اسکول گیا تھا۔\nآج میری کتاب میز پر ہے۔\nکل میں نئی کہانی پڑھوں گا۔",
+            "ps": "درې کرښې ولولئ او هغه کلمې وګورئ چې وخت ښيي. د کتاب انځور وښیئ. د «میں» یا «پر» په کارولو د کتاب ځای ووایئ. د پرون یو کار او د سبا یو پلان بیان کړئ.\n\nکل میں اسکول گیا تھا۔\nآج میری کتاب میز پر ہے۔\nکل میں نئی کہانی پڑھوں گا۔"
+          }
+        },
+        {
+          "id": "draft",
+          "label": {
+            "en": "Draft and check",
+            "ps": "لومړۍ لیکنه ولیکئ او وګورئ"
+          },
+          "body": {
+            "en": "Choose your room, school or reading corner. Say three ideas before writing. Draw a detail and write at least one sentence describing it. Write three to five sentences about your topic. Check the end marks and read your text to an adult.\n\nیہ میری کتاب ہے۔\nکتاب میز پر ہے۔\nمیں کتاب اور قلم بستے میں رکھتا ہوں۔",
+            "ps": "خپله کوټه، ښوونځی یا د لوست کونج وټاکئ. له لیکلو مخکې درې خبرې ووایئ. یوه نښه رسم کړئ او لږ تر لږه یوه جمله پرې ولیکئ. پر موضوع درې تر پنځو جملې ولیکئ. د پای نښې وګورئ او متن مشر ته ولولئ.\n\nیہ میری کتاب ہے۔\nکتاب میز پر ہے۔\nمیں کتاب اور قلم بستے میں رکھتا ہوں۔"
+          }
+        },
+        {
+          "id": "longer-reading",
+          "label": {
+            "en": "Read a longer story",
+            "ps": "اوږده کیسه ولولئ"
+          },
+          "body": {
+            "en": "Read one paragraph at a time. Ask an adult to help with a difficult word. Stop at full stops. Say what Zainab put in her book and why a reader might use it. Draw three events in order.\n\nآج زینب جلدی اٹھی۔ اس نے ناشتہ کیا اور اپنا بستہ دیکھا۔ اس میں دو کتابیں اور ایک قلم تھا۔ زینب نے امی سے کہا، آج میں اپنی نئی کتاب پڑھوں گی۔ امی نے کہا، پہلے اسکول کے لیے تیار ہو جاؤ۔\n\nزینب اسکول گئی۔ اس کی دوست مریم دروازے کے پاس تھی۔ دونوں نے سلام کیا اور کلاس میں گئیں۔ وہاں ایک چھوٹی میز تھی۔ میز پر رنگین کاغذ رکھے تھے۔ استاد نے کہا، آج ہم کتاب کا نشان بنائیں گے۔\n\nزینب نے نیلا کاغذ لیا۔ مریم نے سبز کاغذ لیا۔ دونوں نے اپنے نام لکھے۔ پھر زینب نے اپنا نشان کتاب میں رکھا۔ گھر آ کر اس نے امی کو نشان دکھایا اور کتاب کا پہلا صفحہ پڑھا۔",
+            "ps": "هر ځل یو پراګراف ولولئ. د سختې کلمې لپاره له مشر څخه مرسته وغواړئ. په پوره نښه تم شئ. ووایئ زینب په کتاب کې څه کېښودل او لوستونکی یې ولې کاروي. درې پېښې په ترتیب رسم کړئ.\n\nآج زینب جلدی اٹھی۔ اس نے ناشتہ کیا اور اپنا بستہ دیکھا۔ اس میں دو کتابیں اور ایک قلم تھا۔ زینب نے امی سے کہا، آج میں اپنی نئی کتاب پڑھوں گی۔ امی نے کہا، پہلے اسکول کے لیے تیار ہو جاؤ۔\n\nزینب اسکول گئی۔ اس کی دوست مریم دروازے کے پاس تھی۔ دونوں نے سلام کیا اور کلاس میں گئیں۔ وہاں ایک چھوٹی میز تھی۔ میز پر رنگین کاغذ رکھے تھے۔ استاد نے کہا، آج ہم کتاب کا نشان بنائیں گے۔\n\nزینب نے نیلا کاغذ لیا۔ مریم نے سبز کاغذ لیا۔ دونوں نے اپنے نام لکھے۔ پھر زینب نے اپنا نشان کتاب میں رکھا۔ گھر آ کر اس نے امی کو نشان دکھایا اور کتاب کا پہلا صفحہ پڑھا۔"
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write one sentence about something you did yesterday.",
+          "ps": "د پرون د یوه کار په اړه یوه جمله ولیکئ."
+        },
+        {
+          "en": "Draw a book on a table and write a sentence using پر.",
+          "ps": "پر مېز کتاب رسم او له «پر» سره یوه جمله ولیکئ."
+        },
+        {
+          "en": "Write a sentence using اور to join two things.",
+          "ps": "له «اور» سره دوه شیان په یوه جمله کې ونښلوئ."
+        },
+        {
+          "en": "Write down something you plan to do tomorrow.",
+          "ps": "د سبا د یوه پلان په اړه ولیکئ."
+        },
+        {
+          "en": "Draw your learning place. Label two objects and write a caption.",
+          "ps": "د زده کړې ځای رسم کړئ. دوه شیان ونوموئ او لنډه جمله ولیکئ."
+        },
+        {
+          "en": "Choose one topic and write three to five short sentences.",
+          "ps": "یوه موضوع وټاکئ او درې تر پنځو لنډې جملې ولیکئ."
+        },
+        {
+          "en": "Read your text to an adult and fix one punctuation mark or word.",
+          "ps": "خپل متن مشر ته ولولئ او یوه نښه یا کلمه سمه کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Write and share a short text",
+          "ps": "لنډ متن ولیکئ او شریک یې کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 137\" role=\"img\"><title>Write and share a short text</title><rect x=\"240\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"287\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">←</text><text x=\"287\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">کل</text><rect x=\"136\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"183\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">●</text><text x=\"183\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">آج</text><rect x=\"32\" y=\"18\" width=\"94\" height=\"100\" rx=\"12\" fill=\"#eef5e8\" stroke=\"#365947\"/><text x=\"79\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui\" font-size=\"29\" fill=\"#203d32\">→</text><text x=\"79\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#203d32\">آنے والا کل</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Try it in Urdu",
+            "ps": "په اردو یې وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which word in کتاب میز پر ہے۔ shows location?",
+                "ps": "په «کتاب میز پر ہے۔» کې کومه کلمه ځای ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "پر",
+                    "ps": "پر"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کتاب",
+                    "ps": "کتاب"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "ہے",
+                    "ps": "ہے"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look for where the book is.",
+                "ps": "د کتاب ځای وګورئ."
+              },
+              "explanation": {
+                "en": "پر tells where the book is.",
+                "ps": "«پر» د کتاب ځای ښيي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which line shows a plan for tomorrow?",
+                "ps": "کومه کرښه د سبا پلان ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "آج میری کتاب میز پر ہے۔",
+                    "ps": "آج میری کتاب میز پر ہے۔"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "کل میں اسکول گیا تھا۔",
+                    "ps": "کل میں اسکول گیا تھا۔"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "کل میں نئی کہانی پڑھوں گا۔",
+                    "ps": "کل میں نئی کہانی پڑھوں گا۔"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Notice گا.",
+                "ps": "«گا» ته پام وکړئ."
+              },
+              "explanation": {
+                "en": "گا tells you it is a plan.",
+                "ps": "«گا» راتلونکی پلان ښيي."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

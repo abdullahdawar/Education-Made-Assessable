@@ -1,0 +1,3183 @@
+{
+  "units": [
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "slug": "pak3-maps-and-cardinal-directions",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Maps and cardinal directions",
+        "ps": "نقشه او څلور اصلي لوري"
+      },
+      "description": {
+        "en": "Identify the approximate directions of sunrise and sunset.",
+        "ps": "د لمر ختو او لوېدو اټکلي لوري وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 41 Sun 3",
+          "label": {
+            "en": "Identify the approximate directions of sunrise and sunset.",
+            "ps": "د لمر ختو او لوېدو اټکلي لوري وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 41 Sun 4",
+          "label": {
+            "en": "Use east and west to orient north and south.",
+            "ps": "د ختیځ او لوېدیځ په مرسته شمال او جنوب وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 41 Sun 5",
+          "label": {
+            "en": "Describe local places by direction from a known point.",
+            "ps": "د یوه معلوم ځای نه د نورو ځایونو لوري ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Find directions safely",
+            "ps": "لوري په خوندي ډول پیدا کړئ"
+          },
+          "body": {
+            "en": "The Sun usually rises towards the east and sets towards the west. The exact place on the horizon changes during the year, so use it only as a rough clue. Never look directly at the Sun. On a north-up map, east is to the right, west to the left and south below. When facing east outdoors, north is to your left and south is to your right. Check a compass or an adult-approved map before using a direction in an unfamiliar place.",
+            "ps": "لمر عموماً د ختیځ له خوا راخېژي او د لوېدیځ په خوا لوېږي. د کال په اوږدو کې یې کره ځای بدلېږي، نو یوازې د اټکل لپاره یې وکاروئ. نېغ لمر ته مه ګورئ. کومه نقشه چې شمال یې پورته وي، ختیځ یې ښي، لوېدیځ یې چپ او جنوب یې ښکته دی. که ختیځ ته مخ کړئ، شمال مو چپ او جنوب مو ښي لوري ته دی. په نااشنا ځای کې قطب نما یا د لوی کس منل شوې نقشه وګورئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Read a neighbourhood grid",
+            "ps": "د سیمې خانه لرونکې نقشه ولولئ"
+          },
+          "body": {
+            "en": "In the practice map, the school is in the middle. A reading room is one square north, a park one square east, a shop one square south and a bus stop one square west. A place's direction depends on where you start: the park is east of school, but school is west of the park. To move from the bus stop to the reading room along drawn paths, go east one square to school, then north one. Draw a new map using made-up places, and exchange instructions with a partner. Keep the practice on paper or in a safe school area with an adult.",
+            "ps": "د تمرین په نقشه کې ښوونځی په منځ کې دی. د لوست کوټه یوه خانه شمال، پارک یوه ختیځ، دوکان یوه جنوب او د بس تمځای یوه لوېدیځ ته دی. لور د پیل په ځای پورې تړلی دی. پارک د ښوونځي ختیځ، خو ښوونځی د پارک لوېدیځ ته دی. له تمځایه د لوست کوټې ته لومړی یوه خانه ختیځ ښوونځي ته او بیا یوه شمال ته لاړ شئ. د جوړو شوو ځایونو نوې نقشه رسم کړئ او له ملګري سره لارې بدلې کړئ. تمرین پر کاغذ یا له مشر سره د ښوونځي په خوندي ځای کې وکړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Maps and cardinal directions",
+            "ps": "نقشه او څلور اصلي لوري"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place the four directions clockwise, starting at north.",
+                "ps": "له شماله د ساعت په لوري څلور خواوې سمې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "East",
+                    "ps": "ختیځ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "South",
+                    "ps": "جنوب"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "West",
+                    "ps": "لوېدیځ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "North",
+                    "ps": "شمال"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2",
+                "c3"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Order the rough sunrise direction, opposite direction and the direction to your left when facing sunrise.",
+                "ps": "د لمر ختو اټکلي لور، مخالف لور او چپ لور وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "West",
+                    "ps": "لوېدیځ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "North",
+                    "ps": "شمال"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "East",
+                    "ps": "ختیځ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Follow the practice map from the bus stop through school to the reading room.",
+                "ps": "له تمځایه د ښوونځي په لار د لوست کوټې ته ورشئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "School",
+                    "ps": "ښوونځی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Reading room",
+                    "ps": "د لوست کوټه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Bus stop",
+                    "ps": "تمځای"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "From school visit a place east and then return west. Order the places.",
+                "ps": "له ښوونځي ختیځ ته لاړ شئ او بیا لوېدیځ ته راشئ. ځایونه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Park",
+                    "ps": "پارک"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Return to school",
+                    "ps": "بېرته ښوونځی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Start at school",
+                    "ps": "په ښوونځي پیل"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "From the shop use two safe grid steps to the park.",
+                "ps": "له دوکانه په دوو خانو پارک ته لار جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "East to park",
+                    "ps": "ختیځ ته پارک"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "North to school",
+                    "ps": "شمال ته ښوونځی"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Reverse the directions in a route going west, then north.",
+                "ps": "د لوېدیځ او بیا شمال د لارې بېرته راتګ سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "East second",
+                    "ps": "بیا ختیځ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "South first",
+                    "ps": "لومړی جنوب"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Check a marked practice map before explaining a route.",
+                "ps": "د لارې له ویلو مخکې نقشه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Mark the starting point",
+                    "ps": "پیل په نښه کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Name each step",
+                    "ps": "هر قدم ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Find north",
+                    "ps": "شمال پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Maps and cardinal directions",
+          "ps": "نقشه او څلور اصلي لوري"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><path d=\"M70 18H190V102H70ZM110 18V102M150 18V102M70 46H190M70 74H190\" fill=\"none\" stroke=\"#315e59\"/><rect x=\"113\" y=\"49\" width=\"34\" height=\"22\" rx=\"4\" fill=\"#e1a145\"/><path d=\"M227 66V24m-7 9l7-9 7 9\" fill=\"none\" stroke=\"#315e59\" stroke-width=\"3\"/><text x=\"223\" y=\"18\" font-size=\"11\">N</text><circle cx=\"129\" cy=\"32\" r=\"7\" fill=\"#7d88b7\"/><circle cx=\"169\" cy=\"60\" r=\"7\" fill=\"#469e66\"/><circle cx=\"129\" cy=\"88\" r=\"7\" fill=\"#a87562\"/><circle cx=\"90\" cy=\"60\" r=\"7\" fill=\"#6792b7\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and label the four directions on a compass rose.",
+          "ps": "څلور لوري رسم او نومونه پرې ولیکئ."
+        },
+        {
+          "en": "On a north-up map, place a shop north and a park west of a school.",
+          "ps": "پر نقشه د ښوونځي شمال ته دوکان او لوېدیځ ته پارک کېږدئ."
+        },
+        {
+          "en": "Explain why sunrise gives a rough direction rather than an exact one throughout the year.",
+          "ps": "ووایئ چې ولې د لمر ختل د کال په هر وخت کره لور نه ښيي."
+        },
+        {
+          "en": "Draw two different routes between made-up places on squared paper.",
+          "ps": "پر خانه لرونکي کاغذ د دوو خیالي ځایونو دوې لارې رسم کړئ."
+        },
+        {
+          "en": "Write a route going north two then west one. Write its exact return route.",
+          "ps": "دوه خانې شمال او یوه لوېدیځ لار ولیکئ. د واپسۍ کره لار هم ولیکئ."
+        },
+        {
+          "en": "Turn a map page sideways. Find its north arrow again and tell a partner how the page changed.",
+          "ps": "نقشه واړوئ. د شمال غشی بیا ومومئ او بدلون ملګري ته ووایئ."
+        },
+        {
+          "en": "Mark a fictional obstacle on a route. Draw a different safe route and label every direction.",
+          "ps": "پر خیالي لار بند ځای وښیئ. بله خوندي لار رسم او هر لور ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "slug": "pak3-resources-and-local-economies",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Resources and local economies",
+        "ps": "وسیلې او ځايي راکړه ورکړه"
+      },
+      "description": {
+        "en": "Explain what a resource is.",
+        "ps": "وسیله تشریح کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 1",
+          "label": {
+            "en": "Explain what a resource is.",
+            "ps": "وسیله تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 2",
+          "label": {
+            "en": "Distinguish natural, human and capital resources.",
+            "ps": "طبیعي، انساني او د کار جوړې شوې وسیلې بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 3",
+          "label": {
+            "en": "Identify examples of these resources in Pakistan.",
+            "ps": "په پاکستان کې د هر ډول بېلګې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 4",
+          "label": {
+            "en": "Define goods, services, buyers and sellers.",
+            "ps": "توکي، خدمتونه، اخستونکي او پلورونکي تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 5",
+          "label": {
+            "en": "Identify local goods and services.",
+            "ps": "د سیمې توکي او خدمتونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 6",
+          "label": {
+            "en": "Explain how places depend on other places for goods and services.",
+            "ps": "ووایئ سیمې د توکو او خدمتونو لپاره یو بل ته څنګه اړتیا لري."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 7",
+          "label": {
+            "en": "Explain scarcity using a familiar example.",
+            "ps": "کموالی په اشنا بېلګه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 42 Resources 8",
+          "label": {
+            "en": "Explain a choice made when resources are limited.",
+            "ps": "چې وسیلې کمې وي، یوه پرېکړه په دلیل ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "What work needs",
+            "ps": "کار څه غواړي"
+          },
+          "body": {
+            "en": "A resource is something we use to meet a need or do work. Natural resources come from nature, such as water and soil. People and their abilities are human resources, such as a farmer's skill. Capital resources are made things people use for work, such as a tractor, tool or factory building. To grow wheat, a farmer in Punjab uses soil and water, farming skills and equipment. The same thing can have a different role: a bicycle sold in a shop is a good, and one used for deliveries is a work resource.",
+            "ps": "وسیله هغه شی دی چې اړتیا پوره کوي یا کار پرې کوو. طبیعي وسیلې له طبیعته راځي لکه اوبه او خاوره. انسانان او د هغوی هنر انساني وسیلې دي لکه د کروندګر هنر. د کار جوړې شوې وسیلې لکه ټراکټر، اوزار او کارخانه د کار لپاره کارېږي. په پنجاب کې کروندګر د غنمو لپاره خاوره، اوبه، هنر او اوزار کاروي. بایسکل په دوکان کې د پلور توکی دی او د شیانو د رسولو لپاره د کار وسیله ده."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Goods, services and choices",
+            "ps": "توکي، خدمتونه او پرېکړې"
+          },
+          "body": {
+            "en": "Goods are things people can buy or sell, like bread or a notebook. A service is work done for someone, such as fixing a bicycle. A buyer pays and a seller provides the good or service. A village bakery may rely on flour from another place and customers may rely on the bakery for bread. When there is not enough to meet every person's wants or needs, that is scarcity. If you have sixty practice rupees and need a fifty-rupee notebook, spending forty on a toy first leaves only twenty. You can buy the notebook first. In a pretend market, compare two plans and say what you give up with each choice.",
+            "ps": "توکي اخستل او پلورل کېږي لکه ډوډۍ او کاپي. خدمت د چا لپاره کار دی لکه د بایسکل جوړول. اخستونکی بیه ورکوي او پلورونکی توکی یا خدمت ورکوي. د کلي نانبایي ښايي له بل ځایه اوړه اخلي او خلک ترې ډوډۍ اخلي. چې وسیلې د ټولو غوښتنو او اړتیاوو لپاره بس نه شي، دې ته کموالی وايي. که شپېته د تمرین روپۍ لرئ او د پنځوسو کاپي ته اړتیا لرئ، په لوبتکه څلوېښت لګول شل درته پرېږدي. کاپي لومړی اخیستلی شئ. په خیالي بازار کې دوې لارې پرتله کړئ او ووایئ له هرې پرېکړې سره څه پرېږدئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Resources and local economies",
+            "ps": "وسیلې او ځايي راکړه ورکړه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Supply the farm with natural, human and capital resources in that order.",
+                "ps": "کروندې ته طبیعي، انساني او د کار وسیلې په ترتیب ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Farm worker",
+                    "ps": "کروندګر"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Plough",
+                    "ps": "قلبه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Soil",
+                    "ps": "خاوره"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a simplified flour supply chain.",
+                "ps": "د اوړو د رسولو لار جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Mill",
+                    "ps": "ژرنده"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Bakery",
+                    "ps": "نانبایي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Wheat farm",
+                    "ps": "د غنمو کرونده"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Classify the following example as a good, service and buyer in order.",
+                "ps": "یو توکی، یو خدمت او اخستونکی په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Bicycle repair",
+                    "ps": "د بایسکل جوړول"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Customer",
+                    "ps": "پېرودونکی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Bicycle",
+                    "ps": "بایسکل"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Plan purchases when money is limited.",
+                "ps": "چې پیسې کمې وي، اخیستل په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Buy the needed notebook",
+                    "ps": "د اړتیا کاپي واخلئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Check what remains",
+                    "ps": "پاتې پیسې وګورئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Count money",
+                    "ps": "پیسې وشمېرئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Match three roles: nature provides, a person works, and equipment helps.",
+                "ps": "طبیعت، د انسان کار او اوزار په ترتیب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Mill worker",
+                    "ps": "د ژرندې کارګر"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Mill machinery",
+                    "ps": "د ژرندې ماشین"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Build the roles in a bread sale.",
+                "ps": "د ډوډۍ په پلور کې کردارونه سم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Buyer pays",
+                    "ps": "اخستونکی بیه ورکوي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Buyer takes bread",
+                    "ps": "اخستونکی ډوډۍ اخلي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Baker offers bread",
+                    "ps": "نانوا ډوډۍ ورکوي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show a way to respond when local goods are unavailable.",
+                "ps": "که ځايي توکي نه وي، ځواب په ترتیب وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Compare other suppliers",
+                    "ps": "نور پلورونکي پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Choose a suitable option",
+                    "ps": "مناسبه لار وټاکئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Notice the shortage",
+                    "ps": "کموالی وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three resources used in a local service",
+          "ps": "په ځايي خدمت کې درې ډوله وسیلې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><path d=\"M80 58H98M161 58H179\" fill=\"none\" stroke=\"#367563\" stroke-width=\"3\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"2\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"#183d31\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\"><text x=\"48\" y=\"52\">Natural</text><text x=\"48\" y=\"73\" lang=\"ps\">طبیعي</text><text x=\"130\" y=\"52\">Human</text><text x=\"130\" y=\"73\" lang=\"ps\">انساني</text><text x=\"210\" y=\"52\" font-size=\"11\">Equipment</text><text x=\"210\" y=\"73\" lang=\"ps\">سامان</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and name one natural, one human and one capital resource used by a local worker.",
+          "ps": "د ځايي کارګر یوه طبیعي، یوه انساني او یوه جوړه شوې وسیله رسم او نوم کړئ."
+        },
+        {
+          "en": "Write two goods and two services a local shop or workshop could provide.",
+          "ps": "د ځايي دوکان یا کارځای دوه توکي او دوه خدمتونه ولیکئ."
+        },
+        {
+          "en": "Use arrows to show how flour might reach a village baker.",
+          "ps": "وښیئ اوړه په کومه لار د کلي نانوا ته رسېږي."
+        },
+        {
+          "en": "Role-play a buyer and seller using pretend money. Label each role.",
+          "ps": "په خیالي پیسو د اخستونکي او پلورونکي رول ادا کړئ او نومونه یې ولیکئ."
+        },
+        {
+          "en": "Compare two pretend purchases when you have eighty rupees. Explain what you would give up.",
+          "ps": "په اتیا روپو کې دوه خیالي اخیستل پرتله کړئ او ووایئ څه پرېږدئ."
+        },
+        {
+          "en": "Give an example of a local resource that can be scarce and suggest one fair way to share it.",
+          "ps": "د کمې ځايي وسیلې بېلګه او د انصاف وېش یوه لار ولیکئ."
+        },
+        {
+          "en": "Describe how a delivery bicycle is a capital resource and how the same bicycle might be a good in a shop.",
+          "ps": "ووایئ د رسولو بایسکل څنګه د کار وسیله او په دوکان کې څنګه توکی دی."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "slug": "pak3-conservation-in-pakistan",
+      "position": 3,
+      "state": "published",
+      "label": {
+        "en": "Conservation in Pakistan",
+        "ps": "په پاکستان کې د طبیعت ساتنه"
+      },
+      "description": {
+        "en": "Explain effects of human activity on natural habitats.",
+        "ps": "پر طبیعي کورونو د انسان د کار اغېز ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 40 Habitat 8",
+          "label": {
+            "en": "Explain effects of human activity on natural habitats.",
+            "ps": "پر طبیعي کورونو د انسان د کار اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 1",
+          "label": {
+            "en": "Describe changes people make to the natural environment.",
+            "ps": "په طبیعت کې د خلکو راوستي بدلونونه ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 2",
+          "label": {
+            "en": "Explain what pollution is.",
+            "ps": "ککړتیا تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 3",
+          "label": {
+            "en": "Distinguish air, water, land and noise pollution.",
+            "ps": "د هوا، اوبو، ځمکې او غږ ککړتیا سره بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 4",
+          "label": {
+            "en": "Predict effects of running out of a natural resource.",
+            "ps": "د یوې طبیعي وسیلې د ختمېدو اغېز اټکل کړئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 5",
+          "label": {
+            "en": "Suggest ways to conserve natural resources.",
+            "ps": "د طبیعي وسیلو د ساتلو لارې ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 6",
+          "label": {
+            "en": "Recognise an endangered animal in Pakistan.",
+            "ps": "په پاکستان کې له خطر سره مخ ژوی وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 43 Conservation 7",
+          "label": {
+            "en": "Suggest ways to protect endangered animals.",
+            "ps": "له خطر سره مخ ژوو د ساتلو لارې ووایئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Places change",
+            "ps": "ځایونه بدلېږي"
+          },
+          "body": {
+            "en": "A habitat is a place where a plant or animal finds what it needs. Building a road through trees can remove shelter and split a habitat. Protecting an area of trees can help shelter remain. Pollution is harmful contamination or disturbance. Smoke spoils air, rubbish can pollute land, dirty wastewater can pollute water and loud unnecessary noise can disturb people and animals. In a school observation, stay in a safe area with an adult. Record what you see or hear without touching waste or approaching a busy road or river.",
+            "ps": "د ژوي یا بوټي طبیعي کور هغه ځای دی چې اړتیاوې پکې پیدا کوي. د ونو په منځ کې سړک د ژوو پناه کمولی او ځای په دوو برخو وېشلی شي. د ونو ساتل پناه ساتي. ککړتیا زیان رسوونکی چټلي یا ګډوډي ده. لوګی هوا چټلوي، کثافات ځمکه او چټلې اوبه سیند ککړوي. بې ضرورته لوړ شور خلک او ژوي ازاروي. د ښوونځي په کتنه کې له مشر سره په خوندي ځای کې اوسئ. څه چې وینئ یا اورئ ویې لیکئ؛ کثافاتو، ګڼه سړک او سیند ته مه نږدې کېږئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Save resources responsibly",
+            "ps": "وسیلې په پام وساتئ"
+          },
+          "body": {
+            "en": "If a town loses access to clean water, homes and schools may have difficulties with drinking, cooking and washing. Conserving a resource means using it carefully and protecting it. Close a tap after use. If it leaks, tell an adult so the leak can be repaired. Reuse clean paper where it is suitable. Avoid wasting electricity, and ask adults to deal with unsafe equipment. Choose one action for a class poster. Say how you would check whether the action helped.",
+            "ps": "که ښار پاکې اوبه له لاسه ورکړي، کورونه او ښوونځي په څښلو، پخلي او مینځلو کې ستونزه لري. ساتنه دا ده چې وسیله په پام وکاروو او خوندي یې کړو. نل له کار وروسته بند کړئ. چې څاڅکي ترې راځي، مشر ته ووایئ چې جوړ یې کړي. پاکه پاڼه بیا وکاروئ که مناسبه وي. برېښنا مه ضایع کوئ او د خرابو اوزارو کار مشر ته پرېږدئ. د ټولګي پوستر ته یو کار وټاکئ. ووایئ څنګه ګورئ چې کار ګټه وکړه."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Protect the Indus river dolphin",
+            "ps": "د اباسین ډولفین وساتئ"
+          },
+          "body": {
+            "en": "WWF-Pakistan describes the Indus river dolphin, or bulhan, as an endangered freshwater mammal. Pollution can harm the waters it needs. Barrages can divide its habitat and dolphins can become trapped in canals. Trained wildlife teams can rescue animals and conservation groups work with communities to protect the river. If you see wildlife in trouble, stay away from the water and tell a trusted adult so they can contact appropriate local help. Do not try to handle or rescue an animal yourself.",
+            "ps": "ډبلیو ډبلیو اېف پاکستان د اباسین ډولفین، چې بلهن هم ورته وايي، د خوږو اوبو تي لرونکی ژوی بولي چې له خطر سره مخ دی. ککړتیا هغه اوبه خرابوي چې ژوی ورته اړتیا لري. د اوبو بندونه یې د اوسېدو ځای بېلولی شي او ډولفین په کانال کې بند پاتې کېدای شي. روزل شوې ډلې ژوي ژغورلی شي. د ساتنې ډلې له ځايي خلکو سره سیند ساتي. که ژوی په ستونزه کې ووینئ، له اوبو لرې اوسئ او باوري مشر ته ووایئ چې مناسبه ځايي مرسته وغواړي. خپله د ژغورلو یا لاس وهلو هڅه مه کوئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reasoning-game",
+          "type": "sequencing",
+          "title": {
+            "en": "Conservation in Pakistan",
+            "ps": "په پاکستان کې د طبیعت ساتنه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Arrange the examples for air, land, then water pollution.",
+                "ps": "د هوا، ځمکې او اوبو ککړتیا په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Rubbish on land",
+                    "ps": "پر ځمکه کثافات"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Dirty wastewater",
+                    "ps": "چټلې اوبه"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Smoke in air",
+                    "ps": "په هوا کې لوګی"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build the chain from habitat change to a possible animal response.",
+                "ps": "د طبیعي ځای له بدلون نه د ژوي تر غبرګون پورې ترتیب جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Shelter reduced",
+                    "ps": "پناه کمه شوه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Animal may move",
+                    "ps": "ژوی ښايي لاړ شي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Trees removed",
+                    "ps": "ونې لرې شوې"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Put the tap-saving actions in order.",
+                "ps": "د اوبو ساتلو کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Close the tap",
+                    "ps": "نل بند کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Report a leak",
+                    "ps": "مشر ته د خراب نل ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Use needed water",
+                    "ps": "هغومره اوبه وکاروئ چې پکار وي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Choose a safe response if an animal appears trapped in a canal.",
+                "ps": "که ژوی په کانال کې بند ښکاري، خوندي کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Tell an adult",
+                    "ps": "مشر ته ووایئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Let trained help respond",
+                    "ps": "روزل شوې مرستې ته کار پرېږدئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Stay away from water",
+                    "ps": "له اوبو لرې شئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Build an observation from a safe location to the class report.",
+                "ps": "له خوندي ځای نه راپور ته کارونه په ترتیب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Record an observation",
+                    "ps": "کتنه ولیکئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Describe it to class",
+                    "ps": "ټولګي ته یې ووایئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Stay in approved area",
+                    "ps": "په منل شوي ځای اوسئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order a class conservation check.",
+                "ps": "د ټولګي د ساتنې کتنه سمه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Try it consistently",
+                    "ps": "په دوام یې وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Compare the results",
+                    "ps": "پایلې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Choose one action",
+                    "ps": "یو کار وټاکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Show a resource problem, consequence and useful response.",
+                "ps": "ستونزه، پایله او ګټور ځواب په ترتیب وښیئ."
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Washing becomes harder",
+                    "ps": "مینځل سختېږي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Save and protect water",
+                    "ps": "اوبه وساتئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Clean water is scarce",
+                    "ps": "پاکې اوبه کمې دي"
+                  }
+                }
+              ],
+              "answer": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "hint": {
+                "en": "Use the model in the notes to check the order.",
+                "ps": "د ترتیب د کتلو لپاره د لوست بېلګه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three safe responses to a conservation problem",
+          "ps": "د چاپېریال د ستونزې لپاره درې خوندي ګامونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 110\"><rect width=\"260\" height=\"110\" rx=\"8\" fill=\"#e7f5eb\"/><path d=\"M80 58H98M161 58H179\" fill=\"none\" stroke=\"#367563\" stroke-width=\"3\"/><g fill=\"#faf5de\" stroke=\"#367563\" stroke-width=\"2\"><rect x=\"17\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"98\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/><rect x=\"179\" y=\"27\" width=\"63\" height=\"60\" rx=\"6\"/></g><g fill=\"#183d31\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\"><text x=\"48\" y=\"52\">Notice</text><text x=\"48\" y=\"73\" lang=\"ps\">وګورئ</text><text x=\"130\" y=\"52\">Report</text><text x=\"130\" y=\"73\" lang=\"ps\">خبر ورکړئ</text><text x=\"210\" y=\"52\">Protect</text><text x=\"210\" y=\"73\" lang=\"ps\">وساتئ</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a four-box chart showing air, water, land and noise pollution.",
+          "ps": "د هوا، اوبو، ځمکې او شور ککړتیا څلور خانې رسم کړئ."
+        },
+        {
+          "en": "Draw before and after pictures of a habitat where some trees are removed.",
+          "ps": "د ونو له لرې کولو مخکې او وروسته د طبیعي کور شکل رسم کړئ."
+        },
+        {
+          "en": "Predict two effects if a school cannot get enough clean water.",
+          "ps": "که ښوونځي ته پاکې اوبه بس نه وي، دوه اغېزې اټکل کړئ."
+        },
+        {
+          "en": "Make a poster about one conservation action. Include a way to track it.",
+          "ps": "د ساتنې د یوه کار پوستر جوړ کړئ او د کتلو لار ولیکئ."
+        },
+        {
+          "en": "Describe a threat to the Indus river dolphin and one action trained people can take.",
+          "ps": "د اباسین ډولفین ته یو خطر او د روزل شوو خلکو یو کار ووایئ."
+        },
+        {
+          "en": "Write what to say to a trusted adult about a hurt river animal without approaching it.",
+          "ps": "له ژوي لرې باوري مشر ته ووایئ چې ټپي ژوی مو څنګه ولید."
+        },
+        {
+          "en": "Compare two ways people can change a habitat. Explain which helps plants and animals and why.",
+          "ps": "د طبیعي کور د بدلولو دوې لارې پرتله کړئ او ووایئ کومه ګټه لري."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "position": 4,
+      "state": "published",
+      "slug": "founders-and-ideas",
+      "label": {
+        "en": "Pakistan’s founders and ideas",
+        "ps": "د پاکستان بنسټ اېښودونکي او نظرونه"
+      },
+      "description": {
+        "en": "Read a sourced timeline and compare the roles of Jinnah and Iqbal.",
+        "ps": "د سرچینې له مخې د وخت کرښه ولولئ او د جناح او اقبال رولونه پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Quaid-e-Azam 1",
+          "label": {
+            "en": "Describe important events in Quaid-e-Azam’s life.",
+            "ps": "د قائد اعظم د ژوند مهمې پېښې ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Quaid-e-Azam 2",
+          "label": {
+            "en": "Explain Quaid-e-Azam’s role in the creation of Pakistan.",
+            "ps": "د پاکستان په جوړېدو کې د قائد اعظم رول ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Allama Iqbal 1",
+          "label": {
+            "en": "Describe important events in Allama Iqbal’s life.",
+            "ps": "د علامه اقبال د ژوند مهمې پېښې ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Allama Iqbal 2",
+          "label": {
+            "en": "Explain how Allama Iqbal’s ideas contributed to the Pakistan Movement.",
+            "ps": "ووایئ چې د علامه اقبال نظرونو د پاکستان له غورځنګ سره څنګه مرسته وکړه."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Ideas and leadership",
+            "ps": "نظرونه او مشري"
+          },
+          "body": {
+            "en": "Allama Muhammad Iqbal was born in Sialkot in eighteen seventy-seven. He wrote poetry and shared ideas about the future. In his Allahabad address in nineteen thirty, he argued for Muslim-majority regions in north-western India to be brought together in a political unit. The address was a proposal, years before Pakistan became independent. Iqbal died in nineteen thirty-eight. Muhammad Ali Jinnah, also called Quaid-e-Azam, was a lawyer and led the Muslim League during the Pakistan Movement. His role included bringing people together and taking part in political negotiations.",
+            "ps": "علامه محمد اقبال په اتلس سوه اووه اویا کې په سیالکوټ کې زېږېدلی و. هغه شعرونه لیکل او د راتلونکي په اړه یې خپل نظرونه ویل. په نولس سوه دېرش کې یې په اله اباد کې وویل چې د هند په شمال لوېدیځ کې مسلمان اکثریت لرونکې سیمې په یوه سیاسي واحد کې سره یو ځای شي. دا یو وړاندیز و. پاکستان څو کاله وروسته خپلواک شو. اقبال په نولس سوه اته دېرش کې وفات شو. محمد علي جناح چې قائد اعظم هم بلل کېږي، وکیل و او د پاکستان د غورځنګ پر مهال یې د مسلم لیګ مشري وکړه. هغه خلک سره راټولول او په سیاسي خبرو کې یې برخه اخیسته."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Reading a timeline",
+            "ps": "د وخت کرښه لوستل"
+          },
+          "body": {
+            "en": "In August nineteen forty-seven Jinnah was elected president of Pakistan’s Constituent Assembly. Pakistan became independent that August, and Jinnah became its first Governor-General. The Assembly record helps us identify events and offices. Radio Pakistan’s account of Iqbal helps us place the Allahabad address before independence. A timeline answers which event came first. To learn what a speaker argued or what a meeting decided, check the account or record itself. Put the address, independence and Jinnah’s death in nineteen forty-eight in order. Explain why an idea and a later event are different kinds of evidence.",
+            "ps": "د نولس سوه اووه څلوېښتم د اګست په میاشت کې جناح د پاکستان د قانون جوړوونکې اسمبلۍ مشر وټاکل شو. په هماغه اګست پاکستان خپلواک شو او جناح لومړی ګورنر جنرال شو. د اسمبلۍ ریکارډ راته پېښې او دندې ښيي. د راډیو پاکستان لیکنه راښيي چې د اله اباد وینا تر خپلواکۍ مخکې وه. د وخت کرښه راښيي چې کومه پېښه لومړی وشوه. د وینا د نظر یا د غونډې د پرېکړې لپاره خپله سرچینه وګورئ. وینا، خپلواکي او په نولس سوه اته څلوېښت کې د جناح وفات په ترتیب کېږدئ. نظر او وروسته شوې پېښه ولې بېلې نښې دي؟"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A timeline comparing an idea and later events",
+          "ps": "د نظر او وروسته پېښو د وخت کرښه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">1930 idea</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">1947 state</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">1948 later</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "founders-and-ideas-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Pakistan’s founders and ideas",
+            "ps": "د پاکستان بنسټ اېښودونکي او نظرونه"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Place three years from earliest to latest.",
+                "ps": "درې کلونه له پخواني نه تر وروستي کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "1947 independence",
+                    "ps": "د ۱۹۴۷ خپلواکي"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "1948 death of Jinnah",
+                    "ps": "د جناح وفات په ۱۹۴۸ کې"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "1930 address",
+                    "ps": "د ۱۹۳۰ وینا"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Sequence three points from Iqbal’s life and legacy.",
+                "ps": "د اقبال د ژوند او اغېز درې ټکي په ترتیب کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Allahabad address",
+                    "ps": "د اله اباد وینا"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Independence after his death",
+                    "ps": "تر وفات وروسته خپلواکي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Birth in Sialkot",
+                    "ps": "په سیالکوټ کې زېږون"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Build a source note.",
+                "ps": "د سرچینې یادښت جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Check the record",
+                    "ps": "ریکارډ وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Write the source",
+                    "ps": "سرچینه ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name the event",
+                    "ps": "پېښه ونوموئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Describe Jinnah’s roles over time.",
+                "ps": "د وخت په تېرېدو د جناح رولونه ووایئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Movement leader",
+                    "ps": "د غورځنګ مشر"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "First Governor-General",
+                    "ps": "لومړی ګورنر جنرال"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Lawyer",
+                    "ps": "وکیل"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Explain why the address and independence are different.",
+                "ps": "ووایئ چې وینا او خپلواکي ولې بېلې دي."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Place the later event",
+                    "ps": "وروسته پېښه وښیئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Describe the difference",
+                    "ps": "فرق یې ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read the proposal",
+                    "ps": "وړاندیز ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Check a claim that someone makes in class.",
+                "ps": "د ټولګي یوه خبره وڅېړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Read the relevant source",
+                    "ps": "اړونده سرچینه ولولئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Correct the timeline if needed",
+                    "ps": "که اړتیا وي ترتیب سم کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Find the date in the claim",
+                    "ps": "د خبرې نېټه پیدا کړئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Make a caption for a historical event.",
+                "ps": "د یوې تاریخي پېښې لنډه لیکنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Give the year",
+                    "ps": "کال ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Name the evidence",
+                    "ps": "سرچینه وښیئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Say what happened",
+                    "ps": "پېښه ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Make a timeline from 1930 through 1948 with three named events.",
+          "ps": "له ۱۹۳۰ نه تر ۱۹۴۸ پورې درې نوم لرونکې پېښې په کرښه کې واچوئ."
+        },
+        {
+          "en": "Write two facts about Iqbal and give the source named in class.",
+          "ps": "د اقبال په اړه دوه کره خبرې او د درس سرچینه ولیکئ."
+        },
+        {
+          "en": "Describe two different roles Jinnah had and connect each to a point in his life.",
+          "ps": "د جناح دوه رولونه ولیکئ او د ژوند له دوو ځایونو سره یې وتړئ."
+        },
+        {
+          "en": "Explain why a timeline does not tell us all the details of a speech.",
+          "ps": "ووایئ چې د وخت کرښه ولې د وینا ټوله تشریح نه راکوي."
+        },
+        {
+          "en": "Compare a proposal in 1930 with an event in 1947 using a two-column note.",
+          "ps": "د ۱۹۳۰ وړاندیز او د ۱۹۴۷ پېښه په دوو ستنو کې پرتله کړئ."
+        },
+        {
+          "en": "Create a caption with a year, event, role and named source.",
+          "ps": "کال، پېښه، رول او سرچینه په لنډه لیکنه کې ولیکئ."
+        },
+        {
+          "en": "Explain what you would check if a poster claims that Iqbal saw independence.",
+          "ps": "که پر پوسټر وي چې اقبال خپلواکي ولیده، څه به وګورئ؟"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "position": 5,
+      "state": "published",
+      "slug": "past-present-and-invention",
+      "label": {
+        "en": "Past, present and invention",
+        "ps": "پخوا، اوس او اختراع"
+      },
+      "description": {
+        "en": "Use dated evidence to compare everyday life, inventions and journeys.",
+        "ps": "له نېټې لرونکو نښو نه د ژوند، اختراع او سفر د پرتله کولو لپاره کار واخلئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Changing World 1",
+          "label": {
+            "en": "Recognise differences between life in the past and present.",
+            "ps": "د پخواني او اوسني ژوند توپیرونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Changing World 2",
+          "label": {
+            "en": "Describe how familiar ways of living have changed.",
+            "ps": "ووایئ چې د ژوند پخوانۍ لارې څنګه بدلې شوې دي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 44 Changing World 3",
+          "label": {
+            "en": "Arrange events in chronological order.",
+            "ps": "پېښې د وخت په ترتیب کېږدئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 45 Inventions 1",
+          "label": {
+            "en": "Explain what an invention is.",
+            "ps": "ووایئ چې اختراع څه ده."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 45 Inventions 2",
+          "label": {
+            "en": "Identify inventions and discuss uses.",
+            "ps": "اختراعونه وپېژنئ او ګټې یې ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 45 Inventions 3",
+          "label": {
+            "en": "Describe how inventions change life.",
+            "ps": "ووایئ چې اختراعونه ژوند څنګه بدلوي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 45 Force and Machines 4",
+          "label": {
+            "en": "Compare earlier and present means of transport.",
+            "ps": "پخوانۍ او اوسنۍ د سفر لارې پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Using evidence of earlier journeys",
+            "ps": "د پخواني سفر نښې"
+          },
+          "body": {
+            "en": "Imagine a labelled classroom drawing dated nineteen fifty. It shows one family carrying two bags on a bullock cart. A drawing labelled today shows a family boarding a bus on a paved road. These drawings help us compare imagined examples. They do not show how all families travelled or provide dates for when vehicles appeared. For real history, compare an actual dated photograph, timetable, ticket or interview. Ask how many people or bags could travel, what route was available, and what costs or waiting time mattered.",
+            "ps": "د ټولګي یو رسم په خیال کې وګورئ چې د نولس سوه پنځوس کال لیک پرې دی. یوه کورنۍ دوه بکسونه د غوایي په ګاډي کې وړي. په بل رسم کې چې د نن نښه لري، کورنۍ پر پاخه سړک بس ته خېژي. دا د پرتله کولو خیالي بېلګې دي. نه وايي چې ټولې کورنۍ څنګه تلې یا موټرونه کله پیدا شول. د رښتیني تاریخ لپاره د نېټې لرونکی عکس، د بس وختپاڼه، ټکټ یا خبرې وګورئ. وپوښتئ څو خلک او بکسونه تلل، لاره کومه وه او پیسې او انتظار څومره وو."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "New tools, new choices",
+            "ps": "نوي وسایل، نوې لارې"
+          },
+          "body": {
+            "en": "An invention is a new tool or way of doing something, made by people to solve a problem or meet a need. The telephone made it possible to talk across a distance. A mobile phone can also carry a written message or a picture. Letters still have uses, and some people do not have a connection. Changes bring choices and sometimes new problems. For example, a bus can carry many passengers on a fixed route, but cannot always go when an individual wants. Order three dated examples, compare uses, and name a question that the dates alone cannot answer.",
+            "ps": "اختراع نوې اله یا د کار نوې لار ده چې خلک یې د یوې ستونزې یا اړتیا لپاره جوړوي. ټیلیفون له لرې د خبرو لار جوړه کړه. موبایل لیک او انځور هم لېږلی شي. لیکونه لا هم په کارېږي او ځینې خلک اړیکه نه لري. بدلون نوې لارې او کله نوې ستونزې راولي. بس ډېر خلک پر ټاکلې لار وړي خو د هر کس د خوښې په وخت نه ځي. درې نېټه لرونکې بېلګې په ترتیب کړئ، ګټې یې پرتله کړئ او داسې پوښتنه وکړئ چې یوازې نېټه یې ځواب نه شي ویلای."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Compare two times using dated evidence",
+          "ps": "دوه وختونه د نېټو له نښو پرتله کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Earlier</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Compare</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Present</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "past-present-and-invention-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Past, present and invention",
+            "ps": "پخوا، اوس او اختراع"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Sort the sample record dates from earliest to latest.",
+                "ps": "د بېلګو نېټې له پخوانۍ نه تر نوې کېږدئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "1980",
+                    "ps": "۱۹۸۰"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "2020",
+                    "ps": "۲۰۲۰"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "1950",
+                    "ps": "۱۹۵۰"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Compare two journey records.",
+                "ps": "د سفر دوه ریکارډونه پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Describe the vehicles",
+                    "ps": "وسیلې تشریح کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Compare what they could carry",
+                    "ps": "د بار وړل پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read the dates",
+                    "ps": "نېټې ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Explain how an invention addresses a need.",
+                "ps": "اختراع څنګه اړتیا پوره کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Name the tool",
+                    "ps": "اله ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Explain what it changes",
+                    "ps": "بدلون ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name the need",
+                    "ps": "اړتیا ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Check a historical photograph.",
+                "ps": "تاریخي عکس وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Look at the visible evidence",
+                    "ps": "لیدل کېدونکې نښه وګورئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Record an unanswered question",
+                    "ps": "بې ځوابه پوښتنه ولیکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read the caption",
+                    "ps": "لنډه لیکنه ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Send a message on a bus journey.",
+                "ps": "په بس سفر کې پیغام واستوئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Choose a tool",
+                    "ps": "اله وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Check that the message arrived",
+                    "ps": "وګورئ چې پیغام رسېدلی دی"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Know the audience",
+                    "ps": "تر لاسه کوونکی وپېژنئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Plan a comparison of two routes.",
+                "ps": "د دوو لارو د پرتله پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Compare stops and times",
+                    "ps": "تم ځایونه او وختونه پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Explain a choice",
+                    "ps": "خپله ټاکنه ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read the timetable",
+                    "ps": "وختپاڼه ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Build a short timeline caption.",
+                "ps": "د وخت کرښې لنډه لیکنه جوړه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Name the item",
+                    "ps": "شی ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Describe its use",
+                    "ps": "ګټه یې ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Read the date",
+                    "ps": "نېټه ولولئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw an earlier and a present journey scene with separate labels.",
+          "ps": "د پخواني او اوسني سفر جلا رسمونه او نومونه جوړ کړئ."
+        },
+        {
+          "en": "Put three sample dates on a line and explain what the line does not show.",
+          "ps": "درې بېلګې په کرښه کې واچوئ او ووایئ څه نه ښيي."
+        },
+        {
+          "en": "Name a need met by a telephone and a way a mobile phone adds to that use.",
+          "ps": "د ټیلیفون یوه اړتیا او د موبایل یوه زیاته ګټه ووایئ."
+        },
+        {
+          "en": "Compare a cart and a bus for carrying people or goods.",
+          "ps": "ګاډی او بس د خلکو یا سامان د وړلو لپاره پرتله کړئ."
+        },
+        {
+          "en": "Ask an adult for a transport memory. Label it as a memory and write one question for another source.",
+          "ps": "له مشر نه د سفر یاد واورئ. یاد یې وبولئ او بلې سرچینې ته پوښتنه ولیکئ."
+        },
+        {
+          "en": "Write one benefit and one limit of a familiar invention.",
+          "ps": "د یوې اختراع یوه ګټه او یو حد ولیکئ."
+        },
+        {
+          "en": "Write an evidence caption for a dated ticket or a fictional ticket clearly marked as a model.",
+          "ps": "د نېټه لرونکي ټکټ یا د ماډل ټکټ لپاره لنډه لیکنه جوړه کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "position": 6,
+      "state": "published",
+      "slug": "community-solves-a-problem",
+      "label": {
+        "en": "A community solves a problem",
+        "ps": "د سیمې خلک ستونزه حلوي"
+      },
+      "description": {
+        "en": "Identify shared needs, ask the right people for help and plan a fair response.",
+        "ps": "ګډې اړتیاوې وپېژنئ، له اړوندو خلکو مرسته وغواړئ او عادلانه لار جوړه کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 1",
+          "label": {
+            "en": "Explain what a community is.",
+            "ps": "ووایئ چې د سیمې ټولنه څه ده."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 2",
+          "label": {
+            "en": "Identify issues affecting the local community.",
+            "ps": "د سیمې ګډې ستونزې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 3",
+          "label": {
+            "en": "Explain why community welfare matters.",
+            "ps": "ووایئ چې د ګډې ښېګڼې کار ولې مهم دی."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 4",
+          "label": {
+            "en": "Describe ways communities organise to solve problems.",
+            "ps": "ووایئ چې د سیمې خلک ستونزې څنګه په ګډه حلوي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 5",
+          "label": {
+            "en": "Describe responsibilities of government for community needs.",
+            "ps": "د سیمې لپاره د حکومت دندې ووایئ."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 6",
+          "label": {
+            "en": "Explain how people and government can work together.",
+            "ps": "ووایئ چې خلک او حکومت څنګه یو ځای کار کوي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 7",
+          "label": {
+            "en": "Suggest helpful actions a citizen can take.",
+            "ps": "هغه ګټور کارونه ووایئ چې یو وګړی یې کولی شي."
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 46 Government and Citizens 8",
+          "label": {
+            "en": "Recognise and practise helpful civic qualities.",
+            "ps": "د ښه وګړي صفتونه وپېژنئ او عملي یې کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Name the shared problem",
+            "ps": "ګډه ستونزه وښیئ"
+          },
+          "body": {
+            "en": "A community is people who share a place or an interest and have ways to help one another. A class notices rubbish on the path by a school gate. People cannot pass easily. This is a local issue because it affects many people. Community welfare means working towards what helps everyone, including children, older people and people using wheelchairs. Ask who is affected and what they need. Report broken glass or other unsafe items to a trusted adult. Children should not pick them up.",
+            "ps": "ټولنه هغه خلک دي چې یو ځای یا یوه ګډه اړتیا لري او له یو بل سره مرسته کوي. یو ټولګی د ښوونځي د دروازې په لاره کې کثافات ویني. خلک په اسانه نه تېرېږي. دا د سیمې ستونزه ده ځکه ډېر خلک ورسره مخ دي. ګډه ښېګڼه یعنې د ټولو د ګټې لپاره کار، لکه ماشومانو، مشرانو او د ویلچیر کاروونکو لپاره. وپوښتئ چې څوک اغېزمن دی او څه ته اړتیا لري. ماتې ښیښې یا خطرناک شیان یوه باوري مشر ته ووایئ. ماشومان دې لاس نه وروړي."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Who can do what?",
+            "ps": "څوک څه کولی شي؟"
+          },
+          "body": {
+            "en": "A teacher can keep pupils away from the unsafe spot and contact local services. The local authority can arrange waste removal or repair. Adults in the community can agree how to share reports and check if the path stays clear. Children can draw a reminder poster or record a safe observation with an adult. A responsible citizen listens, follows agreed rules, shares work fairly and checks what happened. Some problems need a service to act. Helping does not mean taking on unsafe work yourself.",
+            "ps": "استاد ماشومان له خطرناک ځایه لرې ساتلی شي او د سیمې خدمت ته خبر ورکولی شي. د سیمې اداره کثافات وړلی شي یا ترمیم برابرولی شي. مشران د خبر ورکولو او بیا د لارې د کتلو په اړه خبرې کولی شي. ماشومان یادوونکی پوسټر جوړولی شي یا له مشر سره له خوندي ځایه کتنه لیکلی شي. ښه وګړی غوږ نیسي، ګډ اصول مني، کار په انصاف وېشي او پایله ګوري. د ځینو ستونزو لپاره د خدمت ادارې ته اړتیا وي. مرسته دا نه ده چې خطرناک کار په خپله وکړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Safe sequence for reporting a community issue",
+          "ps": "په خوندي ډول د ګډې ستونزې د خبر ورکولو ترتیب"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\"><rect width=\"360\" height=\"115\" rx=\"12\" fill=\"#f0f8f2\"/><rect x=\"18\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Notice</text><rect x=\"130\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Report</text><rect x=\"242\" y=\"34\" width=\"101\" height=\"45\" rx=\"8\" fill=\"#d4eae1\"/><text x=\"292\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">Review</text></svg>"
+      },
+      "activities": [
+        {
+          "id": "community-solves-a-problem-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "A community solves a problem",
+            "ps": "د سیمې خلک ستونزه حلوي"
+          },
+          "instructions": {
+            "en": "Select the steps in the correct order.",
+            "ps": "ګامونه په سم ترتیب وټاکئ."
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Start a safe response to litter at school.",
+                "ps": "په ښوونځي کې د کثافاتو خوندي ځواب پیل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Tell a teacher",
+                    "ps": "استاد ته ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Let trained adults clear the waste",
+                    "ps": "مسلکي مشران دې کثافات یوسي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Observe from a safe place",
+                    "ps": "له خوندي ځایه وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Help plan a clear footpath.",
+                "ps": "د پاکې لارې پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask what they need",
+                    "ps": "اړتیا یې وپوښتئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Agree a shared goal",
+                    "ps": "ګډ هدف وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Identify who uses it",
+                    "ps": "کاروونکي وپېژنئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Prepare a report for a public service.",
+                "ps": "خدمت ته د خبر پلان جوړ کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Describe the problem",
+                    "ps": "ستونزه تشریح کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Ask an adult to send the report",
+                    "ps": "له مشر نه د خبر لېږل وغواړئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Name the location",
+                    "ps": "ځای ووایئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Share out class jobs.",
+                "ps": "د ټولګي کارونه ووېشئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Match jobs to volunteers",
+                    "ps": "کارونه له داوطلبانو سره برابر کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Check the work is fair",
+                    "ps": "وګورئ چې وېش عادلانه دی"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "List safe tasks",
+                    "ps": "خوندي کارونه ولیکئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Review whether the response helped.",
+                "ps": "وګورئ چې مرسته ګټوره وه."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Ask users what changed",
+                    "ps": "له کاروونکو بدلون وپوښتئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Report any problem still there",
+                    "ps": "پاتې ستونزه ووایئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Check the path with an adult",
+                    "ps": "له مشر سره لاره وګورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Make a fair group decision.",
+                "ps": "ګډه عادلانه پرېکړه وکړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Compare safety and benefit",
+                    "ps": "خوندیتوب او ګټه پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Agree on the next step",
+                    "ps": "بل ګام وټاکئ"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Hear different ideas",
+                    "ps": "بېل نظرونه واورئ"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Distinguish a learner job from a service job.",
+                "ps": "د ماشوم او ادارې کار بېل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "tile-2",
+                  "label": {
+                    "en": "Teacher sends a report",
+                    "ps": "استاد خبر لېږي"
+                  }
+                },
+                {
+                  "id": "tile-3",
+                  "label": {
+                    "en": "Service staff arrange removal",
+                    "ps": "اداره د کثافاتو وړل برابروي"
+                  }
+                },
+                {
+                  "id": "tile-1",
+                  "label": {
+                    "en": "Learners make a reminder",
+                    "ps": "ماشومان یادونه جوړوي"
+                  }
+                }
+              ],
+              "answer": [
+                "tile-1",
+                "tile-2",
+                "tile-3"
+              ],
+              "hint": {
+                "en": "Think about what happens first and what follows.",
+                "ps": "وګورئ چې لومړی څه کېږي او ورپسې څه کېږي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write two features of a community and name one shared place.",
+          "ps": "د ټولنې دوه ځانګړنې او یو ګډ ځای ولیکئ."
+        },
+        {
+          "en": "Draw a map of a fictional school entrance and mark one access problem.",
+          "ps": "د یوه خیالي ښوونځي دروازه رسم کړئ او د تګ یوه ستونزه په نښه کړئ."
+        },
+        {
+          "en": "List two people affected by blocked pavement and say why.",
+          "ps": "د بندې لارې دوه اغېزمن کسان او دلیل ولیکئ."
+        },
+        {
+          "en": "Make a short report for a teacher about an imaginary broken path.",
+          "ps": "استاد ته د خیالي ماتې لارې لنډ خبر جوړ کړئ."
+        },
+        {
+          "en": "Make a chart showing one learner job, one adult job and one service job.",
+          "ps": "د زده کوونکي، مشر او ادارې یو یو کار په جدول کې ولیکئ."
+        },
+        {
+          "en": "Write two qualities a group needs to decide fairly and one way to practise each.",
+          "ps": "د عادلانه پرېکړې دوه صفتونه او د هر یوه د کار بېلګه ولیکئ."
+        },
+        {
+          "en": "Plan a safe follow-up check one week after a problem is reported.",
+          "ps": "د خبر تر یوې اوونۍ وروسته د خوندي کتنې پلان جوړ کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "position": 7,
+      "state": "published",
+      "slug": "pakistan3-resolving-disagreement",
+      "label": {
+        "en": "Resolving disagreement",
+        "ps": "اختلاف څنګه هواروو؟"
+      },
+      "description": {
+        "en": "Listen to two views, agree on a fair next step, and know when to ask for help.",
+        "ps": "دواړه خبرې واورئ، په عادلانه ګام سلا شئ او وپوهېږئ چې کله مرسته وغواړئ۔"
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Disagreement 1",
+          "label": {
+            "en": "Recognise disagreements at home, school and in public spaces.",
+            "ps": "په کور، سکول او محله کې اختلاف وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Disagreement 2",
+          "label": {
+            "en": "Identify feelings in a disagreement without guessing someone’s thoughts.",
+            "ps": "په اختلاف کې احساسات وپېژنئ او د بل د زړه خبره په زور مه ټاکئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Disagreement 3",
+          "label": {
+            "en": "Explain why friends or family members might disagree.",
+            "ps": "ووایئ چې له ملګرو یا خپلوانو سره ولې اختلاف راتلی شي۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Disagreement 4",
+          "label": {
+            "en": "Identify ways to resolve a disagreement at home or school.",
+            "ps": "په کور او سکول کې د اختلاف د حل لارې وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Disagreement 5",
+          "label": {
+            "en": "Use discussion and a fair trial to solve a shared problem.",
+            "ps": "په خبرو او عادلانه هڅه ګډه ستونزه هواره کړئ۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "notice-the-problem",
+          "label": {
+            "en": "Notice the issue and the feelings",
+            "ps": "ستونزه او احساسات وپېژنئ"
+          },
+          "body": {
+            "en": "People can disagree without being enemies. At home two children might need the same table at the same time. At school one group may want a noisy game and another may need quiet. In the neighbourhood, two groups may want the same space. Look for what each person needs and for any limits on time or space. Bilal folded his paper after his idea was passed over. He might be disappointed, but we cannot know just by looking. Ask gently, and listen to the answer. Avoid names that blame the person. Say what happened, how it affected you and what you need.",
+            "ps": "خلک سره بېله رایه لرلی شي، خو دښمنان نه وي۔ په کور کې ښايي دوو ماشومانو ته په یو وخت هماغه مېز پکار وي۔ په سکول کې یوه ډله ښايي شور لرونکې لوبه غواړي او بله چوپتیا ته اړتیا لري۔ په محله کې دوه ډلې ښايي یو ځای غواړي۔ وګورئ چې هر کس څه غواړي او وخت یا ځای څومره دی۔ د بلال خبره چې وانه ورېدل شوه، کاغذ یې ټول کړ۔ کېدای شي خفه وي، خو یوازې په کتو یې زړه نه شو معلومولی۔ په نرمه ترې وپوښتئ او ځواب واورئ۔ د ملامتولو نومونه مه کاروئ۔ ووایئ چې څه وشول، پر تاسو یې څه اغېز وکړ او څه ته اړتیا لرئ۔"
+          }
+        },
+        {
+          "id": "solve-and-check",
+          "label": {
+            "en": "Try a fair solution",
+            "ps": "په انصاف حل وازمویئ"
+          },
+          "body": {
+            "en": "Sana and Hamid both want the class map. Sana needs to find the river. Hamid needs it to check a route. Ask each to speak in turn, then repeat each view fairly. Think of two choices: each could use the map for a short turn, or one could point while the other records and then they could swap jobs. Check that everyone gets a fair chance. Try the agreed plan, then ask whether it helped. A teacher can guide the role-play and make sure both ideas are heard. If someone keeps threatening or hurting another person, move to a safer place and tell a trusted adult. The person being hurt does not have to settle it alone.",
+            "ps": "ثنا او حمید دواړو ته د ټولګي نقشه پکار ده۔ ثنا سیند لټوي او حمید لار ګوري۔ هر یو ته وار ورکړئ، بیا د دواړو خبره په انصاف تکرار کړئ۔ دوه لارې شته: هر یو لږ وخت نقشه ګوري، یا یو ځای ښيي او بل یې لیکي، بیا خپل کارونه بدلوي۔ وګورئ چې هر چاته عادلانه موقع ورسېږي۔ منلې لاره وازمویئ او بیا وپوښتئ چې مرسته یې وکړه که نه۔ استاذ د خیالي خبرو مشري کولی شي چې دواړه رایې واورېدل شي۔ که څوک بیا بیا بل څوک ګواښي یا ځوروي، خوندي ځای ته لاړ شئ او باوري لوی کس خبر کړئ۔ ځورېدلی کس مجبور نه دی چې دا یوازې هوار کړي۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "pakistan3-resolving-disagreement-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Resolving disagreement",
+            "ps": "اختلاف څنګه هواروو؟"
+          },
+          "instructions": {
+            "en": "Read the fictional situation, choose a response and check the reason.",
+            "ps": "خیالي حالت ولولئ، ځواب وټاکئ او دلیل وګورئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Two groups want the same bench. What caused the disagreement?",
+                "ps": "دوه ډلې هماغه چوکی غواړي۔ اختلاف ولې پیدا شو؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "They must be enemies.",
+                    "ps": "دوی حتماً دښمنان دي۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "One shared place is needed by both.",
+                    "ps": "دواړو ته هماغه ګډ ځای پکار دی۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look at the shared space.",
+                "ps": "ګډ ځای وګورئ۔"
+              },
+              "explanation": {
+                "en": "Look at the shared space.",
+                "ps": "ګډ ځای وګورئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Someone looks disappointed. How can you check?",
+                "ps": "یو کس خفه ښکاري۔ څنګه پوهېږئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Ask gently and listen.",
+                    "ps": "په نرمه پوښتنه وکړئ او واورئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Tell them what they feel.",
+                    "ps": "په خپله ورته ووایئ چې څه احساس کوي۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "An expression can give a clue.",
+                "ps": "د مخ بڼه نښه درکولی شي۔"
+              },
+              "explanation": {
+                "en": "An expression can give a clue.",
+                "ps": "د مخ بڼه نښه درکولی شي۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is a fair first step when two classmates speak at once?",
+                "ps": "چې دوه همزولي یو وخت خبرې کوي، لومړی عادلانه کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Only hear your closest friend.",
+                    "ps": "یوازې د خپل نږدې ملګري خبره واورئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Give each a turn.",
+                    "ps": "هر یو ته وار ورکړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Both views deserve a hearing.",
+                "ps": "دواړه رایې د اورېدو حق لري۔"
+              },
+              "explanation": {
+                "en": "Both views deserve a hearing.",
+                "ps": "دواړه رایې د اورېدو حق لري۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Two children need a coloured pencil. Which option might help?",
+                "ps": "دوه ماشومانو ته رنګین پنسل پکار دی۔ څه مرسته کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Agree on short turns.",
+                    "ps": "په لنډو وارونو سلا شئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Ignore the other child.",
+                    "ps": "بل ماشوم هېر کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Look for a choice that includes both.",
+                "ps": "هغه لاره وټاکئ چې دواړه پکې ځای لري۔"
+              },
+              "explanation": {
+                "en": "Look for a choice that includes both.",
+                "ps": "هغه لاره وټاکئ چې دواړه پکې ځای لري۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which words describe an issue without blame?",
+                "ps": "کوم ټکي ستونزه له ملامتۍ پرته وايي؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "You spoil everything.",
+                    "ps": "ته هر څه خرابوې۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "I could not hear my group when the room got loud.",
+                    "ps": "چې شور ډېر شو، د خپلې ډلې خبره مې وانه ورېده۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Name the event and its effect.",
+                "ps": "پېښه او اغېز یې ووایئ۔"
+              },
+              "explanation": {
+                "en": "Name the event and its effect.",
+                "ps": "پېښه او اغېز یې ووایئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "The shared plan did not work. What now?",
+                "ps": "ګډه لاره سمه نه شوه۔ اوس څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Review it and try an agreed change.",
+                    "ps": "پایله وګورئ او په سلا بدلون وازمویئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Keep the plan without a discussion.",
+                    "ps": "له خبرو پرته هماغه پلان وساتئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Checking helps you improve the plan.",
+                "ps": "د پایلې کتل د پلان په سمولو کې مرسته کوي۔"
+              },
+              "explanation": {
+                "en": "Checking helps you improve the plan.",
+                "ps": "د پایلې کتل د پلان په سمولو کې مرسته کوي۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Someone keeps threatening a classmate. What is a safe response?",
+                "ps": "یو کس همزولی بیا بیا ګواښي۔ خوندي کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Make the classmate solve it alone.",
+                    "ps": "همزولی یوازې پرېږدئ چې ستونزه هواره کړي۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Go to a safer place and tell a trusted adult.",
+                    "ps": "خوندي ځای ته لاړ شئ او باوري لوی کس خبر کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Repeated harm needs adult help.",
+                "ps": "پرله پسې زیان د لوی کس مرستې ته اړتیا لري۔"
+              },
+              "explanation": {
+                "en": "Repeated harm needs adult help.",
+                "ps": "پرله پسې زیان د لوی کس مرستې ته اړتیا لري۔"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Write a fictional disagreement at home, at school or in a public space. State what both people want.",
+          "ps": "په کور، سکول یا عام ځای کې یو خیالي اختلاف ولیکئ او د دواړو غوښتنې ووایئ۔"
+        },
+        {
+          "en": "Draw two possible feelings after a disagreement. Add a question to check each feeling.",
+          "ps": "له اختلاف وروسته دوه ممکن احساسات رسم کړئ۔ د هر احساس په اړه پوښتنه ولیکئ۔"
+        },
+        {
+          "en": "Rewrite a blaming sentence as a calm description of an event and its effect.",
+          "ps": "د ملامتولو جمله بدله کړئ چې پېښه او اغېز یې په نرمه ووایي۔"
+        },
+        {
+          "en": "List two fair options when your group has one map and two tasks.",
+          "ps": "چې ډلې سره یوه نقشه او دوه کارونه وي، دوه عادلانه لارې ولیکئ۔"
+        },
+        {
+          "en": "Role-play a home table-sharing problem with adult guidance. Each partner should finish speaking before the other responds.",
+          "ps": "د لوی کس په لارښوونه د ګډ مېز خیالي ستونزه تمثیل کړئ۔ هر ملګری دې خبره پوره کړي، بیا دې بل ځواب ورکړي۔"
+        },
+        {
+          "en": "Write a short check-in question after trying a shared plan. Explain when the plan should change.",
+          "ps": "د ګډ پلان له ازموینې وروسته یوه لنډه پوښتنه ولیکئ۔ ووایئ چې کله پلان بدلېدل غواړي۔"
+        },
+        {
+          "en": "Explain the difference between a one-time disagreement and someone repeatedly causing harm. Who can help?",
+          "ps": "یو وار اختلاف او بیا بیا ځورول سره بېل کړئ۔ څوک مرسته کولی شي؟"
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Listen → Try a plan → Check",
+          "ps": "واورئ، حل وازمویئ، پایله وګورئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 80\"><rect width=\"340\" height=\"80\" rx=\"9\" fill=\"#eff6f4\"/><g font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#213f39\"><rect x=\"7\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#cbe1ed\"/><text x=\"58\" y=\"34\" text-anchor=\"middle\">Listen</text><text x=\"58\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">واورئ</text><path d=\"M110 40h8l-4-4m4 4-4 4\" fill=\"none\" stroke=\"#285957\"/><rect x=\"118\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#cde4da\"/><text x=\"169\" y=\"34\" text-anchor=\"middle\">Try a plan</text><text x=\"169\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">حل وازمویئ</text><path d=\"M221 40h8l-4-4m4 4-4 4\" fill=\"none\" stroke=\"#285957\"/><rect x=\"229\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#f5dfbb\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\">Check</text><text x=\"280\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">پایله وګورئ</text></g></svg>"
+      }
+    },
+    {
+      "grade": 3,
+      "subject": "pakistan-studies",
+      "position": 8,
+      "state": "published",
+      "slug": "pakistan3-personal-community-safety",
+      "label": {
+        "en": "Personal and community safety",
+        "ps": "د ځان او ټولنې خونديتوب"
+      },
+      "description": {
+        "en": "Recognise a hazard, keep a safe distance and tell an adult who can help.",
+        "ps": "خطر وپېژنئ، خوندي واټن وساتئ او داسې لوی کس خبر کړئ چې مرسته کولی شي۔"
+      },
+      "objectives": [
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 1",
+          "label": {
+            "en": "Explain why personal safety matters.",
+            "ps": "ووایئ چې د ځان ساتنه ولې مهمه ده۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 2",
+          "label": {
+            "en": "Recognise hazards from appliances, sharp objects and fire.",
+            "ps": "د برقي شیانو، تېرو شیانو او اور خطر وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 3",
+          "label": {
+            "en": "Rehearse safe electrical choices using pictures with an adult.",
+            "ps": "له لوی کس سره په انځورونو کې خوندي برقي کارونه تمرین کړئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 4",
+          "label": {
+            "en": "Identify common hazards at home.",
+            "ps": "په کور کې عام خطرونه وپېژنئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 5",
+          "label": {
+            "en": "Show how to keep safe without handling a hazard.",
+            "ps": "وښيئ چې خطر له لمسولو پرته څنګه ځان ساتئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 6",
+          "label": {
+            "en": "Recognise common disasters and choose school-approved safety actions.",
+            "ps": "عام ناورینونه وپېژنئ او د سکول منلي خوندي کارونه وټاکئ۔"
+          }
+        },
+        {
+          "reference": "Punjab SNC 2020 General Knowledge Grade III p. 47 Safety 7",
+          "label": {
+            "en": "Tell a trusted parent, teacher or guardian about a worrying situation.",
+            "ps": "د اندېښنې خبره باوري مور، پلار، استاذ یا پالونکي ته ووایئ۔"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "notice-distance-and-tell",
+          "label": {
+            "en": "Safety at home and at school",
+            "ps": "په کور او سکول کې خونديتوب"
+          },
+          "body": {
+            "en": "Personal safety means noticing danger and taking a step that protects you. Look at a picture of a kitchen, a classroom or a street. A bare wire, damaged roof, broken glass, unattended scissors and open flame need different adult responses, but you can use the same first choices: keep away and tell an adult where the danger is. Do not touch a damaged cable, switch or appliance, especially with wet hands or near water. Use a paper picture to practise asking an adult before using a device. Do not practise with live plugs, blades or flames. For a picture of broken glass, point to a different route on the sheet. Let an adult make the area safe.",
+            "ps": "د ځان ساتنه دا ده چې خطر ووینئ او د ځان د ژغورلو ګام واخلئ۔ د پخلنځي، ټولګي یا کوڅې انځور وګورئ۔ لوڅ تار، خراب چت، ماته ښیښه، بې څارنې قیچي او بل اور لویان په بېلو طریقو سموي۔ ستاسو لومړی کار یو شان دی: لرې پاتې شئ او لوی کس ته د خطر ځای ووایئ۔ خراب تار، بټن یا برقي اله مه لمس کوئ، په تېره چې لاسونه مو لامده وي یا اوبه نږدې وي۔ په کاغذي انځور کې د وسیلې نه مخکې له لوی کس نه اجازه غوښتل تمرین کړئ۔ په اصلي پلګ، تېره اله او اور تمرین مه کوئ۔ چې ماته ښیښه په انځور کې وي، بل مسیر وښيئ۔ لوی کس ته د ځای د خوندي کولو کار پرېږدئ۔"
+          }
+        },
+        {
+          "id": "emergencies-and-help",
+          "label": {
+            "en": "Earthquake, flood and fire",
+            "ps": "زلزله، سېلاب او اور"
+          },
+          "body": {
+            "en": "Use only a school-approved drill led by an adult. If the ground shakes while you are indoors, drop down, protect your head and neck under sturdy cover if available, and hold on until shaking stops. Move afterwards as school staff direct. For flood water, keep away from streams, drains and flooded roads. Never enter the water to retrieve an object. For fire, alert the adult and follow the school evacuation route away from danger. Do not collect a bag or go back into a room. If a request, touch, action or secret makes you feel unsafe, tell a trusted parent, teacher or guardian. If the first adult cannot help, tell another trusted adult. You can practise the words with a fictional situation. No learner has to tell a personal story in class.",
+            "ps": "یوازې د سکول منلی تمرین د لوی کس په لارښوونه وکړئ۔ که په ودانۍ کې ځمکه وخوځېږي، ټیټ شئ، سر او غاړه مو خوندي کړئ، که ټینګ مېز وي لاندې یې پناه واخلئ او تر څو خوځېدل ودرېږي، ځان ورسره ونیسئ۔ له هغې وروسته د سکول د کارکوونکو په لارښوونه وخوځئ۔ د سېلاب پر وخت له ویالو، نالیو او اوبو ډکو لارو لرې اوسئ۔ د کوم شي راویستلو لپاره اوبو ته مه ننوځئ۔ د اور پر وخت لوی کس خبر کړئ او د سکول ټاکلې خوندي لار وکاروئ۔ کڅوړه مه راټولوئ او خونې ته بېرته مه ورځئ۔ که غوښتنه، لمس، چلند یا راز تاسو ناامنه کوي، باوري مور، پلار، استاذ یا پالونکی خبر کړئ۔ که لومړی کس مرسته ونه شي کولی، بل باوري لوی کس ته ووایئ۔ خبرې په خیالي حالت کې تمرین کړئ۔ هېڅ زده کوونکی اړ نه دی خپله شخصي کیسه په ټولګي کې وکړي۔"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "pakistan3-personal-community-safety-game",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Personal and community safety",
+            "ps": "د ځان او ټولنې خونديتوب"
+          },
+          "instructions": {
+            "en": "Read the fictional situation, choose a response and check the reason.",
+            "ps": "خیالي حالت ولولئ، ځواب وټاکئ او دلیل وګورئ۔"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "You see a bare wire by a door. What do you do first?",
+                "ps": "د وره سره لوڅ تار وینئ۔ لومړی څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Touch it to find out if it works.",
+                    "ps": "لاس وروړئ چې کار کوي که نه۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Keep away and tell an adult where it is.",
+                    "ps": "لرې اوسئ او لوی کس ته یې ځای ووایئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "An adult should deal with damaged wires.",
+                "ps": "د خراب تار کار لوی کس ته پرېږدئ۔"
+              },
+              "explanation": {
+                "en": "An adult should deal with damaged wires.",
+                "ps": "د خراب تار کار لوی کس ته پرېږدئ۔"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "The scissors are sharp and nobody is supervising. What is safe?",
+                "ps": "قیچي تېره ده او څارونکی نشته۔ خوندي کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Leave it and ask the adult.",
+                    "ps": "هغه همداسې پرېږدئ او له لوی کس نه پوښتنه وکړئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Practise with it by yourself.",
+                    "ps": "یوازې پرې تمرین وکړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Use pictures in class safety practice.",
+                "ps": "د خونديتوب په تمرین کې انځور وکاروئ۔"
+              },
+              "explanation": {
+                "en": "Use pictures in class safety practice.",
+                "ps": "د خونديتوب په تمرین کې انځور وکاروئ۔"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where should you go when your route crosses broken glass?",
+                "ps": "چې په لار کې ماته ښیښه وي، چېرته ځئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Walk through it to check it.",
+                    "ps": "پر ښیښه تېر شئ چې وګورئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Use another safe route and report the glass.",
+                    "ps": "بله خوندي لار واخلئ او د ښیښې خبر ورکړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Keep feet and hands away.",
+                "ps": "پښې او لاسونه ترې لرې وساتئ۔"
+              },
+              "explanation": {
+                "en": "Keep feet and hands away.",
+                "ps": "پښې او لاسونه ترې لرې وساتئ۔"
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "In an adult-led indoor earthquake drill, what helps protect you?",
+                "ps": "د لوی کس په کور دننه د زلزلې په تمرین کې څه مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Drop, cover your head and neck, and hold on.",
+                    "ps": "ټیټ شئ، سر او غاړه پټه کړئ او ځان ونیسئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Run towards the window.",
+                    "ps": "کړکۍ ته منډه کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Follow the approved drill.",
+                "ps": "منلی تمرین تعقیب کړئ۔"
+              },
+              "explanation": {
+                "en": "Follow the approved drill.",
+                "ps": "منلی تمرین تعقیب کړئ۔"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is a safe choice near a flooded road?",
+                "ps": "اوبو ډکې لارې ته نږدې خوندي کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Wade in to see how deep it is.",
+                    "ps": "اوبو ته ښکته شئ چې ژوروالی وګورئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Stay away and tell an adult.",
+                    "ps": "لرې اوسئ او لوی کس خبر کړئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "Never use your body to check flood water.",
+                "ps": "د سېلاب اوبه په ځان مه ازمویئ۔"
+              },
+              "explanation": {
+                "en": "Never use your body to check flood water.",
+                "ps": "د سېلاب اوبه په ځان مه ازمویئ۔"
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "The teacher leads a fire evacuation. What do you do with your bag?",
+                "ps": "استاذ د اور پر وخت د وتلو لار ښيي۔ خپله کڅوړه څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "Leave it and follow the teacher.",
+                    "ps": "کڅوړه پرېږدئ او په استاذ پسې لاړ شئ۔"
+                  }
+                },
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Go back inside to fetch it.",
+                    "ps": "د اخیستو لپاره بېرته خونې ته لاړ شئ۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "People come before objects.",
+                "ps": "خلک تر شیانو مهم دي۔"
+              },
+              "explanation": {
+                "en": "People come before objects.",
+                "ps": "خلک تر شیانو مهم دي۔"
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Someone asks you to keep an unsafe secret. Who should you tell?",
+                "ps": "یو کس غواړي چې ناامنه راز پټ وساتئ۔ چاته یې وایئ؟"
+              },
+              "choices": [
+                {
+                  "id": "other",
+                  "label": {
+                    "en": "Nobody, even if you feel unsafe.",
+                    "ps": "هېچا ته نه، که ناامنه احساس هم کوئ۔"
+                  }
+                },
+                {
+                  "id": "right",
+                  "label": {
+                    "en": "A trusted parent, teacher or guardian.",
+                    "ps": "باوري مور، پلار، استاذ یا پالونکي ته۔"
+                  }
+                }
+              ],
+              "answer": "right",
+              "hint": {
+                "en": "It is all right to ask another trusted adult too.",
+                "ps": "له بل باوري لوی کس نه هم مرسته غوښتلی شئ۔"
+              },
+              "explanation": {
+                "en": "It is all right to ask another trusted adult too.",
+                "ps": "له بل باوري لوی کس نه هم مرسته غوښتلی شئ۔"
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Circle the hazards in an imagined home picture: broken glass, a damaged roof, a bare wire and a notebook. Explain which item is ordinarily safe.",
+          "ps": "په خیالي کور کې ماته ښیښه، خراب چت، لوڅ تار او کتابچه وګورئ۔ خطرونه دایره کړئ او عادي خوندي شی وښيئ۔"
+        },
+        {
+          "en": "Draw an appliance on paper and write what to do if its cable looks damaged. Use no real appliance.",
+          "ps": "یوه برقي اله پر کاغذ رسم کړئ۔ ولیکئ چې که تار خراب ښکاري څه کوئ۔ اصلي اله مه کاروئ۔"
+        },
+        {
+          "en": "Mark a safe path around a pictured puddle near an electrical wire. Write the words you would say to a trusted adult.",
+          "ps": "د برقي تار سره د اوبو د ډنډ انځور ته خوندي لار وښيئ او لوی کس ته د خبر ټکي ولیکئ۔"
+        },
+        {
+          "en": "In a drawing only, place a label where an adult-led earthquake drill uses sturdy cover. Explain why you protect your head and neck.",
+          "ps": "یوازې په انځور کې هغه ټینګ ځای وښيئ چې د لوی کس د زلزلې په تمرین کې کارېږي۔ ووایئ چې سر او غاړه ولې ساتو۔"
+        },
+        {
+          "en": "Compare a flood scenario and a fire scenario. Write one thing to avoid in each. Use the school plan and do not practise near a hazard.",
+          "ps": "د سېلاب او اور حالت پرتله کړئ۔ په هر یوه کې د نه کولو یو کار ولیکئ۔ د سکول پلان وګورئ او خطر ته نږدې تمرین مه کوئ۔"
+        },
+        {
+          "en": "Write two fictional ways to ask for help when a request or secret feels unsafe. Do not include personal details.",
+          "ps": "چې غوښتنه یا راز ناامنه وي، د مرستې غوښتلو دوه خیالي لارې ولیکئ۔ شخصي معلومات مه لیکئ۔"
+        },
+        {
+          "en": "Make a notice for your classroom: notice, keep away and tell. Use a fictional hazard and ask an adult to check the wording.",
+          "ps": "د ټولګي لپاره خبرتیا جوړه کړئ: خطر وپېژنئ، لرې اوسئ او خبر ورکړئ۔ خیالي خطر وکاروئ او لوی کس ته یې وښيئ۔"
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Notice → Keep away → Tell an adult",
+          "ps": "خطر وپېژنئ، لرې اوسئ، لوی کس خبر کړئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 80\"><rect width=\"340\" height=\"80\" rx=\"9\" fill=\"#eff6f4\"/><g font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#213f39\"><rect x=\"7\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#f5dfbb\"/><text x=\"58\" y=\"34\" text-anchor=\"middle\">Notice</text><text x=\"58\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">خطر وپېژنئ</text><path d=\"M110 40h8l-4-4m4 4-4 4\" fill=\"none\" stroke=\"#285957\"/><rect x=\"118\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#cde4da\"/><text x=\"169\" y=\"34\" text-anchor=\"middle\">Keep away</text><text x=\"169\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">لرې اوسئ</text><path d=\"M221 40h8l-4-4m4 4-4 4\" fill=\"none\" stroke=\"#285957\"/><rect x=\"229\" y=\"10\" width=\"102\" height=\"60\" rx=\"8\" fill=\"#cbe1ed\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\">Tell an adult</text><text x=\"280\" y=\"55\" text-anchor=\"middle\" direction=\"rtl\" unicode-bidi=\"embed\">لوی کس خبر کړئ</text></g></svg>"
+      }
+    }
+  ]
+}
