@@ -373,6 +373,408 @@
           "ps": "داسې کار یاد کړئ چې د څو هېوادونو پر خلکو اغېز کوي. یوه شخصي او یوه ګډه د مرستې لاره بیان کړئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 2,
+      "slug": "diversity-tolerance-and-peace",
+      "state": "published",
+      "label": {
+        "en": "Diversity, tolerance and peace",
+        "ps": "بېلابېل خلک، زغم او سوله"
+      },
+      "description": {
+        "en": "Use different viewpoints to resolve disagreements fairly.",
+        "ps": "بېل نظرونه واورئ او اختلاف په انصاف حل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Diversity 1",
+          "label": {
+            "en": "Define diversity and identify different characteristics in a community.",
+            "ps": "بېلابېلوالی وپېژنئ او د خلکو بېلې ځانګړنې ومومئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Diversity 2",
+          "label": {
+            "en": "Explain how differences can help a community flourish.",
+            "ps": "ووایئ چې بېلابېل خلک له ټولنې سره څنګه مرسته کوي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Tolerance 1",
+          "label": {
+            "en": "Explain tolerance using an everyday example.",
+            "ps": "زغم په ورځنۍ بېلګه کې بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Tolerance 2",
+          "label": {
+            "en": "Explain how accepting social and cultural differences can support harmony.",
+            "ps": "ووایئ چې د خلکو د توپیرونو منل سوله څنګه ټینګوي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Tolerance 3",
+          "label": {
+            "en": "Identify causes of disagreements among peers, families and neighbours.",
+            "ps": "د ملګرو، کورنیو او ګاونډیانو د اختلاف علتونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Peace and conflict management 1",
+          "label": {
+            "en": "Distinguish peace from conflict.",
+            "ps": "سوله او شخړه سره بېلې کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Peace and conflict management 2",
+          "label": {
+            "en": "Explain how conduct can worsen a dispute or help restore peace.",
+            "ps": "ووایئ چې چلند شخړه څنګه زیاتوي یا سوله راولي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Peace and conflict management 3",
+          "label": {
+            "en": "Use discussion to resolve a disagreement.",
+            "ps": "په خبرو اختلاف حل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "different-voices",
+          "label": {
+            "en": "Different voices in a shared place",
+            "ps": "په ګډ ځای کې بېلې خبرې"
+          },
+          "body": {
+            "en": "A class is making a guide to its neighbourhood. One pupil knows which streets flood after rain. Another speaks two languages and can check whether both sets of captions are clear. A third asks the group to add a route without steps. Their knowledge and needs differ. Together those differences help the group produce a more useful map.\n\nDiversity means that people in a group have differences. They may use different languages, celebrate different occasions, have different abilities or know different things. A person can belong to more than one group. Asking someone what they prefer is more accurate than assuming that everyone who speaks the same language shares one preference.\n\nWork with a partner. Plan a classroom display that can be understood by visitors who read different languages. Name one way to ask families what would help, and explain why your plan benefits more visitors.",
+            "ps": "یو ټولګی د خپل ګاونډ لارښود جوړوي. یو زده کوونکی پوهېږي چې له باران وروسته په کومو کوڅو کې اوبه درېږي. بل په دوو ژبو خبرې کوي او ګوري چې په دواړو ژبو لیک روښانه دی که نه. درېیم وايي داسې لاره هم وښیئ چې زینې پکې نه وي. د دوی پوهه او اړتیاوې بېلې دي. په ګډه داسې نقشه جوړوي چې ډېرو خلکو ته ګټه رسوي.\n\nبېلابېلوالی دا دی چې په یوه ډله کې خلک یو شان نه وي. ژبې، دودونه، وړتیاوې او پوهه یې بېلې کېدای شي. یو کس له یوې نه په زیاتو ډلو کې راتلای شي. له چا پوښتنه وکړئ چې څه ورته ښه ښکاري. دا ګومان مه کوئ چې د یوې ژبې ټول خلک یو شان خوښه لري.\n\nله ملګري سره داسې ننداره جوړه کړئ چې د بېلو ژبو خلک پرې پوه شي. له کورنیو څنګه پوښتنه کوئ چې څه ورسره مرسته کوي؟ ووایئ چې ستاسې لاره ولې ډېرو خلکو ته ګټه رسوي."
+          }
+        },
+        {
+          "id": "find-the-cause",
+          "label": {
+            "en": "Find the cause before blaming people",
+            "ps": "له ملامتولو مخکې علت پیدا کړئ"
+          },
+          "body": {
+            "en": "Two families share a courtyard. One plans a gathering at dusk. The other needs a quiet hour for a child to study. A message saying “Use it later” did not give a time. The issue may be unclear communication and overlapping needs. It is unfair to blame either family's language, customs or character for the dispute.\n\nTolerance means respecting another person's right to be different, even when you do not share their preference. It does not require accepting bullying or being silent about a safety problem. When you feel unsafe, get help from a trusted adult.\n\nUnderline the facts in the courtyard example. Write one missing fact to ask for. Then choose a disagreement at school or among neighbours. Explain whether it began with an unclear message, unfair turn-taking, limited space or another cause. Give a reason.",
+            "ps": "دوه کورنۍ یوه ګډه انګړ کاروي. یوه ماښام غونډه کوي. بلې ته یو غلی ساعت پکار دی چې ماشوم یې سبق ووايي. په پیغام کې لیکلي وو چې وروسته یې وکاروئ، خو وخت پکې نه و. کېدای شي خبره روښانه نه وه او دواړو ته په یوه وخت ځای پکار و. د شخړې پړه د کورنۍ پر ژبه، دود یا خوی مه اچوئ.\n\nزغم دا دی چې د بل چا توپیر ومنئ، که څه هم خوښه مو یوه نه وي. زغم دا نه دی چې ځورول ومنئ یا د خطر خبره پټه کړئ. که ځان خوندي نه احساسوئ، له باوري مشر نه مرسته وغواړئ.\n\nپه بېلګه کې رښتینې خبرې په نښه کړئ. یوه خبره ولیکئ چې پوښتنه یې کوئ. بیا په ښوونځي یا ګاونډ کې بل اختلاف وټاکئ. ووایئ چې علت یې ناڅرګند پیغام، نابرابر وار، لږ ځای یا بل څه و. دلیل ورکړئ."
+          }
+        },
+        {
+          "id": "resolve-together",
+          "label": {
+            "en": "Use a fair discussion to make peace",
+            "ps": "په منصفانه خبرو سوله وکړئ"
+          },
+          "body": {
+            "en": "Conflict happens when needs or views clash. Peace means that people can live and work together safely and respectfully while still having differences. A quiet room can hide an unresolved dispute. To resolve the courtyard example, ask both sides what they need, agree on the facts and compare two workable options. They could share separate time slots or choose another safe place for the gathering. Record the agreed plan and check after a week whether it worked.\n\nA helpful attitude listens and keeps the focus on the problem. Mocking the other side makes disagreement harder to solve. When people cannot reach an agreement, a trusted adult can help both sides be heard.\n\nWith a partner, practise the courtyard conversation. Take turns stating the need of each family. Offer two options, choose one and state how you would check if it is fair. Then try the same method for groups who both want the classroom reading corner.",
+            "ps": "شخړه هغه وخت پیدا کېږي چې اړتیاوې یا نظرونه سره ټکر وکړي. په سوله کې خلک له توپیرونو سره هم په امن او درناوي ګډ ژوند او کار کولای شي. که کوټه غلې وي، کېدای شي اختلاف لا هم حل شوی نه وي. د انګړ لپاره دواړه خواوې وپوښتئ چې څه پکار دي. پر څرګندو خبرو سلا شئ او دوې عملي لارې وګورئ. وختونه سره وېشلای شئ یا د غونډې لپاره بل خوندي ځای موندلای شئ. منل شوې لاره ولیکئ او یوه اوونۍ وروسته یې وګورئ.\n\nښه چلند دا دی چې غوږ ونیسئ او د ستونزې خبره وکړئ. ملنډې شخړه زیاتوي. که سلا ونه شي، باوري مشر دواړو خواوو ته د خبرو وار ورکولای شي.\n\nله ملګري سره د انګړ خبرې تمرین کړئ. هر کس دې د یوې کورنۍ اړتیا ووایي. دوې لارې ووایئ، یوه غوره کړئ او ووایئ چې انصاف یې څنګه ګورئ. بیا دا طریقه د هغو ډلو لپاره وکاروئ چې دواړه د ټولګي د لوست ځای غواړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "choose-a-fair-response",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choose a fair response",
+            "ps": "د انصاف ځواب وټاکئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which choice uses diversity to improve a school guide?",
+                "ps": "کومه لاره د ښوونځي لارښود د خلکو له توپیرونو ښه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask pupils with different experiences to review the route",
+                    "ps": "له بېلابېلو زده کوونکو وغواړئ چې لاره وګوري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ask only the first person to arrive",
+                    "ps": "یوازې لومړی راغلی کس وپوښتئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Assume every visitor uses the same route",
+                    "ps": "ګومان وکړئ چې ټول پر یوه لاره ځي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which statement describes tolerance?",
+                "ps": "کومه خبره زغم ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everybody must like the same things",
+                    "ps": "د ټولو خوښه باید یوه وي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "I can respect a classmate whose customs differ from mine",
+                    "ps": "زه د بېل دود لرونکي ملګري درناوی کولای شم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A hurtful joke should never be reported",
+                    "ps": "د ځوروونکې ملنډې خبره مه کوئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What should the two courtyard families find out first?",
+                "ps": "د انګړ دواړه کورنۍ لومړی څه معلوم کړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Which family is louder",
+                    "ps": "د کومې کورنۍ غږ لوړ دی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Who has lived there longer",
+                    "ps": "څوک له ډېر وخته هلته اوسېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "When each family needs the courtyard",
+                    "ps": "هرې کورنۍ ته انګړ څه وخت پکار دی"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which attitude can prevent a disagreement growing?",
+                "ps": "کوم چلند اختلاف له زیاتېدو ساتي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Listen and restate the concern fairly",
+                    "ps": "غوږ ونیسئ او د بل اندېښنه سمه ووایئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mock the other person's suggestion",
+                    "ps": "د بل پر وړاندیز ملنډې ووهئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Guess what the other person means",
+                    "ps": "اټکل وکړئ چې بل څه وایي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which example shows peace with differences?",
+                "ps": "کومه بېلګه له توپیرونو سره سوله ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone keeps silent although someone is bullied",
+                    "ps": "ټول غلي دي، خو یو کس ځورول کېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Groups agree on different times and use the courtyard safely",
+                    "ps": "ډلې پر بېلو وختونو سلا کېږي او انګړ په امن کاروي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One group locks the courtyard so no one can enter",
+                    "ps": "یوه ډله انګړ بندوي چې هېڅوک ورننوځي نه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A discussion stays unsafe. What is the best next step?",
+                "ps": "که خبرې خوندي نه وي، بل ښه ګام څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Continue alone without help",
+                    "ps": "بې مرستې یوازې ادامه ورکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Post a recording to embarrass the other group",
+                    "ps": "ثبت خپور کړئ چې بله ډله وشرموئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Seek help from a trusted adult",
+                    "ps": "له باوري مشر نه مرسته وغواړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "How can the groups test their solution after a week?",
+                "ps": "ډلې یوه اوونۍ وروسته خپله لاره څنګه ازمویي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask both groups whether the agreed times met their needs",
+                    "ps": "دواړه ډلې وپوښتئ چې ټاکلي وختونه یې پکار راغلل که نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Count only which side spoke most",
+                    "ps": "یوازې حساب کړئ چې چا ډېرې خبرې وکړې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Replace the plan without asking anyone",
+                    "ps": "له پوښتنې پرته لاره بدله کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check what each person needs before choosing.",
+                "ps": "له ټاکلو مخکې وګورئ چې هر کس ته څه پکار دي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Two speech paths meet at a shared plan.",
+          "ps": "د خبرو دوې لارې په ګډ پلان کې سره یو ځای کېږي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><path d=\"M22 22h104v52H70L48 92V74H22z\" fill=\"#bfdfd6\" stroke=\"#285b4c\" stroke-width=\"3\"/><path d=\"M234 22h104v52h-26v18l-22-18h-56z\" fill=\"#f6dfb0\" stroke=\"#795631\" stroke-width=\"3\"/><path d=\"M127 53q30 0 42 42m64-42q-30 0-42 42\" fill=\"none\" stroke=\"#285b4c\" stroke-width=\"3\"/><rect x=\"137\" y=\"92\" width=\"86\" height=\"30\" rx=\"8\" fill=\"#36715e\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw two learners with different knowledge contributing to a class guide. Explain how both help.",
+          "ps": "د ټولګي په لارښود کې د دوو بېلې پوهې لرونکو زده کوونکو مرسته رسم کړئ. د دواړو ګټه ووایئ."
+        },
+        {
+          "en": "Write one fair question to learn about another family's celebration. Explain why guessing could mislead.",
+          "ps": "د بلې کورنۍ د خوشحالۍ په اړه یوه سمه پوښتنه ولیکئ. اټکل ولې غلطېدای شي؟"
+        },
+        {
+          "en": "Make a table with two courtyard facts and two details still needed.",
+          "ps": "د انګړ دوه څرګندې خبرې او دوه پاتې پوښتنې په جدول کې ولیکئ."
+        },
+        {
+          "en": "Show how a calm response and a mocking response lead to different outcomes.",
+          "ps": "وښیئ چې ارام ځواب او ملنډې څنګه بېلې پایلې ورکوي."
+        },
+        {
+          "en": "Plan two ways to share one set of drawing tools. Compare their fairness.",
+          "ps": "د انځور وسایلو د شریکولو دوې لارې ولیکئ او انصاف یې پرتله کړئ."
+        },
+        {
+          "en": "Practise a discussion with a partner. Write what each side needed and the final agreement.",
+          "ps": "له ملګري سره خبرې تمرین کړئ. د دواړو اړتیاوې او وروستۍ سلا ولیکئ."
+        },
+        {
+          "en": "Describe a peaceful classroom that still has differences. Explain one way to check pupils feel safe.",
+          "ps": "یو سوله ییز ټولګی بیان کړئ چې ماشومان پکې بېل نظرونه لري. څنګه ګورئ چې ځان خوندي ګڼي؟"
+        }
+      ]
     }
   ]
 }
