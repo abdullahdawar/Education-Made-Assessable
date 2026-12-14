@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 test.use({ channel: "chrome", viewport: { width: 375, height: 740 } });
 test("offline reload and second lesson", async ({ page, context }) => {
-  await page.goto("http://127.0.0.1:5293");
+  await page.goto("http://127.0.0.1:5393/?demo=1");
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
   await context.setOffline(true);
   await page.reload();
@@ -13,7 +13,7 @@ test("offline reload and second lesson", async ({ page, context }) => {
   await expect(page.getByText("2 saved locally")).toBeVisible();
   await page.close();
   const next = await context.newPage();
-  await next.goto("http://127.0.0.1:5293");
+  await next.goto("http://127.0.0.1:5393/?demo=1");
   await next.getByRole("button", { name: /2. Number/ }).click();
   await next.getByRole("button", { name: "16", exact: true }).click();
   await expect(next.getByText("3 saved locally")).toBeVisible();
@@ -30,7 +30,7 @@ test("cold start with network disabled", async ({ playwright }, info) => {
       offline,
       headless: true,
     });
-  const origin = "http://127.0.0.1:5293/";
+  const origin = "http://127.0.0.1:5393/?demo=1";
   const first = await start(false);
   try {
     const p = await first.newPage();

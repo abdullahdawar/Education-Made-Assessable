@@ -1,0 +1,221 @@
+import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
+import type { API } from "./client.ts";
+type File = {
+  path: string;
+  sha256: string;
+  mime: string;
+  bytes: number;
+  rightsExpiry: number;
+};
+type Manifest = {
+  schema: number;
+  keyId: string;
+  locale: string;
+  revision: number;
+  course: string;
+  minimumReader: number;
+  baseDigest?: string;
+  files: File[];
+  units: { id: string; forms: { id: string; version: number }[] }[];
+};
+const digest = /^[a-f0-9]{64}$/;
+const slug = /^[a-z0-9][a-z0-9_-]{0,79}$/;
+const text = (value: unknown) => typeof value === "string" && value.length > 0;
+const natural = (v: number) => Number.isSafeInteger(v) && v > 0;
+function json(bytes: Uint8Array) {
+  const raw = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  // The pilot packer emits compact JSON. Parse twice to catch duplicate keys
+  // without treating escaped text or punctuation inside strings as structure.
+  const keys: Set<string>[] = [];
+  for (const m of raw.matchAll(/"(?:[^"\\]|\\.)*"\s*:?|[{}]/g)) {
+    if (m[0] === "{") keys.push(new Set());
+    else if (m[0] === "}") keys.pop();
+    else if (m[0].endsWith(":")) {
+      const key = JSON.parse(m[0].slice(0, -1));
+      const obj = keys.at(-1)!;
+      ensure(
+        !obj.has(key) &&
+          !["__proto__", "prototype", "constructor"].includes(key),
+      );
+      obj.add(key);
+    }
+  }
+  return JSON.parse(raw);
+}
+export async function verify(
+  bytes: Uint8Array<ArrayBuffer>,
+  sig: string,
+  pin: string,
+  course: string,
+  base?: string,
+): Promise<Manifest> {
+  const key = await crypto.subtle.importKey("raw", dec(pin), "Ed25519", false, [
+    "verify",
+  ]);
+  ensure(
+    bytes.length <= 4 * 1024 * 1024 &&
+      (await crypto.subtle.verify("Ed25519", key, dec(sig), bytes)),
+  );
+  const m: Manifest = json(bytes);
+  ensure(
+    m.course === course &&
+      m.schema === 1 &&
+      m.minimumReader === 1 &&
+      m.keyId === "pilot" &&
+      text(m.locale) &&
+      natural(m.revision) &&
+      (!("baseDigest" in m) || (base && m.baseDigest === base)),
+  );
+  ensure(
+    m.units.length &&
+      m.files.length &&
+      new Set(m.files.map((f) => f.path)).size === m.files.length,
+  );
+  let size = 0;
+  for (const f of m.files) {
+    ensure(
+      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt)$/.test(
+        f.path,
+      ) &&
+        digest.test(f.sha256) &&
+        natural(f.bytes) &&
+        natural(f.rightsExpiry) &&
+        f.rightsExpiry >= Date.now() / 1000 + 180 * 86400,
+    );
+    ensure(
+      ["application/json", "image/png", "image/jpeg", "text/plain"].includes(
+        f.mime,
+      ),
+    );
+    size += f.bytes;
+  }
+  ensure(size <= 8 * 1024 * 1024);
+  return m;
+}
+export function validate(c: Course, m: Manifest) {
+  ensure(
+    c.course === m.course &&
+      c.revision === m.revision &&
+      text(c.title) &&
+      c.units.length === m.units.length &&
+      new Set(c.units.map((u) => u.id)).size === c.units.length,
+  );
+  c.units.forEach((u, i) => {
+    const ref = m.units[i];
+    ensure(
+      slug.test(u.id) &&
+        u.id === ref.id &&
+        text(u.lesson) &&
+        text(u.title) &&
+        text(u.challenge) &&
+        natural(u.target) &&
+        u.target <= 20,
+    );
+    ensure(
+      u.forms.length >= 2 &&
+        u.forms.length === ref.forms.length &&
+        new Set(u.forms.map((f) => f.id)).size === u.forms.length,
+    );
+    u.forms.forEach((f, j) => {
+      const spec = ref.forms[j];
+      ensure(
+        spec.id === f.id &&
+          slug.test(f.id) &&
+          natural(spec.version) &&
+          spec.version === (f.version ?? 1) &&
+          text(f.question) &&
+          f.choices.length >= 2 &&
+          f.choices.every(text) &&
+          new Set(f.choices).size === f.choices.length &&
+          f.choices.includes(f.correct),
+      );
+    });
+    if (u.illustration)
+      ensure(
+        m.files.some(
+          (f) => f.path === u.illustration && f.mime.startsWith("image/"),
+        ),
+      );
+    if (u.notes)
+      ensure(
+        m.files.some((f) => f.path === u.notes && f.mime === "text/plain"),
+      );
+    for (const item of Object.values(u.translations ?? {}))
+      ensure(text(item.lesson) && text(item.title));
+    if (u.activity)
+      ensure(
+        u.activity.type === "sequence" &&
+          u.activity.items.length <= 30 &&
+          u.activity.items.every(text),
+      );
+  });
+}
+export async function update(v: Vault, api: API, course: string, pin: string) {
+  ensure(/^g[1-6]-[a-z-]+$/.test(course));
+  const old = v.state.courses[course]?.at(-1);
+  const path = "courses/" + course + "/manifest";
+  const res = await api(path + (old ? "?base=" + old.digest : ""));
+  const raw = new Uint8Array(await res.arrayBuffer());
+  const m = await verify(
+    raw,
+    res.headers.get("X-Manifest-Signature") ?? "",
+    pin,
+    course,
+    old?.digest,
+  );
+  const full = res.headers.get("X-Full-Digest") ?? "";
+  ensure(digest.test(full) && (m.baseDigest || full === (await hash(raw))));
+  if (old && m.revision === old.data.revision) {
+    ensure(old.digest === full);
+    return;
+  }
+  ensure(!old || m.revision > old.data.revision);
+  const files: Record<string, string> = {};
+  for (const f of m.files) {
+    let bytes = dec(v.state.chunks[f.sha256] ?? "");
+    if (old?.files[f.path] && (await hash(dec(old.files[f.path]))) === f.sha256)
+      bytes = dec(old.files[f.path]);
+    while (bytes.length < f.bytes) {
+      const start = bytes.length,
+        end = Math.min(start + 65536, f.bytes) - 1;
+      const r = await api("blobs/" + f.sha256, undefined, {
+        Range: "bytes=" + start + "-" + end,
+      });
+      ensure(
+        r.status === 206 &&
+          r.headers.get("Content-Range") ===
+            "bytes " + start + "-" + end + "/" + f.bytes,
+      );
+      const part = new Uint8Array(await r.arrayBuffer());
+      ensure(part.length === end - start + 1);
+      const combined = new Uint8Array(end + 1);
+      combined.set(bytes);
+      combined.set(part, start);
+      bytes = combined;
+      if (bytes.length < f.bytes)
+        await v.edit((d) => {
+          d.chunks[f.sha256] = enc(bytes);
+        });
+    }
+    if (bytes.length !== f.bytes || (await hash(bytes)) !== f.sha256) {
+      await v.edit((d) => {
+        delete d.chunks[f.sha256];
+      });
+      throw Error("Integrity failure");
+    }
+    files[f.path] = enc(bytes);
+  }
+  ensure(
+    m.files.some(
+      (f) => f.path === "course.json" && f.mime === "application/json",
+    ),
+  );
+  const data: Course = json(dec(files["course.json"]));
+  validate(data, m);
+  await v.edit((d) => {
+    const previous = (d.courses[course] ??= []);
+    ensure((previous.at(-1)?.data.revision ?? 0) < m.revision);
+    previous.push({ data, digest: full, files });
+    for (const f of m.files) delete d.chunks[f.sha256];
+  });
+}

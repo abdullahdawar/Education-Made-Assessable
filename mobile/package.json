@@ -5,9 +5,10 @@
   "scripts": {
     "build": "tsc --noEmit && vite build",
     "test": "node --experimental-strip-types --test tests/*.mjs",
-    "dev": "vite --host 127.0.0.1 --port 5293 --strictPort"
+    "dev": "vite --host 127.0.0.1 --port 5393 --strictPort"
   },
   "dependencies": {
+    "@aparajita/capacitor-secure-storage": "^8.0.1",
     "@capacitor-community/sqlite": "^8.1.1",
     "@capacitor/android": "^8.7.1",
     "@capacitor/cli": "^8.7.1",
@@ -24,7 +25,9 @@
     "vite": "^7.3.8"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.0",
+    "oxlint": "^1.98.0",
     "vite-plugin-pwa": "^2.0.0"
   }
 }
