@@ -7,6 +7,9 @@ import { browserStore, sqlStore } from "./store.ts";
 import { install } from "./service.ts";
 import { pack } from "./course.ts";
 import "./style.css";
+import { Portal } from "./Portal.tsx";
+import { dec, type Course, type Locale } from "./vault.ts";
+import { Narrator } from "./Narrator.tsx";
 async function open() {
   if (!Capacitor.isNativePlatform()) return browserStore();
   const manager = new SQLiteConnection(CapacitorSQLite);
@@ -20,29 +23,30 @@ async function open() {
   await db.open();
   return sqlStore(db);
 }
-function Practice({ app }: { app: Awaited<ReturnType<typeof install>> }) {
+export function Practice({
+  app,
+  lang = "en",
+  files = {},
+}: {
+  app: {
+    course: Course;
+    pending: unknown[];
+    completed: Set<string>[];
+    unlocked: (i: number) => boolean;
+    submit: (unit: string, form: string, choice: string) => Promise<number>;
+  };
+  lang?: Locale;
+  files?: Record<string, string>;
+}) {
   const [index, select] = useState(0),
     [count, set] = useState(0),
     [spread, move] = useState(false),
     [feedback, report] = useState(""),
     [busy, saving] = useState(false),
-    [audio, message] = useState("");
+    [steps, step] = useState(0);
   const unit = app.course.units[index];
-  function listen() {
-    const synth = window.speechSynthesis;
-    const voice = synth
-      ?.getVoices()
-      .find((v) => v.localService && /^en/i.test(v.lang));
-    if (!voice)
-      return message("Install a local English voice to listen offline.");
-    synth.cancel();
-    const speech = new SpeechSynthesisUtterance(unit.lesson);
-    speech.voice = voice;
-    speech.onerror = () =>
-      message("Playback unavailable. Check your local voice.");
-    message("");
-    synth.speak(speech);
-  }
+  const local = unit.translations?.[lang] ?? unit;
+  const items = unit.activity?.items;
   return (
     <main>
       <header>
@@ -58,43 +62,83 @@ function Practice({ app }: { app: Awaited<ReturnType<typeof install>> }) {
             onClick={() => {
               window.speechSynthesis?.cancel();
               select(i);
+              step(0);
               set(0);
               move(false);
               report("");
-              message("");
             }}
           >
-            {i + 1}. {u.title} {app.unlocked(i) ? "" : "🔒"}
+            {i + 1}. {u.translations?.[lang]?.title ?? u.title}{" "}
+            {app.unlocked(i) ? "" : "🔒"}
           </button>
         ))}
       </nav>
       <section>
-        <h1>{unit.title}</h1>
-        <p>{unit.lesson}</p>
-        <button onClick={listen}>▶ Listen</button>{" "}
-        <button onClick={() => window.speechSynthesis?.cancel()}>Stop</button>
-        <small role="status">{audio}</small>
+        <h1>{local.title}</h1>
+        <p>{local.lesson}</p>
+        <Narrator
+          key={unit.id + lang}
+          lang={local === unit ? "en" : lang}
+          lesson={local.lesson}
+        />
+        {unit.illustration && (
+          <img
+            alt={local.title}
+            src={
+              "data:image/" +
+              (unit.illustration.endsWith(".png") ? "png" : "jpeg") +
+              ";base64," +
+              files[unit.illustration].replaceAll("-", "+").replaceAll("_", "/")
+            }
+          />
+        )}
+        {unit.notes && (
+          <details>
+            <summary>Lesson notes</summary>
+            {new TextDecoder().decode(dec(files[unit.notes]))}
+          </details>
+        )}
         <h2>Try it</h2>
-        {unit.challenge}
-        <div
-          className={spread ? "dots spread" : "dots"}
-          aria-label={count + " dots"}
-        >
-          {Array.from({ length: count }, (_, i) => (
-            <i key={i} />
-          ))}
-        </div>
-        <button disabled={!count} onClick={() => set(count - 1)}>
-          − Remove
-        </button>{" "}
-        <button disabled={count === 20} onClick={() => set(count + 1)}>
-          + Add
-        </button>{" "}
-        <button onClick={() => move(!spread)}>Move dots</button>
-        <p aria-live="polite">
-          {count} {count === 1 ? "dot" : "dots"}{" "}
-          {count === unit.target ? "· You made it!" : ""}
-        </p>
+        {items ? (
+          <div>
+            {unit.challenge}
+            <p>{items.slice(0, steps).join(" → ")}</p>
+            {[...items].reverse().map((item, i) => (
+              <button
+                key={i}
+                onClick={() => step(items[steps] === item ? steps + 1 : 0)}
+              >
+                {item}
+              </button>
+            ))}
+            {steps === items.length && "Well done!"}
+          </div>
+        ) : (
+          <>
+            {" "}
+            {unit.challenge}
+            <div
+              className={spread ? "dots spread" : "dots"}
+          role="img"
+              aria-label={count + " dots"}
+            >
+              {Array.from({ length: count }, (_, i) => (
+                <i key={i} />
+              ))}
+            </div>
+            <button disabled={!count} onClick={() => set(count - 1)}>
+              − Remove
+            </button>{" "}
+            <button disabled={count === 20} onClick={() => set(count + 1)}>
+              + Add
+            </button>{" "}
+            <button onClick={() => move(!spread)}>Move dots</button>
+            <p aria-live="polite">
+              {count} {count === 1 ? "dot" : "dots"}{" "}
+              {count === unit.target ? "· You made it!" : ""}
+            </p>
+          </>
+        )}
       </section>
       <section>
         <h2>Practice · {app.completed[index].size}/2</h2>
@@ -138,17 +182,19 @@ function Practice({ app }: { app: Awaited<ReturnType<typeof install>> }) {
 }
 const root = createRoot(document.getElementById("root")!);
 window.speechSynthesis?.getVoices();
-open()
-  .then((store) => install(store, pack))
-  .then((app) => root.render(<Practice app={app} />))
-  .catch(() =>
-    root.render(
-      <p>
-        Cannot open local practice. Keep your app data and check available
-        storage.
-      </p>,
-    ),
-  );
+if (new URLSearchParams(location.search).has("demo"))
+  open()
+    .then((store) => install(store, pack))
+    .then((app) => root.render(<Practice app={app} />))
+    .catch(() =>
+      root.render(
+        <p>
+          Cannot open local practice. Keep your app data and check available
+          storage.
+        </p>,
+      ),
+    );
+else root.render(<Portal />);
 if (
   !Capacitor.isNativePlatform() &&
   "serviceWorker" in navigator &&

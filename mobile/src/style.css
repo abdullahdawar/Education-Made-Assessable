@@ -82,3 +82,37 @@ small {
 h2 {
   margin-top: 18px;
 }
+input,
+select {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #597775;
+  border-radius: 10px;
+  background: white;
+  color: #153c40;
+}
+input,
+label,
+summary {
+  display: block;
+  margin: 10px 0;
+}
+summary {
+  cursor: pointer;
+  text-decoration: underline;
+}
+img,
+audio {
+  max-width: 100%;
+}
+fieldset {
+  min-width: 0;
+}
+body {
+  overflow-wrap: anywhere;
+}
+main + main {
+  padding-top: 0;
+}

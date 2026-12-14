@@ -1,0 +1,299 @@
+import { useEffect, useMemo, useState } from "react";
+import { vault, type Vault, type Locale } from "./vault.ts";
+import { client, enroll, HTTPError } from "./client.ts";
+import { credits, engine, submit } from "./sync.ts";
+import { update } from "./packages.ts";
+import { Practice } from "./main.tsx";
+
+const subjects = [
+  "mathematics",
+  "english",
+  "science",
+  "urdu",
+  "pakistan-studies",
+  "islamiyat",
+  "computer-science",
+];
+export function Portal() {
+  const [profile, set] = useState<Vault>(),
+    [notice, say] = useState(""),
+    [busy, wait] = useState(false);
+  if (profile) return <Library v={profile} />;
+  return (
+    <main>
+      <header>EMA / Offline learning</header>
+      <section>
+        <h1>Open a profile</h1>
+        <form
+          onSubmit={async (e) => {
+            e.preventDefault();
+            wait(true);
+            const data = new FormData(e.currentTarget);
+            const code = String(data.get("invite")).trim();
+            try {
+              set(
+                await vault(
+                  String(data.get("alias")),
+                  String(data.get("pass")),
+                  code ? () => enroll(code) : undefined,
+                ),
+              );
+            } catch {
+              say(
+                "Unable to open profile. Check your local name and passphrase. New profiles need a fresh invitation and internet access.",
+              );
+            } finally {
+              wait(false);
+            }
+          }}
+        >
+          <label>
+            Local profile name
+            <input name="alias" required autoComplete="username" />
+          </label>
+          <label>
+            Passphrase · 12 or more characters
+            <input
+              name="pass"
+              required
+              type="password"
+              minLength={12}
+              autoComplete="current-password"
+            />
+          </label>
+          <label>
+            Invitation for a new profile only
+            <input type="password" name="invite" autoComplete="off" />
+          </label>
+          <button disabled={busy}>Open profile</button>
+        </form>
+        <p role="status">{notice}</p>
+        <small>
+          Leave invitation blank to open a saved profile offline. Keep your
+          passphrase safe. We cannot reset it.
+        </small>
+      </section>
+    </main>
+  );
+}
+function Library({ v }: { v: Vault }) {
+  const [grade, G] = useState(1),
+    [subject, S] = useState(subjects[0]),
+    [lang, L] = useState<Locale>("en"),
+    [notice, say] = useState(""),
+    [busy, wait] = useState(false),
+    [, tick] = useState(0);
+  const auth = useMemo(() => client(v), [v]),
+    sync = useMemo(() => engine(v, auth.api), [v, auth]);
+  const id = "g" + grade + "-" + subject;
+  const state = v.state,
+    r = state.courses[id]?.at(-1),
+    course = r?.data;
+  const pending = state.history.filter((h) => h.status === "pending");
+  async function act(fn: () => Promise<void>, done: string) {
+    wait(true);
+    try {
+      await fn();
+      say(done);
+    } catch (e) {
+      say(
+        e instanceof HTTPError
+          ? "Server response " + e.status + ". Check your device authorization."
+          : "Operation incomplete. Saved work remains available.",
+      );
+    } finally {
+      wait(false);
+      tick((i) => i + 1);
+    }
+  }
+  useEffect(() => {
+    function attempt() {
+      if (navigator.onLine && v.state.session.accessToken && !busy)
+        void act(sync, "Synchronized");
+    }
+    const delay = Math.max(1000, Math.min(900000, state.retry - Date.now()));
+    const timer =
+      !busy && (pending.length || state.attempts)
+        ? setTimeout(attempt, delay)
+        : undefined;
+    window.addEventListener("online", attempt);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("online", attempt);
+    };
+  }, [busy, state, sync]);
+  const completed = course ? credits(state, course) : [];
+  return (
+    <div>
+      <main>
+        <header>
+          EMA / My library{" "}
+          <button onClick={() => location.reload()}>Lock</button>
+        </header>
+        <section>
+          <h1>My courses</h1>
+          <label>
+            Grade{" "}
+            <select
+              value={grade}
+              onChange={(e) => {
+                G(Number(e.target.value));
+                S(subjects[0]);
+              }}
+            >
+              {[1, 2, 3, 4, 5, 6].map((g) => (
+                <option key={g}>{g}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Subject{" "}
+            <select value={subject} onChange={(e) => S(e.target.value)}>
+              {subjects.slice(0, grade < 4 ? 6 : 7).map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Lesson language{" "}
+            <select value={lang} onChange={(e) => L(e.target.value as Locale)}>
+              <option value="en">English</option>
+              <option value="ps">پښتو</option>
+              <option value="ur">اردو</option>
+            </select>
+          </label>
+          <p>
+            {course ? "Installed revision " + course.revision : "Not installed"}{" "}
+            · {pending.length} pending ·{" "}
+            {
+              state.history.filter((h) =>
+                ["accepted", "duplicate"].includes(h.status),
+              ).length
+            }{" "}
+            confirmed
+          </p>
+          <small>Online actions · practice only</small>
+          <button
+            disabled={busy}
+            onClick={() =>
+              act(
+                () => update(v, auth.api, id, import.meta.env.VITE_EMA_PIN),
+                "Package verified",
+              )
+            }
+          >
+            {course ? "Check for updates" : "Download course"}
+          </button>
+          <button disabled={busy} onClick={() => act(sync, "Synchronized")}>
+            Sync now
+          </button>
+          <p role="status">{busy ? "Working…" : notice}</p>
+          <details>
+            <summary>Practice history ({state.history.length})</summary>
+            {state.history
+              .slice()
+              .reverse()
+              .map((h) => (
+                <p key={h.event.id}>
+                  {h.event.course} · {h.event.unit} / {h.event.form} · v
+                  {h.event.version} · {h.status} · {h.score}/1
+                </p>
+              ))}
+          </details>
+          <details>
+            <summary>Recovery and device</summary>
+            <button
+              disabled={busy}
+              onClick={() =>
+                act(async () => {
+                  const pass = prompt("Backup passphrase (12+ characters)");
+                  if (!pass) return;
+                  const a = document.createElement("a");
+                  a.href = URL.createObjectURL(
+                    new Blob([await v.backup(pass)]),
+                  );
+                  a.download = "ema-history.enc";
+                  a.click();
+                  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+                }, "Backup requested")
+              }
+            >
+              Export encrypted history
+            </button>
+            <label>
+              Restore history
+              <input
+                disabled={busy}
+                type="file"
+                onChange={(e) => {
+                  const f = e.target.files?.[0];
+                  if (f)
+                    void act(
+                      async () =>
+                        v.restore(
+                          prompt("Backup passphrase") ?? "",
+                          await f.text(),
+                        ),
+                      "History restored",
+                    );
+                }}
+              />
+            </label>
+            <button
+              disabled={busy}
+              onClick={() =>
+                act(
+                  () =>
+                    auth.recover(
+                      prompt("Fresh invitation for the same learner") ?? "",
+                    ),
+                  "Reconnected",
+                )
+              }
+            >
+              Reconnect with invitation
+            </button>
+            <button
+              disabled={busy}
+              onClick={() => {
+                if (confirm("Revoke online access for this device?"))
+                  void act(auth.revoke, "Revoked");
+              }}
+            >
+              Revoke device
+            </button>
+          </details>
+        </section>
+      </main>
+      {course && (
+        <div dir={lang === "en" ? "ltr" : "rtl"} lang={lang}>
+          <Practice
+            key={id + course.revision + lang}
+            files={r.files}
+            lang={lang}
+            app={{
+              course,
+              pending,
+              completed,
+              unlocked: (i) => completed.slice(0, i).every((s) => s.size >= 2),
+              submit: async (unit, form, choice) => {
+                let score = 0;
+                await v.edit((d) => {
+                  score = submit(
+                    d,
+                    course,
+                    course.units.findIndex((u) => u.id === unit),
+                    form,
+                    choice,
+                  );
+                });
+                tick((i) => i + 1);
+                return score;
+              },
+            }}
+          />
+        </div>
+      )}
+    </div>
+  );
+}

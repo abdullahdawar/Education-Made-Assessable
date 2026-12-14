@@ -4,7 +4,10 @@ export default {
     VitePWA({
       manifest: false,
       injectRegister: false,
-      workbox: { globPatterns: ["**/*.{html,js,css}"] },
+      workbox: {
+        ignoreURLParametersMatching: [/^demo$/],
+        globPatterns: ["**/*.{html,js,css}"],
+      },
     }),
   ],
 };
