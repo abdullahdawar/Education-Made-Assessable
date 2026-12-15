@@ -25,6 +25,13 @@ CREATE TABLE IF NOT EXISTS v3_devices (
  UNIQUE(learner,id),
  FOREIGN KEY (learner) REFERENCES v3_learners(id)
 ) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS v3_recovery (
+ device CHAR(36) PRIMARY KEY,
+ spent BINARY(32) NOT NULL UNIQUE,
+ rotation BOOLEAN NOT NULL,
+ expires BIGINT NOT NULL,
+ FOREIGN KEY (device) REFERENCES v3_devices(id)
+) ENGINE=InnoDB;
 CREATE TABLE IF NOT EXISTS v3_nonces (
  device CHAR(36) NOT NULL,
  nonce BINARY(32) NOT NULL,
@@ -76,3 +83,21 @@ CREATE TRIGGER IF NOT EXISTS v3_keep_event BEFORE UPDATE ON v3_events
  FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Event receipts are immutable';
 CREATE TRIGGER IF NOT EXISTS v3_retain_event BEFORE DELETE ON v3_events
  FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Event receipts are retained';
+
+CREATE TABLE IF NOT EXISTS v3_membership (
+ learner CHAR(36) PRIMARY KEY,
+ institution BINARY(16) NOT NULL,
+ FOREIGN KEY (learner) REFERENCES v3_learners(id)
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS v3_staff (
+ principal BINARY(16) PRIMARY KEY,
+ institution BINARY(16) NOT NULL,
+ authority ENUM('educator','institution_admin') NOT NULL
+) ENGINE=InnoDB;
+CREATE TABLE IF NOT EXISTS v3_assignments (
+ principal BINARY(16) NOT NULL,
+ learner CHAR(36) NOT NULL,
+ PRIMARY KEY(principal,learner),
+ FOREIGN KEY(principal) REFERENCES v3_staff(principal),
+ FOREIGN KEY(learner) REFERENCES v3_learners(id)
+) ENGINE=InnoDB;

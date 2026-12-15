@@ -1,0 +1,14 @@
+[
+  {
+    "credential": "92Jkzvz1jzz_NZyLGAWHT5uDxOe5AzVmYUJvnuYeO1s",
+    "devicePublicKey": "ihZdujfvgv0bwIMkZRN97Hy1oJFI4cv-WbXO4Fw77m0",
+    "purpose": "enroll",
+    "recoveryProof": "LrircI1FbXLLwgFXKCOGJ4a3cIV3AOEmSbGOR5A88eRf2TvN_H-kDIpSQroAzJKu-9uEJaRomfT5rodSLUkABA"
+  },
+  {
+    "credential": "hqsNuSSbPSp0BsJyCnM_A6PZl3Zn7FHcbJQ_hn94vw4",
+    "devicePublicKey": "dnrLd6Al-gGT2u9y9laR23HKQmNmG-UFz7je4euYjW0",
+    "purpose": "refresh",
+    "recoveryProof": "ZatEipWFbqP4aAkI4jmW3aCis5x4F3Pvu7y6KzBemCCzPDIWTBHFMNIndyxgOsDVOlyaxllNrZUF3v4bELWNBg"
+  }
+]

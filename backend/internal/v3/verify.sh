@@ -3,13 +3,16 @@
 set -eu
 cd "$(dirname "$0")"
 root="$(git rev-parse --show-toplevel)"
-dir="$root/output/local/v3"
+
 umask 077
 mkdir -p "$root/output/local"
-mkdir "$dir" || { echo "Reserved output directory already exists. Use a clean worktree." >&2; exit 1; }
-sock="$dir/test.sock"
+dir=$(mktemp -d "$root/output/local/v3.XXXXXX")
+export EMA_V3_DIR="${dir##*/}"
+echo "Synthetic instance $EMA_V3_DIR"
+cd "$dir"
+sock="$dir/s"
 mysqld --no-defaults --initialize-insecure --datadir="$dir/db" >"$dir/init.log" 2>&1
-mysqld --no-defaults --datadir="$dir/db" --skip-networking --mysqlx=OFF --socket="$sock" --pid-file="$dir/test.pid" --log-error="$dir/server.log" --daemonize
+mysqld --no-defaults --innodb-buffer-pool-size=64M --datadir="$dir/db" --skip-networking --mysqlx=OFF --socket="$sock" --pid-file="$dir/test.pid" --log-error="$dir/server.log" --daemonize
 trap 'mysqladmin --no-defaults -uroot -S "$sock" shutdown' EXIT
 mysql --no-defaults -uroot -S "$sock" -e 'CREATE DATABASE ema_v3_backend_test CHARACTER SET utf8mb4 COLLATE utf8mb4_bin'
 cd "$root/backend"

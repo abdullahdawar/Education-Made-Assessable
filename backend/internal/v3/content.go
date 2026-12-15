@@ -3,14 +3,16 @@ package v3
 import (
 	"bytes"
 	"crypto/ed25519"
-	"encoding/json"
 	"errors"
+	"io"
 	"io/fs"
 	"net/http"
 	"reflect"
 	"regexp"
+	"strconv"
 	"strings"
 	"time"
+	"unicode"
 )
 
 // Package is provided by a trusted release loader. Only detached signatures
@@ -51,9 +53,11 @@ type Manifest struct {
 }
 
 type release struct {
-	full  Package
-	meta  Manifest
-	delta map[string]Package
+	rightsUntil int64
+	assets      map[string]OpenBlob
+	full        Package
+	meta        Manifest
+	delta       map[string]Package
 }
 
 var hexDigest = regexp.MustCompile("^[0-9a-f]{64}$")
@@ -68,7 +72,7 @@ func (s *server) load() error {
 			return invalidPackage
 		}
 		key := s.ReleaseKey(m.KeyID)
-		if len(key) != 32 || !ed25519.Verify(key, p.Manifest, p.Signature) || m.Schema != 1 || m.Revision < 1 || m.MinimumReader < 1 || m.Locale == "" || m.KeyID == "" || !slug.MatchString(m.Course) || len(m.Files) == 0 || len(m.Units) == 0 {
+		if !validDeviceKey(key) || !ed25519.Verify(key, p.Manifest, p.Signature) || m.Schema != 1 || m.Revision < 1 || m.MinimumReader < 1 || m.Locale == "" || m.KeyID == "" || !slug.MatchString(m.Course) || len(m.Files) == 0 || len(m.Units) == 0 {
 			return invalidPackage
 		}
 		r := s.catalog[m.Course]
@@ -76,7 +80,7 @@ func (s *server) load() error {
 			r = &release{delta: map[string]Package{}}
 			s.catalog[m.Course] = r
 		}
-		copyPkg := Package{Manifest: bytes.Clone(p.Manifest), Signature: bytes.Clone(p.Signature), Blobs: map[string][]byte{}}
+		copyPkg := Package{Manifest: bytes.Clone(p.Manifest), Signature: bytes.Clone(p.Signature)}
 		if m.BaseDigest != "" {
 			if !hexDigest.MatchString(m.BaseDigest) || r.delta[m.BaseDigest].Manifest != nil || len(p.Blobs) > 0 {
 				return invalidPackage
@@ -87,6 +91,15 @@ func (s *server) load() error {
 		if r.full.Manifest != nil {
 			return invalidPackage
 		}
+		var approval Approval
+		if s.Publishing != nil {
+			approval = s.Publishing.Active[m.Course]
+			if approval.FullDigest != hash(p.Manifest) || approval.Revision != m.Revision || !approval.PublicPracticeOnly || strings.TrimSpace(approval.ReviewID) == "" || strings.TrimSpace(approval.RightsID) == "" {
+				return invalidPackage
+			}
+		}
+		r.assets = map[string]OpenBlob{}
+		r.rightsUntil = m.Files[0].RightsExpiry
 		seen := map[string]bool{}
 		for _, u := range m.Units {
 			if !slug.MatchString(u.ID) || seen[u.ID] {
@@ -103,33 +116,26 @@ func (s *server) load() error {
 		}
 		paths := map[string]bool{}
 		for _, f := range m.Files {
-			if !fs.ValidPath(f.Path) || f.Path == "." || strings.ContainsAny(f.Path, "\\:%\x00") || paths[f.Path] || f.RightsExpiry < s.Now().Unix()+horizon {
+			if len(f.Path) > 512 || strings.IndexFunc(f.Path, unicode.IsControl) >= 0 || !fs.ValidPath(f.Path) || f.Path == "." || strings.ContainsAny(f.Path, "\\:%\x00") || paths[strings.ToLower(f.Path)] || f.RightsExpiry < s.Now().Unix()+horizon {
 				return invalidPackage
 			}
-			paths[f.Path] = true
-			switch f.MIME {
-			case "text/plain", "application/json", "image/png", "image/jpeg":
-			default:
+			paths[strings.ToLower(f.Path)] = true
+			r.rightsUntil = min(r.rightsUntil, f.RightsExpiry)
+			open, err := s.source(p, f)
+			if err != nil || verifyAsset(open, f, approval) != nil {
 				return invalidPackage
 			}
-			data, ok := p.Blobs[f.SHA256]
-			if !ok || int64(len(data)) != f.Bytes || f.Bytes <= 0 || f.Bytes > 64<<20 || hash(data) != f.SHA256 {
-				return invalidPackage
-			}
-			if f.MIME == "application/json" {
-				if !json.Valid(data) {
-					return invalidPackage
-				}
-			} else if !strings.HasPrefix(http.DetectContentType(data), f.MIME) {
-				return invalidPackage
-			}
-			copyPkg.Blobs[f.SHA256] = bytes.Clone(data)
+			r.assets[f.SHA256] = open
 		}
-		if len(copyPkg.Blobs) != len(p.Blobs) {
+		if s.Publishing == nil && len(r.assets) != len(p.Blobs) {
 			return invalidPackage
 		}
 		r.full = copyPkg
 		r.meta = m
+	}
+	s.Packages = nil
+	if s.Publishing != nil && len(s.Publishing.Active) != len(s.catalog) {
+		return invalidPackage
 	}
 	for _, r := range s.catalog {
 		if r.full.Manifest == nil {
@@ -137,7 +143,7 @@ func (s *server) load() error {
 		}
 		for _, p := range r.delta {
 			var d Manifest
-			if strict(p.Manifest, &d) != nil {
+			if strict(p.Manifest, &d) != nil || d.BaseDigest == hash(r.full.Manifest) {
 				return invalidPackage
 			}
 			d.BaseDigest = ""
@@ -150,12 +156,7 @@ func (s *server) load() error {
 }
 
 func (r *release) valid(now int64) bool {
-	for _, f := range r.meta.Files {
-		if f.RightsExpiry < now+horizon {
-			return false
-		}
-	}
-	return true
+	return r.rightsUntil >= now+horizon
 }
 
 func manifest(q *request) (response, error) {
@@ -185,7 +186,7 @@ func blob(q *request) (response, error) {
 		return nil, missing
 	}
 	for course, r := range q.catalog {
-		data, ok := r.full.Blobs[id]
+		open, ok := r.assets[id]
 		if !ok || !r.valid(q.now) {
 			continue
 		}
@@ -195,16 +196,37 @@ func blob(q *request) (response, error) {
 			return nil, err
 		}
 		return func(w http.ResponseWriter) {
+			src, err := open(q.Context())
+			if err != nil {
+				failure(w, err)
+				return
+			}
+			defer src.Close()
 			w.Header().Set("Content-Type", "application/octet-stream")
 			w.Header().Set("Content-Disposition", "attachment")
 			w.Header().Set("Content-Security-Policy", "sandbox")
-			serve(q, w, data)
+			serveReader(q, w, id, src)
 		}, nil
 	}
 	return nil, missing
 }
 
 func serve(q *request, w http.ResponseWriter, data []byte) {
-	w.Header().Set("ETag", `"`+hash(data)+`"`)
-	http.ServeContent(w, q.Request, "", time.Time{}, bytes.NewReader(data))
+	serveReader(q, w, hash(data), bytes.NewReader(data))
+}
+
+func serveReader(q *request, w http.ResponseWriter, id string, src io.ReadSeeker) {
+	ranges := q.Header.Values("Range")
+	if len(ranges) > 1 || (len(ranges) == 1 && (len(ranges[0]) > 512 || strings.Count(ranges[0], ",") >= 8)) {
+		size, err := src.Seek(0, io.SeekEnd)
+		if err != nil {
+			failure(w, err)
+			return
+		}
+		w.Header().Set("Content-Range", "bytes */"+strconv.FormatInt(size, 10))
+		w.WriteHeader(http.StatusRequestedRangeNotSatisfiable)
+		return
+	}
+	w.Header().Set("ETag", `"`+id+`"`)
+	http.ServeContent(w, q.Request, "", time.Time{}, src)
 }
