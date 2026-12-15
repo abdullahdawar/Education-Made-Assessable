@@ -1,3 +1,4 @@
+import { Reader } from "./Reader.tsx";
 import { useEffect, useMemo, useState } from "react";
 import { vault, type Vault, type Locale } from "./vault.ts";
 import { client, enroll, HTTPError } from "./client.ts";
@@ -88,7 +89,9 @@ function Library({ v }: { v: Vault }) {
   const id = "g" + grade + "-" + subject;
   const state = v.state,
     r = state.courses[id]?.at(-1),
-    course = r?.data;
+    course = r?.data,
+    book = state.books[id]?.data,
+    revision = Math.max(course?.revision ?? 0, book?.revision ?? 0);
   const pending = state.history.filter((h) => h.status === "pending");
   async function act(fn: () => Promise<void>, done: string) {
     wait(true);
@@ -168,8 +171,8 @@ function Library({ v }: { v: Vault }) {
             </select>
           </label>
           <p>
-            {course ? "Installed revision " + course.revision : "Not installed"}{" "}
-            · {pending.length} pending ·{" "}
+            {revision ? "Installed revision " + revision : "Not installed"} ·{" "}
+            {pending.length} pending ·{" "}
             {
               state.history.filter((h) =>
                 ["accepted", "duplicate"].includes(h.status),
@@ -187,7 +190,7 @@ function Library({ v }: { v: Vault }) {
               )
             }
           >
-            {course ? "Check for updates" : "Download course"}
+            {revision ? "Check for updates" : "Download course"}
           </button>
           <button disabled={busy} onClick={() => act(sync, "Synchronized")}>
             Sync now
@@ -270,6 +273,13 @@ function Library({ v }: { v: Vault }) {
           </details>
         </section>
       </main>
+      {book && (
+        <Reader
+          key={book.course + book.revision + lang}
+          book={book}
+          lang={lang}
+        />
+      )}
       {course && (
         <div dir={lang === "en" ? "ltr" : "rtl"} lang={lang}>
           <Practice

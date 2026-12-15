@@ -1,3 +1,4 @@
+import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
 import type { API } from "./client.ts";
 type File = {
@@ -190,7 +191,12 @@ export function pcm(bytes: Uint8Array) {
 }
 export async function update(v: Vault, api: API, course: string, pin: string) {
   ensure(/^g[1-6]-[a-z-]+$/.test(course));
-  const old = v.state.courses[course]?.at(-1);
+  const practice = v.state.courses[course]?.at(-1),
+    book = v.state.books[course];
+  const old =
+    book && (!practice || book.data.revision > practice.data.revision)
+      ? book
+      : practice;
   const path = "courses/" + course + "/manifest";
   const res = await api(path + (old ? "?base=" + old.digest : ""));
   const raw = new Uint8Array(await res.arrayBuffer());
@@ -249,7 +255,38 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
       (f) => f.path === "course.json" && f.mime === "application/json",
     ),
   );
-  const data: Course = json(dec(files["course.json"]));
+  const candidate = json(dec(files["course.json"]));
+  if (candidate.mode === "reader") {
+    const book: Book = candidate;
+    ensure(
+      book.course === m.course &&
+        book.revision === m.revision &&
+        m.files.length === 1 &&
+        m.units.length === book.units.length &&
+        m.units.every(
+          (u, i) =>
+            slug.test(u.id) &&
+            book.units[i].id === u.id &&
+            Array.isArray(u.forms) &&
+            u.forms.length === 0,
+        ),
+    );
+    await checkBook(book);
+    await v.edit((d) => {
+      ensure(
+        m.revision >
+          Math.max(
+            d.books[course]?.data.revision ?? 0,
+            d.courses[course]?.at(-1)?.data.revision ?? 0,
+          ),
+      );
+      d.books[course] = { data: book, digest: full, files };
+      delete d.chunks[m.files[0].sha256];
+    });
+    return;
+  }
+  ensure(candidate.mode === undefined);
+  const data: Course = candidate;
   validate(data, m);
   const used = new Set<string>();
   for (const u of data.units)
@@ -272,7 +309,12 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
   ensure(m.files.every((f) => f.mime !== "audio/wav" || used.has(f.path)));
   await v.edit((d) => {
     const previous = (d.courses[course] ??= []);
-    ensure((previous.at(-1)?.data.revision ?? 0) < m.revision);
+    ensure(
+      Math.max(
+        previous.at(-1)?.data.revision ?? 0,
+        d.books[course]?.data.revision ?? 0,
+      ) < m.revision,
+    );
     previous.push({ data, digest: full, files });
     for (const f of m.files) delete d.chunks[f.sha256];
   });

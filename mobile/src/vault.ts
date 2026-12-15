@@ -49,7 +49,15 @@ export type Release = {
   files: Record<string, string>;
 };
 export type State = {
-  schema: 1;
+  schema: 2;
+  books: Record<
+    string,
+    {
+      data: import("./reader.ts").Book;
+      digest: string;
+      files: Record<string, string>;
+    }
+  >;
   session: Session;
   history: Entry[];
   cursor: string;
@@ -223,7 +231,8 @@ export async function vault(
   let state: State = row
     ? await unseal(key, row)
     : {
-        schema: 1,
+        schema: 2,
+        books: {},
         session: await create!(),
         history: [],
         cursor: "",
@@ -233,7 +242,8 @@ export async function vault(
         attempts: 0,
         retry: 0,
       };
-  ensure(state.schema === 1);
+  const migrate = Number(state.schema) === 1;
+  ensure(migrate || state.schema === 2);
   let tail = Promise.resolve();
   function edit(fn: (draft: State) => void) {
     const job = tail.then(async () => {
@@ -246,7 +256,11 @@ export async function vault(
     tail = job.catch(() => {});
     return job;
   }
-  if (!row) await edit(() => {});
+  if (!row || migrate)
+    await edit((d) => {
+      d.schema = 2;
+      d.books = {};
+    });
   return {
     get state() {
       return state;
