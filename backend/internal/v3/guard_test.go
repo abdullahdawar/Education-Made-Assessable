@@ -70,3 +70,24 @@ func TestTrustedPeer(t *testing.T) {
 		t.Fatal("ambiguous peer")
 	}
 }
+
+func TestEmbeddedPilotOrigin(t *testing.T) {
+	h, e := NewHandler(fixtureConfig(t, &sql.DB{}))
+	check(t, e)
+	srv := httptest.NewTLSServer(h)
+	defer srv.Close()
+	for _, tc := range []struct {
+		origin string
+		status int
+	}{{srv.URL, 204}, {"https://other.example", 403}} {
+		req, e := http.NewRequest("OPTIONS", srv.URL+"/api/v3/sessions", nil)
+		check(t, e)
+		req.Header.Set("Origin", tc.origin)
+		res, e := srv.Client().Do(req)
+		check(t, e)
+		res.Body.Close()
+		if res.StatusCode != tc.status {
+			t.Fatal(res.StatusCode)
+		}
+	}
+}

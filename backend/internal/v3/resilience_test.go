@@ -2,12 +2,17 @@ package v3
 
 import (
 	"bytes"
+	"crypto/aes"
+	"crypto/cipher"
+	"crypto/rand"
 	"database/sql"
 	"fmt"
 	"net/http/httptest"
 	"os"
 	"os/exec"
 	"path/filepath"
+	"runtime"
+	"runtime/metrics"
 	"sort"
 	"sync"
 	"testing"
@@ -16,6 +21,9 @@ import (
 
 func practiceFixture(t *testing.T, db *sql.DB, n int) ([]client, *time.Time) {
 	cfg := fixtureConfig(t, db)
+	if n > 64 {
+		cfg.MaxConcurrent = n
+	}
 	now := cfg.Now()
 	cfg.Now = func() time.Time { return now }
 	cfg.Limits = map[string]int{"POST /api/v3/sessions": 300, "POST /api/v3/devices": 300, "POST /api/v3/devices/verify": 300}
@@ -80,6 +88,24 @@ func TestOfflineRestore(t *testing.T) {
 	args := []string{"--no-defaults", "-uroot", "-S", socket}
 	dump, e := exec.Command("mysqldump", append(args, "--single-transaction", "--set-gtid-purged=OFF", "--no-tablespaces", "ema_v3_backend_test")...).Output()
 	check(t, e)
+	// Exercise authenticated backup transport using an ephemeral test-only key.
+	key := make([]byte, 32)
+	_, e = rand.Read(key)
+	check(t, e)
+	block, e := aes.NewCipher(key)
+	check(t, e)
+	box, e := cipher.NewGCMWithRandomNonce(block)
+	check(t, e)
+	scope := []byte("ema_v3_backend_test")
+	sealed := box.Seal(nil, nil, dump, scope)
+	clear(dump)
+	damaged := bytes.Clone(sealed)
+	damaged[len(damaged)-1] ^= 1
+	if _, e = box.Open(nil, nil, damaged, scope); e == nil {
+		t.Fatal("accepted corrupted backup")
+	}
+	dump, e = box.Open(nil, nil, sealed, scope)
+	check(t, e)
 	// Rebuild only the verified synthetic schema. No production DSN accepted.
 	restore := exec.Command("mysql", append(args, "ema_v3_backend_test")...)
 	restore.Stdin = bytes.NewReader(dump)
@@ -97,7 +123,18 @@ func TestOfflineRestore(t *testing.T) {
 	if _, e = db.Exec("DELETE FROM v3_practice"); e == nil {
 		t.Fatal("lost trigger")
 	}
-	c.call("sync", pending(c, 3600, 1), 200)
+	next := parse[push](t, c.call("sync", pending(c, 3600, 1), 200))
+	if len(next.Receipts) != 1 || next.Receipts[0].Status != "accepted" || *next.Receipts[0].Score != 1 {
+		t.Fatal("lost historical definition")
+	}
+	check(t, db.QueryRow("SELECT COUNT(*) FROM v3_credit").Scan(&n))
+	if n != 1 {
+		t.Fatal("credit duplication")
+	}
+	check(t, db.QueryRow("SELECT last_seq FROM v3_learners WHERE id=?", c.LearnerID).Scan(&n))
+	if n != 3601 {
+		t.Fatal("lost sequence")
+	}
 	t.Log("restored bytes", len(dump))
 }
 
@@ -105,12 +142,29 @@ func TestReconnectLoad(t *testing.T) {
 	if os.Getenv("EMA_V3_LOAD") != "1" {
 		t.Skip("opt in to local load")
 	}
-	for _, n := range []int{10, 50} {
+	sizes := []int{10, 50}
+	if os.Getenv("EMA_V3_EXTENDED") == "1" {
+		sizes = append(sizes, 100)
+	}
+	for _, n := range sizes {
 		t.Run(fmt.Sprint(n), func(t *testing.T) {
 			db := isolated(t)
 			db.SetMaxOpenConns(16)
 			users, now := practiceFixture(t, db, n)
 			*now = now.Add(180 * 24 * time.Hour)
+			waits := func() int64 {
+				var label string
+				var value int64
+				check(t, db.QueryRow("SHOW GLOBAL STATUS LIKE 'Innodb_row_lock_waits'").Scan(&label, &value))
+				return value
+			}
+			cpu := func() float64 {
+				samples := []metrics.Sample{{Name: "/cpu/classes/total:cpu-seconds"}, {Name: "/cpu/classes/idle:cpu-seconds"}}
+				metrics.Read(samples)
+				return samples[0].Value.Float64() - samples[1].Value.Float64()
+			}
+			baseline := waits()
+			before := cpu()
 			durations := make(chan time.Duration, n*5)
 			start := time.Now()
 			var wg sync.WaitGroup
@@ -132,6 +186,10 @@ func TestReconnectLoad(t *testing.T) {
 			}
 			wg.Wait()
 			elapsed := time.Since(start)
+			used := cpu() - before
+			var mem runtime.MemStats
+			runtime.ReadMemStats(&mem)
+			t.Logf("Go busy CPU estimate %.3fs heap-end=%d row-lock-waits=%d", used, mem.HeapAlloc, waits()-baseline)
 			close(durations)
 			var d []time.Duration
 			for v := range durations {

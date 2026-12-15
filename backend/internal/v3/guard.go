@@ -166,7 +166,10 @@ func (g *guard) protect(next http.Handler) http.Handler {
 		h.Add("Vary", "Origin")
 		if len(r.Header.Values("Origin")) > 0 {
 			origin := r.Header.Get("Origin")
-			ok := false
+			// Embedded TLS pilots serve their UI on the same loopback listener.
+			// Match the actual socket as well as Host. Never derive a public allowlist from Host.
+			local, _ := r.Context().Value(http.LocalAddrContextKey).(*net.TCPAddr)
+			ok := len(g.c.Origins) == 0 && local != nil && local.IP.IsLoopback() && r.Host == local.String() && origin == "https://"+r.Host
 			for _, v := range g.c.Origins {
 				if v == origin {
 					ok = true
