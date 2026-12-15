@@ -79,6 +79,10 @@ def project(grade, subject):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 2:
+        if not sys.argv[2].startswith("projection-") or Path(sys.argv[2]).name != sys.argv[2]:
+            raise ValueError("Expected an isolated test directory")
+        OUT = OUT.parent / sys.argv[2]
     OUT.mkdir(parents=True, exist_ok=True)
     for g in range(1, 5):
         for subject in subjects[:6 if g < 4 else 7]:

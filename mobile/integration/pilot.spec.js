@@ -15,6 +15,7 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
   const button = (p, name) => p.getByRole("button", { name, exact: true });
   const open = async (ctx, invite) => {
     const p = await ctx.newPage();
+    p.setDefaultTimeout(12000);
     p.on("pageerror", (e) => console.log(e.message));
     await p.goto(url);
     await p.getByLabel("Local profile name").fill("Test");
@@ -85,6 +86,67 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
     await expect(p.getByText(/3 confirmed/)).toBeVisible();
     await button(p, "Download course").click();
     await expect(p.getByRole("button", { name: /2. Number/ })).toBeEnabled();
+    // The next release contains reading units only. Keep the installed
+    // practice revision and history available without granting new credit.
+    const subjects = [
+      [1, "mathematics", 13],
+      [1, "english", 12],
+      [3, "mathematics", 12],
+      [2, "urdu", 10],
+      [4, "computer-science", 2],
+    ];
+    async function select(grade, subject) {
+      await p
+        .getByRole("combobox", { name: "Grade", exact: true })
+        .selectOption(String(grade));
+      await p
+        .getByRole("combobox", { name: "Subject", exact: true })
+        .selectOption(subject);
+    }
+    for (const [grade, subject, n] of subjects) {
+      await select(grade, subject);
+      await button(
+        p,
+        grade === 1 && subject === "mathematics"
+          ? "Check for updates"
+          : "Download course",
+      ).click();
+      await expect(
+        p.getByText(/Installed revision 3.*3 confirmed/),
+      ).toBeVisible();
+      await expect(
+        p
+          .getByRole("combobox", { name: "Unit", exact: true })
+          .locator("option"),
+      ).toHaveCount(n);
+    }
+    await ctx.setOffline(true);
+    await p.reload();
+    await p.close();
+    p = await open(ctx);
+    for (const [grade, subject, n] of subjects) {
+      await select(grade, subject);
+      await expect(
+        p
+          .getByRole("combobox", { name: "Unit", exact: true })
+          .locator("option"),
+      ).toHaveCount(n);
+      if (grade === 3) await p.getByLabel("Lesson language").selectOption("ps");
+      if (grade === 3 || grade === 2)
+        await expect(p.locator("article section").first()).toHaveAttribute(
+          "dir",
+          "rtl",
+        );
+      if (grade === 4) {
+        await button(p, "right × 2").first().click();
+        await expect(p.getByText(/Reached the goal!/)).toBeVisible();
+      }
+      await p
+        .getByRole("combobox", { name: "Unit", exact: true })
+        .selectOption(String(n - 1));
+      await expect(p.locator("article h2").first()).toBeVisible();
+      await expect(p.getByText(/0 pending · 3 confirmed/)).toBeVisible();
+    }
   } finally {
     await ctx.close();
   }

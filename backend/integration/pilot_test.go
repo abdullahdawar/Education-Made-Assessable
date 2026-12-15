@@ -171,6 +171,8 @@ func TestPilot(t *testing.T) {
 		check(e)
 		handlers = append(handlers, h)
 	}
+	readerHandler := readers(t, out, learner, db, clock, cursor, private)
+	var reading atomic.Bool
 	mobile := func(env []string, args ...string) {
 		cmd := exec.Command("npm", args...)
 		cmd.Dir = "../../mobile"
@@ -183,6 +185,13 @@ func TestPilot(t *testing.T) {
 	var refreshed, delta, lost, interrupted, corrupt, duplicate, lostInvite, lostRefresh, recoveredInvite, recoveredRefresh atomic.Bool
 	mux := http.NewServeMux()
 	mux.HandleFunc("/api/v3/", func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Query().Get("base") == base {
+			reading.Store(true)
+		}
+		if reading.Load() {
+			readerHandler.ServeHTTP(w, r)
+			return
+		}
 		if r.URL.Path == "/api/v3/sync" {
 			advanced.Store(true)
 		}
