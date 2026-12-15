@@ -98,7 +98,12 @@ function Library({ v }: { v: Vault }) {
     } catch (e) {
       say(
         e instanceof HTTPError
-          ? "Server response " + e.status + ". Check your device authorization."
+          ? "Server response " +
+              e.status +
+              (e.status === 429
+                ? " · Try again later."
+                : " · Check device authorization.") +
+              (e.requestId ? " Reference " + e.requestId : "")
           : "Operation incomplete. Saved work remains available.",
       );
     } finally {
@@ -273,6 +278,13 @@ function Library({ v }: { v: Vault }) {
             lang={lang}
             app={{
               course,
+              positions: state.positions,
+              savePosition: (id, n) =>
+                void v
+                  .edit((d) => {
+                    d.positions[id] = n;
+                  })
+                  .catch(() => say("Could not save playback position.")),
               pending,
               completed,
               unlocked: (i) => completed.slice(0, i).every((s) => s.size >= 2),

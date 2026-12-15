@@ -16,6 +16,13 @@ export type Course = Omit<Base, "units"> & {
     translations?: Partial<Record<Locale, { lesson: string; title: string }>>;
     illustration?: string;
     notes?: string;
+    recordings?: {
+      lang: Locale;
+      path: string;
+      digest: string;
+      source: string;
+      name: string;
+    }[];
     activity?: { type: "sequence"; items: string[] };
   })[];
 };

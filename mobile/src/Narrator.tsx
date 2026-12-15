@@ -52,7 +52,7 @@ export function Narrator({
           !closed &&
           digest === recording.digest &&
           source === recording.source &&
-          recording.blob.type === "audio/mpeg"
+          recording.blob.type === "audio/wav"
         ) {
           object = URL.createObjectURL(recording.blob);
           show(object);
@@ -62,7 +62,7 @@ export function Narrator({
       closed = true;
       if (object) URL.revokeObjectURL(object);
     };
-  }, [lesson, recording]);
+  }, [lesson, recording?.digest, recording?.source]);
   function play() {
     const s = window.speechSynthesis;
     const selected = voices.find((v) => v.voiceURI === voice) ?? voices[0];
@@ -81,6 +81,7 @@ export function Narrator({
   if (recording && url)
     return (
       <audio
+        aria-label="Lesson audio"
         controls
         src={url}
         onLoadedMetadata={(e) => {

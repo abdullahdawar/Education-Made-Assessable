@@ -6,8 +6,10 @@ import (
 	"crypto/sha256"
 	"database/sql"
 	"encoding/base64"
+	"encoding/binary"
 	"encoding/hex"
 	"encoding/json"
+	"math"
 	"net"
 	"net/http"
 	"net/http/httptest"
@@ -27,6 +29,25 @@ func marshal(v any) []byte {
 	b, e := json.Marshal(v)
 	if e != nil {
 		panic(e)
+	}
+	return b
+}
+
+// Synthetic, low-amplitude calibration tone. No recording or voice model.
+func tone() []byte {
+	b := make([]byte, 44+32000*2)
+	copy(b, "RIFF")
+	copy(b[8:], "WAVEfmt ")
+	copy(b[36:], "data")
+	for i, n := range map[int]int{4: len(b) - 8, 16: 16, 24: 16000, 28: 32000, 40: len(b) - 44} {
+		binary.LittleEndian.PutUint32(b[i:], uint32(n))
+	}
+	b[20] = 1
+	b[22] = 1
+	b[32] = 2
+	b[34] = 16
+	for i := 0; i < 32000; i++ {
+		binary.LittleEndian.PutUint16(b[44+2*i:], uint16(int16(300*math.Sin(float64(i)*440*2*math.Pi/16000))))
 	}
 	return b
 }
@@ -102,6 +123,7 @@ func TestPilot(t *testing.T) {
 			if i == 0 {
 				u["translations"] = map[string]any{"ur": map[string]string{"title": "گنتی", "lesson": "ہر نقطے کو ایک بار گنیں۔"}, "ps": map[string]string{"title": "شمېرل", "lesson": "هر ټکی یو ځل وشمېرئ."}}
 				u["notes"] = "notes.txt"
+				u["recordings"] = []map[string]string{{"lang": "en", "path": "test.wav", "name": "Synthetic tone", "digest": sha(tone()), "source": sha([]byte(u["lesson"].(string)))}}
 			}
 			for _, form := range u["forms"].([]any) {
 				f := form.(map[string]any)
@@ -121,19 +143,26 @@ func TestPilot(t *testing.T) {
 		}
 		add("course.json", "application/json", marshal(pack))
 		add("notes.txt", "text/plain", []byte("Count once for every dot."+strings.Repeat(" ", 70000)))
+		add("test.wav", "audio/wav", tone())
 		sign := func() v3.Package {
 			b := marshal(m)
 			return v3.Package{Manifest: b, Signature: ed25519.Sign(private, b)}
 		}
 		p := sign()
-		p.Blobs = blobs
+		directory, err := os.MkdirTemp(out, "snapshot-")
+		check(err)
+		defer os.RemoveAll(directory)
+		for id, data := range blobs {
+			check(os.WriteFile(filepath.Join(directory, id), data, 0400))
+		}
+		policy := &v3.PublishingPolicy{Store: v3.DirectoryStore(directory), Active: map[string]v3.Approval{course: {FullDigest: sha(p.Manifest), Revision: rev, ReviewID: "synthetic", RightsID: "synthetic", PublicPracticeOnly: true, AudioSources: map[string]string{"test.wav": sha(tone())}}}}
 		packages := []v3.Package{p}
 		if rev == 2 {
 			m.BaseDigest = base
 			packages = append(packages, sign())
 		}
 		base = sha(p.Manifest)
-		h, e := v3.NewHandler(v3.Config{DB: db, CursorKey: cursor, Now: clock, Packages: packages, ReleaseKey: func(id string) ed25519.PublicKey {
+		h, e := v3.NewHandler(v3.Config{Publishing: policy, DB: db, CursorKey: cursor, Now: clock, Packages: packages, ReleaseKey: func(id string) ed25519.PublicKey {
 			if id == "pilot" {
 				return pub
 			}
@@ -151,7 +180,7 @@ func TestPilot(t *testing.T) {
 		check(cmd.Run())
 	}
 	mobile([]string{"VITE_EMA_PIN=" + pin}, "run", "build")
-	var refreshed, delta, lost, interrupted, corrupt, duplicate atomic.Bool
+	var refreshed, delta, lost, interrupted, corrupt, duplicate, lostInvite, lostRefresh, recoveredInvite, recoveredRefresh atomic.Bool
 	mux := http.NewServeMux()
 	mux.HandleFunc("/api/v3/", func(w http.ResponseWriter, r *http.Request) {
 		if r.URL.Path == "/api/v3/sync" {
@@ -176,6 +205,34 @@ func TestPilot(t *testing.T) {
 			handlers[i].ServeHTTP(rec, r)
 			if rec.Code == 206 {
 				rec.Body.Bytes()[0] ^= 1
+			}
+			for k, v := range rec.Header() {
+				w.Header()[k] = v
+			}
+			w.WriteHeader(rec.Code)
+			w.Write(rec.Body.Bytes())
+			return
+		}
+		if r.URL.Path == "/api/v3/sessions" || r.URL.Path == "/api/v3/sessions/refresh" {
+			rec := httptest.NewRecorder()
+			handlers[i].ServeHTTP(rec, r)
+			failed, recovered := &lostInvite, &recoveredInvite
+			if r.URL.Path == "/api/v3/sessions/refresh" {
+				failed, recovered = &lostRefresh, &recoveredRefresh
+			}
+			t.Log(r.URL.Path, rec.Code)
+			if rec.Code == 200 && !failed.Swap(true) {
+				// Force an incomplete response after headers. A closed idle connection can be transparently retried by browsers.
+				w.Header().Set("Content-Length", "1000")
+				w.WriteHeader(200)
+				w.(http.Flusher).Flush()
+				panic(http.ErrAbortHandler)
+			}
+			if rec.Code == 200 && !advanced.Load() && failed == &lostInvite {
+				recovered.Store(true)
+			}
+			if rec.Code == 200 && failed == &lostRefresh {
+				recovered.Store(true)
 			}
 			for k, v := range rec.Header() {
 				w.Header()[k] = v
@@ -213,7 +270,7 @@ func TestPilot(t *testing.T) {
 	mobile([]string{"EMA_CERT=" + base64.StdEncoding.EncodeToString(cert[:]), "EMA_INVITE=" + invite, "EMA_SECOND=" + second}, "exec", "--", "playwright", "test", "--config=pilot.config.js")
 	var count int
 	check(db.QueryRow("SELECT COUNT(*) FROM v3_events WHERE learner=?", learner).Scan(&count))
-	if !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 3 || !refreshed.Load() || !delta.Load() {
+	if !recoveredInvite.Load() || !recoveredRefresh.Load() || !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 3 || !refreshed.Load() || !delta.Load() {
 		t.Fatal("missing evidence", count, refreshed.Load(), delta.Load())
 	}
 }

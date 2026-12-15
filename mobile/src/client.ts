@@ -11,9 +11,14 @@ import {
 } from "./vault.ts";
 export class HTTPError extends Error {
   status: number;
-  constructor(status: number) {
+  retryAfter: number;
+  requestId: string;
+  constructor(status: number, headers?: Headers) {
     super("HTTP " + status);
     this.status = status;
+    this.retryAfter =
+      Math.max(0, Number(headers?.get("Retry-After")) || 0) * 1000;
+    this.requestId = headers?.get("X-Request-ID") ?? "";
   }
 }
 async function sign(key: string, msg: string) {
@@ -76,8 +81,46 @@ async function request(
     cache: "no-store",
     signal: AbortSignal.timeout(30000),
   });
-  if (!res.ok) throw new HTTPError(res.status);
+  if (!res.ok) throw new HTTPError(res.status, res.headers);
   return res;
+}
+// AUTH-01. Ordinary requests never carry recovery proof. Only a transport
+// failure followed by a denied retry permits a one-shot recovery attempt.
+async function exchange(
+  key: string,
+  credential: string,
+  devicePublicKey?: string,
+): Promise<Session> {
+  const path = devicePublicKey ? "sessions" : "sessions/refresh";
+  const identity = devicePublicKey
+    ? { enrollmentCode: credential, devicePublicKey }
+    : { refreshToken: credential };
+  const digest = await hash(credential);
+  const normal = devicePublicKey
+    ? identity
+    : { ...identity, proof: await sign(key, "refresh\n" + digest) };
+  async function send(body: object) {
+    const res = await request(path, body);
+    const data = await res.json();
+    ensure(data.learnerId && data.accessToken && data.refreshToken);
+    return data;
+  }
+  try {
+    return await send(normal);
+  } catch (e) {
+    if (e instanceof HTTPError) throw e;
+  }
+  try {
+    return await send(normal);
+  } catch (e) {
+    if (!(e instanceof HTTPError) || e.status !== 401) throw e;
+  }
+  const purpose = devicePublicKey ? "enroll" : "refresh";
+  const recoveryProof = await sign(
+    key,
+    ["ema-v3-recover", purpose, digest].join("\n"),
+  );
+  return send({ ...identity, recoveryProof });
 }
 export async function enroll(enrollmentCode: string): Promise<Session> {
   const pair = (await crypto.subtle.generateKey("Ed25519", true, [
@@ -90,9 +133,7 @@ export async function enroll(enrollmentCode: string): Promise<Session> {
   const key = enc(
     new Uint8Array(await crypto.subtle.exportKey("pkcs8", pair.privateKey)),
   );
-  const s: Session = await (
-    await request("sessions", { enrollmentCode, devicePublicKey: publicKey })
-  ).json();
+  const s = await exchange(key, enrollmentCode, publicKey);
   const { deviceId, challenge } = await (
     await request(
       "devices",
@@ -114,10 +155,7 @@ export function client(v: Vault) {
   let refreshing: Promise<void> | undefined;
   async function refresh() {
     const { refreshToken, key, learnerId } = v.state.session;
-    const proof = await sign(key, "refresh\n" + (await hash(refreshToken)));
-    const next = await (
-      await request("sessions/refresh", { refreshToken, proof })
-    ).json();
+    const next = await exchange(key, refreshToken);
     ensure(
       next.learnerId === learnerId && next.accessToken && next.refreshToken,
     );

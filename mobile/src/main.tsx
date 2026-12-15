@@ -30,6 +30,8 @@ export function Practice({
 }: {
   app: {
     course: Course;
+    positions?: Record<string, number>;
+    savePosition?: (id: string, n: number) => void;
     pending: unknown[];
     completed: Set<string>[];
     unlocked: (i: number) => boolean;
@@ -47,6 +49,9 @@ export function Practice({
   const unit = app.course.units[index];
   const local = unit.translations?.[lang] ?? unit;
   const items = unit.activity?.items;
+  const [chosen, choose] = useState("");
+  const tracks = unit.recordings?.filter((r) => r.lang === lang) ?? [];
+  const track = tracks.find((r) => r.path === chosen) ?? tracks[0];
   return (
     <main>
       <header>
@@ -76,7 +81,33 @@ export function Practice({
       <section>
         <h1>{local.title}</h1>
         <p>{local.lesson}</p>
+        {tracks.length > 1 && (
+          <select
+            aria-label="Recording"
+            value={track?.path}
+            onChange={(e) => choose(e.target.value)}
+          >
+            {tracks.map((t) => (
+              <option key={t.path} value={t.path}>
+                {t.name}
+              </option>
+            ))}
+          </select>
+        )}
         <Narrator
+          recording={
+            track
+              ? {
+                  blob: new Blob([dec(files[track.path])], {
+                    type: "audio/wav",
+                  }),
+                  source: track.source,
+                  digest: track.digest,
+                  position: app.positions?.[track.digest] ?? 0,
+                  save: (n) => app.savePosition?.(track.digest, n),
+                }
+              : undefined
+          }
           key={unit.id + lang}
           lang={local === unit ? "en" : lang}
           lesson={local.lesson}
@@ -119,7 +150,7 @@ export function Practice({
             {unit.challenge}
             <div
               className={spread ? "dots spread" : "dots"}
-          role="img"
+              role="img"
               aria-label={count + " dots"}
             >
               {Array.from({ length: count }, (_, i) => (

@@ -139,6 +139,7 @@ export function engine(v: Vault, api: API) {
       await v.edit((d) => {
         d.retry =
           Date.now() +
+          (e instanceof HTTPError ? e.retryAfter : 0) +
           Math.min(900000, 2000 * 2 ** Math.min(d.attempts++, 10)) *
             (0.5 + Math.random() * 0.5);
       });

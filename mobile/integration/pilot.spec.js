@@ -46,6 +46,15 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
       .analyze();
     expect(audit.violations.map((v) => v.id)).toEqual([]);
     await ctx.setOffline(true);
+    const audio = p.locator("audio");
+    await audio.evaluate(async (a) => {
+      a.muted = true;
+      await a.play();
+    });
+    await expect
+      .poll(() => audio.evaluate((a) => a.currentTime))
+      .toBeGreaterThan(0.2);
+    await audio.evaluate((a) => a.pause());
     for (let i = 0; i < 8; i++) await button(p, "+ Add").click();
     await expect(p.getByText(/You made it/)).toBeVisible();
     await button(p, "0").click();
@@ -54,6 +63,9 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
     await ctx.close();
     ctx = await start(true);
     p = await open(ctx);
+    await expect
+      .poll(() => p.locator("audio").evaluate((a) => a.currentTime))
+      .toBeGreaterThan(0.1);
     await p.getByRole("button", { name: /2. Number/ }).click();
     await button(p, "16").click();
     await expect(p.getByText(/3 pending/)).toBeVisible();

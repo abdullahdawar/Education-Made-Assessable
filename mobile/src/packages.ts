@@ -74,7 +74,7 @@ export async function verify(
   let size = 0;
   for (const f of m.files) {
     ensure(
-      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt)$/.test(
+      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav)$/.test(
         f.path,
       ) &&
         digest.test(f.sha256) &&
@@ -83,9 +83,24 @@ export async function verify(
         f.rightsExpiry >= Date.now() / 1000 + 180 * 86400,
     );
     ensure(
-      ["application/json", "image/png", "image/jpeg", "text/plain"].includes(
-        f.mime,
-      ),
+      [
+        "application/json",
+        "image/png",
+        "image/jpeg",
+        "text/plain",
+        "audio/wav",
+      ].includes(f.mime),
+    );
+    const types: Record<string, string> = {
+      json: "application/json",
+      png: "image/png",
+      jpg: "image/jpeg",
+      txt: "text/plain",
+      wav: "audio/wav",
+    };
+    ensure(
+      f.mime === types[f.path.split(".").at(-1)!] &&
+        (f.mime !== "application/json" || f.bytes <= 4194304),
     );
     size += f.bytes;
   }
@@ -150,6 +165,29 @@ export function validate(c: Course, m: Manifest) {
       );
   });
 }
+export function pcm(bytes: Uint8Array) {
+  const b = new DataView(bytes.buffer, bytes.byteOffset, bytes.length);
+  const tag = (i: number, n: number) =>
+    new TextDecoder().decode(bytes.subarray(i, i + n));
+  const u32 = (i: number) => b.getUint32(i, true),
+    u16 = (i: number) => b.getUint16(i, true);
+  ensure(
+    bytes.length > 44 &&
+      bytes.length % 2 === 0 &&
+      tag(0, 4) === "RIFF" &&
+      u32(4) === bytes.length - 8 &&
+      tag(8, 8) === "WAVEfmt " &&
+      u32(16) === 16 &&
+      u16(20) === 1 &&
+      u16(22) === 1 &&
+      [16000, 24000, 48000].includes(u32(24)) &&
+      u32(28) === u32(24) * 2 &&
+      u16(32) === 2 &&
+      u16(34) === 16 &&
+      tag(36, 4) === "data" &&
+      u32(40) === bytes.length - 44,
+  );
+}
 export async function update(v: Vault, api: API, course: string, pin: string) {
   ensure(/^g[1-6]-[a-z-]+$/.test(course));
   const old = v.state.courses[course]?.at(-1);
@@ -203,6 +241,7 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
       });
       throw Error("Integrity failure");
     }
+    if (f.mime === "audio/wav") pcm(bytes);
     files[f.path] = enc(bytes);
   }
   ensure(
@@ -212,6 +251,25 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
   );
   const data: Course = json(dec(files["course.json"]));
   validate(data, m);
+  const used = new Set<string>();
+  for (const u of data.units)
+    for (const track of u.recordings ?? []) {
+      const source =
+        track.lang === "en" ? u.lesson : u.translations?.[track.lang]?.lesson;
+      ensure(
+        source &&
+          text(track.name) &&
+          track.source === (await hash(source)) &&
+          m.files.some(
+            (f) =>
+              f.mime === "audio/wav" &&
+              f.path === track.path &&
+              f.sha256 === track.digest,
+          ),
+      );
+      used.add(track.path);
+    }
+  ensure(m.files.every((f) => f.mime !== "audio/wav" || used.has(f.path)));
   await v.edit((d) => {
     const previous = (d.courses[course] ??= []);
     ensure((previous.at(-1)?.data.revision ?? 0) < m.revision);
