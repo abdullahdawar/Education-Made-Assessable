@@ -13,3 +13,9 @@ Start with the [Grade 4 classroom](http://127.0.0.1:5198/grades/4). Three Mathem
 | Computer Science | Open [First programs and loops](http://127.0.0.1:5198/units/4). Confirm the Stage 4 framework edition, bridge prerequisites and practical evidence. Check keyboard and touch operation and test visual program outputs from different inputs. |
 
 Review Pashto accuracy and natural classroom phrasing against the written lesson and its source-matched audio. Record clarity, pronunciation and accuracy independently of technical audio checks. [Curriculum matrix](grade-4-curriculum-coverage-matrix.md)
+
+## Accelerated classroom review
+
+Use the [disposable accelerated classroom](http://127.0.0.1:5398/grades/4) for the new subject inventory and avoid relying on numeric IDs from the original classroom. The accelerated course links are [Computing](http://127.0.0.1:5398/courses/19), [English](http://127.0.0.1:5398/courses/20), [Islamiyat](http://127.0.0.1:5398/courses/21), [Mathematics](http://127.0.0.1:5398/courses/22), [Pakistan Studies](http://127.0.0.1:5398/courses/23), [Science](http://127.0.0.1:5398/courses/24) and [Urdu](http://127.0.0.1:5398/courses/25).
+
+Give priority to Urdu listening without a visible transcript and independently observed speaking, English oral and written performance, supervised Science enquiry, Pakistan Studies atlas and historical evidence, and Islamiyat wording, attributions and local Nazra allocation. Confirm enduring curriculum evidence with the subject teachers. Urdu and Pakistan Studies interim papers cover their current imported lessons.

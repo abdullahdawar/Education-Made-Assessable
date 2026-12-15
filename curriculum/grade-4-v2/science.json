@@ -394,6 +394,3953 @@
           "ps": "د پیشو، ګونګټې او د خاورې چینجي د بېلولو لپاره دوه پوښتنې جوړې کړئ. له خپلوانو سره یې وازمویئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 2,
+      "slug": "health-energy-and-living-things",
+      "state": "published",
+      "label": {
+        "en": "Health, energy and living things",
+        "ps": "روغتیا، انرژي او ژوندي موجودات"
+      },
+      "description": {
+        "en": "Choose the scientific explanation",
+        "ps": "سم علمي دلیل غوره کړئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bp.01",
+          "label": {
+            "en": "Explain the safe role of medicines in treating some illnesses.",
+            "ps": "ووایئ چې دوا د ځینو ناروغیو په درملنه کې څنګه په خوندي ډول کارېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bp.02",
+          "label": {
+            "en": "Recognise infectious diseases in plants and animals and some protection from animal vaccination.",
+            "ps": "پوه شئ چې بوټو او ژوو ته ساري ناروغۍ لګېدای شي او ځینې واکسینونه ژوي ساتي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bp.03",
+          "label": {
+            "en": "Trace how plants and animals obtain the energy they need.",
+            "ps": "وښیئ چې بوټي او ژوي خپله د اړتیا انرژي له کومه اخلي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Bp.04",
+          "label": {
+            "en": "Explain how movement helps maintain health.",
+            "ps": "ووایئ چې حرکت له روغتیا سره څنګه مرسته کوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.07",
+          "label": {
+            "en": "Use a teacher-provided reference to research a science question.",
+            "ps": "د ښوونکي ورکړې سرچینې نه د علمي پوښتنې ځواب پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4SIC.04",
+          "label": {
+            "en": "Describe how a local professional uses scientific knowledge.",
+            "ps": "ووایئ چې په خپله سیمه کې یو ماهر کس علم څنګه کاروي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "treatment-and-prevention",
+          "label": {
+            "en": "Treatment and prevention",
+            "ps": "درملنه او مخنیوی"
+          },
+          "body": {
+            "en": "A medicine helps treat some illnesses. A vaccine can help prevent some infectious diseases in animals. These are different jobs. Infectious diseases can affect plants and animals and can spread between hosts. A veterinarian uses evidence about the illness and the animal to advise what to do. If you feel ill, tell a trusted adult. Do not taste or share medicine. Read an approved information card with your teacher and underline how the writer knows a vaccine is for prevention. Never bring real medicine for this task.",
+            "ps": "دوا د ځینو ناروغیو په درملنه کې مرسته کوي. واکسین په ژوو کې د ځینو ساري ناروغیو په مخنیوي کې مرسته کوي. دا دوه بېل کارونه دي. بوټي او ژوي ساري ناروغۍ نیولای شي او ناروغي تر نورو رسېدای شي. د ژوو ډاکټر د ناروغۍ او ژوي په اړه معلومات ګوري او مشوره ورکوي. که ناروغ یاست، باوري مشر ته ووایئ. دوا مه څکئ او له نورو سره یې مه شریکوئ. له ښوونکي سره د معلوماتو پاڼه ولولئ او هغه ځای په نښه کړئ چې د واکسین د مخنیوي کار ښيي. دې کار ته اصلي دوا مه راوړئ."
+          }
+        },
+        {
+          "id": "trace-energy",
+          "label": {
+            "en": "Trace energy to its source",
+            "ps": "د انرژۍ سرچینه پیدا کړئ"
+          },
+          "body": {
+            "en": "A leafy plant takes in light energy to make sugars it uses and stores. Water and minerals help a plant grow, but soil is not its source of energy. A goat gets energy from the leaves it eats. A person gets energy from food and uses some during movement. Follow a sun-to-grass-to-goat diagram. If a road blocked the goat from reaching grass, which connection would be broken even on a bright day? Sketch a different route from light to an animal.",
+            "ps": "شنه بوټي د رڼا انرژي اخلي او بوره ترې جوړوي چې کاروي او ساتي یې. اوبه او معدني مواد د بوټي په وده کې مرسته کوي، خو خاوره د انرژۍ سرچینه نه ده. وزه له هغو پاڼو نه انرژي اخلي چې خوري یې. انسان له خوړو انرژي اخلي او یوه برخه یې د حرکت لپاره کاروي. له لمر نه واښو او بیا وزې ته د شکل لاره وګورئ. که سړک وزه واښو ته نه پرېږدي، په روښانه ورځ کې هم کومه اړیکه پرې کېږي؟ له رڼا نه تر بل ژوي پورې لاره رسم کړئ."
+          }
+        },
+        {
+          "id": "movement-and-evidence",
+          "label": {
+            "en": "Movement and evidence",
+            "ps": "حرکت او شواهد"
+          },
+          "body": {
+            "en": "Regular movement can help keep muscles and bones strong and support heart health. Movement can be adapted, such as using arms in a seated game. Rest also matters. Compare two sample weekly movement plans. Choose an accessible activity and explain one possible benefit. Then consult a teacher-provided health reference. Record its title, one sentence in your own words, and one unanswered question. An online advertisement for a product is not the same evidence as advice from a health professional.",
+            "ps": "منظم حرکت د عضلو او هډوکو په پیاوړي ساتلو کې مرسته کوي او زړه ته ګټه رسوي. حرکت د هر چا د توان سره برابرېدای شي، لکه په ناسته لوبه کې د لاسونو خوځول. آرام هم مهم دی. د یوې اوونۍ د حرکت دوه بېل پلانونه پرتله کړئ. یو مناسب کار وټاکئ او یوه ګټه یې ووایئ. بیا د ښوونکي ورکړې روغتیايي سرچینه ولولئ. نوم یې ولیکئ، یوه خبره یې په خپلو ټکو ووایئ او یوه بې ځوابه پوښتنه ولیکئ. د یوه شي اعلان د روغتیا د ماهر له مشورې سره برابر شواهد نه دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-health-energy-and-living-things",
+          "type": "classification",
+          "title": {
+            "en": "Choose the scientific explanation",
+            "ps": "سم علمي دلیل غوره کړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A vet chooses a medicine after examining an ill cow. Which role does that illustrate?",
+                "ps": "د ژوو ډاکټر د ناروغې غوا له کتلو وروسته دوا غوره کړه. دا څه دي؟"
+              },
+              "hint": {
+                "en": "The illness is already present.",
+                "ps": "ناروغي له مخکې شته."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Healthy goats receive a recommended vaccine. What is the purpose?",
+                "ps": "روغې وزې سپارښتل شوی واکسین اخلي. موخه څه ده؟"
+              },
+              "hint": {
+                "en": "Think about reducing the chance of illness later.",
+                "ps": "وګورئ چې وروسته د ناروغۍ امکان کمېږي."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A leaf makes sugars in bright conditions. Which idea explains the leaf’s source?",
+                "ps": "پاڼه په رڼا کې بوره جوړوي. کوم فکر یې سرچینه ښيي؟"
+              },
+              "hint": {
+                "en": "Look outside the leaf for its energy source.",
+                "ps": "د انرژۍ سرچینه له پاڼې بهر وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A class plans an accessible seated game to use arm muscles. Which idea supports the plan?",
+                "ps": "ټولګی د لاسونو د خوځولو لپاره په ناسته لوبه جوړوي. کوم فکر د پلان مرسته کوي؟"
+              },
+              "hint": {
+                "en": "Relate activity to a healthy body.",
+                "ps": "لوبه له روغ بدن سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A bird eats seeds to power flight. Which explanation belongs here?",
+                "ps": "مرغه د الوتلو لپاره دانې خوري. کوم دلیل دلته سم دی؟"
+              },
+              "hint": {
+                "en": "The input to the bird comes from what it eats.",
+                "ps": "مرغه له خوړو څه ترلاسه کوي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A farmer asks how to protect healthy animals before they become ill. What is the question about?",
+                "ps": "بزګر غواړي روغ ژوي له ناروغۍ مخکې وساتي. پوښتنه د څه په اړه ده؟"
+              },
+              "hint": {
+                "en": "The farmer is asking about a step before illness.",
+                "ps": "بزګر له ناروغۍ مخکې د یوه کار پوښتنه کوي."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A pupil wants to explain the benefit of a regular gentle walk. Which idea applies?",
+                "ps": "زده کوونکی غواړي د منظمې نرمې پلي تګ ګټه ووايي. کوم فکر دلته سم دی؟"
+              },
+              "hint": {
+                "en": "Consider what regular activity supports.",
+                "ps": "فکر وکړئ چې منظم حرکت له څه سره مرسته کوي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Prevention",
+                    "ps": "مخنیوی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light and food energy",
+                    "ps": "د رڼا او خوړو انرژي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Movement and health",
+                    "ps": "حرکت او روغتیا"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Treatment",
+                    "ps": "درملنه"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Light, a leaf, an animal and movement in one pathway",
+          "ps": "رڼا، پاڼه، ژوی او حرکت په یوه لاره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"62\" cy=\"85\" r=\"27\" fill=\"#f4c34e\"/><path d=\"M28 85h-12m46-46V24m0 108v15m46-62H96\"/><path d=\"M151 105q0-58 52-60q8 53-52 60zm0 0-15 20m19-26 32-37\"/><path d=\"M277 101h53l11-23 16 4-13 23h-14v24m-41-24v24m-12-28-9-12\"/><path d=\"M106 85h26m-7-6 7 6-7 6m85-6h48m-7-6 7 6-7 6m113 0h36m-7-6 7 6-7 6M418 66l20 24-22 21m16-45 20 24-22 21\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a light-to-plant-to-animal energy route and explain one arrow.",
+          "ps": "له رڼا نه بوټي او ژوي ته د انرژۍ لاره رسم کړئ او یو غشی بیان کړئ."
+        },
+        {
+          "en": "Explain why watering a plant does not replace light.",
+          "ps": "ووایئ چې بوټي ته اوبه ورکول ولې د رڼا ځای نه نیسي."
+        },
+        {
+          "en": "Write a safe reply to a classmate who offers to share their medicine.",
+          "ps": "هغه ټولګیوال ته خوندي ځواب ولیکئ چې خپله دوا درسره شریکول غواړي."
+        },
+        {
+          "en": "Compare a preventive step and a treatment step for a fictional farm. Explain who advises the farmer.",
+          "ps": "د یو خیالي فارم لپاره مخنیوی او درملنه پرتله کړئ. ووایئ چې بزګر ته څوک مشوره ورکوي."
+        },
+        {
+          "en": "Create two accessible movement ideas for a school break. Explain one benefit of each.",
+          "ps": "د رخصتۍ پر وخت د حرکت دوه مناسب فکرونه ولیکئ او د هر یوه ګټه ووایئ."
+        },
+        {
+          "en": "Compare an advert with a teacher’s health reference. Identify which one is stronger evidence and why.",
+          "ps": "اعلان د ښوونکي د روغتیايي سرچینې سره پرتله کړئ. ووایئ کوم یو ښه شواهد لري او ولې."
+        },
+        {
+          "en": "Write three questions you could ask a local veterinarian about their work without handling an animal.",
+          "ps": "درې پوښتنې ولیکئ چې د ژوو له سیمه ییز ډاکټر نه یې د کار په اړه پوښتلای شئ، ژوی لاس کې مه اخلئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 3,
+      "slug": "habitats-and-food-chains",
+      "state": "published",
+      "label": {
+        "en": "Habitats and food chains",
+        "ps": "استوګنځایونه او د خوړو لړۍ"
+      },
+      "description": {
+        "en": "Read the habitat evidence",
+        "ps": "د استوګنځای شواهد ولولئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Be.01",
+          "label": {
+            "en": "Match animal features to habitat conditions.",
+            "ps": "د ژوي ځانګړنې د هغه د استوګنځای سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Be.02",
+          "label": {
+            "en": "Explain how an organism might survive outside its usual habitat.",
+            "ps": "ووایئ چې ژوندی موجود له خپل عادي ځای نه بهر څنګه ژوند کولای شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Be.03",
+          "label": {
+            "en": "Interpret food chains and classify producers and consumers.",
+            "ps": "د خوړو لړۍ ولولئ او تولیدوونکي او خوړونکي په ډلو ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSm.02",
+          "label": {
+            "en": "Use a model to show feeding relationships.",
+            "ps": "له بېلګې نه د خوړو اړیکې وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.01",
+          "label": {
+            "en": "Classify animal cards using observable evidence.",
+            "ps": "د ژوو کارتونه د لیدلو وړ نښو له مخې ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.02",
+          "label": {
+            "en": "Identify an organism using a branching key.",
+            "ps": "د دوو لارو پوښتنو په مرسته ژوی وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4SIC.02",
+          "label": {
+            "en": "Identify a local use of science in maintaining a habitat.",
+            "ps": "د استوګنځای په ساتلو کې د علم سیمه ییز کار وښیئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "fit-between-place-and-animal",
+          "label": {
+            "en": "Fit between place and animal",
+            "ps": "ژوی او د هغه استوګنځای"
+          },
+          "body": {
+            "en": "A habitat provides food, water, shelter and other conditions an organism needs. A duck has webbed feet that help it paddle. A lizard with claws can grip a dry rough surface. Habitat fit does not mean an animal can survive in only one place. A duck could live at a different pond if there is enough food, safe shelter and suitable water. A photo of a duck on a road does not prove that the road meets its needs. Compare a shaded pond and a paved yard. Decide what would have to change before the yard could support a pond animal.",
+            "ps": "استوګنځای ژوندي موجود ته خواړه، اوبه، پناه او نور د اړتیا شیان ورکوي. د بتې د ګوتو تر منځ پوستکی د لامبو مرسته کوي. د څرمښکۍ نوکان په وچه او زیږه سطحه ځان ټینګوي. ژوی یوازې په یوه ځای کې ژوند کولو ته اړ نه دی. بته په بل ډنډ کې هم ژوند کولای شي، که کافي خواړه، خوندي پناه او مناسبې اوبه وي. پر سړک د بتې انځور دا نه ښيي چې سړک یې ټولې اړتیاوې پوره کوي. سیوری لرونکی ډنډ او پوخ انګړ پرتله کړئ. ووایئ چې انګړ د ډنډ ژوي ته د مناسبېدو لپاره څه بدلون غواړي."
+          }
+        },
+        {
+          "id": "read-food-arrows",
+          "label": {
+            "en": "Read food-chain arrows",
+            "ps": "د خوړو لړۍ غشي ولولئ"
+          },
+          "body": {
+            "en": "Green grass is a producer because it uses light energy to make its own sugars. The grasshopper is a herbivore and a consumer. A frog that eats insects is a carnivore. It is a predator of the grasshopper and can be prey for a snake. A chicken eats grains and insects and is an omnivore. In a food chain, draw each arrow from food to the organism that eats it. An arrow from grasshopper to frog shows energy moving to the frog. Predict one effect of fewer grasshoppers. Other foods might matter too, which a single chain does not show.",
+            "ps": "شنه واښه تولیدوونکي دي، ځکه د رڼا په انرژۍ خپله بوره جوړوي. ملخ بوټي خوري او خوړونکی دی. هغه چونګښه چې حشرې خوري غوښه خوړونکې ده. ملخ ښکار کوي او مار خپله چونګښه ښکارولای شي. چرګه دانې او حشرې دواړه خوري. د خوړو په لړۍ کې غشی له خوړو نه هغه موجود ته کړئ چې خوري یې. له ملخ نه چونګښې ته غشی ښيي چې انرژي چونګښې ته ځي. که ملخان کم شي، یوه اغېزه اټکل کړئ. نور خواړه هم مهم کېدای شي، خو یوه لړۍ ټول نه ښيي."
+          }
+        },
+        {
+          "id": "build-a-key",
+          "label": {
+            "en": "Build and test an identification key",
+            "ps": "د پېژندلو پوښتنې جوړې او وازمویئ"
+          },
+          "body": {
+            "en": "Use drawings of a duck, frog, lizard and grasshopper. Ask whether it has feathers. A yes answer identifies the duck in this set. For the others ask whether it has six legs. A yes identifies the grasshopper. Finally compare a smooth-looking frog skin with the lizard’s scales. The questions describe visible features. Test your key on the four drawings in a different order. A wildlife worker may use similar observations to count animals without catching them. Discuss why this key is only for the given set.",
+            "ps": "د بتې، چونګښې، څرمښکۍ او ملخ انځورونه وکاروئ. پوښتنه وکړئ چې بڼکې لري که نه. په دې ډله کې هو بته پېژني. د نورو لپاره پوښتنه وکړئ چې شپږ پښې لري که نه. هو ملخ پېژني. بیا د چونګښې هوار پوستکی د څرمښکۍ له پوټکو سره پرتله کړئ. پوښتنې د لیدلو نښې بیانوي. پوښتنې په بل ترتیب پر څلورو انځورونو وازمویئ. د وحشي ژوو کارکوونکی هم له نیولو پرته ژوي په داسې نښو شمېري. ووایئ چې دا پوښتنې ولې یوازې د همدې ډلې لپاره دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-habitats-and-food-chains",
+          "type": "classification",
+          "title": {
+            "en": "Read the habitat evidence",
+            "ps": "د استوګنځای شواهد ولولئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Webbing helps an animal move on a pond. Which idea describes that link?",
+                "ps": "د ګوتو تر منځ پوستکی له ژوي سره په ډنډ کې د حرکت مرسته کوي. دا کوم فکر دی؟"
+              },
+              "hint": {
+                "en": "Match a feature to a condition.",
+                "ps": "ځانګړنه د ځای له حالت سره وتړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "An organism near the start of a chain uses sunlight to make sugars. What is its role?",
+                "ps": "د لړۍ پیل ته نږدې موجود له رڼا بوره جوړوي. دنده یې څه ده؟"
+              },
+              "hint": {
+                "en": "It makes its own food.",
+                "ps": "خپل خواړه پخپله جوړوي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A bird eats caterpillars and seeds. Which broad role applies?",
+                "ps": "مرغه چینجي او دانې خوري. عمومي دنده یې څه ده؟"
+              },
+              "hint": {
+                "en": "Food comes from other organisms.",
+                "ps": "خواړه له نورو موجوداتو راځي."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A pupil follows yes or no questions about wings and legs. What are they using?",
+                "ps": "زده کوونکی د وزرونو او پښو د هو او نه پوښتنې تعقیبوي. څه کاروي؟"
+              },
+              "hint": {
+                "en": "Each answer follows a branch.",
+                "ps": "هر ځواب یوه لاره ټاکي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A pond plant lives in a school tub with suitable light and clean water. Which idea explains this?",
+                "ps": "د ډنډ بوټی د ښوونځي په لوښي کې له رڼا او پاکو اوبو سره ژوند کوي. دلیل څه دی؟"
+              },
+              "hint": {
+                "en": "Think about needs apart from the old location.",
+                "ps": "د پخواني ځای پر ځای اړتیاوې وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "An arrow points to a fox from a mouse. What broad role does the fox have here?",
+                "ps": "غشی له موږک نه ګیدړې ته ځي. دلته ګیدړه څه دنده لري؟"
+              },
+              "hint": {
+                "en": "Read the arrow toward the eater.",
+                "ps": "غشی خوړونکي ته ځي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A new diagram is classified by asking whether the animal has feathers. What is the method?",
+                "ps": "نوی انځور د بڼکو د پوښتنې له لارې په ډله کې اچوو. دا کومه طریقه ده؟"
+              },
+              "hint": {
+                "en": "A question splits the set.",
+                "ps": "پوښتنه ډله په دوو وېشي."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Consumer",
+                    "ps": "خوړونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Identification key",
+                    "ps": "د پېژندلو پوښتنې"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Habitat fit",
+                    "ps": "مناسب استوګنځای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Producer",
+                    "ps": "تولیدوونکی"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Grass, grasshopper, frog and snake joined by food-chain arrows",
+          "ps": "واښه، ملخ، چونګښه او مار د خوړو په غشو تړلي دي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M28 127l15-58 8 58 13-77 10 77 20-58 4 58M119 85h31m-8-8 8 8-8 8M219 85h33m-8-8 8 8-8 8M333 85h33m-8-8 8 8-8 8\"/><ellipse cx=\"186\" cy=\"91\" rx=\"27\" ry=\"10\"/><circle cx=\"206\" cy=\"78\" r=\"10\"/><path d=\"M168 98l-13 19m31-19 16 20m8-46 10-17\"/><ellipse cx=\"292\" cy=\"101\" rx=\"30\" ry=\"17\"/><circle cx=\"276\" cy=\"83\" r=\"10\"/><circle cx=\"308\" cy=\"83\" r=\"10\"/><path d=\"M383 96q24-32 37 0t40-1\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw one useful feature of a pond animal and explain what it does.",
+          "ps": "د ډنډ د یوه ژوي یوه ګټوره نښه رسم کړئ او کار یې ووایئ."
+        },
+        {
+          "en": "Compare a garden and a paved yard. Which needs would differ for a small bird?",
+          "ps": "باغچه او پوخ انګړ پرتله کړئ. د کوچني مرغه کومې اړتیاوې پکې بېلې دي؟"
+        },
+        {
+          "en": "Draw a chain with a plant, an insect and a bird. Explain the arrow direction.",
+          "ps": "له بوټي، حشرې او مرغه لړۍ رسم کړئ. د غشیو لاره بیان کړئ."
+        },
+        {
+          "en": "Explain how one animal can be predator and prey in the same chain.",
+          "ps": "ووایئ چې په یوه لړۍ کې یو ژوی څنګه ښکار کوونکی او ښکار دواړه کېدای شي."
+        },
+        {
+          "en": "Make a branching key for four pictures using features you can see.",
+          "ps": "د څلورو انځورونو د پېژندلو لپاره د لیدلو وړ نښو پوښتنې جوړې کړئ."
+        },
+        {
+          "en": "A bird habitat loses its shrubs. Predict one effect and say what else you need to know.",
+          "ps": "د مرغانو په ځای کې بوټي ختم شول. یو اثر اټکل کړئ او ووایئ نور څه معلومات پکار دي."
+        },
+        {
+          "en": "Explain how a local volunteer could count birds without disturbing them.",
+          "ps": "ووایئ چې سیمه ییز رضاکار مرغان له مزاحمت پرته څنګه شمېرلای شي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 4,
+      "slug": "solids-liquids-and-particles",
+      "state": "published",
+      "label": {
+        "en": "Solids, liquids and their particles",
+        "ps": "کلک توکي، مایعات او ذرې"
+      },
+      "description": {
+        "en": "Sort particle model evidence",
+        "ps": "شواهد د ذرو له شکل سره وتړئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cm.01",
+          "label": {
+            "en": "Compare solid and liquid particle arrangements.",
+            "ps": "د کلک توکي او مایع ذرې پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cm.02",
+          "label": {
+            "en": "Distinguish a material, a substance and a particle.",
+            "ps": "توکی، ماده او ذره سره بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cm.03",
+          "label": {
+            "en": "Explain that solid particles move in their positions.",
+            "ps": "ووایئ چې د کلک توکي ذرې پر خپل ځای خوځېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cp.01",
+          "label": {
+            "en": "Connect particle behaviour to the shape and flow of solids and liquids.",
+            "ps": "د ذرو حرکت د توکي له شکل او بهېدو سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cp.02",
+          "label": {
+            "en": "Explain why solid grains can be poured.",
+            "ps": "ووایئ چې د کلک توکي دانې ولې تویېدای شي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "many-parts-of-a-material",
+          "label": {
+            "en": "Materials, substances and particles",
+            "ps": "توکي، مادې او ذرې"
+          },
+          "body": {
+            "en": "A material is what we use to make an object. A wooden ruler uses wood, a mixture of substances. Pure water is a single substance. Particles are the tiny pieces in our model of what substances are made of. A visible grain of sugar contains very many particles. One reason models use large dots is that we cannot see individual particles with our eyes. Compare three levels in a sheet of paper: the whole object, its material, and a model of a substance in it.",
+            "ps": "توکی هغه څه دي چې شی ترې جوړوو. د لرګي خط کش له لرګي جوړ دی. په لرګي کې څو مادې ګډې دي. پاکې اوبه یوه ماده ده. ذرې د مادې ډېرې وړې برخې دي. د بورې یوه ښکاره دانه ډېرې ذرې لري. په شکل کې غټې نقطې کاروو، ځکه په سترګو یوه ذره نه شو لیدلای. په یوه پاڼه کې شی، توکی او د یوې مادې د ذرو شکل سره پرتله کړئ."
+          }
+        },
+        {
+          "id": "motion-and-shape",
+          "label": {
+            "en": "Motion and shape",
+            "ps": "حرکت او شکل"
+          },
+          "body": {
+            "en": "Solid particles stay close together and vibrate about their places. Liquid particles are also close but can move past one another. This explains why a lump of clay holds its shape when left on a desk, while water flows into the bottom of a cup and takes that part of its shape. Use a dot diagram and add tiny movement arrows. The dots do not grow simply because a liquid warms. Our model uses colours and exaggerated spaces to show a difference.",
+            "ps": "د کلک توکي ذرې سره نږدې او پر خپلو ځایونو خوځېږي. د مایع ذرې هم نږدې دي خو له یو بل نه تېرېږي. ځکه د خټې ټوټه پر مېز خپل شکل ساتي او اوبه د پیالې تل ته بهېږي او د هماغې برخې شکل اخلي. نقطې رسم کړئ او د خوځښت واړه غشي ورسره وکاږئ. یوازې له ګرمېدو سره ذرې نه غټېږي. زموږ په شکل کې رنګونه او لوی واټنونه یوازې د فرق ښودلو لپاره دي."
+          }
+        },
+        {
+          "id": "why-grains-flow",
+          "label": {
+            "en": "Why grains flow",
+            "ps": "دانې ولې تویېږي"
+          },
+          "body": {
+            "en": "With a teacher, pour dry rice between two cups and compare what you see with a little room-temperature water. Use trays and keep the samples away from mouths. The rice heap can change shape because whole solid grains slide past one another. Each grain keeps its shape, whereas water flows as a liquid. A grain is not a single particle. Draw a rice heap and enlarge one grain to show many particles. Put both cups back down and record which sample forms a level top when left still.",
+            "ps": "له ښوونکي سره وچې وریجې له یوې پیالې بلې ته واچوئ او له لږو عادي اوبو سره یې پرتله کړئ. پتنوس وکاروئ او نمونې خولې ته مه وړئ. د وریجو ډېرۍ بڼه بدلېږي، ځکه کلکې دانې له یو بل نه تېرېږي. هره دانه خپله بڼه ساتي، خو اوبه مایع دي او بهېږي. یوه دانه یوه ذره نه ده. د وریجو ډېرۍ رسم کړئ او یوه دانه غټه وښیئ چې ډېرې ذرې ولري. پیالې بېرته کېږدئ او ولیکئ چې د کومې نمونې سر هوارېږي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-solids-liquids-and-particles",
+          "type": "classification",
+          "title": {
+            "en": "Sort particle model evidence",
+            "ps": "شواهد د ذرو له شکل سره وتړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Closely packed dots keep their neighbours while vibrating. Which model fits?",
+                "ps": "نږدې نقطې پر خپل ځای خوځېږي او ګاونډیان نه بدلوي. کوم شکل سم دی؟"
+              },
+              "hint": {
+                "en": "Look at whether the positions change.",
+                "ps": "وګورئ چې ځایونه بدلېږي که نه."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Close particles swap neighbours and take the shape of a cup bottom. Which model fits?",
+                "ps": "نږدې ذرې ځایونه بدلوي او د پیالې د تل شکل اخلي. دا کوم شکل دی؟"
+              },
+              "hint": {
+                "en": "The sample can flow smoothly.",
+                "ps": "نمونه په پرله پسې ډول بهېږي."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A sugar heap can be tipped into another jar, but the individual pieces hold their shape. What is this?",
+                "ps": "بوره له یوه بوتله بل ته تویېږي، خو دانې خپله بڼه ساتي. دا څه دي؟"
+              },
+              "hint": {
+                "en": "Compare the heap with one grain.",
+                "ps": "ډېرۍ له یوې دانې سره پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A block of wood contains more than one substance. What label fits?",
+                "ps": "د لرګي ټوټه له څو مادو جوړه ده. کوم نوم ورته لګېږي؟"
+              },
+              "hint": {
+                "en": "Think about the materials, not movement.",
+                "ps": "توکي وګورئ، حرکت نه."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A marble holds its shape after being set on a plate. Which model explains that?",
+                "ps": "د ښیښې ګولۍ پر قاب خپله بڼه ساتي. کوم شکل یې دلیل ښيي؟"
+              },
+              "hint": {
+                "en": "Its particles stay in their relative positions.",
+                "ps": "ذرې په خپلو ځایونو کې پاتې کېږي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Water in two different cups has different outlines but a level surface. Which model explains this?",
+                "ps": "اوبه په دوو بېلو پیالو کې بېل شکل او هوار سر لري. کوم شکل یې دلیل ښيي؟"
+              },
+              "hint": {
+                "en": "Particles can slide past one another.",
+                "ps": "ذرې له یو بل نه تېرېدای شي."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A scoop of dry lentils leaves gaps between its units. Which description applies?",
+                "ps": "د وچو دالو په یوه کاشوغه کې د دانو تر منځ تش ځایونه دي. کوم بیان سم دی؟"
+              },
+              "hint": {
+                "en": "Those separately visible objects are not single particles.",
+                "ps": "لیدل کېدونکې دانې یوې یوې ذرې نه دي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Mixture of substances",
+                    "ps": "د مادو ګډ توکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Solid particle arrangement",
+                    "ps": "د کلک توکي ذرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid particle arrangement",
+                    "ps": "د مایع ذرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pourable solid grains",
+                    "ps": "تویېدونکې کلکې دانې"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Solid packing, liquid positions and grains with many particles",
+          "ps": "په کلک توکي کې د ذرو ترتیب، په مایع کې بدلېدونکي ځایونه او په یوه دانه کې ډېرې ذرې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"58\" r=\"8\"/><circle cx=\"50\" cy=\"82\" r=\"8\"/><circle cx=\"50\" cy=\"106\" r=\"8\"/><circle cx=\"75\" cy=\"58\" r=\"8\"/><circle cx=\"75\" cy=\"82\" r=\"8\"/><circle cx=\"75\" cy=\"106\" r=\"8\"/><circle cx=\"100\" cy=\"58\" r=\"8\"/><circle cx=\"100\" cy=\"82\" r=\"8\"/><circle cx=\"100\" cy=\"106\" r=\"8\"/><circle cx=\"125\" cy=\"58\" r=\"8\"/><circle cx=\"125\" cy=\"82\" r=\"8\"/><circle cx=\"125\" cy=\"106\" r=\"8\"/><circle cx=\"185\" cy=\"70\" r=\"8\"/><circle cx=\"213\" cy=\"55\" r=\"8\"/><circle cx=\"234\" cy=\"77\" r=\"8\"/><circle cx=\"263\" cy=\"70\" r=\"8\"/><circle cx=\"202\" cy=\"101\" r=\"8\"/><circle cx=\"230\" cy=\"103\" r=\"8\"/><circle cx=\"258\" cy=\"112\" r=\"8\"/><circle cx=\"185\" cy=\"122\" r=\"8\"/><circle cx=\"219\" cy=\"132\" r=\"8\"/><circle cx=\"248\" cy=\"134\" r=\"8\"/><ellipse cx=\"355\" cy=\"83\" rx=\"33\" ry=\"14\"/><ellipse cx=\"387\" cy=\"109\" rx=\"33\" ry=\"14\"/><ellipse cx=\"418\" cy=\"83\" rx=\"33\" ry=\"14\"/><path d=\"M174 44v105h102V44\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Model solid and liquid particles with labelled dots and two kinds of movement arrows.",
+          "ps": "د کلک توکي او مایع ذرې په نقطو او د حرکت په دوو ډوله غشو وښیئ."
+        },
+        {
+          "en": "Explain why water in a tilted glass does not keep the glass’s shape after a spill.",
+          "ps": "ووایئ چې بهېدلې اوبه ولې د ګیلاس بڼه نه ساتي."
+        },
+        {
+          "en": "Choose a wooden object and distinguish the object, its material and model particles.",
+          "ps": "د لرګي یو شی غوره کړئ، شی، توکی او ذرې یې سره بېلې کړئ."
+        },
+        {
+          "en": "Compare a rice heap and water surface using one sketch for each.",
+          "ps": "د وریجو ډېرۍ او د اوبو سر په دوو شکلونو پرتله کړئ."
+        },
+        {
+          "en": "Draw one sugar grain magnified and explain why it contains many particles.",
+          "ps": "د بورې یوه دانه غټه رسم کړئ او ووایئ چې ولې ډېرې ذرې لري."
+        },
+        {
+          "en": "Write a reply to a learner who thinks the particles in ice are completely still.",
+          "ps": "هغه زده کوونکي ته ځواب ولیکئ چې د یخ ذرې ولاړې ګڼي."
+        },
+        {
+          "en": "List two things a dot model shows and one thing it exaggerates.",
+          "ps": "د نقطو شکل دوه ګټې او یو شی ولیکئ چې پکې له اندازې غټ ښودل شوی وي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 5,
+      "slug": "melting-freezing-and-changes",
+      "state": "published",
+      "label": {
+        "en": "Melting, freezing and changes",
+        "ps": "وېلې کېدل، کنګل کېدل او بدلونونه"
+      },
+      "description": {
+        "en": "Identify the change or test step",
+        "ps": "بدلون یا د ازموینې ګام وپېژنئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cc.01",
+          "label": {
+            "en": "Explain melting and freezing using particle motion.",
+            "ps": "په وېلې کېدو او کنګل کېدو کې د ذرو حرکت بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cc.02",
+          "label": {
+            "en": "Recognise change of state as a physical change.",
+            "ps": "د حالت بدلون یو فزیکي بدلون وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Cc.03",
+          "label": {
+            "en": "Identify chemical change as the production of new substances.",
+            "ps": "هغه بدلون وپېژنئ چې نوې مادې پکې جوړېږي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSp.03",
+          "label": {
+            "en": "Make a prediction with an expected result and reason.",
+            "ps": "د تمه شوي ځواب او دلیل سره اټکل وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSp.04",
+          "label": {
+            "en": "Identify what to change, measure and hold constant.",
+            "ps": "وټاکئ چې څه بدلوئ، څه اندازه کوئ او څه یو شان ساتئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSp.05",
+          "label": {
+            "en": "Identify a practical risk and describe a control.",
+            "ps": "د کار خطر پیدا کړئ او د خوندي پاتې کېدو لاره ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.06",
+          "label": {
+            "en": "Follow safe procedures in a supervised investigation.",
+            "ps": "د ښوونکي تر څار لاندې خوندي کار وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.08",
+          "label": {
+            "en": "Record measurements or observations in a table.",
+            "ps": "اندازې یا لیدل شوي شیان په جدول کې ولیکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "same-material-new-state",
+          "label": {
+            "en": "Same substance in a new state",
+            "ps": "هماغه ماده، نوی حالت"
+          },
+          "body": {
+            "en": "Liquid water and ice are the same substance in different states. Heating ice gives particles more energy. At melting they can move past one another instead of staying around fixed positions. In freezing, energy is transferred away and particles return to a fixed arrangement. They still vibrate. An ice cube left on a tray forms a puddle of liquid water. This is a physical change because a new substance did not form. Describe the same sequence in reverse using a freezer in a drawing, without operating one in class.",
+            "ps": "اوبه او یخ هماغه ماده په بېلو حالتونو کې دي. د یخ ګرمېدل ذرو ته زیاته انرژي ورکوي. په وېلې کېدو کې ذرې له یو بل نه تېرېږي او پر ځای نه درېږي. په کنګل کېدو کې انرژي وځي او ذرې بېرته پر خپلو ځایونو وي. بیا هم لږ خوځېږي. په پتنوس کې یخ په اوبو بدلېږي. دا فزیکي بدلون دی، ځکه نوې ماده نه جوړېږي. په انځور کې د یخچال په مرسته برعکس لاره وښیئ، په ټولګي کې یخچال مه چلوئ."
+          }
+        },
+        {
+          "id": "plan-a-fair-melt",
+          "label": {
+            "en": "Plan a fair melting test",
+            "ps": "د وېلې کېدو عادلانه ازموینه"
+          },
+          "body": {
+            "en": "With a teacher, decide whether wrapping a cup slows the melting of room-exposed ice. A possible prediction is that wrapped cups will take longer because the cover reduces energy transfer. Use equal ice cubes, identical cups, the same location and start time, and the same rule for deciding when no solid remains. Change only the wrapping. Use a tray and wipe spills promptly with adult help. Record each cup's wrap and melting time in minutes in a table. Do not use a flame, hot water or tasting. If a cup moved nearer a heater, explain why the result would become less fair.",
+            "ps": "له ښوونکي سره وګورئ چې د پیالې پوښ د یخ وېلې کېدل ورو کوي که نه. اټکل دا دی چې په پوښلې پیاله کې وخت ډېر لګېږي، ځکه پوښ د انرژۍ تېرېدل کموي. یو شان د یخ ټوټې، پیالې، ځای او د پیل وخت وکاروئ. د یخ د ختمېدو لپاره یو شان نښه وټاکئ. یوازې پوښ بدل کړئ. پتنوس وکاروئ او تویې اوبه د مشر په مرسته ژر پاکې کړئ. د هرې پیالې پوښ او وخت په دقیقو په جدول کې ولیکئ. اور، ګرمې اوبه او څکل مه کاروئ. که یوه پیاله بخارۍ ته نږدې شي، ازموینه ولې ناسمه کېږي؟"
+          }
+        },
+        {
+          "id": "evidence-of-new-substances",
+          "label": {
+            "en": "Evidence of new substances",
+            "ps": "د نویو مادو شواهد"
+          },
+          "body": {
+            "en": "Rust on a steel gate contains new substances formed when iron reacts with oxygen in the presence of water. The gate did not just melt or change shape. Compare a picture of dry smooth metal with a rusty image. A colour change can be a clue but cannot prove a chemical change by itself. For example, mixing red and blue craft dyes can change colour without making a new substance. State which example has stronger evidence of a new substance and why. Use pictures rather than handling rusty metal.",
+            "ps": "د اوسپنې پر دروازه زنګ هغه نوې مادې لري چې اوسپنه د اوبو په شتون کې له اکسیجن سره بدله شي. دروازه یوازې نه ده وېلې شوې او شکل یې هم یوازې نه دی بدل شوی. هواره وچه اوسپنه له زنګ وهلي انځور سره پرتله کړئ. رنګ بدلېدل نښه کېدای شي خو یوازې په دې نوې ماده نه ثابتېږي. د سور او شین رنګ په ګډولو کې هم رنګ بدلېږي، خو نوې ماده نه وي جوړه شوې. ووایئ چې کومه بېلګه د نوې مادې ښه شواهد لري. زنګ وهلې اوسپنه لاس کې مه اخلئ، انځور وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-melting-freezing-and-changes",
+          "type": "classification",
+          "title": {
+            "en": "Identify the change or test step",
+            "ps": "بدلون یا د ازموینې ګام وپېژنئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A solid water cube becomes a puddle on a classroom tray. What occurred?",
+                "ps": "د یخ ټوټه په پتنوس کې اوبه شوه. څه وشول؟"
+              },
+              "hint": {
+                "en": "The material is water in both states.",
+                "ps": "په دواړو حالتونو کې ماده اوبه ده."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A shallow dish of water becomes solid when energy is removed. What occurred?",
+                "ps": "د قاب اوبه د انرژۍ په وتلو کلکې شوې. څه وشول؟"
+              },
+              "hint": {
+                "en": "Think about the direction of the state change.",
+                "ps": "د حالت د بدلون لوري ته وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A wet steel fence slowly forms a rough rust layer. What occurred?",
+                "ps": "پر لوند اوسپنیز دېوال زنګ جوړ شو. څه وشول؟"
+              },
+              "hint": {
+                "en": "The rough material contains new substances.",
+                "ps": "په زیږ نوي پوښ کې نوې ماده ده."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "One ice cup has a cover and another has none, but all other conditions match. What is this?",
+                "ps": "یوه د یخ پیاله پوښ لري، بله یې نه لري، نور هر څه یو شان دي. دا څه دي؟"
+              },
+              "hint": {
+                "en": "Exactly one factor is changed.",
+                "ps": "یوازې یو شی بدل شوی دی."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Particles keep vibrating but become able to slide around neighbours. Which state change fits?",
+                "ps": "ذرې خوځېږي او د نورو ذرو تر څنګ تېرېدای شي. کوم بدلون سم دی؟"
+              },
+              "hint": {
+                "en": "Follow the movement from fixed places to flow.",
+                "ps": "له ثابت ځای نه بهېدو ته حرکت وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Two cups are judged using the same rule for the last piece of ice. Which idea does this support?",
+                "ps": "په دواړو پیالو کې د یخ د وروستۍ ټوټې لپاره یوه نښه کارول کېږي. دا د کوم فکر مرسته کوي؟"
+              },
+              "hint": {
+                "en": "Compare the same outcome each time.",
+                "ps": "هر ځل هماغه یو ځواب پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "The new rusty material forms over time rather than just changing container shape. What kind of change fits?",
+                "ps": "زنګ له وخته سره جوړېږي، یوازې د لوښي بڼه نه اخلي. کوم بدلون دی؟"
+              },
+              "hint": {
+                "en": "Is there evidence of a new material?",
+                "ps": "د نوې مادې شواهد شته؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "وېلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Chemical change",
+                    "ps": "د نوې مادې جوړېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Controlled comparison",
+                    "ps": "عادلانه پرتله"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Ice and liquid water connected by opposite change arrows",
+          "ps": "یخ او اوبه د دوه مخالفو غشو سره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36 91l56-43 56 43v52H36zM36 91h112M92 48v55m0 0 56 40m-56-40-56 40\"/><path d=\"M176 68h117m-9-9 9 9-9 9m9 54H176m9-9-9 9 9 9\"/><path d=\"M329 64l13 80h93l13-80m-110 45q26-14 49-2t49 0\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw solid and liquid water with motion arrows and explain the difference.",
+          "ps": "د یخ او اوبو ذرې په غشو رسم کړئ او فرق یې ووایئ."
+        },
+        {
+          "en": "Write a prediction for wrapped and unwrapped ice and include a reason.",
+          "ps": "د پوښلي او بې پوښه یخ اټکل له دلیل سره ولیکئ."
+        },
+        {
+          "en": "Plan a table with columns for wrapping and time in minutes.",
+          "ps": "د پوښ او په دقیقو د وخت خانې لرونکی جدول جوړ کړئ."
+        },
+        {
+          "en": "Name a risk of puddled water on the floor and plan a safe response.",
+          "ps": "پر ځمکه د تویو اوبو خطر او خوندي ځواب ولیکئ."
+        },
+        {
+          "en": "Explain why using cubes of different sizes would be unfair.",
+          "ps": "ووایئ چې د بېلې اندازې د یخ ټوټې ولې ازموینه ناسمه کوي."
+        },
+        {
+          "en": "Compare melting and rusting by explaining when new substances form.",
+          "ps": "وېلې کېدل او زنګ پرتله کړئ او ووایئ نوې ماده کله جوړېږي."
+        },
+        {
+          "en": "A learner records 12 and 16 minutes. State an observation and a cautious conclusion separately.",
+          "ps": "زده کوونکي دولس او شپاړس دقیقې لیکلې دي. یوه لیدنه او محتاطه پایله جلا ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 6,
+      "slug": "energy-and-its-transfers",
+      "state": "published",
+      "label": {
+        "en": "Energy and its transfers",
+        "ps": "انرژي او له یوه ځایه بل ته تګ"
+      },
+      "description": {
+        "en": "Track energy evidence",
+        "ps": "د انرژۍ شواهد وڅارئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pf.01",
+          "label": {
+            "en": "Recognise energy in matter, light, sound and heating.",
+            "ps": "انرژي په ماده، رڼا، غږ او ګرمېدو کې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pf.02",
+          "label": {
+            "en": "Explain conservation of energy through transfer.",
+            "ps": "ووایئ چې انرژي نه ورکېږي بل ځای ته ځي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pf.03",
+          "label": {
+            "en": "Identify an energy transfer needed for movement.",
+            "ps": "د حرکت لپاره اړین د انرژۍ تګ وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pf.04",
+          "label": {
+            "en": "Recognise energy transferred to the surroundings.",
+            "ps": "وښیئ چې شاوخوا ته انرژي ځي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.03",
+          "label": {
+            "en": "Choose and use a suitable measuring tool.",
+            "ps": "مناسبه د اندازې وسیله غوره او وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.04",
+          "label": {
+            "en": "Explain why repeated measurements make a comparison more reliable.",
+            "ps": "ووایئ چې تکراري اندازې پرتله ولې باوري کوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSc.05",
+          "label": {
+            "en": "Use centimetres to compare reliably.",
+            "ps": "په سانتي مترو باوري پرتله وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSa.02",
+          "label": {
+            "en": "Describe a pattern across results.",
+            "ps": "په پایلو کې بڼه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "energy-on-the-move",
+          "label": {
+            "en": "Follow transfers",
+            "ps": "د انرژۍ لاره"
+          },
+          "body": {
+            "en": "Energy is present in matter and can be transferred by light, sound and heating. Moving a hand or rolling a wheel requires energy. A moving toy has energy transferred to it by a push. When the toy stops, energy has also been transferred to the surface, air and toy as a little warming and sound. Energy is not made or destroyed. Do not infer that silence means no transfer. Point to two arrows that could leave a moving object besides its direction of travel.",
+            "ps": "انرژي په ماده کې شته او په رڼا، غږ او ګرمېدو کې لېږدېدای شي. د لاس خوځول او د څرخ تاوېدل انرژي غواړي. د ټېل له لارې لوبتکې ته انرژي ځي. چې لوبتکه ودرېږي، سطحې، هوا او لوبتکې ته لږه انرژي د ګرمېدو او غږ په بڼه تللې ده. انرژي نه جوړېږي او نه ورکېږي. چوپتیا دا نه ښيي چې انرژي هېڅ ځای ته نه ده تللې. دوه غشي وښیئ چې له خوځېدونکي شي شاوخوا ته لاړ شي."
+          }
+        },
+        {
+          "id": "trace-a-device",
+          "label": {
+            "en": "Trace a familiar device",
+            "ps": "یوه اشنا اله وګورئ"
+          },
+          "body": {
+            "en": "A working torch transfers energy from its battery to light and some heating. A handbell transfers energy from the hand to moving metal and sound in air. When the useful output is light or sound, some energy still reaches the surroundings in another way. Draw an input arrow and two separate output arrows for a torch. Label the useful light and warming of the device. Which output would help you read during an electricity outage?",
+            "ps": "روانه ډیوه د بېټرۍ انرژي رڼا او لږ ګرمېدو ته ورکوي. زنګ انرژي له لاس نه خوځېدونکې اوسپنې او بیا غږ ته ورکوي. که ګټور ځواب رڼا یا غږ وي، بیا هم شاوخوا ته بل ډول انرژي ځي. د ډیوې د راتلونکې انرژۍ یو غشی او د وتونکې دوه جلا غشي رسم کړئ. ګټوره رڼا او د الې ګرمېدل ولیکئ. د برېښنا د بندېدو پر وخت کومه برخه د لوست مرسته کوي؟"
+          }
+        },
+        {
+          "id": "repeat-roll-distance",
+          "label": {
+            "en": "Repeat a rolling measurement",
+            "ps": "د رغړېدو اندازه تکرار کړئ"
+          },
+          "body": {
+            "en": "With a teacher, use the same small toy car on a level tabletop with a stop tray. Compare a felt surface with smooth card, beginning each run from the same low ramp mark with no extra push. Measure from the ramp end to the stopped front wheel using a centimetre ruler. Use three runs for each surface. Record every reading before describing a pattern. For example, smooth readings of 23, 22 and 24 centimetres compared with felt readings of 13, 12 and 14 centimetres show the car consistently went farther on the smooth card. Distance is evidence about motion, not a direct measurement of heat.",
+            "ps": "له ښوونکي سره په هوار مېز هماغه کوچنۍ لوبتکه وکاروئ او د درېدو پتنوس کېږدئ. نرمه ټوټه او هوار کارډ پرتله کړئ. لوبتکه هر ځل له هماغې نښې بې له ټېل نه خوشې کړئ. د تختې له پایه د مخکیني څرخ د درېدو تر ځایه واټن په سانتي مترو اندازه کړئ. پر هره سطحه درې ځله یې وازمویئ. ټولې اندازې ولیکئ. پر کارډ درې ویشت، دوه ویشت او څلور ویشت او پر ټوټه دیارلس، دولس او څوارلس سانتي متره ښيي چې لوبتکه پر کارډ تل ډېره لرې تللې. واټن د حرکت شاهد دی، د ګرمېدو نېغه اندازه نه ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-energy-and-its-transfers",
+          "type": "classification",
+          "title": {
+            "en": "Track energy evidence",
+            "ps": "د انرژۍ شواهد وڅارئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A lamp lights the words in a book. Classify the light for the reader.",
+                "ps": "ډیوه د کتاب ټکي روښانوي. د لوستونکي لپاره رڼا څه ده؟"
+              },
+              "hint": {
+                "en": "Ask what the device is being used for.",
+                "ps": "د الې موخه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A nearby surface warms slightly as a moving object slows. Which idea explains this?",
+                "ps": "خوځېدونکی شی ورو کېږي او څنګ ته سطحه لږه ګرمېږي. کوم فکر یې دلیل ښيي؟"
+              },
+              "hint": {
+                "en": "Think about where some energy went.",
+                "ps": "وګورئ چې انرژي کوم ځای ته لاړه."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A learner says the car destroyed energy when it stopped. Which idea corrects the claim?",
+                "ps": "زده کوونکی وايي چې لوبتکې په درېدو انرژي ورکه کړه. کوم فکر دا سموي؟"
+              },
+              "hint": {
+                "en": "Follow energy even after motion stops.",
+                "ps": "له درېدو وروسته هم د انرژۍ لاره وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Three rolls on card are longer than all three on felt. Which type of evidence supports the pattern?",
+                "ps": "پر کارډ ټول درې واټنونه تر ټوټې زیات دي. کوم شواهد دا ښيي؟"
+              },
+              "hint": {
+                "en": "Look at all trials, not one chosen result.",
+                "ps": "ټولې ازموینې وګورئ، یوازې یوه نه."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Someone rings a bell so another class can hear it. Classify the audible output.",
+                "ps": "یو کس زنګ وهي چې بل ټولګی یې واوري. غږ یې څه دی؟"
+              },
+              "hint": {
+                "en": "The intended effect is to be heard.",
+                "ps": "موخه اورېدل دي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A lamp makes the case feel warm while also lighting a page. How should we describe the warming?",
+                "ps": "ډیوه پاڼه روښانوي او بهر یې لږ ګرم شي. ګرمېدل څه دي؟"
+              },
+              "hint": {
+                "en": "It is a separate output from light.",
+                "ps": "دا له رڼا نه جلا وتونکې انرژي ده."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A car goes 20, 22 and 21 centimetres across a sample. Why record all three numbers?",
+                "ps": "لوبتکه شل، دوه ویشت او یو ویشت سانتي متره لاړه. ولې درې واړه اندازې لیکو؟"
+              },
+              "hint": {
+                "en": "Variation matters when making a claim.",
+                "ps": "په خبره کولو کې د اندازو فرق مهم دی."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Transfer to surroundings",
+                    "ps": "شاوخوا ته تګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Energy conserved",
+                    "ps": "انرژي نه ورکېږي"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Repeated evidence",
+                    "ps": "تکراري شواهد"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Useful transfer",
+                    "ps": "ګټور تګ"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Moving toy with arrows for travel and transfers to its surroundings",
+          "ps": "خوځېدونکې لوبتکه او شاوخوا ته د انرژۍ غشي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M29 135h421M69 118l66-57 64 57zM206 107h77l-20-33h-32zM283 107h32v21H199v-21z\"/><circle cx=\"222\" cy=\"131\" r=\"15\"/><circle cx=\"289\" cy=\"131\" r=\"15\"/><path d=\"M326 107h78m-10-9 10 9-10 9M247 65V27m-7 9 7-9 7 9m47 35 27-27m-12 0h12v12\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw an energy transfer diagram for a person moving a bicycle slowly.",
+          "ps": "د ورو بایسکل چلونکي د انرژۍ لاره رسم کړئ."
+        },
+        {
+          "en": "Compare the intended output and an unwanted transfer from a torch.",
+          "ps": "د ډیوې ګټوره او اضافي وتونکې انرژي پرتله کړئ."
+        },
+        {
+          "en": "Explain why a toy that stops has not destroyed energy.",
+          "ps": "ووایئ چې په درېدو لوبتکې انرژي نه ده ورکه کړې."
+        },
+        {
+          "en": "Plan a table for two surfaces and three distance trials.",
+          "ps": "د دوو سطحو او درېو اندازو جدول جوړ کړئ."
+        },
+        {
+          "en": "State why a centimetre ruler gives a more comparable result than hand spans.",
+          "ps": "ووایئ چې خط کش د لاس د پلن والي پر ځای ولې ښه پرتله ورکوي."
+        },
+        {
+          "en": "A car rolls 15, 15 and 16 centimetres on paper and 9, 10 and 11 on cloth. Describe the pattern.",
+          "ps": "لوبتکه پر کاغذ پنځلس، پنځلس، شپاړس او پر ټوټه نهه، لس، یوولس سانتي متره ځي. بڼه یې ووایئ."
+        },
+        {
+          "en": "Name one variable except the surface that should stay the same in a roll test.",
+          "ps": "له سطحې پرته یو شی ووایئ چې د رغړېدو په ازموینه کې ثابت پاتې شي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 7,
+      "slug": "light-reflection-and-seeing",
+      "state": "published",
+      "label": {
+        "en": "Light, reflection and seeing",
+        "ps": "رڼا، بېرته ګرځېدل او لیدل"
+      },
+      "description": {
+        "en": "Classify the ray evidence",
+        "ps": "د رڼا شواهد په ډلو ووېشئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Ps.01",
+          "label": {
+            "en": "Use ray diagrams to show light travelling in straight lines.",
+            "ps": "په غشو وښیئ چې رڼا په نېغه کرښه ځي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Ps.02",
+          "label": {
+            "en": "Explain that light can reflect from surfaces.",
+            "ps": "ووایئ چې رڼا له یوې سطحې بېرته ګرځېدای شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Ps.03",
+          "label": {
+            "en": "Explain how light from a source makes other objects visible.",
+            "ps": "ووایئ چې د سرچینې رڼا نور شیان څنګه لیدل کېدای شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSp.01",
+          "label": {
+            "en": "Ask an investigable question about where light travels.",
+            "ps": "د رڼا د لارې په اړه د ازموینې وړ پوښتنه وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSa.01",
+          "label": {
+            "en": "Compare results with a prediction about light.",
+            "ps": "پایله د رڼا له اټکل سره پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "follow-a-straight-ray",
+          "label": {
+            "en": "Follow a straight ray",
+            "ps": "د رڼا نېغه لاره وګورئ"
+          },
+          "body": {
+            "en": "Draw a straight line with an arrow from a light source toward an object. The line models the direction light travels, not a visible string. Ask whether a small torch spot can pass through three pieces of card with matching holes. A teacher can set up a low-brightness torch directed at a paper screen. Never aim a beam at eyes or look at the Sun. Predict whether a spot remains if the middle card shifts. Sketch the aligned layout and the shifted layout.",
+            "ps": "د رڼا له سرچینې شي ته نېغ غشی رسم کړئ. کرښه د رڼا لوری ښيي، اصلي تار نه دی. وپوښتئ چې د کوچنۍ ډیوې رڼا له درېو یو شان سوریو تېرېږي که نه. ښوونکی کمه روښانه ډیوه د کاغذ پردې ته نیولای شي. رڼا سترګو ته مه نیسئ او لمر ته مه ګورئ. که منځنی کارډ وخوځېږي، اټکل وکړئ چې پر کاغذ رڼا پاتې کېږي که نه. برابر او بې ځایه کارډونه رسم کړئ."
+          }
+        },
+        {
+          "id": "when-light-meets-a-surface",
+          "label": {
+            "en": "When light meets a surface",
+            "ps": "چې رڼا له سطحې سره ولګېږي"
+          },
+          "body": {
+            "en": "Light can change direction by reflecting from a surface. A smooth mirror reflects rays in an organised direction. White paper sends some light in many directions because its surface is rough at a small scale. Both reflect light. With teacher supervision, watch a torch spot on a paper screen while the teacher turns a shatter-safe mirror. Draw the path to the mirror and then to the spot. Do not use a laser or aim reflected light at people.",
+            "ps": "رڼا له سطحې نه بېرته بلې خوا ته تللای شي. هواره هنداره رڼا په منظم لوري بېرته ګرځوي. سپین کاغذ یوه برخه رڼا ډېرو لورو ته ګرځوي، ځکه سطحه یې په وړې اندازې زیږه ده. دواړه رڼا بېرته ګرځوي. ښوونکی دې خوندي هنداره ورو واړوي او تاسو پر کاغذ د ډیوې ځای وګورئ. هندارې ته او بیا کاغذ ته د رڼا لاره رسم کړئ. لېزر مه کاروئ او رڼا خلکو ته مه نیسئ."
+          }
+        },
+        {
+          "id": "see-by-reflection",
+          "label": {
+            "en": "See by reflected light",
+            "ps": "په بېرته راغلې رڼا لیدل"
+          },
+          "body": {
+            "en": "A torch makes light and a pencil does not. In a lit room, light from a source reaches the pencil and some of it reflects into an eye. In a room with no light the pencil cannot be seen. Draw two connected arrows from a window to a book and then toward an eye. If the torch experiment shows a spot only with all holes aligned, the result supports the straight-ray prediction. State the observation separately from your explanation. If a spot still appears after moving the middle card, check for side light or holes that still overlap.",
+            "ps": "ډیوه رڼا جوړوي، پنسل یې نه جوړوي. په روښانه کوټه کې رڼا پنسل ته رسېږي او یوه برخه یې سترګې ته بېرته راځي. چې هېڅ رڼا نه وي، پنسل نه ښکاري. له کړکۍ کتاب ته او بیا سترګې ته دوه تړلي غشي رسم کړئ. که په ازموینه کې یوازې د برابرو سوریو سره رڼا ښکاري، پایله د نېغې لارې اټکل پیاوړی کوي. لیدلې خبره او دلیل جلا ولیکئ. که د منځني کارډ له خوځېدو سره بیا هم رڼا ښکاري، د غاړې رڼا یا د سوریو ګډه برخه وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-light-reflection-and-seeing",
+          "type": "classification",
+          "title": {
+            "en": "Classify the ray evidence",
+            "ps": "د رڼا شواهد په ډلو ووېشئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A spot reaches a sheet only through three aligned holes. What path idea fits?",
+                "ps": "رڼا یوازې د درېو برابرو سوریو نه پاڼې ته ځي. کوم فکر سم دی؟"
+              },
+              "hint": {
+                "en": "Compare an aligned route with a bent route.",
+                "ps": "برابره او کږه لاره پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Turning a mirror moves a spot on a screen. What process changes the spot direction?",
+                "ps": "هنداره چې تاو شي پر پرده د رڼا ځای بدلېږي. کومه پروسه ده؟"
+              },
+              "hint": {
+                "en": "Track the beam when it reaches the mirror.",
+                "ps": "چې رڼا هندارې ته ورسېږي لاره یې وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A pupil can see a book by light coming from its surface. What must happen?",
+                "ps": "زده کوونکی کتاب د هغه له سطحې راغلې رڼا ویني. څه پکار دي؟"
+              },
+              "hint": {
+                "en": "Think about the last step in the path.",
+                "ps": "د لارې وروستی ګام وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A spot remained after the middle card moved. Which step uses this result?",
+                "ps": "منځنی کارډ وخوځېد خو رڼا پاتې شوه. له دې پایلې کوم ګام کار اخلي؟"
+              },
+              "hint": {
+                "en": "Compare expected and observed results.",
+                "ps": "اټکل او لیدلې پایله پرتله کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A ray drawing joins the torch and the first card with a ruler line. What idea does this show?",
+                "ps": "د خط کش کرښه ډیوه او لومړی کارډ سره تړي. دا کوم فکر ښيي؟"
+              },
+              "hint": {
+                "en": "The drawn ray gives a direction.",
+                "ps": "رسم شوی غشی لوری ښيي."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "White paper sends incoming light in different directions. What is it doing?",
+                "ps": "سپین کاغذ راغلې رڼا بېلو خواوو ته لېږي. څه کوي؟"
+              },
+              "hint": {
+                "en": "The paper sends back light that it receives.",
+                "ps": "کاغذ اخیستې رڼا بېرته لېږي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A pencil is hard to see when the room is black. Which step in seeing cannot happen?",
+                "ps": "په توره کوټه کې پنسل نه ښکاري. د لیدلو کوم ګام نه کېږي؟"
+              },
+              "hint": {
+                "en": "Consider whether any light from the pencil arrives.",
+                "ps": "وګورئ چې له پنسل نه رڼا سترګې ته رسي که نه."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Light entering the eye",
+                    "ps": "سترګې ته د رڼا رسېدل"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Prediction check",
+                    "ps": "د اټکل کتنه"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Straight path",
+                    "ps": "نېغه لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection at a surface",
+                    "ps": "له سطحې بېرته ګرځېدل"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Straight rays from a source reflecting at a mirror to a screen",
+          "ps": "له سرچینې نېغ غشي له هندارې پردې ته بېرته ګرځي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46 58h65v42H46zM111 63l28-16v64l-28-15M263 48l103 76m-82-59 25 18M399 29v123h16V29z\"/><path stroke=\"#b56c17\" d=\"M140 76l162 17m-11-10 11 10-13 7m13-7 96-38m-13-3 13 3-8 11\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw light rays between an open window, a desk and a reader’s eye.",
+          "ps": "له کړکۍ مېز او بیا د لوستونکي سترګې ته د رڼا غشي رسم کړئ."
+        },
+        {
+          "en": "Write a testable question about whether card holes must line up.",
+          "ps": "د کارډ سوریو د برابرېدو په اړه د ازموینې یوه پوښتنه ولیکئ."
+        },
+        {
+          "en": "Sketch a torch ray changing direction at a mirror and label the incoming and reflected paths.",
+          "ps": "په هنداره د ډیوې د رڼا د بدلېدو شکل او دواړه لارې ولیکئ."
+        },
+        {
+          "en": "Compare how a mirror and paper reflect light differently.",
+          "ps": "هنداره او کاغذ د رڼا په بېرته ګرځولو کې پرتله کړئ."
+        },
+        {
+          "en": "Write one safety rule for a school light demonstration and explain why.",
+          "ps": "د ټولګي د رڼا یوه خوندي قاعده او دلیل ولیکئ."
+        },
+        {
+          "en": "A pupil says a shiny spoon makes its own light. Use an arrow diagram to correct the claim.",
+          "ps": "زده کوونکی وايي ځلېدونکې کاشوغه خپله رڼا جوړوي. په غشو یې خبره سمه کړئ."
+        },
+        {
+          "en": "Write your prediction for a shifted card and give an observation that would contradict it.",
+          "ps": "د بې ځایه کارډ اټکل او یوه لیدنه ولیکئ چې ورسره سمه نه وي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 8,
+      "slug": "electricity-and-simple-circuits",
+      "state": "published",
+      "label": {
+        "en": "Electricity and simple circuits",
+        "ps": "برېښنا او ساده مدارونه"
+      },
+      "description": {
+        "en": "Diagnose a circuit model",
+        "ps": "د مدار شکل وڅېړئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pe.01",
+          "label": {
+            "en": "Explain that a circuit needs a complete path.",
+            "ps": "ووایئ چې مدار بشپړې لارې ته اړتیا لري."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pe.02",
+          "label": {
+            "en": "Use a simple switch to model opening and closing a circuit.",
+            "ps": "په سویچ مدار پرانیستی او تړلی وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pe.03",
+          "label": {
+            "en": "Compare how changing components affects lamp brightness in series.",
+            "ps": "په پرله پسې مدار کې د پرزو بدلون د ډیوې له روښانتیا سره پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4Pe.04",
+          "label": {
+            "en": "Classify common materials as conductors or insulators.",
+            "ps": "اشنا توکي په برېښنا تېرونکو او نه تېرونکو ووېشئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSp.02",
+          "label": {
+            "en": "Distinguish five approaches to enquiry.",
+            "ps": "د علمي څېړنې پنځه لارې بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4SIC.05",
+          "label": {
+            "en": "Compare one benefit and one environmental cost of a technology.",
+            "ps": "د یوې ټکنالوژۍ ګټه او د چاپېریال زیان پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "complete-and-broken-loops",
+          "label": {
+            "en": "Complete and broken loops",
+            "ps": "بشپړه او پرې شوې لاره"
+          },
+          "body": {
+            "en": "A simple series circuit has one continuous path from a cell through the lamp and back. A closed switch completes that path, so the lamp can light. An open switch leaves a gap. It does not remove the cell or make the lamp permanently faulty. Trace the route in both drawings. Use card drawings at home. Any electrical demonstration must use only a school-approved low-voltage kit operated by the teacher. Never use household sockets, devices, damaged wires or wet materials.",
+            "ps": "ساده پرله پسې مدار له بېټرۍ نه د ډیوې له لارې بېرته بېټرۍ ته یوه بشپړه لاره لري. تړلی سویچ لاره پوره کوي او ډیوه لګېږي. پرانیستی سویچ تش ځای پرېږدي. بېټرۍ نه لرې کوي او ډیوه د تل لپاره نه خرابوي. په دواړو شکلونو کې لاره په ګوته کړئ. په کور کې کاغذي شکل وکاروئ. د برېښنا په ټولګي کې یوازې ښوونکی د ښوونځي د کمې برېښنا خوندي سامان کاروي. د کور ساکټ، اله، خرابه تار او لوند شی مه کاروئ."
+          }
+        },
+        {
+          "id": "compare-components",
+          "label": {
+            "en": "Compare components and materials",
+            "ps": "پرزې او توکي پرتله کړئ"
+          },
+          "body": {
+            "en": "In a teacher-operated series circuit, adding a second identical lamp while keeping the cell the same generally makes the two lamps dimmer than the single lamp. Changing the cell or using different lamp types at the same time would make the comparison unclear. A metal test piece may complete a suitable demonstration circuit, whereas dry plastic usually leaves the lamp off. A single lamp-off result also requires checking that the working circuit was closed beforehand. Read sample observations and justify a material classification using both comparison and control.",
+            "ps": "په هغه مدار کې چې ښوونکی یې چلوي، له هماغې بېټرۍ سره دویمه ورته ډیوه عموماً دواړه ډیوې د یوې ډیوې په پرتله کمزورې روښانوي. که بېټرۍ او ډول هم بدل شي، پرتله روښانه نه ده. یوه فلزي ټوټه د خوندي ازموینې لاره پوره کولای شي، وچ پلاستیک عموماً رڼا نه لګوي. که ډیوه ونه لګېږي، لومړی وګورئ چې د ازموینې له توکي مخکې مدار کار کاوه. بېلګې ولولئ او د توکي ډله د شواهدو له مخې وټاکئ."
+          }
+        },
+        {
+          "id": "choose-an-enquiry",
+          "label": {
+            "en": "Choose the right enquiry",
+            "ps": "د څېړنې سمه لاره غوره کړئ"
+          },
+          "body": {
+            "en": "Fair testing changes one thing; for example, compare two circuits that differ only in lamp count. Identification and classification sorts material evidence. Observing over time follows repeated readings, such as lamp brightness through a teacher demonstration. Pattern seeking looks for a relationship in records without changing a variable, such as comparisons across many lamp demonstrations. Research uses sources, such as a guide to local battery collection. Consider a useful battery lantern and the waste it produces. Discuss reuse or proper collection without opening or handling used cells.",
+            "ps": "عادلانه ازموینه یوازې یو شی بدلوي، لکه د ډیوو شمېر. پېژندنه او ډلبندي توکي د شواهدو له مخې بېلوي. د وخت په تېرېدو کتنه یو شی بیا بیا ثبتوي، لکه د ښوونکي په ننداره کې د ډیوې روښانتیا. د بڼې لټون په پخوانیو ثبتونو کې اړیکه ګوري، بې له دې چې خپله شی بدل کړي. د سرچینې څېړنه د معلوماتو پاڼه کاروي، لکه د زړو بېټریو د ټولولو لارښود. د بېټرۍ د رڼا ګټه او د هغې پاتې کثافات پرتله کړئ. زړې بېټرۍ مه پرانیځئ او لاس مه ور وړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-electricity-and-simple-circuits",
+          "type": "classification",
+          "title": {
+            "en": "Diagnose a circuit model",
+            "ps": "د مدار شکل وڅېړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A working cell, lamp and wires make one unbroken loop. What is the arrangement?",
+                "ps": "کاره بېټرۍ، ډیوه او تار یوه نه پرې شوې لاره لري. دا څه ده؟"
+              },
+              "hint": {
+                "en": "Trace the whole loop.",
+                "ps": "ټوله لاره وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A switch has separated contacts and the bulb goes out. What circuit is now present?",
+                "ps": "د سویچ سرونه جلا او ډیوه مړه شوه. اوس کوم مدار دی؟"
+              },
+              "hint": {
+                "en": "Look for a gap.",
+                "ps": "تش ځای وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A dry aluminium strip fills the test gap and the known working lamp lights. How should you classify the strip?",
+                "ps": "وچه فلزي ټوټه تش ځای ډکوي او ډیوه لګېږي. ټوټه په کومه ډله کې ده؟"
+              },
+              "hint": {
+                "en": "It allowed the circuit to carry current.",
+                "ps": "د برېښنا تېرېدو ته یې لاره ورکړه."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A dry plastic ruler leaves the lamp off in the checked equipment. How does it behave in this test?",
+                "ps": "وچ پلاستیکي خط کش په کتل شوي سامان کې رڼا نه لګوي. څه ډول توکی دی؟"
+              },
+              "hint": {
+                "en": "It did not provide a conducting path.",
+                "ps": "د برېښنا لاره یې جوړه نه کړه."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A loose clip is fitted back into place and a lamp lights. Which arrangement exists afterward?",
+                "ps": "خلاصه نښلونکې بېرته ولګېده او ډیوه روښانه شوه. وروسته کوم مدار دی؟"
+              },
+              "hint": {
+                "en": "The missing connection is now present.",
+                "ps": "ناشته اړیکه بېرته جوړه شوه."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A bulb is removed from a single loop and a gap remains. Which arrangement is it?",
+                "ps": "ډیوه له یوې لارې لرې شوه او تش ځای پاتې شو. دا څه دی؟"
+              },
+              "hint": {
+                "en": "There is only one path in series.",
+                "ps": "په پرله پسې مدار کې یوه لاره ده."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A copper sample allows the classroom circuit to work when inserted in the test gap. How is it classified?",
+                "ps": "د مسو ټوټه د ازموینې لاره پوره کوي. په کومه ډله کې ده؟"
+              },
+              "hint": {
+                "en": "This metal supports current in the closed loop.",
+                "ps": "دا فلز په تړلي مدار کې برېښنا تېروي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Insulator",
+                    "ps": "برېښنا نه تېرونکی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Complete circuit",
+                    "ps": "بشپړ مدار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Open circuit",
+                    "ps": "پرانیستی مدار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Conductor",
+                    "ps": "برېښنا تېرونکی"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Closed and open circuits with a cell and lamp",
+          "ps": "له بېټرۍ او ډیوې سره پرانیستی او تړلی مدار"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 104V42h63m35 0h65v91H30v-7m0-22v22m-8-15h16m-22-5h28M241 104V42h65m35 0h65v91H241v-7m0-22v22m-8-15h16m-22-5h28\"/><circle cx=\"110\" cy=\"42\" r=\"18\"/><path d=\"M99 31l22 22m0-22-22 22M154 132h23m146-5 28-18m13 24h22\"/><circle cx=\"323\" cy=\"42\" r=\"18\"/><path d=\"M312 31l22 22m0-22-22 22\"/><rect x=\"342\" y=\"130\" width=\"17\" height=\"6\" fill=\"#ecf4ed\" stroke=\"none\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch an open and a closed switch in two paper-only circuit drawings.",
+          "ps": "په دوو کاغذي مدارونو کې پرانیستی او تړلی سویچ رسم کړئ."
+        },
+        {
+          "en": "Explain what checking the working test lamp before testing a sample helps establish.",
+          "ps": "ووایئ چې له نمونې مخکې د ډیوې د کار کتنه څه ثابتوي."
+        },
+        {
+          "en": "Predict a conductor and an insulator from a metal spoon and a dry plastic spoon. Work from drawings only.",
+          "ps": "فلزي او وچ پلاستیکي کاشوغه پرتله کړئ، یوازې انځور وکاروئ."
+        },
+        {
+          "en": "Compare a one-lamp diagram with a two-lamp series diagram using the same cell.",
+          "ps": "له هماغې بېټرۍ سره د یوې او دوو پرله پسې ډیوو شکلونه پرتله کړئ."
+        },
+        {
+          "en": "State what a fair test changes when comparing the number of lamps.",
+          "ps": "ووایئ چې د ډیوو د شمېر په عادلانه ازموینه کې څه بدلېږي."
+        },
+        {
+          "en": "Design five questions, one for each enquiry method studied, about classroom lanterns.",
+          "ps": "د ټولګي د ډیوو په اړه د څېړنې پنځو لارو ته یوه یوه پوښتنه جوړه کړئ."
+        },
+        {
+          "en": "Explain a benefit of a reusable torch and one sensible way a community can handle spent batteries.",
+          "ps": "د بیا کارېدونکې ډیوې ګټه او د زړو بېټریو د سم ټولولو یوه لاره ووایئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 9,
+      "slug": "earth-structure-and-crust-movement",
+      "state": "published",
+      "label": {
+        "en": "Earth structure and crust movement",
+        "ps": "د ځمکې جوړښت او د پوښ حرکت"
+      },
+      "description": {
+        "en": "Read Earth evidence",
+        "ps": "د ځمکې شواهد ولولئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESp.01",
+          "label": {
+            "en": "Label the core, mantle and crust on an Earth model.",
+            "ps": "د ځمکې په شکل کې منځ، منځنۍ طبقه او بهرنی پوښ وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESp.02",
+          "label": {
+            "en": "Recognise volcano features and their association with openings in the crust.",
+            "ps": "د اورغره نښې او د ځمکې د پوښ درزونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESp.03",
+          "label": {
+            "en": "Explain an earthquake as shaking from sudden movement in the crust.",
+            "ps": "زلزله د ځمکې د پوښ د ناڅاپي حرکت رېږدېدل وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSa.03",
+          "label": {
+            "en": "Use evidence to reach a conclusion that answers a question.",
+            "ps": "له شواهدو داسې پایله وباسئ چې پوښتنه ځواب کړي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4TWSa.04",
+          "label": {
+            "en": "Present and interpret counts with tables, bars and dots.",
+            "ps": "شمېرې په جدول، پټو او نقطو وښیئ او ویې لولئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4SIC.01",
+          "label": {
+            "en": "Describe how new evidence can change a scientific explanation.",
+            "ps": "ووایئ چې نوي شواهد علمي دلیل څنګه بدلولای شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4SIC.03",
+          "label": {
+            "en": "Use evidence to support a discussion about local preparation.",
+            "ps": "د چمتووالي په خبرو کې له شواهدو دلیل واخلئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "layers-in-a-model",
+          "label": {
+            "en": "Read a model of Earth’s layers",
+            "ps": "د ځمکې طبقې په شکل کې ولولئ"
+          },
+          "body": {
+            "en": "The crust is the thin outer layer. Below it lies the much thicker mantle. The core is at the centre. In the drawing these layers use strong colours so you can distinguish them. They do not look like coloured bands to someone standing on Earth, and the diagram exaggerates crust thickness. On paper draw a cross-section and point from the surface toward the centre. Name one limitation of your model. Earth’s interior is studied using evidence such as how vibrations travel through layers.",
+            "ps": "بهرنی پوښ د ځمکې نرۍ طبقه ده. لاندې یې ډېره غټه منځنۍ طبقه ده. په منځ کې هسته ده. په شکل کې طبقې په څرګندو رنګونو ښودل شوې دي چې بېلې یې ووینئ. څوک چې پر ځمکه ولاړ وي دا رنګونه نه ویني او په شکل کې بهرنی پوښ غټ ښودل شوی دی. د ځمکې پرې شوی شکل رسم کړئ او له سطحې منځ ته غشی وکاږئ. د خپل شکل یو کمښت ووایئ. د ځمکې دننه د رپېدو له لارې هم څېړل کېږي."
+          }
+        },
+        {
+          "id": "openings-and-rapid-movement",
+          "label": {
+            "en": "Openings and rapid movement",
+            "ps": "درزونه او ناڅاپي حرکت"
+          },
+          "body": {
+            "en": "A volcano has an opening or vent through the crust. Hot molten rock can rise and may emerge as lava. Gas and ash may also reach the surface. Not every volcano has the same shape. An earthquake is ground shaking caused by sudden movements within the crust. It does not need a volcanic eruption. Many earthquakes and volcanoes occur around crustal boundaries, while some volcanoes form away from boundaries at hot spots. Use pictures or maps provided by a teacher, and avoid approaching damaged ground or investigating a real emergency.",
+            "ps": "اورغر د ځمکې په پوښ کې یوه خوله لري. وېلې ګرمه ډبره پورته راځي او دباندې لاوا بلل کېږي. ګاز او ایرې هم سطحې ته رسېدای شي. ټول اورغرونه یو شان بڼه نه لري. زلزله د ځمکې رېږدېدل دي چې د پوښ په دننه کې له ناڅاپي حرکت نه پیدا کېږي. اورغر ته اړتیا نه لري. ډېر اورغرونه او زلزلې د پوښ د برخو پر پولو وي، خو ځینې اورغرونه له پولو لرې په ګرمو ځایونو کې هم وي. د ښوونکي انځورونه او نقشې وګورئ او زیانمن ځای ته مه نږدې کېږئ."
+          }
+        },
+        {
+          "id": "count-and-check-a-pattern",
+          "label": {
+            "en": "Count and check a pattern",
+            "ps": "شمېر وکړئ او بڼه وګورئ"
+          },
+          "body": {
+            "en": "A practice map has counts for three equal zones: near a marked boundary 7 events, middle band 3, far band 1. In a table record zone and event count. Show the same values as bars or as stacked dots above each zone. Answer the question: in which zone are most recorded events? The near band has the most in this practice set. It does not prove that every event happens near a boundary. If a new set records several events farther away, compare both sets and revise your explanation. Discuss how a local preparedness team could use observation records alongside official guidance.",
+            "ps": "په تمریني نقشه کې درې برابرې سیمې دي. پولې ته نږدې اووه پېښې، منځ کې درې، او لرې یوه پېښه ده. په جدول کې سیمه او شمېر ولیکئ. شمېرې په پټو یا د هرې سیمې پر سر په نقطو وښیئ. په کومه سیمه کې ډېرې ثبت شوې پېښې دي؟ په دې تمرین کې نږدې سیمه ډېرې لري. دا نه ثابتوي چې هره پېښه پولې ته نږدې وي. که نوي ثبتونه لرې هم څو پېښې ښيي، دواړه پرتله او دلیل بدل کړئ. ووایئ چې د چمتووالي ډله له رسمي لارښوونو سره ثبتونه څنګه کارولای شي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-earth-structure-and-crust-movement",
+          "type": "classification",
+          "title": {
+            "en": "Read Earth evidence",
+            "ps": "د ځمکې شواهد ولولئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A label points to the thinnest layer at the model surface. What layer is it?",
+                "ps": "غشی د شکل بهرنۍ نرۍ طبقې ته ځي. کومه طبقه ده؟"
+              },
+              "hint": {
+                "en": "Find the outside skin of the model.",
+                "ps": "د شکل بهرنی پوښ وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A cutaway sketch labels the broad layer and central region below the outer skin. Which names fit?",
+                "ps": "پرې شوی شکل له پوښ لاندې غټه او منځنۍ برخه ښيي. نومونه یې څه دي؟"
+              },
+              "hint": {
+                "en": "Name the interior pair.",
+                "ps": "د دننه دواړه برخې ونوموئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Molten rock reaches the surface through an opening in a cone. Name the feature.",
+                "ps": "وېلې ډبره له یوې خولې سطحې ته رسېږي. برخه ونوموئ."
+              },
+              "hint": {
+                "en": "Focus on the pathway out.",
+                "ps": "د وتلو لاره وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A record shows strong shaking after sudden movement along a break. What event occurred?",
+                "ps": "له ناڅاپي حرکت وروسته د ځمکې رېږدېدل ثبت شول. څه وشول؟"
+              },
+              "hint": {
+                "en": "The observation is shaking.",
+                "ps": "لیدل شوې خبره رېږدېدل دي."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A model makes the outside layer thicker so labels fit. Which layer is being exaggerated?",
+                "ps": "په شکل کې بهر طبقه د نوم لپاره غټه شوې ده. کومه طبقه غټه ښودل شوې؟"
+              },
+              "hint": {
+                "en": "This is the layer nearest our feet.",
+                "ps": "دا زموږ پښو ته نږدې طبقه ده."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A hazard map marks places where material can emerge from a volcanic mountain. Which feature matters?",
+                "ps": "نقشه د اورغره د موادو د وتلو ځای ښيي. کومه برخه مهمه ده؟"
+              },
+              "hint": {
+                "en": "Look for the opening in the model.",
+                "ps": "په شکل کې خوله وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A practice chart counts repeated ground-shaking events without lava. What is it counting?",
+                "ps": "تمریني جدول له لاوا پرته د رېږدېدو پېښې شمېري. کومې پېښې دي؟"
+              },
+              "hint": {
+                "en": "Shaking does not need an eruption.",
+                "ps": "رېږدېدل اورغره ته اړتیا نه لري."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "بهرنی پوښ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mantle and core",
+                    "ps": "منځنۍ طبقه او هسته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Volcanic vent",
+                    "ps": "د اورغره خوله"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Earth layers with a separate volcano and fault sketch",
+          "ps": "د ځمکې طبقې له اورغره او درز سره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"99\" cy=\"85\" r=\"70\" fill=\"#527869\"/><circle cx=\"99\" cy=\"85\" r=\"61\" fill=\"#edb36f\"/><circle cx=\"99\" cy=\"85\" r=\"29\" fill=\"#c5694e\"/><path d=\"M203 131l48-71 16 12 31-13 56 72zm64-56v45m4-53q-11-20 1-33m4 27q17-8 21-21M364 119h27l13-19 12 28 33-3m-44-30 11-20\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw the Earth cross-section with three labelled layers and explain one limitation.",
+          "ps": "د ځمکې درې طبقې له نومونو سره رسم کړئ او د شکل یو کمښت ووایئ."
+        },
+        {
+          "en": "Compare a model volcano with a model of crust movement using two sketches.",
+          "ps": "اورغر او د پوښ حرکت په دوو شکلونو پرتله کړئ."
+        },
+        {
+          "en": "Write one sentence about how crustal shaking differs from lava reaching the surface.",
+          "ps": "د ځمکې د رېږدېدو او د لاوا د راوتلو یو فرق ولیکئ."
+        },
+        {
+          "en": "Make a bar chart for zone counts 7, 3 and 1 with clearly named axes.",
+          "ps": "د اوو، درېو او یوې پېښې پټیز شکل له نومونو سره رسم کړئ."
+        },
+        {
+          "en": "Show the same three zone totals as stacks of dots and check your chart.",
+          "ps": "هماغه درې شمېرې په نقطو وښیئ او شکل مو وګورئ."
+        },
+        {
+          "en": "A later record adds two events far away. Explain why a boundary pattern could still be useful.",
+          "ps": "نوی ثبت لرې دوه پېښې زیاتوي. ووایئ چې د پولې بڼه ولې بیا هم ګټوره ده."
+        },
+        {
+          "en": "Give a supported reason why a community should read school-approved emergency guidance.",
+          "ps": "د ښوونځي رسمي بیړنۍ لارښوونې د لوست لپاره یو دلیل ورکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "position": 10,
+      "slug": "objects-and-movement-in-space",
+      "state": "published",
+      "label": {
+        "en": "Objects and movement in space",
+        "ps": "په فضا کې شیان او حرکت"
+      },
+      "description": {
+        "en": "Sort a Solar System clue",
+        "ps": "د لمریز نظام نښه وپېژنئ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESs.01",
+          "label": {
+            "en": "Explain how Earth’s rotation relates to apparent Sun movement, shadows, day and night.",
+            "ps": "د ځمکې تاوېدل، د لمر ښکاره حرکت، سیوري، شپه او ورځ سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESs.02",
+          "label": {
+            "en": "Name the planets in order from the Sun.",
+            "ps": "سیارې له لمر نه په ترتیب ونوموئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESs.03",
+          "label": {
+            "en": "Identify the Sun as the centre of our Solar System model.",
+            "ps": "لمر زموږ د لمریز نظام په منځ کې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Science 0097, Stage 4, 4ESs.04",
+          "label": {
+            "en": "Recognise stars, planets, asteroids and comets in planetary systems.",
+            "ps": "ستوري، سیارې، وړې ډبرینې ټوټې او لکۍ لرونکي اسماني شیان وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "day-night-and-shadows",
+          "label": {
+            "en": "Day, night and shadows",
+            "ps": "ورځ، شپه او سیوري"
+          },
+          "body": {
+            "en": "Earth spins on its axis roughly once each day. A place facing the Sun is in daylight. That place turns away into night. The Sun appears to move across our sky because we are observing from a turning Earth. In a teacher-led model, keep a lamp still and turn a marked globe. Never stare into the lamp or the Sun. The globe is far smaller and the lamp far closer than their true relative sizes and distance. Describe how a short, higher-Sun shadow differs from a longer low-Sun shadow.",
+            "ps": "ځمکه د خپل محور پر شاوخوا نږدې په یوه ورځ کې تاوېږي. لمر ته مخامخ ځای کې ورځ وي. چې هغه ځای بل لوري ته واوړي، شپه شي. لمر په اسمان کې خوځېدلی ښکاري ځکه موږ پر تاوېدونکې ځمکه یو. د ښوونکي په بېلګه کې ډیوه ولاړه او نښه لرونکې کره ورو تاو کړئ. ډیوې یا لمر ته نېغ مه ګورئ. کره ډېره وړه او ډیوه تر اصلي واټن ډېره نږدې ده. د لوړ لمر لنډ سیوری د ټیټ لمر له اوږده سیوري سره پرتله کړئ."
+          }
+        },
+        {
+          "id": "planets-from-the-sun",
+          "label": {
+            "en": "Planets from the Sun",
+            "ps": "سیارې له لمر نه"
+          },
+          "body": {
+            "en": "Our Solar System has the Sun at its centre and eight planets. Reading outward, they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. An orbit is a repeating path around another body. Earth spins on its own axis and also travels in an orbit around the Sun. Use labelled cards to arrange the planets and place the Sun before the first planet. A row shows order but is not a scale drawing and planets do not stay in a row. Explain the difference between rotating a globe and carrying it around a lamp.",
+            "ps": "زموږ د لمریز نظام په منځ کې لمر او اته سیارې دي. له لمر نه په ترتیب عطارد، زهره، ځمکه، مریخ، مشتري، زحل، یورانیس او نېپچون دي. مدار د بل شي چاپېره تکرارېدونکې لاره ده. ځمکه پر خپل محور تاوېږي او له لمره هم چورلي. د نومونو په کارتونو سیارې په ترتیب کېږدئ او لمر یې په پیل کې کېږدئ. کتار ترتیب ښيي، خو اصلي واټن او اندازه نه ښيي، سیارې هم تل په کتار کې نه وي. د کرې د تاوولو او د ډیوې پر شاوخوا د هغې د وړلو فرق ووایئ."
+          }
+        },
+        {
+          "id": "sort-space-objects",
+          "label": {
+            "en": "Sort space objects",
+            "ps": "فضايي شیان په ډلو ووېشئ"
+          },
+          "body": {
+            "en": "A star such as the Sun makes its own light. Planets are large bodies that orbit a star and shine by reflected light. Asteroids are generally smaller rocky or metallic bodies. Comets contain ice and dust, and some grow a glowing cloud and tail when close to the Sun. A comet does not always have a tail. A planetary system can include these bodies. Sort four clue cards by object type. Then draw a star and two of the other objects, and underline which relationships rather than actual sizes your model shows.",
+            "ps": "ستوری لکه لمر خپله رڼا جوړوي. سیارې غټ شیان دي چې له ستوري چاپېره ګرځي او په راغلې رڼا ځلېږي. اسټروېډونه عموماً وړې ډبرینې یا فلزي ټوټې دي. لکۍ لرونکي اسماني شیان له یخ او دوړو جوړ وي او لمر ته په نږدې کېدو ځینې یې ورېځ او لکۍ جوړوي. دا لکۍ تل نه وي. لمریز نظام کې دا شیان کېدای شي. څلور کارتونه د شي له ډول سره وتړئ. بیا ستوری او دوه نور شیان رسم کړئ او وښیئ چې شکل یې اړیکې ښيي، اصلي اندازې نه."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "investigate-objects-and-movement-in-space",
+          "type": "classification",
+          "title": {
+            "en": "Sort a Solar System clue",
+            "ps": "د لمریز نظام نښه وپېژنئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "The central object supplies our daylight. What kind of object is it?",
+                "ps": "منځنی شی زموږ د ورځې رڼا ورکوي. څه ډول شی دی؟"
+              },
+              "hint": {
+                "en": "It produces its own light.",
+                "ps": "خپله رڼا جوړوي."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "The third large body from the Sun is called Earth. What kind is it?",
+                "ps": "له لمر نه درېیم غټ شی ځمکه ده. کوم ډول دی؟"
+              },
+              "hint": {
+                "en": "It travels around the Sun.",
+                "ps": "له لمره چورلي."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A rocky body much smaller than a planet orbits the Sun. Which clue fits best?",
+                "ps": "تر سیارې ډېره وړه ډبرینه ټوټه د لمر پر شاوخوا ګرځي. څه ده؟"
+              },
+              "hint": {
+                "en": "Think of a rocky object rather than a tail.",
+                "ps": "ډبرین شی وګورئ، لکۍ نه."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                }
+              ],
+              "answer": "choice-3"
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "When approaching the Sun an icy body develops a noticeable tail. Which clue fits?",
+                "ps": "یخ لرونکی شی لمر ته رانږدې شي او لکۍ پیدا کړي. څه دی؟"
+              },
+              "hint": {
+                "en": "The tail may disappear farther away.",
+                "ps": "لرې لاړ شي لکۍ یې ورکېدای شي."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A glowing object supplies light for other bodies in a planetary system. What is it?",
+                "ps": "ځلېدونکی شی په یوه نظام کې نورو شیانو ته رڼا ورکوي. څه دی؟"
+              },
+              "hint": {
+                "en": "Separate producing light from reflecting it.",
+                "ps": "رڼا جوړول له بېرته ګرځولو بېل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                }
+              ],
+              "answer": "choice-1"
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Neptune is one of eight large bodies in our Solar System. What type does that name identify?",
+                "ps": "نېپچون زموږ په لمریز نظام کې له اتو غټو شیانو یو دی. کوم ډول دی؟"
+              },
+              "hint": {
+                "en": "Look at the list of eight.",
+                "ps": "د اتو نومونه وګورئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                }
+              ],
+              "answer": "choice-2"
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A dusty, icy object appears far from the Sun with no visible tail. Which possibility remains?",
+                "ps": "یخ او دوړې لرونکی شی له لمره لرې بې لکۍ ښکاري. کوم ډول کېدای شي؟"
+              },
+              "hint": {
+                "en": "A tail is not always visible.",
+                "ps": "لکۍ تل نه ښکاري."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Planet",
+                    "ps": "سیاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asteroid",
+                    "ps": "وړه ډبرینه فضايي ټوټه"
+                  }
+                },
+                {
+                  "id": "choice-4",
+                  "label": {
+                    "en": "Comet",
+                    "ps": "لکۍ لرونکی اسماني شی"
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Star",
+                    "ps": "ستوری"
+                  }
+                }
+              ],
+              "answer": "choice-4"
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Lamp and turning globe with a marked surface point",
+          "ps": "ډیوه او د نښې لرونکې تاوېدونکې کره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect width=\"480\" height=\"170\" rx=\"15\" fill=\"#ecf4ed\"/><g stroke=\"#235947\" stroke-width=\"3\" fill=\"#dbede1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"88\" cy=\"85\" r=\"42\" fill=\"#f4c34e\"/><path d=\"M143 58h134m-10-8 10 8-10 8m-124 20h132m-10-8 10 8-10 8m-122 20h132m-10-8 10 8-10 8\"/><circle cx=\"351\" cy=\"85\" r=\"52\" fill=\"#527869\"/><path d=\"M351 33a52 52 0 0 0 0 104V33z\" fill=\"#edb36f\"/><path d=\"M334 143l34-116m-34 10q35-18 51 8m-11-4 11 4-1-12\"/><circle cx=\"322\" cy=\"92\" r=\"5\" fill=\"#ffffff\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw Earth facing the Sun and identify one place in daylight and one in darkness.",
+          "ps": "ځمکه لمر ته مخامخ رسم کړئ او یوه ورځنۍ او یوه تیاره برخه وښیئ."
+        },
+        {
+          "en": "Mark the daily spin and the orbit on different sketches and explain the difference.",
+          "ps": "ورځنی تاوېدل او مدار په جلا شکلونو وښیئ او فرق یې ووایئ."
+        },
+        {
+          "en": "Write the eight planets in order and circle the planet we live on.",
+          "ps": "اته سیارې په ترتیب ولیکئ او خپله سیاره چاپېره کړئ."
+        },
+        {
+          "en": "Sketch a place’s long morning shadow and shorter high-Sun shadow.",
+          "ps": "د یوه ځای د سهار اوږد او د لوړ لمر لنډ سیوری رسم کړئ."
+        },
+        {
+          "en": "Compare why the Sun shines and why a planet can appear bright.",
+          "ps": "لمر ولې ځلېږي او سیاره ولې روښانه ښکاري، پرتله یې کړئ."
+        },
+        {
+          "en": "Explain why a comet can be identified even when its tail is missing.",
+          "ps": "ووایئ چې اسماني شی له لکۍ پرته هم څنګه پېژندل کېدای شي."
+        },
+        {
+          "en": "Create a labelled system with one star, one planet, one asteroid and one comet. State a model limitation.",
+          "ps": "یو ستوری، سیاره، ډبرینه ټوټه او لکۍ لرونکی شی په نومونو رسم کړئ. د شکل کمښت ووایئ."
+        }
+      ]
     }
   ]
 }

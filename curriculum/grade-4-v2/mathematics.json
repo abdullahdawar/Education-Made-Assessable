@@ -1177,6 +1177,2817 @@
           "ps": "چې ۲۶ کم شي او ۳۹ پاتې شي، د پیل شمېر څنګه پیدا کوئ؟ د ځواب د کتلو لپاره بل حساب ولیکئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "multiplication-and-division",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Multiplication and Division",
+        "ps": "ضرب او وېش"
+      },
+      "description": {
+        "en": "Regroup factors, estimate products and quotients, and check with inverse operations.",
+        "ps": "ضربي عاملونه په نوې ډله کې واچوئ، د ضرب او وېش اټکل وکړئ او په سرچپه عمل یې وګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.03",
+          "label": {
+            "en": "Regroup three factors to choose an easier multiplication.",
+            "ps": "درې ضربي عاملونه په داسې ډله کې واچوئ چې ضرب یې اسانه شي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.04",
+          "label": {
+            "en": "Recall multiplication facts in the one to ten times tables.",
+            "ps": "له یو نه تر لسو د ضرب جدولونه زده کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.05",
+          "label": {
+            "en": "Estimate and calculate products of a whole number up to 1,000 and a single-digit number.",
+            "ps": "تر زر پورې پوره عدد په یو رقمي عدد ضرب کړئ او اټکل یې وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.06",
+          "label": {
+            "en": "Estimate and divide whole numbers up to 100 by a single digit.",
+            "ps": "تر سلو پورې پوره عددونه په یو رقمي عدد ووېشئ او اټکل یې وکړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "choose-a-group",
+          "label": {
+            "en": "Regroup to multiply",
+            "ps": "د ضرب لپاره ډلې بدلې کړئ"
+          },
+          "body": {
+            "en": "A bookshop has 4 boxes, with 2 packs of 5 books in each. Work out (4 × 2) × 5 as 8 × 5, or work out 4 × (2 × 5) as 4 × 10. Both give 40. The factors stay in the same order while the brackets move. This is the associative law of multiplication. It does not let you regroup a subtraction in the same way.\nTry 3 × (4 × 5). Show two groupings and explain which is faster. On squared paper make a small multiplication chart from one to ten. Fill it row by row with equal steps, then practise covering one row and recalling its products. Notice where turning an array helps you check a fact.",
+            "ps": "په یوه دوکان کې څلور بکسونه دي. په هر بکس کې دوه پاکټه دي او په هر پاکټ کې پنځه کتابونه دي. لومړی څلور په دوه ضرب کړئ؛ اته په پنځه ضرب شي، څلوېښت کېږي. یا لومړی دوه په پنځه ضرب کړئ؛ څلور په لس ضرب شي، بیا هم څلوېښت کېږي. عددونه په خپل ترتیب پاتې دي؛ یوازې قوسونه بدلېږي. په تفریق کې دا قاعده نه چلېږي.\nدرې، څلور او پنځه په دوو بڼو ضرب کړئ. ووایئ چې کومه ډله اسانه ده. پر مربع کاغذ له یو نه تر لسو د ضرب جدول جوړ کړئ. هر کتار په برابرو قدمونو ډک کړئ. یو کتار پټ کړئ او ځوابونه له یاده ووایئ. د دانو کتار وڅرخوئ او خپل ځواب وګورئ."
+          }
+        },
+        {
+          "id": "estimate-and-split",
+          "label": {
+            "en": "Estimate and split a product",
+            "ps": "اټکل وکړئ او ضرب په برخو کې وکړئ"
+          },
+          "body": {
+            "en": "For 318 × 4, use 300 × 4 = 1,200 for a rough check. The exact product is (300 × 4) + (10 × 4) + (8 × 4) = 1,272. Multiply every part, then add. A pupil wrote 1,232 because they missed the tens. Label each part of an area model to find that error.\nA group fills seven bags with 86 counters each. In pairs, choose a nearby number for an estimate. Then split 86 into tens and ones and calculate exactly. Independently calculate 904 × 6. Is your answer closer to five thousand or six thousand? Explain your choice without recalculating.",
+            "ps": "د ۳۱۸ ضرب په څلورو کې، لومړی ۳۰۰ په څلورو ضرب کړئ؛ اټکل ۱۲۰۰ دی. د سم ځواب لپاره ۳۰۰، ۱۰ او ۸ هر یو په څلورو ضرب کړئ او پایلې جمع کړئ؛ ۱۲۷۲ کېږي. یو زده کوونکي ۱۲۳۲ ولیکل، ځکه لسګون یې پرېښود. د مستطیل پر برخو خپل حسابونه ولیکئ او تېروتنه پیدا کړئ.\nیوه ډله اووه کڅوړې ډکوي؛ په هره کې ۸۶ دانې دي. له ملګري سره د اټکل لپاره نږدې عدد وټاکئ. بیا ۸۶ په لسګونو او یوګونو ووېشئ او سم ځواب وباسئ. اوس یوازې ۹۰۴ په شپږو ضرب کړئ. ځواب مو پنځو زرو ته نږدې دی که شپږو زرو ته؟ دلیل ووایئ."
+          }
+        },
+        {
+          "id": "share-and-check",
+          "label": {
+            "en": "Estimate, share and check",
+            "ps": "اټکل، وېش او کتنه"
+          },
+          "body": {
+            "en": "To share 93 cards among 4 groups, a close divisible number is 92, so expect about 23 cards per group. Give each group 20 cards first. From the 13 left each group gets 3 more, leaving 1 card. Check 4 × 23 + 1 = 93. A remainder must be smaller than the divisor. If the cards must all travel in packets that hold four, 93 cards need 24 packets because the last packet still carries one.\nTry 74 divided by 6. Estimate with 72, make the equal groups, and use multiplication to check. Then make up two useful interpretations for your remainder, one where you leave extras out and one where you need another container.",
+            "ps": "که ۹۳ کارتونه پر څلورو ډلو وېشو، نږدې برابر وېشل کېدونکی عدد ۹۲ دی؛ هرې ډلې ته شاوخوا ۲۳ رسېږي. لومړی هرې ډلې ته ۲۰ ورکړئ. له پاتې ۱۳ نه هرې ډلې ته درې نور ورکړئ؛ یو کارت پاتې دی. څلور ځله ۲۳ او یو پاتې کارت ۹۳ کېږي. پاتې شونی باید له وېشونکي عدد نه کوچنی وي. که د څلورو کارتونو په هر پاکټ کې ټول یوسو، ۲۴ پاکټه پکار دي.\nاوس ۷۴ پر شپږو ووېشئ. د اټکل لپاره ۷۲ وکاروئ. برابرې ډلې جوړې کړئ او په ضرب ځواب وګورئ. د پاتې شونو لپاره دوې بېلګې جوړې کړئ؛ په یوه کې اضافه شیان پرېږدئ او په بله کې یو بل لوښی وکاروئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "build-the-calculation",
+          "type": "sequencing",
+          "title": {
+            "en": "Build the Calculation",
+            "ps": "حساب جوړ کړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build 3 × (2 × 5): choose the inner product, then the total.",
+                "ps": "د درې ځله دوه ځله پنځو لپاره لومړی د قوس ځواب، بیا ټول وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "30",
+                    "ps": "۳۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "10",
+                    "ps": "۱۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Work inside the brackets first.",
+                "ps": "لومړی د قوس دننه حساب وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "For 426 × 3 choose the hundreds, tens, ones, then total.",
+                "ps": "د ۴۲۶ ضرب په درېو کې د سلګونو، لسګونو، یوګونو او ټول ځواب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "18",
+                    "ps": "۱۸"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "1278",
+                    "ps": "۱۲۷۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "60",
+                    "ps": "۶۰"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "1200",
+                    "ps": "۱۲۰۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-4",
+                "option-3",
+                "option-1",
+                "option-2"
+              ],
+              "hint": {
+                "en": "Split 426 into 400, 20 and 6.",
+                "ps": "۴۲۶ په ۴۰۰، ۲۰ او ۶ ووېشئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Choose 7 × 8, then its matching division fact.",
+                "ps": "اووه ځله اته او بیا ورسره سم د وېش حساب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "64",
+                    "ps": "۶۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "56 ÷ 8 = 7",
+                    "ps": "۵۶ ÷ ۸ = ۷"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "56",
+                    "ps": "۵۶"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-2"
+              ],
+              "hint": {
+                "en": "Division reverses the same groups.",
+                "ps": "وېش هماغه ډلې سرچپه ښيي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Estimate 89 ÷ 3 using 90, then choose the exact whole share and remainder.",
+                "ps": "د ۸۹ وېش پر درېو کې له ۹۰ نه اټکل وکړئ، بیا برخه او پاتې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "30",
+                    "ps": "۳۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "29",
+                    "ps": "۲۹"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "1",
+                    "ps": "۱"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Three times 29 is 87.",
+                "ps": "درې ځله ۲۹ برابر له ۸۷ سره دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Start at 6 × 7, then select one more group of seven, then one fewer than the start.",
+                "ps": "له شپږ ځله اوو نه پیل، بیا یوه ډله زیاته او بیا له پیل نه یوه ډله کمه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "35",
+                    "ps": "۳۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "42",
+                    "ps": "۴۲"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "49",
+                    "ps": "۴۹"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "One group changes the total by seven.",
+                "ps": "یوې ډلې سره ټول شمېر اووه بدلېږي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "For 67 items in groups of 8 select full groups, loose items, then packets needed to carry them all.",
+                "ps": "۶۷ شیان په اته اته ډلو کې؛ پوره ډلې، پاتې شیان، بیا د ټولو لپاره پاکټه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "8",
+                    "ps": "۸"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-2",
+                "option-1"
+              ],
+              "hint": {
+                "en": "The last partial packet still counts.",
+                "ps": "وروستی نیم ډک پاکټ هم شمېرل کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Estimate 398 × 5 with 400, then choose the exact product.",
+                "ps": "۳۹۸ په پنځو ضرب کړئ؛ له ۴۰۰ سره اټکل او بیا سم ځواب وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "1990",
+                    "ps": "۱۹۹۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "1500",
+                    "ps": "۱۵۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2000",
+                    "ps": "۲۰۰۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "The exact total is ten below the estimate.",
+                "ps": "سم ځواب له اټکل نه لس کم دی."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Partition 318 into hundreds, tens and ones, then multiply each part by four",
+          "ps": "۳۱۸ په سلګونو، لسګونو او یوګونو ووېشئ، بیا هره برخه په څلورو ضرب کړئ."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><rect x=\"30\" y=\"32\" width=\"145\" height=\"55\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"102.5\" y=\"24\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">300</text><text x=\"102.5\" y=\"65\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">1200</text><rect x=\"175\" y=\"32\" width=\"74\" height=\"55\" fill=\"#eac2a3\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"212.0\" y=\"24\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">10</text><text x=\"212.0\" y=\"65\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">40</text><rect x=\"249\" y=\"32\" width=\"60\" height=\"55\" fill=\"#d4edf0\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"279.0\" y=\"24\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">8</text><text x=\"279.0\" y=\"65\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">32</text><text x=\"170\" y=\"116\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">1,200 + 40 + 32 = 1,272</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a 1 to 10 times-table grid. Colour the products you can recall and explain two facts you can check by turning an array.",
+          "ps": "له ۱ تر ۱۰ د ضرب جدول جوړ کړئ. معلوم ځوابونه رنګ کړئ او د دوو ځوابونو د کتلو لپاره د دانو کتار وڅرخوئ."
+        },
+        {
+          "en": "Show two groupings for six packs with five trays of two counters. Which grouping helped you and why?",
+          "ps": "شپږ پاکټه دي، په هر یوه کې پنځه پتنوسونه او هر پتنوس کې دوه دانې دي. د ضرب دوې ډلې وښیئ او اسانه ډله تشریح کړئ."
+        },
+        {
+          "en": "Estimate 693 × 3 and calculate the exact answer with labelled hundreds, tens and ones.",
+          "ps": "د ۶۹۳ ضرب په درېو کې اټکل وکړئ او سم ځواب په سلګونو، لسګونو او یوګونو وښیئ."
+        },
+        {
+          "en": "A school has 47 books for four shelves with equal shares. Draw the shares, state the remainder and check it.",
+          "ps": "ښوونځي ۴۷ کتابونه پر څلورو الماریو برابر وېشي. برخې رسم کړئ، پاتې وښیئ او ځواب وګورئ."
+        },
+        {
+          "en": "Pack all 71 badges into envelopes holding nine each. Decide how many envelopes are needed and explain what the remainder means.",
+          "ps": "ټول ۷۱ نښانونه په لفافو کې کېږدئ؛ هره لفافه نهه نیسي. څو لفافې پکار دي او پاتې څه مانا لري؟"
+        },
+        {
+          "en": "A friend gets 714 × 5 = 3,520. Use partial products to find the error and give a check.",
+          "ps": "یو ملګری وایي ۷۱۴ په پنځو ضرب له ۳۵۲۰ سره برابر دی. د برخو په ضرب تېروتنه ومومئ او ځواب وګورئ."
+        },
+        {
+          "en": "Invent a sharing problem with a divisor of seven and a remainder of two. Keep the start below 100 and give two ways to verify it.",
+          "ps": "د وېش یوه پوښتنه جوړه کړئ چې وېشونکی اووه او پاتې دوه وي. لومړی عدد تر سلو کم وساتئ او دوه کتنې ورکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "factors-and-divisibility",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Factors and Divisibility",
+        "ps": "ضربي عاملونه او بې پاتې وېش"
+      },
+      "description": {
+        "en": "Find factor pairs and justify rules for testing divisibility.",
+        "ps": "ضربي جوړې پیدا کړئ او د بې پاتې وېش د قاعدو دلیل وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.07",
+          "label": {
+            "en": "Connect factor pairs, exact division and multiples.",
+            "ps": "ضربي جوړې، سم وېش او مضربونه سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ni.08",
+          "label": {
+            "en": "Explain and apply the tests for divisibility by 2, 5, 10, 25, 50 and 100.",
+            "ps": "په ۲، ۵، ۱۰، ۲۵، ۵۰ او ۱۰۰ د بې پاتې وېش قاعدې وکاروئ او دلیل ورکړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "factor-pair-rectangles",
+          "label": {
+            "en": "Discover all factor pairs",
+            "ps": "ټولې ضربي جوړې پیدا کړئ"
+          },
+          "body": {
+            "en": "Build 24 square tiles as rectangles. The pairs 1 × 24, 2 × 12, 3 × 8 and 4 × 6 use all the tiles without gaps. Each number in a pair is a factor of 24, and 24 is a multiple of each. Rotating 4 × 6 to 6 × 4 does not create a different pair. Check widths in order and stop when a pair would repeat. A width of 5 leaves four over, so five is not a factor.\nIn pairs, try 30 tiles and explain why your list is complete. Then compare the factor pairs of 16 and 18. Classify which pairs form square arrays. Hint: a repeated number in a square pair is written once in the list of factors.",
+            "ps": "له ۲۴ مربع ټایلونو مستطیلونه جوړ کړئ. یو په ۲۴، دوه په ۱۲، درې په اته او څلور په شپږ کې ټول ټایلونه کارېږي. د هرې جوړې دواړه عددونه د ۲۴ ضربي عاملونه دي. ۲۴ د دغو عددونو مضرب دی. څلور په شپږ چې واړوئ، نوې جوړه نه جوړېږي. پلنوالی په ترتیب وازمویئ. په پنځو کې څلور ټایلونه پاتې کېږي، نو پنځه عامل نه دی.\nله ملګري سره د ۳۰ ټایلونو جوړې پیدا کړئ. دلیل ورکړئ چې ولې لړ مو پوره دی. بیا د ۱۶ او ۱۸ ضربي جوړې پرتله کړئ. وښیئ چې کومه جوړه مربع جوړوي. د مربع یو شان عامل په لړ کې یو ځل ولیکئ."
+          }
+        },
+        {
+          "id": "look-at-the-ones",
+          "label": {
+            "en": "Use the last digit",
+            "ps": "وروستی رقم وګورئ"
+          },
+          "body": {
+            "en": "Every complete ten can divide equally into twos, fives or tens. So the ones digit decides the test for each of these divisors. The even digits are zero, two, four, six and eight. A multiple of five ends in zero or five; a multiple of ten ends in zero. For 235, the last digit tells us it is divisible by five, but not by two or ten. That explains why the claim ‘anything ending in five divides by ten’ is false.\nTest 418, 670 and 925. Put each number into the circles where it belongs. A number can belong to more than one circle. Make up a number divisible by two but not by ten, and convince a partner.",
+            "ps": "هر پوره لس په دوه، پنځه او لس بې پاتې وېشل کېږي. نو یوازې وروستی رقم وګورئ. صفر، دوه، څلور، شپږ او اته جفت رقمونه دي. د پنځو مضرب په صفر یا پنځه ختمېږي؛ د لسو مضرب په صفر ختمېږي. د ۲۳۵ وروستی رقم ښيي چې په پنځو وېشل کېږي، خو په دوو او لسو نه.\n۴۱۸، ۶۷۰ او ۹۲۵ وازمویئ. هر عدد په سمو کړیو کې کېږدئ. یو عدد له یوې نه په زیاتو کړیو کې راتلای شي. داسې عدد جوړ کړئ چې په دوو ووېشل شي خو په لسو نه. ملګري ته دلیل ووایئ."
+          }
+        },
+        {
+          "id": "look-at-the-last-two",
+          "label": {
+            "en": "Explain the ending test",
+            "ps": "د وروستیو دوو رقمونو دلیل"
+          },
+          "body": {
+            "en": "One hundred is four groups of 25, two groups of 50 and one group of 100. Any number of whole hundreds therefore divides by all three. We only have to test the last two digits. For 1,275, the last two are 75: three groups of 25, but neither a whole group of 50 nor of 100. For 950, the 50 makes it a multiple of both 25 and 50. A multiple of 100 ends in 00.\nWithout long division, sort 1,025, 1,050, 1,090 and 1,100 by these tests. Explain the whole-hundreds reasoning for each. Then improve the rule ‘look for the digit five’ so it correctly describes every ending for 25.",
+            "ps": "سل د ۲۵ څلور ډلې، د ۵۰ دوې ډلې او د ۱۰۰ یوه ډله ده. پوره سلګونه په ۲۵، ۵۰ او ۱۰۰ بې پاتې وېشل کېږي. نو یوازې وروستي دوه رقمونه وګورئ. د ۱۲۷۵ په پای کې ۷۵ دي. دا د ۲۵ درې ډلې دي، خو په ۵۰ یا ۱۰۰ بې پاتې نه وېشل کېږي. ۹۵۰ د ۲۵ او ۵۰ دواړو مضرب دی. د سلو مضرب په دوو صفرونو ختمېږي.\nله اوږده وېش پرته ۱۰۲۵، ۱۰۵۰، ۱۰۹۰ او ۱۱۰۰ په ډلو ووېشئ. د پوره سلګونو دلیل ورکړئ. بیا د «پنځه وګورئ» ناسمه قاعده بدله کړئ، څو د ۲۵ ټول سم پایونه وښيي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "divisibility-sorter",
+          "type": "classification",
+          "title": {
+            "en": "Divisibility Sorter",
+            "ps": "د وېش ډلبندي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Choose every factor of 36 from the cards in increasing order.",
+                "ps": "د ۳۶ ټول راغلي ضربي عاملونه له کوچني نه تر لوی پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-4",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Ask which numbers leave nothing over.",
+                "ps": "وګورئ چې په کوم عدد کې څه نه پاتې کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Choose the multiples of 5 from smallest to largest.",
+                "ps": "د پنځو مضربونه له کوچني نه تر لوی پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "205",
+                    "ps": "۲۰۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "92",
+                    "ps": "۹۲"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "75",
+                    "ps": "۷۵"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "40",
+                    "ps": "۴۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-4",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "A suitable last digit is zero or five.",
+                "ps": "وروستی رقم باید صفر یا پنځه وي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Select all of 25, 50, 100 that divide 1,450, smallest first.",
+                "ps": "له ۲۵، ۵۰ او ۱۰۰ نه هغه وټاکئ چې ۱۴۵۰ پرې وېشل کېږي؛ کوچنی لومړی."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "50",
+                    "ps": "۵۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "100",
+                    "ps": "۱۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "25",
+                    "ps": "۲۵"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Only the ending 50 needs testing.",
+                "ps": "یوازې وروستي ۵۰ وازمویئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Select all cards that are divisible by 100, smallest first.",
+                "ps": "ټول هغه کارتونه وټاکئ چې په ۱۰۰ وېشل کېږي؛ کوچنی لومړی."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "810",
+                    "ps": "۸۱۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "2900",
+                    "ps": "۲۹۰۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "6050",
+                    "ps": "۶۰۵۰"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "600",
+                    "ps": "۶۰۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-4",
+                "option-2"
+              ],
+              "hint": {
+                "en": "Look for two zeros at the end.",
+                "ps": "په پای کې دوه صفرونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Select the even factors of 18, from smallest to largest.",
+                "ps": "د ۱۸ جفت عاملونه له کوچني نه تر لوی پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "10",
+                    "ps": "۱۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "18",
+                    "ps": "۱۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-4",
+                "option-2"
+              ],
+              "hint": {
+                "en": "A factor must divide exactly as well as being even.",
+                "ps": "عامل باید هم جفت وي او هم بې پاتې ووېشي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Read the multiples of 25 from smallest to largest.",
+                "ps": "د ۲۵ مضربونه له کوچني نه تر لوی پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "175",
+                    "ps": "۱۷۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "152",
+                    "ps": "۱۵۲"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "125",
+                    "ps": "۱۲۵"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "225",
+                    "ps": "۲۲۵"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-1",
+                "option-4"
+              ],
+              "hint": {
+                "en": "The endings can be 00, 25, 50 or 75.",
+                "ps": "پای ۰۰، ۲۵، ۵۰ یا ۷۵ کېدای شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Select all numbers divisible by both 10 and 25, smallest first.",
+                "ps": "هغه عددونه وټاکئ چې په ۱۰ او ۲۵ دواړو وېشل کېږي؛ کوچنی لومړی."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "225",
+                    "ps": "۲۲۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "410",
+                    "ps": "۴۱۰"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "350",
+                    "ps": "۳۵۰"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "250",
+                    "ps": "۲۵۰"
+                  }
+                }
+              ],
+              "answer": [
+                "option-4",
+                "option-3"
+              ],
+              "hint": {
+                "en": "The number must pass both tests.",
+                "ps": "عدد باید دواړه ازموینې تېرې کړي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Four equal groups of 25 form one hundred",
+          "ps": "د ۲۵ څلور برابرې ډلې سل جوړوي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><rect x=\"28\" y=\"30\" width=\"75\" height=\"56\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"65\" y=\"64\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">25</text><rect x=\"103\" y=\"30\" width=\"75\" height=\"56\" fill=\"#eac2a3\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"140\" y=\"64\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">25</text><rect x=\"178\" y=\"30\" width=\"75\" height=\"56\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"215\" y=\"64\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">25</text><rect x=\"253\" y=\"30\" width=\"75\" height=\"56\" fill=\"#eac2a3\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"290\" y=\"64\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">25</text><text x=\"180\" y=\"114\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">4 × 25 = 2 × 50 = 100</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw every rectangle of 20 square tiles and list the factor pairs. Explain how you avoided counting a rotation twice.",
+          "ps": "د ۲۰ مربع ټایلونو ټول مستطیلونه رسم کړئ. ضربي جوړې ولیکئ او ووایئ چې اړول شوې جوړه څنګه یو ځل وشمېرئ."
+        },
+        {
+          "en": "Explain with a multiplication and division sentence why 7 is a factor of 42 and 42 a multiple of 7.",
+          "ps": "په ضرب او وېش وښیئ چې اووه د ۴۲ عامل او ۴۲ د اوو مضرب دی."
+        },
+        {
+          "en": "Sort 415, 520, 739 and 802 by the tests for 2, 5 and 10. Explain one number that belongs in all three groups.",
+          "ps": "۴۱۵، ۵۲۰، ۷۳۹ او ۸۰۲ د ۲، ۵ او ۱۰ له مخې ووېشئ. یو داسې عدد تشریح کړئ چې په درې واړو کې راځي."
+        },
+        {
+          "en": "Make four different four-digit numbers divisible by 25. Use a different ending each time and explain why each works.",
+          "ps": "څلور بېل څلور رقمي عددونه جوړ کړئ چې په ۲۵ ووېشل شي. هر ځل بېل پای وکاروئ او دلیل یې ووایئ."
+        },
+        {
+          "en": "Use the tests for 25, 50 and 100 on 2,850, 4,575 and 6,700. Explain a test using whole hundreds.",
+          "ps": "د ۲۵، ۵۰ او ۱۰۰ قاعدې په ۲۸۵۰، ۴۵۷۵ او ۶۷۰۰ وازمویئ. یوه قاعده په پوره سلګونو تشریح کړئ."
+        },
+        {
+          "en": "A friend says every even number divides by 50. Supply two counterexamples and then write a true rule.",
+          "ps": "ملګری وایي هر جفت عدد په ۵۰ وېشل کېږي. دوې مخالفې بېلګې ورکړئ او سمه قاعده ولیکئ."
+        },
+        {
+          "en": "Design a number riddle with a multiple of 25 that is also odd. Give two possible answers and one number that fails your clue.",
+          "ps": "د ۲۵ طاق مضرب یوه معما جوړه کړئ. دوه سم ځوابونه او یو ناسم مثال ورکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "fractions-and-percentages",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Fractions and Percentages",
+        "ps": "کسرونه او سلنه"
+      },
+      "description": {
+        "en": "Compare equal shares, use fractions on quantities, and count parts per hundred.",
+        "ps": "برابرې برخې پرتله کړئ، د مقدار کسر واخلئ او له سلو برخې وشمېرئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.01",
+          "label": {
+            "en": "Explain why dividing the same whole into more equal parts makes each part smaller.",
+            "ps": "ووایئ چې یو شان ټول شی په زیاتو برابرو برخو ولې واړه برخې کوي."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.02",
+          "label": {
+            "en": "Interpret unit fractions and three quarters as quotients.",
+            "ps": "یو برخیز کسر او درې پر څلور د وېش په مانا وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.03",
+          "label": {
+            "en": "Use a unit fraction to find part of a quantity.",
+            "ps": "د یو برخیز کسر په مرسته د مقدار برخه پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.04",
+          "label": {
+            "en": "Recognise equivalent proper fractions with models.",
+            "ps": "په بېلګو کې برابر کسرونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.05",
+          "label": {
+            "en": "Estimate and calculate fraction additions and subtractions with equal denominators.",
+            "ps": "د یو شان مخرج کسرونو جمع او تفریق اټکل او حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.06",
+          "label": {
+            "en": "Use the percent sign to express parts per hundred.",
+            "ps": "له سلو برخې د سلنې په نښه وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Nf.07",
+          "label": {
+            "en": "Use equivalence and comparison symbols to order proper fractions.",
+            "ps": "له برابرو کسرونو او د پرتله نښو کار واخلئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "equal-shares",
+          "label": {
+            "en": "Read fractions as sharing",
+            "ps": "کسر د وېش په بڼه ولولئ"
+          },
+          "body": {
+            "en": "Fold two equal strips into four and eight equal parts. One eighth is smaller than one quarter because the whole stays the same. One quarter also means one whole shared among four. Three quarters means three wholes shared among four: cut each whole into four equal pieces and give each person one piece from each whole. To find one sixth of 42 objects, share them into six equal groups; each group gets seven.\nTry sharing three identical paper rounds among four people. Use sketches and explain why each person gets three quarters of one round. Then find one eighth of 56 counters without sharing them one at a time. Avoid comparing fractions of different-sized wholes by just comparing the visible piece sizes.",
+            "ps": "دوې برابرې پټې په څلورو او اتو برابرو برخو وېشئ. اتمه برخه له څلورمې وړوکې ده، ځکه ټوله پټه یوه اندازه لري. څلورمه برخه دا هم ده چې یو شی پر څلورو کسانو برابر ووېشو. درې پر څلور دا ده چې درې پوره شیان پر څلورو کسانو ووېشو. هر شی څلور ټوټې کړئ او هر کس ته له هر شي یوه ټوټه ورکړئ. د ۴۲ شیانو شپږمه برخه اووه ده، ځکه په شپږو برابرو ډلو کې هرې ډلې ته اووه رسېږي.\nدرې برابر کاغذي ګردونه پر څلورو کسانو ووېشئ. رسم وکړئ او ووایئ چې هر کس ولې د یوه ګرد درې څلورمې برخې اخلي. بیا د ۵۶ دانو اتمه برخه پیدا کړئ. که ټول شیان یوه اندازه نه لري، یوازې د ټوټو له اندازې پرېکړه مه کوئ."
+          }
+        },
+        {
+          "id": "rename-and-calculate",
+          "label": {
+            "en": "Rename and combine fractions",
+            "ps": "کسر ته بل نوم ورکړئ او حساب یې کړئ"
+          },
+          "body": {
+            "en": "On equal strips, one half reaches the same point as two quarters and four eighths. Rename three quarters as six eighths to see that five eighths is smaller. In symbols, 5/8 < 3/4. Compare unlike denominators using equivalent fractions of the same whole. For 3/8 + 4/8, first predict a result between a half and one whole. Counting seven eighth-sized pieces gives 7/8. Subtracting 2/8 gives 5/8. When the pieces all have the same size, the denominator stays fixed.\nCompare two thirds and three sixths by making sixths. Estimate whether 5/10 − 2/10 is closer to zero or to one half. Calculate and check with a strip. Explain why adding the denominators would change the size of the pieces.",
+            "ps": "په برابرو پټو کې نیمه، دوې څلورمې او څلور اتمې یو ځای ته رسېږي. درې څلورمې د شپږو اتمو په بڼه ولیکئ. پنځه اتمې له شپږو اتمو کمې دي، نو پنځه اتمې له درې څلورمو کمې دي. د بېلو مخرجونو پر ځای د هماغه ټول شي برابر کسرونه ومومئ. درې اتمې او څلور اتمې چې جمع کوو، اټکل له نیمې نه زیات او له یوه پوره کم دی. اووه اتمې کېږي. دوې اتمې کمې کړئ، پنځه اتمې پاتې دي. د برخې اندازه هماغه ده، نو مخرج مه بدلوئ.\nدوې درېیمې او درې شپږمې په شپږمو واړوئ او پرتله یې کړئ. اټکل وکړئ چې له پنځو لسمو نه دوې لسمې کمې شي، صفر ته نږدې دي که نیمې ته. حساب یې وکړئ او په پټه یې وګورئ."
+          }
+        },
+        {
+          "id": "per-hundred",
+          "label": {
+            "en": "Read parts per hundred",
+            "ps": "له سلو برخې ولولئ"
+          },
+          "body": {
+            "en": "The percent sign means ‘out of one hundred’. On a hundred-cell grid, seventeen coloured cells cover 17% of the grid. A completely filled grid is 100%; a blank grid is 0%. One quarter of the grid is twenty-five cells, so 1/4 and 25% describe the same part. For a survey of one hundred pupils, 36% choosing chess means 36 pupils, but the same percentage of two hundred pupils would mean 72. A percentage describes a proportion, not a fixed number of objects.\nShade forty cells on the grid, write the percentage and the fraction out of a hundred. Then show with equal groups why half of each of two different collections can give different counts.",
+            "ps": "د سلنې نښه د «له سلو نه» په مانا ده. که د سلو خانو له جال نه اوولس رنګ شي، اوولس سلنه ده. ټولې خانې سل سلنه او تش جال صفر سلنه دی. د جال څلورمه برخه ۲۵ خانې دي، نو څلورمه برخه او ۲۵ سلنه برابر دي. که له سلو زده کوونکو ۳۶ سلنه شطرنج غوره کړي، ۳۶ کسان دي. له دوو سوو نه همدا سلنه ۷۲ کسان کېږي.\nڅلوېښت خانې رنګ کړئ؛ سلنه او له سلو کسر یې ولیکئ. بیا په برابرو ډلو وښیئ چې د دوو بېلو مجموعو نیمایي ولې بېل شمېر ورکوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "fraction-order",
+          "type": "sorting",
+          "title": {
+            "en": "Fraction Ordering Bench",
+            "ps": "د کسرونو د ترتیب مېز"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Order the parts of the same whole from smallest to largest.",
+                "ps": "د هماغه ټول شي برخې له کوچنۍ نه تر لویې پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "1/3",
+                    "ps": "۱/۳"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "1/8",
+                    "ps": "۱/۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "1/5",
+                    "ps": "۱/۵"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "More equal parts make smaller pieces.",
+                "ps": "زیاتې برابرې برخې وړې ټوټې جوړوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Select all fractions equal to one half from smallest denominator to largest.",
+                "ps": "له نیمې سره برابر کسرونه د کوچني مخرج نه تر لوی مخرج پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "4/8",
+                    "ps": "۴/۸"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "3/8",
+                    "ps": "۳/۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2/4",
+                    "ps": "۲/۴"
+                  }
+                },
+                {
+                  "id": "option-4",
+                  "label": {
+                    "en": "1/2",
+                    "ps": "۱/۲"
+                  }
+                }
+              ],
+              "answer": [
+                "option-4",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Match the midpoint of each same-sized strip.",
+                "ps": "په برابرو پټو کې منځ ټکی وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Three loaves are shared among four people. Select the operation and then each share.",
+                "ps": "درې ډوډۍ پر څلورو کسانو ووېشئ. لومړی عمل او بیا د هر کس برخه وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "1/4",
+                    "ps": "۱/۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "3 ÷ 4",
+                    "ps": "۳ ÷ ۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "3/4",
+                    "ps": "۳/۴"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-3"
+              ],
+              "hint": {
+                "en": "Every person receives a quarter of each loaf.",
+                "ps": "هر کس د هرې ډوډۍ څلورمه برخه اخلي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Order the eighths from smallest to largest.",
+                "ps": "اتمې برخې له کوچنۍ نه تر لویې پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "7/8",
+                    "ps": "۷/۸"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "4/8",
+                    "ps": "۴/۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2/8",
+                    "ps": "۲/۸"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-2",
+                "option-1"
+              ],
+              "hint": {
+                "en": "The pieces are the same size. Count how many.",
+                "ps": "ټوټې هم اندازه دي. شمېر یې وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose the sum of 2/7 and 3/7, then subtract 1/7 from that sum.",
+                "ps": "دوې اوومې او درې اوومې جمع کړئ، بیا له ټولې نه یوه اوومه کمه کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "4/7",
+                    "ps": "۴/۷"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "5/14",
+                    "ps": "۵/۱۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "5/7",
+                    "ps": "۵/۷"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Keep the part size at one seventh.",
+                "ps": "د برخې اندازه اوومه وساتئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order these percentages from most filled to least filled.",
+                "ps": "سلنې له تر ټولو ډکې نه تر لږې پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "17%",
+                    "ps": "۱۷%"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "90%",
+                    "ps": "۹۰%"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "43%",
+                    "ps": "۴۳%"
+                  }
+                }
+              ],
+              "answer": [
+                "option-2",
+                "option-3",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Compare the number of cells out of one hundred.",
+                "ps": "له سلو نه د خانو شمېر پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order three quarters, one half and five eighths from smallest to largest.",
+                "ps": "درې څلورمې، نیمه او پنځه اتمې له کوچنۍ نه تر لویې پورې وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "3/4",
+                    "ps": "۳/۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "5/8",
+                    "ps": "۵/۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "1/2",
+                    "ps": "۱/۲"
+                  }
+                }
+              ],
+              "answer": [
+                "option-3",
+                "option-2",
+                "option-1"
+              ],
+              "hint": {
+                "en": "Rename each part in eighths.",
+                "ps": "هره برخه د اتمو په بڼه ولیکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A hundred-cell grid with a quarter shaded",
+          "ps": "د سلو خانو جال چې څلورمه برخه یې رنګ ده."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><rect x=\"106\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"2\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"14\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"26\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"26\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"26\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"26\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"26\" width=\"14\" height=\"12\" fill=\"#12685f\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"26\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"26\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"26\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"26\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"26\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"38\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"50\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"62\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"74\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"86\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"98\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"106\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"120\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"134\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"148\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"162\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"176\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"190\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"204\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"218\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><rect x=\"232\" y=\"110\" width=\"14\" height=\"12\" fill=\"#f7faf9\" stroke=\"#89ada6\" stroke-width=\"2\"/><text x=\"180\" y=\"137\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">25 / 100 = 25%</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Show with two equal ribbons why one ninth is smaller than one fifth. Explain why equal wholes matter.",
+          "ps": "په دوو برابرو پټو وښیئ چې نهمه برخه ولې له پنځمې نه کوچنۍ ده. د ټولې برابرې اندازې دلیل ووایئ."
+        },
+        {
+          "en": "Draw three equal cakes and share them among four people, with the same amount for everyone. Write the division and fraction.",
+          "ps": "درې برابرې کلچې پر څلورو کسانو برابرې ووېشئ. رسم، وېش او کسر ولیکئ."
+        },
+        {
+          "en": "A seed bank has 63 packets. Work out one ninth of the packets with a drawing and an inverse check.",
+          "ps": "د تخمونو ګدام ۶۳ پاکټه لري. نهمه برخه یې په رسم او سرچپه حساب وښیئ."
+        },
+        {
+          "en": "Find two proper fractions equivalent to two thirds. Show the equivalence with equal bars.",
+          "ps": "د دوو درېیمو دوه برابر کسرونه پیدا کړئ. په برابرو پټو یې وښیئ."
+        },
+        {
+          "en": "Estimate 3/9 + 5/9. Calculate and then subtract 2/9 from the total. Explain why the denominator is unchanged.",
+          "ps": "درې نهمې او پنځه نهمې اټکل او جمع کړئ. له ټولې نه دوې نهمې کمې کړئ. مخرج ولې نه بدلېږي؟"
+        },
+        {
+          "en": "Shade 62 cells of a 100-cell grid. Write the shaded and unshaded parts in percent and check they make a full grid.",
+          "ps": "د سلو خانو له جاله ۶۲ خانې رنګ کړئ. رنګ او تشې برخې په سلنه ولیکئ او وګورئ چې ټول جال جوړوي."
+        },
+        {
+          "en": "Order one quarter, three eighths and one half. Use an equivalent fraction for each and explain your order.",
+          "ps": "څلورمه، درې اتمې او نیمه په ترتیب کړئ. د هر یوه برابر کسر ولیکئ او دلیل ورکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "time-and-timetables",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Time and Timetables",
+        "ps": "وخت او مهالوېش"
+      },
+      "description": {
+        "en": "Convert time units, read clocks and plan with timetables.",
+        "ps": "د وخت واحدونه بدل کړئ، ساعت ولولئ او په مهالوېش پلان جوړ کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gt.01",
+          "label": {
+            "en": "Convert between related units of time.",
+            "ps": "د وخت تړلي واحدونه سره بدل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gt.02",
+          "label": {
+            "en": "Read and record the same time on analogue, 12-hour and 24-hour displays.",
+            "ps": "وخت په ستنو، ۱۲ ساعته او ۲۴ ساعته ساعت کې ولولئ او ولیکئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gt.03",
+          "label": {
+            "en": "Extract and use information from 12-hour and 24-hour timetables.",
+            "ps": "له ۱۲ او ۲۴ ساعته مهالوېش نه معلومات واخلئ او وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gt.04",
+          "label": {
+            "en": "Find intervals in calendar and clock units.",
+            "ps": "د جنتري او ساعت په واحدونو کې واټن حساب کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "units-and-calendars",
+          "label": {
+            "en": "Link time units",
+            "ps": "د وخت واحدونه سره وتړئ"
+          },
+          "body": {
+            "en": "There are 60 seconds in a minute, 60 minutes in an hour, 24 hours in a day and 7 days in a week. Three days are 72 hours; three weeks are 21 days. Months do not all have the same number of days, so use a calendar for dates. From 12 March to 19 March is seven elapsed days, although both numbered dates appear in the inclusive list.\nWith a calendar, identify the date 14 days after 21 April. Then find the number of months from February to October within the same year. Find how many months there are in two years and explain why multiplying by thirty would not give an exact day count.",
+            "ps": "په یوه دقیقه کې شپېته ثانیې، په ساعت کې شپېته دقیقې، په ورځ کې ۲۴ ساعتونه او په اوونۍ کې اووه ورځې دي. درې ورځې ۷۲ ساعتونه او درې اوونۍ ۲۱ ورځې دي. د میاشتو ورځې یو شان نه دي؛ د نېټو لپاره جنتري وکاروئ. د مارچ له ۱۲ نه تر ۱۹ پورې اووه ورځې تېرېږي. که دواړه نېټې وشمېرئ، د نومونو شمېر بېل وي.\nپه جنتري کې د اپرېل له ۲۱ نه ۱۴ ورځې وروسته نېټه پیدا کړئ. له فبرورۍ نه تر اکتوبر پورې په هماغه کال کې څو میاشتې تېرېږي؟ په دوو کلونو کې میاشتې وشمېرئ. ووایئ چې د میاشتو شمېر په دېرشو ضرب ولې د ورځو سم شمېر نه ورکوي."
+          }
+        },
+        {
+          "id": "three-clock-displays",
+          "label": {
+            "en": "Connect the three clock displays",
+            "ps": "د ساعت درې بڼې سره وتړئ"
+          },
+          "body": {
+            "en": "If the minute hand points to eight it has travelled 40 minutes, and the hour hand is between two hour marks. Twenty minutes to three in the afternoon is 2:40 p.m. or 14:40. Noon is 12:00, while midnight at the start of a day is 00:00. For afternoon times from one through eleven, add twelve to the hour; do not add twelve to noon.\nDraw clock hands for 07:25, then draw them again for 19:25. Explain why a stand-alone analogue clock cannot show whether the picture is morning or evening. Correct a pupil's claim that 12:20 p.m. is 00:20.",
+            "ps": "دقیقې ستنه چې اته ته ورسېږي، څلوېښت دقیقې تېرې دي. د ساعت ستنه د دوو عددونو تر منځ وي. له درې بجو نه شل دقیقې مخکې، له غرمې وروسته، په ۱۲ ساعته بڼه ۲:۴۰ او په ۲۴ ساعته بڼه ۱۴:۴۰ دي. غرمه ۱۲:۰۰ ده او د نوې ورځې نیمه شپه ۰۰:۰۰ ده. له غرمې وروسته له یوې نه تر یوولسو بجو پورې د ساعت له عدد سره دولس جمع کړئ. په غرمې کې دولس مه جمع کوئ.\nد ۰۷:۲۵ او ۱۹:۲۵ دواړو ستنې رسم کړئ. ووایئ چې یوازې ستنې ولې سهار او ماښام نه سره بېلوي. هغه زده کوونکی سم کړئ چې له غرمې شل دقیقې وروسته وخت ۰۰:۲۰ بولي."
+          }
+        },
+        {
+          "id": "find-a-departure",
+          "label": {
+            "en": "Choose a departure and find an interval",
+            "ps": "د روانېدو وخت او واټن پیدا کړئ"
+          },
+          "body": {
+            "en": "A timetable shows three departures: 14:12, 14:28 and 14:50. You arrive at 14:19. The first available departure is 14:28, so the wait is 9 minutes. At 2:28 p.m. another display names the same departure. To find a wait within the same hour, subtract the earlier minutes from the later minutes. Within the same minute, compare seconds; between exact hours, count the hourly steps.\nUse the timetable to pick a bus if you reach the stop at 14:29. Then check whether a pupil who arrives at 2:24 p.m. can take the 14:28 service after using four minutes to buy a ticket, assuming boarding closes at departure. Explain why choosing the closest time without checking the direction can leave you behind.",
+            "ps": "په مهالوېش کې د بسونو وختونه ۱۴:۱۲، ۱۴:۲۸ او ۱۴:۵۰ دي. تاسو په ۱۴:۱۹ تمځي ته رسېږئ. لومړی شونی بس په ۱۴:۲۸ ځي. نهه دقیقې انتظار کوئ. دا هماغه د ماسپښین ۲:۲۸ دي. په یوه ساعت کې پخوانۍ دقیقې له وروستیو کمې کړئ. په یوه دقیقه کې همداسې ثانیې پرتله کړئ. د پوره ساعتونو تر منځ د ساعت قدمونه وشمېرئ.\nکه په ۱۴:۲۹ ورسېږئ، مناسب بس وټاکئ. یو زده کوونکی د ماسپښین په ۲:۲۴ رارسېږي او ټکټ اخیستو ته څلور دقیقې غواړي. که پورته کېدل د بس د روانېدو په وخت بندېږي، څه ویلای شئ؟ ولې یوازې تر ټولو نږدې وخت بس نه دی؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "timetable-decisions",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Timetable Decisions",
+            "ps": "د مهالوېش پرېکړې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is six weeks in days?",
+                "ps": "شپږ اوونۍ څو ورځې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "30",
+                    "ps": "۳۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "42",
+                    "ps": "۴۲"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "36",
+                    "ps": "۳۶"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Each week has seven days.",
+                "ps": "هره اوونۍ اووه ورځې لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which display shows 6:35 p.m.?",
+                "ps": "د ماښام ۶:۳۵ په ۲۴ ساعت بڼه کوم دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "18:35",
+                    "ps": "۱۸:۳۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "06:35",
+                    "ps": "۰۶:۳۵"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "12:35",
+                    "ps": "۱۲:۳۵"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Add 12 to the evening hour.",
+                "ps": "د ماښام له ساعت سره دولس جمع کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "The minute hand is on five and the hour hand is between nine and ten. What time is it?",
+                "ps": "دقیقې ستنه پر پنځو او د ساعت ستنه د نهو او لسو تر منځ ده. څو بجې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "09:05",
+                    "ps": "۰۹:۰۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "10:25",
+                    "ps": "۱۰:۲۵"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "09:25",
+                    "ps": "۰۹:۲۵"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Five marks are five groups of five minutes.",
+                "ps": "پنځه نښې د پنځو دقیقو پنځه ډلې دي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "The trains leave at 10:08, 10:24 and 10:39. You arrive at 10:25. Which is the first possible train?",
+                "ps": "اورګاډي ۱۰:۰۸، ۱۰:۲۴ او ۱۰:۳۹ ځي. تاسو ۱۰:۲۵ راځئ. لومړی شونی اورګاډی کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "10:24",
+                    "ps": "۱۰:۲۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "10:39",
+                    "ps": "۱۰:۳۹"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "10:08",
+                    "ps": "۱۰:۰۸"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "The departure must still be ahead.",
+                "ps": "اورګاډی لا باید نه وي تللی."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How many minutes elapse from 16:17 to 16:46?",
+                "ps": "له ۱۶:۱۷ نه تر ۱۶:۴۶ څو دقیقې تېرېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "31",
+                    "ps": "۳۱"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "63",
+                    "ps": "۶۳"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "29",
+                    "ps": "۲۹"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Both times are in the same hour.",
+                "ps": "دواړه وختونه په یوه ساعت کې دي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How many days elapse from 6 August to 20 August?",
+                "ps": "د اګست له ۶ نه تر ۲۰ څو ورځې تېرېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "14",
+                    "ps": "۱۴"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "13",
+                    "ps": "۱۳"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "15",
+                    "ps": "۱۵"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Count the gaps, not both endpoints.",
+                "ps": "واټنونه وشمېرئ، دواړه سرونه نه."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which display is the start of a new day?",
+                "ps": "د نوې ورځې پیل کوم وخت دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "12:00",
+                    "ps": "۱۲:۰۰"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "23:59",
+                    "ps": "۲۳:۵۹"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "00:00",
+                    "ps": "۰۰:۰۰"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Noon is in the middle of the day.",
+                "ps": "غرمه د ورځې په منځ کې وي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Clock showing 2:40 with its 24-hour equivalent in the afternoon",
+          "ps": "ساعت د ماسپښین دوه بجې او څلوېښت دقیقې ښيي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><circle cx=\"95\" cy=\"70\" r=\"53\" fill=\"#12685f\"/><circle cx=\"95\" cy=\"70\" r=\"50\" fill=\"#fff\"/><text x=\"95\" y=\"32\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">12</text><text x=\"136\" y=\"74\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">3</text><text x=\"95\" y=\"114\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">6</text><text x=\"54\" y=\"74\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">9</text><path d=\"M95 70L123 65\" fill=\"none\" stroke=\"#b5581b\" stroke-width=\"2\"/><path d=\"M95 70L60 91\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"70\" r=\"3\" fill=\"#12685f\"/><text x=\"245\" y=\"59\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">2:40 p.m.</text><text x=\"245\" y=\"88\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">14:40</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Convert four days to hours and four hours to minutes. Explain why you multiply by different numbers.",
+          "ps": "څلور ورځې په ساعتونو او څلور ساعتونه په دقیقو بدل کړئ. ووایئ چې ولې بېل ضرب کوئ."
+        },
+        {
+          "en": "Draw an analogue clock for 16:37 and write the same time with a.m. or p.m.",
+          "ps": "د ۱۶:۳۷ لپاره ستنې رسم کړئ او هماغه وخت په ۱۲ ساعته بڼه ولیکئ."
+        },
+        {
+          "en": "Tell the difference between 11:45 a.m. and 11:45 p.m. Show each on a 24-hour display.",
+          "ps": "د سهار او شپې د ۱۱:۴۵ فرق ووایئ. دواړه په ۲۴ ساعته بڼه ولیکئ."
+        },
+        {
+          "en": "A ferry departs at 6:08 p.m., 6:25 p.m. and 6:45 p.m. You arrive at 18:28. Choose its earliest possible departure and work out the wait.",
+          "ps": "بېړۍ د ماښام په ۶:۰۸، ۶:۲۵ او ۶:۴۵ ځي. تاسو په ۱۸:۲۸ راځئ. لومړی شونی وخت او انتظار پیدا کړئ."
+        },
+        {
+          "en": "A race starts at 09:18:05 and finishes at 09:18:49. Find the duration and explain why the hour and minute can stay out of the subtraction.",
+          "ps": "سیالي په ۰۹:۱۸:۰۵ پیلېږي او په ۰۹:۱۸:۴۹ پای ته رسېږي. واټن پیدا کړئ. ساعت او دقیقې ولې نه حسابېږي؟"
+        },
+        {
+          "en": "Invent three evening departure times within one hour and set an arrival puzzle for a partner. Record your answer and an explanation.",
+          "ps": "په یوه ماښام ساعت کې درې د روانېدو وختونه جوړ کړئ. د ملګري لپاره د رارسېدو معما ولیکئ او ځواب تشریح کړئ."
+        },
+        {
+          "en": "Compare the length in days from 4 to 18 February with the number of weeks. Also work out the time from 4 February one year to 4 February two years later in months.",
+          "ps": "د فبرورۍ له ۴ نه تر ۱۸ پورې ورځې او اوونۍ پرتله کړئ. د یوه کال د فبرورۍ له ۴ نه تر دوو کلونو وروسته هماغې نېټې پورې میاشتې وشمېرئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "shapes-area-and-measurement",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Shapes, Area and Measurement",
+        "ps": "شکلونه، مساحت او اندازه"
+      },
+      "description": {
+        "en": "Build and classify shapes, measure regions and boundaries, and decode scales.",
+        "ps": "شکلونه جوړ او بېل کړئ، مساحت او محیط اندازه کړئ او درجه بندي ولولئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.01",
+          "label": {
+            "en": "Combine shapes, describe new properties and explore tessellation.",
+            "ps": "شکلونه سره یوځای کړئ، نوې ځانګړنې یې ووایئ او بې خلا پوښ وازمویئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.02",
+          "label": {
+            "en": "Measure boundary length and use component areas to find a compound area.",
+            "ps": "محیط اندازه کړئ او د برخو په جمع ګډ مساحت پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.03",
+          "label": {
+            "en": "Derive and use area and perimeter rules for squares and rectangles.",
+            "ps": "د مربع او مستطیل د مساحت او محیط قاعدې جوړې او وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.04",
+          "label": {
+            "en": "Use whole and part squares to estimate an irregular area.",
+            "ps": "په پوره او نیمو خانو د بې نظمه شکل مساحت اټکل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.05",
+          "label": {
+            "en": "Name and describe flat faces of three-dimensional shapes.",
+            "ps": "د جامدو شکلونو هوار مخونه ونوموئ او ځانګړنې یې ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.06",
+          "label": {
+            "en": "Match flat nets to folded solids.",
+            "ps": "هوار جالونه له تاو شویو جامدو شکلونو سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.07",
+          "label": {
+            "en": "Find horizontal, vertical and diagonal lines of symmetry.",
+            "ps": "افقي، عمودي او قطري د تقارن کرښې ومومئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.08",
+          "label": {
+            "en": "Compare and classify acute, right and obtuse angles.",
+            "ps": "وړې، قائمې او پراخې زاویې پرتله او وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gg.09",
+          "label": {
+            "en": "Read fractional intervals on measuring scales.",
+            "ps": "د اندازې په درجه بندۍ کې کسري واټنونه ولولئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "tile-and-transform",
+          "label": {
+            "en": "Combine and tile",
+            "ps": "شکلونه سره یوځای او ځای پر ځای کړئ"
+          },
+          "body": {
+            "en": "Place two congruent right triangles together along their longest sides to make a rectangle. Move one triangle and line up equal short sides: you may get a different outer outline. Name the sides and angles that are now outside rather than hidden along the join. Repeat your rectangle on grid paper to tile a region with no gaps or overlaps. Squares tessellate too; identical regular pentagons leave gaps around a meeting point.\nTrace a rectangle and a square. Fold or imagine folds: a non-square rectangle has two mirror lines, through the opposite side midpoints. A square adds both diagonals, making four. A diagonal is not automatically a mirror line. Check how the vertices match after each fold. Design a two-colour repeat with rectangles and check every meeting point.",
+            "ps": "دوه هم اندازه قائمه مثلثونه په اوږدو اړخونو ونښلوئ؛ یو مستطیل جوړېږي. یوه ټوټه بدله کړئ او برابر لنډ اړخونه سره ولګوئ. بهرنۍ بڼه وګورئ. هغه اړخونه او زاویې ونوموئ چې له باندې ښکاري. مستطیل په جال کې څو ځله کېږدئ، بې له تش ځای او یو پر بل له راتلو. مربع هم بې تشې ځای نیسي. پنځه اړخیز منظم شکلونه په ګډ کونج کې تشه پرېږدي.\nمستطیل او مربع رسم کړئ. که مستطیل مربع نه وي، یوازې دوې د تقارن کرښې لري؛ کرښې د مخامخ اړخونو له منځه تېرېږي. مربع دواړه قطرونه هم لري، نو ټولې څلور کرښې دي. هر قطر د تقارن کرښه نه وي. کونجونه په تاوولو برابر کړئ. په دوو رنګونو مستطیلونه تکرار کړئ او ګډ کونجونه وګورئ."
+          }
+        },
+        {
+          "id": "boundary-and-region",
+          "label": {
+            "en": "Measure the boundary and the region",
+            "ps": "څنډه او دننه برخه اندازه کړئ"
+          },
+          "body": {
+            "en": "A 6 by 4 rectangle has four rows of six square units, so its area is 24. Its outside is 6 + 4 + 6 + 4 = 20 units. Thus area is length times width and perimeter is twice the sum of length and width. A square is the special case with equal sides. Draw a 6 by 4 rectangle and remove a 2 by 1 rectangle from the top-right corner. Find the new area by subtraction or split the remaining shape into strips. Trace the outside to measure perimeter; do not count the hidden joins of your strips.\nFor an irregular leaf outline on a square grid, suppose 14 squares are completely inside and 8 additional squares are about half full. The estimate is 18 square units. The total is between 14 and 22 square units. Try another outline, explain your choice for partially covered squares, and compare your estimate with a classmate.",
+            "ps": "د ۶ په ۴ مستطیل کې د شپږو خانو څلور کتارونه دي؛ مساحت ۲۴ مربع واحده دی. د بهر کرښه ۶، ۴، ۶ او ۴ ده؛ محیط ۲۰ واحده دی. مساحت اوږدوالی ضرب په پلنوالي دی. محیط د اوږدوالي او پلنوالي د جمع دوه چنده دی. د مربع ټول اړخونه برابر دي. د ۶ په ۴ مستطیل له پورتني ښي کونج څخه ۲ په ۱ مستطیل وباسئ. پاتې مساحت په تفریق یا پټو وښیئ. محیط یوازې پر بهر کرښه وشمېرئ.\nکه د پاڼې تر رسم لاندې ۱۴ پوره خانې او اته شاوخوا نیمې خانې وي، اټکل ۱۸ مربع واحده دی. مساحت له ۱۴ نه زیات او له ۲۲ نه کم دی. بله پاڼه رسم کړئ. ووایئ چې نیمې خانې مو څنګه وشمېرلې او له ملګري سره یې پرتله کړئ."
+          }
+        },
+        {
+          "id": "fold-the-net",
+          "label": {
+            "en": "Match faces and nets",
+            "ps": "مخونه او هوار جالونه سره وتړئ"
+          },
+          "body": {
+            "en": "A cube has six equal square faces. A rectangular box has three pairs of matching rectangular faces; a square face is a special kind of rectangle. A triangular prism has two matching triangular faces and three rectangular side faces when it is a right prism. Count the faces and match their edges to decide which net can fold into each solid.\nThe diagram has four equal squares in one row with one square above and one below the second square. Try folding a copy. Six squares in one straight row have the right number of faces but cannot close into a cube. Sketch a different arrangement, predict whether it closes, and test with a paper fold.",
+            "ps": "مکعب شپږ برابر مربع مخونه لري. مستطیلي بکس د برابرو مستطیلي مخونو درې جوړې لري. مربع د مستطیل یوه ځانګړې بڼه ده. قائمه مثلثي منشور دوه برابر مثلثي مخونه او درې مستطیلي مخونه لري. مخونه وشمېرئ او وګورئ چې کومې څنډې په تاوولو سره سره نښلي.\nپه رسم کې څلور برابر مربعونه په یوه کتار کې دي. د دویم مربع پورته او لاندې یو یو مربع شته. کاغذي بېلګه تاو کړئ. شپږ مربعونه په یوه نېغ کتار کې د مخونو سم شمېر لري، خو مکعب نه جوړوي. بله بڼه رسم کړئ، اټکل وکړئ او په تاوولو یې وازمویئ."
+          }
+        },
+        {
+          "id": "turns-and-scales",
+          "label": {
+            "en": "Compare turns and read scales",
+            "ps": "تاوونه پرتله او درجه بندي ولولئ"
+          },
+          "body": {
+            "en": "Compare any corner with a folded paper right angle. An acute angle is smaller than a right angle. An obtuse angle is greater than a right angle but smaller than a straight angle. Turning a drawing or extending either arm does not change the angle. Draw two acute angles and explain which is larger by comparing the openings.\nOn a jug, four equal intervals separate one litre and two litres. Each interval is a quarter litre. The second tick after one litre is one and a half litres. Count spaces rather than marks, and add the starting reading. Make a similar scale with four equal spaces between two and three kilograms and write a reading puzzle.",
+            "ps": "هر کونج د کاغذ له قائمې زاویې سره پرتله کړئ. وړه زاویه له قائمې کوچنۍ ده. پراخه زاویه له قائمې لویه او له نېغې زاویې کوچنۍ ده. د رسم په تاوولو یا د کرښې په اوږدولو زاویه نه بدلېږي. دوې وړې زاویې رسم کړئ او پرانیستې یې پرتله کړئ.\nپر منګي د یو او دوو لیټرو تر منځ څلور برابر واټنونه دي. هر واټن د لیټر څلورمه برخه ده. له یوه لیټر نه وروسته دویمه نښه یو نیم لیټر ښيي. نښې مه شمېرئ؛ واټنونه وشمېرئ او د پیل اندازه ورزیاته کړئ. د دوو او درې کیلوګرامو تر منځ همداسې د اندازې کرښه جوړه کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "shape-evidence",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Shape Evidence Desk",
+            "ps": "د شکلونو د دلیل مېز"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which identical tile can cover a floor in straight rows without gaps?",
+                "ps": "کوم یو شان شکل فرش په نېغو کتارونو بې تشو پټوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Circle",
+                    "ps": "ګرد"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Square",
+                    "ps": "مربع"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Regular pentagon",
+                    "ps": "منظم پنځه اړخیز"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Think about the corners where four tiles meet.",
+                "ps": "هغه کونج وګورئ چې څلور ټایلونه سره لګېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "A 7 by 4 rectangle loses a corner of area 3. What area is left?",
+                "ps": "د ۷ په ۴ مستطیل نه د درې مساحت کونج کم شو. پاتې مساحت څو دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "25",
+                    "ps": "۲۵"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "28",
+                    "ps": "۲۸"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "22",
+                    "ps": "۲۲"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Subtract the removed area from 28.",
+                "ps": "له ۲۸ نه ایستل شوی مساحت کم کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Estimate an outline covering 9 whole squares and 6 roughly half squares.",
+                "ps": "نهه پوره او شاوخوا شپږ نیمې خانې دي. مساحت اټکل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "15",
+                    "ps": "۱۵"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "12",
+                    "ps": "۱۲"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Two half squares make one square.",
+                "ps": "دوې نیمې خانې یوه پوره خانه جوړوي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which set of faces fits a cube?",
+                "ps": "کوم مخونه مکعب جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Six equal squares",
+                    "ps": "شپږ برابر مربعونه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Two triangles and three rectangles",
+                    "ps": "دوه مثلثونه او درې مستطیلونه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "One circle and a rectangle",
+                    "ps": "یو ګرد او یو مستطیل"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "All faces of this solid are the same.",
+                "ps": "د دې جسم مخونه ټول یو شان دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How many mirror lines has a square?",
+                "ps": "مربع څو د تقارن کرښې لري؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "1",
+                    "ps": "۱"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Include folds through opposite corners.",
+                "ps": "د مخامخ کونجونو کرښې هم وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What kind of angle is larger than a right angle but smaller than a straight angle?",
+                "ps": "له قائمې لویه او له نېغې کوچنۍ زاویه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Acute",
+                    "ps": "وړه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Right",
+                    "ps": "قائمه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Obtuse",
+                    "ps": "پراخه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Compare the amount of turn.",
+                "ps": "د تاوېدو اندازه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A scale from 2 to 3 litres has four equal spaces. Read the third tick after 2.",
+                "ps": "له ۲ نه تر ۳ لیټرو څلور برابر واټنونه دي. له ۲ وروسته درېیمه نښه ولولئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "2¾ L",
+                    "ps": "۲ او درې څلورمې لیټر"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "2¼ L",
+                    "ps": "۲ او څلورمه لیټر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "3 L",
+                    "ps": "۳ لیټره"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Each space counts as one quarter of a litre.",
+                "ps": "هر واټن د لیټر څلورمه ده."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Six-square cube net and an outside boundary on a square grid",
+          "ps": "د مکعب شپږ مخیز جال او پر مربع جال بهرنۍ څنډه."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><rect x=\"49\" y=\"18\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"20\" y=\"47\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"49\" y=\"47\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"78\" y=\"47\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"107\" y=\"47\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"49\" y=\"76\" width=\"29\" height=\"29\" fill=\"#b2e0d8\" stroke=\"#12685f\" stroke-width=\"2\"/><rect x=\"177\" y=\"33\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"177\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"177\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"201\" y=\"33\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"201\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"201\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"225\" y=\"33\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"225\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"225\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"249\" y=\"33\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"249\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"249\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"273\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"273\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"297\" y=\"57\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><rect x=\"297\" y=\"81\" width=\"24\" height=\"24\" fill=\"#dcefeb\" stroke=\"#87aaa5\" stroke-width=\"2\"/><path d=\"M177 33H273V57H321V105H177Z\" fill=\"none\" stroke=\"#b5581b\" stroke-width=\"2\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Arrange two identical right triangles in two different ways. Describe how the perimeter and angles change, then test whether one arrangement tiles.",
+          "ps": "دوه برابر قائمه مثلثونه په دوو بڼو کېږدئ. محیط او زاویې پرتله کړئ او بې تشې پوښ وازمویئ."
+        },
+        {
+          "en": "Draw a 7 by 3 garden. Derive the total fencing and area from the rows and edges. Compare with a square of side 4.",
+          "ps": "د ۷ په ۳ باغ رسم کړئ. د کتار او څنډې په مرسته مساحت او کټاره پیدا کړئ او له ۴ اړخ مربع سره پرتله کړئ."
+        },
+        {
+          "en": "Draw an L-shape on a grid with two rectangular parts. Show two ways to calculate its area and trace only its outside perimeter.",
+          "ps": "پر جال له دوو مستطیلونو د انګلیسي L په بڼه شکل جوړ کړئ. د مساحت دوې لارې وښیئ او یوازې بهرنی محیط رسم کړئ."
+        },
+        {
+          "en": "Trace a leaf and estimate its area on a grid. Count complete squares and combine approximate parts. Explain why another estimate can differ.",
+          "ps": "پاڼه رسم کړئ او په جال یې مساحت اټکل کړئ. پوره او نیمې خانې وګورئ. دلیل ورکړئ چې بل اټکل ولې لږ بېل کېدای شي."
+        },
+        {
+          "en": "Sketch the face shapes of a box and a triangular prism. Predict which of two different six-square arrangements can fold into a cube, then test.",
+          "ps": "د بکس او مثلثي منشور مخونه رسم کړئ. د دوو شپږ مربعیزو بڼو لپاره د مکعب اټکل وکړئ او په تاوولو یې وګورئ."
+        },
+        {
+          "en": "Draw all the mirror lines of a square, a non-square rectangle and a pattern you invent. Draw and classify three different angles.",
+          "ps": "د مربع، نا مربع مستطیل او خپل جوړ شوي نقش ټولې د تقارن کرښې رسم کړئ. درې بېلې زاویې رسم او ونوموئ."
+        },
+        {
+          "en": "Draw a measuring scale marked from 3 kg to 4 kg with eight equal spaces. Label two fractional readings and write a puzzle.",
+          "ps": "د ۳ نه تر ۴ کیلوګرامو د اندازې کرښه په اتو برابرو واټنونو رسم کړئ. دوې کسري اندازې او یوه معما ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "position-movement-and-reflection",
+      "position": 9,
+      "state": "published",
+      "label": {
+        "en": "Position, Movement and Reflection",
+        "ps": "ځای، حرکت او انعکاس"
+      },
+      "description": {
+        "en": "Read routes and grids, and locate matching points across a mirror line.",
+        "ps": "لارې او جالونه ولولئ او د هندارې دواړو خواوو ته برابر ټکي پیدا کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gp.01",
+          "label": {
+            "en": "Read and describe position and movement using eight compass directions.",
+            "ps": "ځای او حرکت د قطب نما په اتو لوریو ولولئ او ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gp.02",
+          "label": {
+            "en": "Plot and read ordered coordinate pairs in the first quadrant.",
+            "ps": "په لومړۍ ربعه کې د مختصاتو ترتیب شوې جوړې ولولئ او رسم یې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Gp.03",
+          "label": {
+            "en": "Reflect shapes in horizontal and vertical grid lines, including edge mirrors.",
+            "ps": "شکلونه په افقي او عمودي کرښو کې منعکس کړئ، که کرښه د شکل پر څنډه هم وي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "describe-the-route",
+          "label": {
+            "en": "Read and write a compass route",
+            "ps": "د قطب نما لاره ولولئ او ولیکئ"
+          },
+          "body": {
+            "en": "With north at the top, east is to the right, south down and west left. The halfway directions are north-east, south-east, south-west and north-west. Write N, E, S, W, NE, SE, SW or NW. On a square grid a single diagonal move changes both the row and the column by one. A route can be ‘two squares E, one square NW’; the overall result is one square east and one north of the start. Compass directions describe the map even when you face another way.\nDraw a library in the centre of your map. Place a door to the north-west and a desk to the south-east. Write a route to each. Then have a partner find another route with the same start and end.",
+            "ps": "په نقشه کې شمال پورته، ختیځ ښي، جنوب ښکته او لوېدیځ چپ دی. د دوی تر منځ شمال ختیځ، جنوب ختیځ، جنوب لوېدیځ او شمال لوېدیځ دي. پر مربع جال یو قطري قدم هم کتار او هم ستن یوه خانه بدلوي. دوه قدمه ختیځ او یو قدم شمال لوېدیځ لاړ شئ؛ د پیل نه یو قدم ختیځ او یو شمال ته رسېږئ. د نقشې خواوې ستاسو د مخ په ګرځېدو نه بدلېږي.\nد نقشې په منځ کې کتابتون رسم کړئ. شمال لوېدیځ ته دروازه او جنوب ختیځ ته مېز رسم کړئ. هر یوه ته لاره ولیکئ. له ملګري وغواړئ چې له هماغه پیل نه هماغه پای ته بله لاره پیدا کړي."
+          }
+        },
+        {
+          "id": "read-the-order",
+          "label": {
+            "en": "Find the position with coordinates",
+            "ps": "په مختصاتو ځای پیدا کړئ"
+          },
+          "body": {
+            "en": "On a first-quadrant grid the origin is (0, 0). For (4, 2), move four units along the horizontal axis and then two up the vertical axis. Coordinates (2, 4) are usually somewhere else. To read a point, trace straight down to get its first value and straight across to the left to get its second. Coordinates count grid lines from the origin, not the grid squares as labels.\nPlot (1, 1), (4, 1), (4, 3) and (1, 3). Join them and name the shape. Independently write the coordinates of a new rectangle and give your list to a partner without showing your drawing.",
+            "ps": "د لومړۍ ربعې د پیل ټکی صفر، صفر دی. د څلور، دوه لپاره په افقي کرښه څلور واحده لاړ شئ او بیا عمودي دوه پورته. دوه، څلور عموماً بل ځای دی. د ټکي د لومړي عدد لپاره ترې نېغ ښکته وګورئ او د دویم لپاره چپ لوري ته نېغ وګورئ. د جال کرښې له صفره حساب کړئ؛ د خانو منځونه مه شمېرئ.\nیو، یو؛ څلور، یو؛ څلور، درې؛ او یو، درې ټکي رسم کړئ او سره وتړئ. شکل ونوموئ. بیا د بل مستطیل مختصات ولیکئ او بې له رسم ښودلو یې ملګري ته ورکړئ."
+          }
+        },
+        {
+          "id": "mirror-square-by-square",
+          "label": {
+            "en": "Reflect one point at a time",
+            "ps": "ټکي یو یو منعکس کړئ"
+          },
+          "body": {
+            "en": "For a vertical mirror line at x = 4, the point (2, 3) is two squares to its left, so the image is two squares to its right at (6, 3). The height is unchanged. For a horizontal mirror line at y = 4, the point (2, 3) reflects to (2, 5). Its horizontal coordinate stays the same. Reflect all the corners and join them in the original order. When the mirror is an edge of the shape, its points stay on that line. A reflection changes the orientation but leaves lengths and angles unchanged.\nReflect a triangle with corners (4, 1), (4, 4) and (2, 2) in x = 4. Use distances from the line to justify all three image points. Then try the same reasoning with a horizontal line, and check by folding over the mirror.",
+            "ps": "که عمودي هنداره په څلور وي او ټکی دوه، درې وي، دا ټکی دوه خانې چپ دی. انځور یې دوه خانې ښي خوا ته، په شپږ، درې کې دی. جګوالی نه بدلېږي. که افقي هنداره په څلور وي، دوه، درې په دوه، پنځه بدلېږي؛ لومړی عدد هماغه وي. ټول کونجونه منعکس کړئ او په خپل ترتیب یې سره وتړئ. که هنداره د شکل څنډه وي، د هغې ټکي نه خوځېږي. اوږدوالی او زاویه نه بدلېږي.\nد څلور، یو؛ څلور، څلور؛ او دوه، دوه مثلث په عمودي څلور کرښه کې منعکس کړئ. د درې واړو د واټن دلیل ورکړئ. بیا افقي هنداره وازمویئ او په تاوولو یې وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "map-and-mirror",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Map and Mirror",
+            "ps": "نقشه او هنداره"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which way lies halfway between west and north?",
+                "ps": "د لوېدیځ او شمال تر منځ کوم لوری دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "NE",
+                    "ps": "NE"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "NW",
+                    "ps": "NW"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "SW",
+                    "ps": "SW"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Combine the two letters for the sides.",
+                "ps": "د دواړو لوریو نښې سره وتړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Start at (1, 2), move two E and one N. Where are you?",
+                "ps": "له یو، دوه نه دوه ختیځ او یو شمال لاړ شئ. چېرته یاست؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "(2, 4)",
+                    "ps": "(۲, ۴)"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "(3, 1)",
+                    "ps": "(۳, ۱)"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "(3, 3)",
+                    "ps": "(۳, ۳)"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "East changes the first coordinate.",
+                "ps": "ختیځ لومړی عدد بدلوي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which point is 5 along and 2 up from the origin?",
+                "ps": "کوم ټکی له پیله پنځه ښي او دوه پورته دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "(5, 2)",
+                    "ps": "(۵, ۲)"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "(2, 5)",
+                    "ps": "(۲, ۵)"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "(5, 0)",
+                    "ps": "(۵, ۰)"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Read along first.",
+                "ps": "لومړی افقي واټن ولولئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Reflect (1, 4) in the vertical line x = 3.",
+                "ps": "یو، څلور په عمودي درې کرښه کې منعکس کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "(4, 5)",
+                    "ps": "(۴, ۵)"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "(3, 4)",
+                    "ps": "(۳, ۴)"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "(5, 4)",
+                    "ps": "(۵, ۴)"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Move the same two squares to the other side.",
+                "ps": "بلې خوا ته هم دوې خانې لاړ شئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Reflect (6, 5) in the horizontal line y = 4.",
+                "ps": "شپږ، پنځه په افقي څلور کرښه کې منعکس کړئ."
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "(4, 5)",
+                    "ps": "(۴, ۵)"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "(6, 3)",
+                    "ps": "(۶, ۳)"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "(3, 6)",
+                    "ps": "(۳, ۶)"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "The first coordinate stays unchanged.",
+                "ps": "لومړی عدد هماغه پاتې دی."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A shape has an edge on the mirror line. What happens to that edge?",
+                "ps": "د شکل څنډه په هنداره پرته ده. هغې ته څه پېښېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Stays in place",
+                    "ps": "په خپل ځای پاتې کېږي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Moves one square",
+                    "ps": "یوه خانه خوځېږي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Changes length",
+                    "ps": "اوږدوالی بدلوي"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Its distance from the mirror is zero.",
+                "ps": "له هندارې یې واټن صفر دی."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Start at (5, 5) and move one SW. Where are you?",
+                "ps": "له پنځه، پنځه نه یو قدم جنوب لوېدیځ لاړ شئ. چېرته ورسېدئ؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "(6, 4)",
+                    "ps": "(۶, ۴)"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "(4, 6)",
+                    "ps": "(۴, ۶)"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "(4, 4)",
+                    "ps": "(۴, ۴)"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "West is left and south is down.",
+                "ps": "لوېدیځ چپ او جنوب ښکته دی."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Matching grid points reflected across a vertical line",
+          "ps": "د عمودي هندارې دواړو خواوو ته برابر ټکي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><path d=\"M45 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M73 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M101 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M129 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M157 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M185 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M213 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M241 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M269 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M297 110V10\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 110H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 90H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 70H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 50H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 30H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M45 10H297\" fill=\"none\" stroke=\"#afcbc7\" stroke-width=\"2\"/><path d=\"M157 110V10\" fill=\"none\" stroke=\"#b5581b\" stroke-width=\"2\"/><circle cx=\"101\" cy=\"50\" r=\"5\" fill=\"#12685f\"/><circle cx=\"213\" cy=\"50\" r=\"5\" fill=\"#12685f\"/><text x=\"101\" y=\"42\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">(2,3)</text><text x=\"213\" y=\"42\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">(6,3)</text><text x=\"157\" y=\"130\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">x = 4</text><text x=\"38\" y=\"125\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">0</text></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and label all eight directions on a compass. Mark a location north-east of your home square and state the direction back.",
+          "ps": "اته واړه لوري په قطب نما کې ولیکئ. د کور شمال ختیځ ته یو ځای وښیئ او د بېرته راتلو خوا ولیکئ."
+        },
+        {
+          "en": "Draw two different compass routes from the origin to (4, 3). Use one diagonal in one of them.",
+          "ps": "له پیل نه تر څلور، درې دوې لارې رسم کړئ. په یوه کې قطري قدم وکاروئ."
+        },
+        {
+          "en": "Plot (2, 5) and (5, 2). Explain the effect of reversing the coordinate order.",
+          "ps": "دوه، پنځه او پنځه، دوه په جال وښیئ. د عددونو د ترتیب بدلون تشریح کړئ."
+        },
+        {
+          "en": "Reflect (2, 1), (2, 4) and (3, 4) in the vertical line x = 5. Check distances for each pair.",
+          "ps": "دوه، یو؛ دوه، څلور؛ او درې، څلور په عمودي پنځه کرښه کې منعکس کړئ. واټنونه وګورئ."
+        },
+        {
+          "en": "Draw a triangle with an edge on the horizontal line y = 3. Reflect it and identify which points stayed still.",
+          "ps": "داسې مثلث رسم کړئ چې یوه څنډه یې په افقي درې کرښه وي. منعکس یې کړئ او ثابت ټکي وښیئ."
+        },
+        {
+          "en": "A pupil reflects (8, 2) in x = 5 and writes (2, 8). Give the correction and explain each coordinate.",
+          "ps": "یو زده کوونکی اته، دوه په عمودي پنځه کرښه کې منعکس کوي او دوه، اته لیکي. سم یې کړئ او دواړه عددونه تشریح کړئ."
+        },
+        {
+          "en": "Design a simple flag or label using a horizontal or vertical mirror line. Give starting coordinates and the matching reflected coordinates.",
+          "ps": "په افقي یا عمودي هنداره یو ساده بیرغ یا نښه جوړه کړئ. د لومړیو او منعکسو ټکو مختصات ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "mathematics",
+      "slug": "surveys-data-and-chance",
+      "position": 10,
+      "state": "published",
+      "label": {
+        "en": "Surveys, Data and Chance",
+        "ps": "سروې، معلومات او چانس"
+      },
+      "description": {
+        "en": "Ask statistical questions, choose clear representations and compare chance trials.",
+        "ps": "احصایوي پوښتنې وکړئ، روښانه چارټونه غوره کړئ او د چانس ازموینې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ss.01",
+          "label": {
+            "en": "Plan and conduct investigations using categories or whole-number counts.",
+            "ps": "د ډلو یا پوره شمېرونو په کارولو څېړنه پلان او ترسره کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ss.02",
+          "label": {
+            "en": "Record and display data with a suitable diagram, table or chart.",
+            "ps": "معلومات په مناسب رسم، جدول یا چارټ کې وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Ss.03",
+          "label": {
+            "en": "Compare data within and between groups and discuss variation.",
+            "ps": "د یوې ډلې دننه او د ډلو تر منځ معلومات پرتله کړئ او د توپیر دلیل وڅېړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Sp.01",
+          "label": {
+            "en": "Describe events using everyday language of likelihood.",
+            "ps": "چانس په کېدای شي، ډېر شونی، خامخا او ناشونی تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge Primary Mathematics 0096, Stage 4, 4Sp.02",
+          "label": {
+            "en": "Run smaller and larger chance experiments and report the results.",
+            "ps": "د چانس وړې او لویې ازموینې وکړئ او پایلې بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ask-and-collect",
+          "label": {
+            "en": "Plan a fair survey",
+            "ps": "د یوې عادلانه سروې پلان جوړ کړئ"
+          },
+          "body": {
+            "en": "A statistical question expects answers to vary. ‘What is my shoe size?’ has one answer. ‘How many different books did pupils in our class borrow this week?’ expects different whole-number counts. ‘Which kind of story would you like next?’ gives categories rather than counts for each pupil. Agree who to ask, use the same period or choices for everyone, and record one answer per pupil. Tally the answers and compare your total with the number asked.\nPlan a small class survey of preferred activity with three categories. Collect individual answers without names for the display. Explain how not asking an absent group could affect the result. Then write another question where each response is a whole-number count and explain how its responses can vary.",
+            "ps": "احصایوي پوښتنې عموماً بېل ځوابونه لري. «زما د بوټ اندازه څو ده؟» یو ځواب لري. «په دې اوونۍ کې ټولګیوالو څو بېل کتابونه واخیستل؟» بېل پوره شمېرونه ورکوي. «کوم ډول کیسه غواړئ؟» د شمېر پر ځای ډلې ورکوي. وټاکئ چې له چا پوښتنه کوئ. ټولو ته یو شان وخت یا انتخاب ورکړئ. د هر کس یو ځواب ولیکئ. نښې وشمېرئ او ټول د پوښتل شویو کسانو له شمېر سره وګورئ.\nپه ټولګي کې د خوښې لوبې لپاره درې ډلې وټاکئ او لنډه سروې وکړئ. د چارټ لپاره نومونه مه لیکئ. ووایئ چې د ناحاضرو کسانو ځواب نه اخیستل څه توپیر راوستلای شي. بیا د پوره شمېر د ځواب یوه بله پوښتنه جوړه کړئ او د توپیر دلیل ووایئ."
+          }
+        },
+        {
+          "id": "match-the-display",
+          "label": {
+            "en": "Choose a display and compare",
+            "ps": "چارټ وټاکئ او پرتله وکړئ"
+          },
+          "body": {
+            "en": "A tally chart helps collect responses quickly; a frequency table gives each total. Use a pictogram with a clear key or a bar chart starting at zero to compare category counts. Use a dot plot with one dot per count to show repeated whole-number results: for 1, 2, 2, 4, place one dot at one, two at two, none at three and one at four. A Venn diagram shows overlap between two properties; a Carroll table gives yes/no combinations as four boxes. If two pupils like both stories and poems, they belong in the overlap or the both-yes box, not two separate places.\nCompare two classes on the same scale. For book counts 1, 2, 2, 4 versus 1, 1, 2, 4, both groups include a four but the first has more twos. Ask if the groups had the same borrowing time before drawing conclusions. Make a dot plot and a frequency table for both, and explain which makes their spread easier to see.",
+            "ps": "د شمېر نښې ځوابونه ژر راټولوي. د تکرار جدول د هرې ډلې ټول ښيي. د ډلو لپاره د نښې مانا لرونکی انځوریز چارټ یا له صفره پیل ستنیز چارټ وکاروئ. د پوره شمېرونو لپاره ټکیز چارټ وکاروئ. د یو، دوه، دوه او څلورو لپاره په یو کې یو ټکی، په دوه کې دوه، په درې کې هېڅ او په څلور کې یو ټکی دی. د وین رسم ګډه برخه ښيي. د کارول جدول د دوو پوښتنو هو او نه په څلورو خانو کې ښيي. که دوو کسانو ته کیسه او نظم دواړه خوښ وي، په ګډه برخه یا دواړو هو خانه کې یې واچوئ.\nد دوو ټولګیو شمېرې په یوه اندازه پرتله کړئ. په یو، دوه، دوه، څلور او یو، یو، دوه، څلور دواړو کې څلور شته، خو په لومړۍ کې دوه ډېر تکرار شوي دي. له پایلې مخکې وګورئ چې دواړو ته د کتاب اخیستو یو شان وخت ورکړل شوی که نه. د دواړو لپاره ټکیز چارټ او جدول جوړ کړئ."
+          }
+        },
+        {
+          "id": "many-chance-trials",
+          "label": {
+            "en": "Compare chance trials",
+            "ps": "د چانس ازموینې پرتله کړئ"
+          },
+          "body": {
+            "en": "A bag contains five blue tiles and one green tile. A draw is certainly blue or green; red is impossible; green may come out, but blue is more likely. Return the tile and mix before every draw so the bag stays unchanged. Run six draws and tally them. Then run sixty draws and record them in a separate tally. Draw a bar chart or compare the blue shares using ‘out of’. Five blues out of six and forty-seven out of sixty are sample results, and your own counts might differ. A larger number of trials can show the tendency more clearly, but it does not guarantee a particular total.\nPlan the same comparison with a fair coin and two runs of different sizes. Predict the result in words, record what actually happens, and improve your plan if the coin lands on an edge or rolls out of sight.",
+            "ps": "په کڅوړه کې پنځه آبي دانې او یوه شنه دانه ده. خامخا آبي یا شنه راوځي، سره ناشونې ده. شنه کېدای شي راوځي خو آبي ډېر شونی دی. هر ځل دانه بېرته واچوئ او ګډه یې کړئ. شپږ وارې یې راوکاږئ او نښې ولیکئ. بیا شپېته وارې جلا وازمویئ. ستنیز چارټ جوړ کړئ یا ووایئ چې له ټولو څو آبي دي. له شپږو پنځه او له شپېتو اووه څلوېښت یوازې د بېلګې پایلې دي. ستاسو شمېرې بدلېدای شي. ډېرې ازموینې عادت ښه ښيي خو یوه ټاکلې پایله نه تضمینوي.\nهمدا کار له سکې سره په دوو بېلو شمېرونو پلان کړئ. په خبرو اټکل وکړئ، رښتینې پایلې ولیکئ او ووایئ چې سکه په څنډه ودرېږي یا له سترګو ورکه شي، پلان څنګه ښه کوئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "survey-and-chance-reporter",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Survey and Chance Reporter",
+            "ps": "د سروې او چانس راپور"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which question is statistical?",
+                "ps": "کومه پوښتنه احصایوي ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "What is my own name?",
+                    "ps": "زما خپل نوم څه دی؟"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "How many pencils do different pupils have?",
+                    "ps": "بېل زده کوونکي څو پنسلونه لري؟"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "What time is it now?",
+                    "ps": "اوس څو بجې دي؟"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "A statistical question expects variation.",
+                "ps": "احصایوي پوښتنه د بېلو ځوابونو تمه لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which display shows intersections of two yes/no properties as four labelled cells?",
+                "ps": "کوم جدول دوې د هو او نه ځانګړنې په څلورو خانو کې ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Carroll table",
+                    "ps": "د کارول جدول"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Dot plot",
+                    "ps": "ټکیز چارټ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Pictogram",
+                    "ps": "انځوریز چارټ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Look for a grid with four combinations.",
+                "ps": "د څلورو ګډو ځوابونو جدول وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Four pupils report 2, 5, 2 and 3 games. How many dots belong at 2?",
+                "ps": "څلور زده کوونکي ۲، ۵، ۲ او ۳ لوبې وايي. په ۲ څو ټکي دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "1",
+                    "ps": "۱"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "2",
+                    "ps": "۲"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "One dot for each report of two.",
+                "ps": "د دوه د هر ځواب لپاره یو ټکی."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Class A has five votes for art and seven for sport. Class B has five for art and four for sport. Which comparison is correct?",
+                "ps": "الف ټولګی هنر ته پنځه او لوبې ته اووه؛ ب هنر ته پنځه او لوبې ته څلور رایې لري. سمه پرتله کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Equal sport votes",
+                    "ps": "د لوبو رایې برابرې دي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Class B has more sport votes",
+                    "ps": "ب ټولګی د لوبو زیاتې رایې لري"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Equal art votes",
+                    "ps": "د هنر رایې برابرې دي"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Look at the matching categories.",
+                "ps": "یو شان ډلې سره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A bag has only yellow and green pieces. Drawing a purple piece is what?",
+                "ps": "په کڅوړه کې یوازې ژېړې او شنې دانې دي. بنفشه دانه راوتل څنګه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Certain",
+                    "ps": "خامخا"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Impossible",
+                    "ps": "ناشوني"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Likely",
+                    "ps": "ډېر شوني"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Check what the bag contains.",
+                "ps": "وګورئ چې په کڅوړه کې څه شته."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What keeps the bag unchanged across repeated draws?",
+                "ps": "په پرله پسې ځلو کې کڅوړه څه شی هماغسې ساتي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Return and mix",
+                    "ps": "دانه بېرته واچوئ او ګډه یې کړئ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Remove the tile permanently",
+                    "ps": "دانه د تل لپاره وباسئ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Swap the bag each time",
+                    "ps": "هر ځل کڅوړه بدله کړئ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "The next draw should use the same set of tiles.",
+                "ps": "بل ځل هم هماغه دانې پکار دي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Two sets of twenty coin flips give different tallies. What does this show?",
+                "ps": "د سکې دوې شل وارې ازموینې بېل شمېرونه لري. دا څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "The next set has an exact known result",
+                    "ps": "د بل ځل سم شمېر معلوم دی"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "One tally must be fake",
+                    "ps": "یو شمېر خامخا ناسم دی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Chance experiments can vary",
+                    "ps": "د چانس پایلې توپیر کولای شي"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Repeated trials need not give identical counts.",
+                "ps": "بیا ازموینې خامخا برابر شمېر نه ورکوي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A dot plot showing the counts one, two, two and four",
+          "ps": "په ټکیز چارټ کې یو، دوه، دوه او څلور."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\"><path d=\"M52 98H293\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><path d=\"M80 94v9\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"80\" y=\"124\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">1</text><path d=\"M140 94v9\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"140\" y=\"124\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">2</text><path d=\"M200 94v9\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"200\" y=\"124\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">3</text><path d=\"M260 94v9\" fill=\"none\" stroke=\"#12685f\" stroke-width=\"2\"/><text x=\"260\" y=\"124\" text-anchor=\"middle\" fill=\"#17334a\" font-size=\"14\">4</text><circle cx=\"80\" cy=\"80\" r=\"7\" fill=\"#12685f\"/><circle cx=\"140\" cy=\"80\" r=\"7\" fill=\"#12685f\"/><circle cx=\"140\" cy=\"59\" r=\"7\" fill=\"#12685f\"/><circle cx=\"260\" cy=\"80\" r=\"7\" fill=\"#12685f\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write two statistical questions for your class, one about categories and one about count. Explain what outcomes can vary.",
+          "ps": "د ټولګي لپاره دوې احصایوي پوښتنې ولیکئ؛ یوه د ډلې او بله د شمېر. ووایئ چې څه توپیر کولای شي."
+        },
+        {
+          "en": "Poll a small group about a preferred story type. Make a tally, transfer it to a frequency table and verify the total.",
+          "ps": "له یوې وړې ډلې د خوښې کیسې پوښتنه وکړئ. نښې او د شمېر جدول جوړ کړئ او ټول وګورئ."
+        },
+        {
+          "en": "Plot 0, 1, 1, 2, 3, 3, 3 on a dot plot. Explain why one dot per pupil is a better key here than one dot per three pupils.",
+          "ps": "صفر، یو، یو، دوه، درې، درې، درې په ټکیز چارټ کې وښیئ. ووایئ د هر کس یو ټکی ولې تر درې کسانو یو ټکي ښه دی."
+        },
+        {
+          "en": "Classify twelve cards using blue or not blue and triangle or not triangle. Compare where you find both properties in a Carroll table and a Venn diagram.",
+          "ps": "دولس کارتونه د آبي یا نه آبي او مثلث یا نه مثلث په ډلو کې واچوئ. د کارول او وین په رسم کې د دواړو ځانګړنو ځای پرتله کړئ."
+        },
+        {
+          "en": "Compare Group A with 3, 2, 4, 3 points and Group B with 2, 1, 4, 4. Identify a common score and a different frequency, and suggest a fairer design if their game lengths differed.",
+          "ps": "د الف ۳، ۲، ۴، ۳ او ب ۲، ۱، ۴، ۴ نمرې پرتله کړئ. یوه ګډه نمره او د تکرار توپیر وښیئ. که د لوبې وختونه بېل وي، ښه پلان ووایئ."
+        },
+        {
+          "en": "Draw a bag with more blue than green and no red counters. Explain one event that is likely, one possible and one impossible.",
+          "ps": "د ډېرو آبي او لږو شنو دانو کڅوړه رسم کړئ چې سره پکې نه وي. یو ډېر شونی، یو شونی او یو ناشونی کار بیان کړئ."
+        },
+        {
+          "en": "Run twelve and sixty coin flips separately. For each, record a tally and compare heads out of total. Suggest why your short result could be misleading.",
+          "ps": "د یوې سکې دولس او شپېته جلا ازموینې وکړئ. نښې ولیکئ او سرونه له ټولو سره پرتله کړئ. ووایئ چې لنډه پایله ولې تېروتنه راوستلای شي."
+        }
+      ]
     }
   ]
 }

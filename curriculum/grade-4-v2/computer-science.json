@@ -561,6 +561,598 @@
           "ps": "د ټولګي ملګري ته لوبه جوړه کړئ. پیل، موخه، بنده خانه او د بلاکونو تر ټولو زیات شمېر ولیکئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "computer-science",
+      "position": 2,
+      "state": "published",
+      "slug": "trace-test-and-repair",
+      "label": {
+        "en": "Trace, test and repair loops",
+        "ps": "تکراري ګامونه وګورئ، وازمویئ او سم یې کړئ"
+      },
+      "description": {
+        "en": "Use a trace to isolate faults and verify a repaired counted loop.",
+        "ps": "هر ګام وګورئ، تېروتنه جلا کړئ او سم شوی تکرار وازمویئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary Computing 0059, Stage 4, 4P.03",
+          "label": {
+            "en": "Use a counted loop and reason about each iteration.",
+            "ps": "په ټاکلي شمېر تکرار وکاروئ او هر ځل ګام وګورئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "trace-before-running",
+          "label": {
+            "en": "Trace before you run",
+            "ps": "تر چلولو مخکې هر ګام وګورئ"
+          },
+          "body": {
+            "en": "A trace is a record of what happens after each instruction. A robot starts on square one in a four-column grid. It runs Right twice and then Down once. Its trace is one, two, three, seven. A repeat block contains several moves, so record every landing, not just the last one. If square two is blocked, this program cannot reach square three. The first failed move happens inside the repeat block.\n\nDraw the grid and predict what happens if you swap the blocks. The route is one, five, six, seven. Both routes aim for seven, but they use different squares. Add a block at square six instead. Explain which route now works and why.",
+            "ps": "د ګامونو ریکارډ ښيي چې له هرې لارښوونې وروسته څه کېږي. په څلور ستونو تخته کې روبوټ له لومړۍ خانې پیلېږي. دوه ځله ښي خوا ته او یو ځل ښکته ځي. پر لومړۍ، دویمې، درېیمې او اوومې خانې درېږي. په تکراري بلاک کې څو ګامونه وي. هره خانه ولیکئ، یوازې وروستۍ مه لیکئ. که دویمه خانه بنده وي، روبوټ درېیمې ته نه رسېږي. لومړی غلط ګام د هماغه بلاک دننه دی.\n\nتخته رسم کړئ او اټکل وکړئ چې که د بلاکونو ترتیب بدل کړئ، څه کېږي. لاره لومړۍ، پنځمه، شپږمه او اوومه خانه ده. دواړه اوومې ته ځي، خو لارې یې بېلې دي. اوس شپږمه خانه بنده کړئ. ووایئ چې کومه لاره خلاصه ده او ولې."
+          }
+        },
+        {
+          "id": "change-one-thing",
+          "label": {
+            "en": "Change one thing and retest",
+            "ps": "یو شی بدل او بیا یې وازمویئ"
+          },
+          "body": {
+            "en": "A class uses a program to carry a pretend note along a corridor. The first block moves the robot down three cells, but a wall is in the third cell. The second block is fine. The trace helps us see that the first block is where the robot stops. Move the wall on paper only if the task says the wall can move. Otherwise, fix the route or reduce the first count and add a turn.\n\nA good test keeps the start, goal and wall locations the same while you change the program. Write down what you expect, run once, and compare. In pairs, create a broken route. One person describes the expected outcome and the other traces it. Agree on the first difference before making a repair.",
+            "ps": "یوه ډله غواړي چې روبوټ په دهلېز کې یو خیالي پیغام یوسي. لومړی بلاک روبوټ درې خانې ښکته بیايي، خو درېیمه خانه بنده ده. دویم بلاک سم دی. د ګامونو ریکارډ ښيي چې روبوټ په لومړي بلاک کې درېږي. که دنده اجازه درکوي، دېوال پر کاغذ بدل کړئ. که اجازه نه وي، لاره بدله کړئ یا لومړی شمېر راکم او تاو ورزیات کړئ.\n\nپه ښه ازموینه کې پیل، موخه او دېوالونه هماغسې وساتئ. یوازې پروګرام بدل کړئ. لومړی ولیکئ چې څه تمه لرئ. پروګرام یو ځل وچلوئ او پایله پرتله کړئ. له ملګري سره غلطه لاره جوړه کړئ. یو کس تمه بیانوي او بل ګامونه ګوري. تر سمولو مخکې لومړی فرق پیدا کړئ."
+          }
+        },
+        {
+          "id": "compare-working-programs",
+          "label": {
+            "en": "Compare two correct programs",
+            "ps": "دوه سم پروګرامونه پرتله کړئ"
+          },
+          "body": {
+            "en": "A short program can be easier to check when one repeat block replaces three equal moves. A shorter program is not automatically better. If its route hits a wall, the program still fails. In a square with no walls, going across then down may reach the same cell as going down then across. Compare both traces. Decide which route still works when a wall is added beside the starting square.\n\nFor independent practice, build two working programs for one grid and then add a wall that blocks only one route. Switch to a fresh start and predict which instructions now need changing. Use a trace table with columns for instruction, intended landing and actual landing.",
+            "ps": "ځینې وخت لنډ پروګرام کتل اسانه وي. یو تکراري بلاک د درېو برابرو ګامونو ځای نیولای شي. خو لنډ پروګرام تل ښه نه وي. که یې لاره له دېواله تېرېږي، کار نه کوي. په خلاصه تخته کې لومړی بلې غاړې ته او بیا ښکته تلل هماغې خانې ته رسېدای شي چې لومړی ښکته او بیا بلې غاړې ته لاړ شئ. دواړه لارې وګورئ. د پیل تر څنګ دېوال کېږدئ او خلاصه لاره پیدا کړئ.\n\nپه خپله د یوې تختې لپاره دوه سم پروګرامونه جوړ کړئ. یو دېوال کېږدئ چې یوازې یوه لاره بنده کړي. بیا د پیل ځای بدل کړئ او اټکل وکړئ چې کومې لارښوونې باید بدلې شي. د ګامونو په جدول کې لارښوونه، ټاکل شوې خانه او هغه خانه ولیکئ چې روبوټ په رښتیا ورته ورسېد."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "repair-the-robot-route",
+          "type": "visual-programming",
+          "title": {
+            "en": "Repair the robot route",
+            "ps": "د روبوټ لاره سمه کړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Right twice would hit a wall. Reach cell 7 from cell 1 in at most two blocks.",
+                "ps": "دوه ځله ښي خوا ته تلل له دېوال سره لګېږي. له لومړۍ اوومې خانې ته په دوو بلاکونو کې لاړ شئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 0,
+                "goal": 6,
+                "blocked": [
+                  1
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Starting Down twice would hit cell 5. Repair the same destination challenge.",
+                "ps": "دوه ځله ښکته تلل له پنځمې خانې سره لګېږي. هماغه موخه په بله لاره پیدا کړئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 0,
+                "goal": 6,
+                "blocked": [
+                  4
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Cell 9 closes the straight route. From cell 5, reach cell 15 with two blocks.",
+                "ps": "نهمه خانه نېغه لاره بندوي. له پنځمې پنځلسمې ته په دوو بلاکونو کې ورسېږئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 4,
+                "goal": 14,
+                "blocked": [
+                  8
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "The first wrong move would wrap past the edge. Reach cell 10 from cell 4.",
+                "ps": "لومړی غلط ګام له څنډې وځي. له څلورمې لسمې خانې ته ورسېږئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Right once",
+                    "ps": "یو ځل ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat left twice",
+                    "ps": "دوه ځله چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 3,
+                "goal": 9,
+                "blocked": [
+                  7
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "right",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "An extra down step would overshoot cell 8. Choose a short, bounded program.",
+                "ps": "یو زیات ښکته ګام له اتمې خانې تېریږي. لنډه سمه لاره جوړه کړئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Down once",
+                    "ps": "یو ځل ښکته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Repeat right three times",
+                    "ps": "درې ځله ښي خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat down twice",
+                    "ps": "دوه ځله ښکته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Repeat right twice",
+                    "ps": "دوه ځله ښي خوا ته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 0,
+                "goal": 7,
+                "blocked": [
+                  1
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "down",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 3
+                  },
+                  {
+                    "direction": "down",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "right",
+                    "repeat": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Trace the block that crosses row three. Reach cell 6 from cell 15 without visiting cell 11.",
+                "ps": "هغه بلاک وګورئ چې له درېیم کتار تېرېږي. له پنځلسمې شپږمې ته لاړ شئ او یوولسمې ته مه ځئ."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat up twice",
+                    "ps": "دوه ځله پورته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Left once",
+                    "ps": "یو ځل چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat left twice",
+                    "ps": "دوه ځله چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Up once",
+                    "ps": "یو ځل پورته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 14,
+                "goal": 5,
+                "blocked": [
+                  10
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "up",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "up",
+                    "repeat": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Debug a bad shortcut from cell 12 to cell 2. Cells 7 and 11 are closed.",
+                "ps": "له دولسمې دویمې ته غلطه لنډه لاره سمه کړئ. اوومه او یوولسمه خانه بندې دي."
+              },
+              "hint": {
+                "en": "Trace every intermediate cell and change the first failing block.",
+                "ps": "منځنۍ خانې وګورئ او لومړی غلط بلاک بدل کړئ."
+              },
+              "choices": [
+                {
+                  "id": "command-1",
+                  "label": {
+                    "en": "Repeat left twice",
+                    "ps": "دوه ځله چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-2",
+                  "label": {
+                    "en": "Left once",
+                    "ps": "یو ځل چپ خوا ته"
+                  }
+                },
+                {
+                  "id": "command-3",
+                  "label": {
+                    "en": "Repeat up twice",
+                    "ps": "دوه ځله پورته"
+                  }
+                },
+                {
+                  "id": "command-4",
+                  "label": {
+                    "en": "Up once",
+                    "ps": "یو ځل پورته"
+                  }
+                }
+              ],
+              "program": {
+                "columns": 4,
+                "rows": 4,
+                "start": 11,
+                "goal": 1,
+                "blocked": [
+                  6,
+                  10
+                ],
+                "maxBlocks": 2,
+                "commands": [
+                  {
+                    "direction": "left",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "left",
+                    "repeat": 1
+                  },
+                  {
+                    "direction": "up",
+                    "repeat": 2
+                  },
+                  {
+                    "direction": "up",
+                    "repeat": 1
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "The first tested route stops at a wall. The second goes around it.",
+          "ps": "لومړۍ لاره دېوال ته درېږي. دویمه ترې چاپېره ځي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 136\"><path d=\"M26 10h128v112H26zM58 10v112m32-112v112m32-112v112M26 38h128M26 66h128M26 94h128\" fill=\"#dcece7\" stroke=\"#3f665c\"/><path d=\"M58 10h32v28H58z\" fill=\"#d99773\"/><path d=\"M42 24v28h64\" fill=\"none\" stroke=\"#286651\" stroke-width=\"4\"/><circle cx=\"42\" cy=\"24\" r=\"7\" fill=\"#286651\"/><circle cx=\"106\" cy=\"52\" r=\"7\" fill=\"#97702b\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Trace Right twice and Down once from cell 1 on a 4 by 4 board. Record each cell.",
+          "ps": "پر څلور په څلور تخته له لومړۍ خانې دوه ځله ښي او یو ځل ښکته لاړ شئ. هره خانه ولیکئ."
+        },
+        {
+          "en": "Reverse the two blocks above. Compare the paths and explain whether the final cells match.",
+          "ps": "پورته دوه بلاکونه سره بدل کړئ. لارې پرتله کړئ او ووایئ چې پای یو دی که نه."
+        },
+        {
+          "en": "Draw a wall next to cell 1. Show the first failed move of a three-step block.",
+          "ps": "لومړۍ خانې ته نږدې دېوال رسم کړئ. د درې ګامه بلاک لومړی غلط ګام وښیئ."
+        },
+        {
+          "en": "Create a program that goes one cell too far. Repair the loop count and trace both results.",
+          "ps": "داسې پروګرام جوړ کړئ چې یوه خانه زیات ځي. د تکرار شمېر سم او دواړه لارې ولیکئ."
+        },
+        {
+          "en": "Explain why moving the start and editing the loop in the same test might hide the cause of a bug.",
+          "ps": "ووایئ چې په یوه ازموینه کې د پیل ځای او تکرار بدلول د غلطۍ علت څنګه پټوي."
+        },
+        {
+          "en": "Write two correct programs for one destination. Block a square to make only one fail.",
+          "ps": "یوې موخې ته دوه سم پروګرامونه ولیکئ. یوه خانه داسې بنده کړئ چې یوازې یوه لاره ودریږي."
+        },
+        {
+          "en": "Make an eight-move route from repeated and single blocks. Ask a partner to trace it, then compare your predictions.",
+          "ps": "له تکراري او جلا بلاکونو اته ګامه لاره جوړه کړئ. له ملګري سره یې لاره او اټکل پرتله کړئ."
+        }
+      ]
     }
   ]
 }

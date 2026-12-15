@@ -17,6 +17,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--grade", type=int, choices=range(2, 7), default=2)
     parser.add_argument("--output", type=Path, help="Alternate private bundle and resource directory")
+    parser.add_argument("--subject", action="append", help="Build selected subjects into an alternate output")
     parser.add_argument("--playwright", type=Path, required=True)
     parser.add_argument("--chrome", type=Path, required=True)
     parser.add_argument("--preserve-generated", action="store_true", help="Keep unchanged PDFs already verified for this review.")
@@ -25,9 +26,14 @@ def main():
     args = parser.parse_args()
     grade = args.grade
     output = args.output.resolve() if args.output else ROOT / f"output/local/grade{grade}-review"
+    default_output = ROOT / f"output/local/grade{grade}-review"
+    if args.subject and (not args.output or output == default_output.resolve()):
+        parser.error("A subject-filtered build requires an alternate --output")
     output.mkdir(parents=True, exist_ok=True)
     jobs, units, queue = [], [], []
     for source in sorted((ROOT / f"curriculum/grade-{grade}-v2").glob("*.json")):
+        if args.subject and source.stem not in args.subject:
+            continue
         private = ROOT / f"output/local/grade{grade}-private" / source.name
         assessments = printing.load(private) if private.is_file() else {}
         exams_path = private.with_name(private.stem + "-examinations.json")

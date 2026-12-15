@@ -1,147 +1,161 @@
 {
   "grade": 4,
-  "checkpointDate": "2026-12-13",
+  "checkpointDate": "2026-12-15",
   "registeredSubjects": 7,
-  "technicallyAcceptedCourses": 0,
+  "technicallyAcceptedCourses": 1,
+  "scope": "isolated accelerated QA import",
   "subjects": {
+    "computer-science": {
+      "publishedUnits": 2,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 2,
+      "topics": 6,
+      "illustrations": 2,
+      "activities": 2,
+      "gameRounds": 14,
+      "notesPdfs": 4,
+      "homeworkPdfs": 28,
+      "privateUnitAssessmentForms": 6,
+      "examinations": 0,
+      "narrationScripts": {
+        "english": 6,
+        "peshawariPashto": 6
+      },
+      "eligibleTrackJobs": {
+        "english": 12
+      },
+      "pashtoSourcesPendingAdmission": 6,
+      "heldNarrationSources": {}
+    },
+    "english": {
+      "publishedUnits": 9,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 106,
+      "topics": 27,
+      "illustrations": 9,
+      "activities": 9,
+      "gameRounds": 63,
+      "notesPdfs": 9,
+      "homeworkPdfs": 63,
+      "privateUnitAssessmentForms": 27,
+      "examinations": 2,
+      "narrationScripts": {
+        "english": 27
+      },
+      "eligibleTrackJobs": {
+        "english": 54
+      },
+      "pashtoSourcesPendingAdmission": 0,
+      "heldNarrationSources": {}
+    },
+    "islamiyat": {
+      "publishedUnits": 4,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 17,
+      "topics": 10,
+      "illustrations": 4,
+      "activities": 4,
+      "gameRounds": 28,
+      "notesPdfs": 8,
+      "homeworkPdfs": 56,
+      "privateUnitAssessmentForms": 12,
+      "examinations": 0,
+      "narrationScripts": {
+        "english": 10,
+        "peshawariPashto": 10
+      },
+      "eligibleTrackJobs": {},
+      "pashtoSourcesPendingAdmission": 0,
+      "heldNarrationSources": {
+        "english": 10,
+        "peshawariPashto": 10
+      }
+    },
     "mathematics": {
+      "publishedUnits": 10,
+      "technicallyAccepted": true,
+      "curriculumObjectivesMapped": 46,
+      "topics": 31,
+      "illustrations": 10,
+      "activities": 10,
+      "gameRounds": 70,
+      "notesPdfs": 20,
+      "homeworkPdfs": 140,
+      "privateUnitAssessmentForms": 30,
+      "examinations": 2,
+      "narrationScripts": {
+        "english": 31,
+        "peshawariPashto": 31
+      },
+      "eligibleTrackJobs": {
+        "english": 62
+      },
+      "pashtoSourcesPendingAdmission": 31,
+      "heldNarrationSources": {}
+    },
+    "pakistan-studies": {
+      "publishedUnits": 7,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 37,
+      "topics": 24,
+      "illustrations": 7,
+      "activities": 7,
+      "gameRounds": 49,
+      "notesPdfs": 14,
+      "homeworkPdfs": 98,
+      "privateUnitAssessmentForms": 21,
+      "examinations": 2,
+      "narrationScripts": {
+        "english": 24,
+        "peshawariPashto": 24
+      },
+      "eligibleTrackJobs": {
+        "english": 48
+      },
+      "pashtoSourcesPendingAdmission": 24,
+      "heldNarrationSources": {}
+    },
+    "science": {
+      "publishedUnits": 10,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 63,
+      "topics": 30,
+      "illustrations": 10,
+      "activities": 10,
+      "gameRounds": 70,
+      "notesPdfs": 20,
+      "homeworkPdfs": 140,
+      "privateUnitAssessmentForms": 30,
+      "examinations": 2,
+      "narrationScripts": {
+        "english": 30,
+        "peshawariPashto": 30
+      },
+      "eligibleTrackJobs": {
+        "english": 60
+      },
+      "pashtoSourcesPendingAdmission": 30,
+      "heldNarrationSources": {}
+    },
+    "urdu": {
       "publishedUnits": 3,
-      "curriculumObjectivesMapped": 12,
+      "technicallyAccepted": false,
+      "curriculumObjectivesMapped": 15,
       "topics": 9,
       "illustrations": 3,
       "activities": 3,
       "gameRounds": 21,
-      "notesPdfs": 6,
-      "homeworkPdfs": 42,
+      "notesPdfs": 3,
+      "homeworkPdfs": 21,
       "privateUnitAssessmentForms": 9,
-      "examinations": 0,
+      "examinations": 2,
       "narrationScripts": {
-        "english": 9,
-        "peshawariPashto": 9
-      },
-      "eligibleTrackJobs": {
-        "english": 18,
-        "peshawariPashto": 9
-      }
-    },
-    "english": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 5,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 1,
-      "homeworkPdfs": 7,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "english": 3,
-        "peshawariPashto": 0
-      },
-      "eligibleTrackJobs": {
-        "english": 6,
-        "peshawariPashto": 0
-      }
-    },
-    "science": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 7,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 2,
-      "homeworkPdfs": 14,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "english": 3,
-        "peshawariPashto": 3
-      },
-      "eligibleTrackJobs": {
-        "english": 6,
-        "peshawariPashto": 3
-      }
-    },
-    "urdu": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 4,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 1,
-      "homeworkPdfs": 7,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "urdu": 3
+        "urdu": 9
       },
       "eligibleTrackJobs": {},
+      "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 3
-      }
-    },
-    "islamiyat": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 4,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 2,
-      "homeworkPdfs": 14,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "english": 3,
-        "peshawariPashto": 3
-      },
-      "eligibleTrackJobs": {},
-      "heldNarrationSources": {
-        "english": 3,
-        "peshawariPashto": 3
-      }
-    },
-    "pakistan-studies": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 4,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 2,
-      "homeworkPdfs": 14,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "english": 3,
-        "peshawariPashto": 3
-      },
-      "eligibleTrackJobs": {
-        "english": 6,
-        "peshawariPashto": 3
-      }
-    },
-    "computer-science": {
-      "publishedUnits": 1,
-      "curriculumObjectivesMapped": 2,
-      "topics": 3,
-      "illustrations": 1,
-      "activities": 1,
-      "gameRounds": 7,
-      "notesPdfs": 2,
-      "homeworkPdfs": 14,
-      "privateUnitAssessmentForms": 3,
-      "examinations": 0,
-      "narrationScripts": {
-        "english": 3,
-        "peshawariPashto": 3
-      },
-      "eligibleTrackJobs": {
-        "english": 6,
-        "peshawariPashto": 3
+        "urdu": 9
       }
     }
   }

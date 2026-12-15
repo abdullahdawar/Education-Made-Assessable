@@ -14,3 +14,20 @@
 ## Pending before full Grade 4 acceptance
 
 Complete and verify all seven courses, all 14 exams and all remaining progression transitions. Test cumulative exams' independence from progression. Validate native language and subject accuracy with qualified reviewers. Re-run full regression checks once all courses are imported. Track verified audio and native listening separately in the [narration progress report](ema-narration-progress.md).
+
+## 15 December accelerated verification
+
+All integration runs target the disposable `grade4-accelerated-qa` profile. Port 5398 serves its frontend, and port 8398 serves its Go API. The original Grade 4 profile and Grades 1–3 remain separate.
+
+| Executed check | Observed result |
+| --- | --- |
+| `python3 curriculum/tools/build-grade-2-review.py --grade 4 --output output/local/grade4-accelerated-qa --preserve-generated …` | Incremental full build and duplicate-prompt gate passed for 45 units and 624 PDFs. |
+| `python3 curriculum/tools/audit-grade4-offline-resources.py output/local/grade4-accelerated-qa --output …` | Verified 45 offline inventories with SVG/PDF checks, resource and lesson hashes. |
+| Go `content import` against the disposable socket | Accepted 45 units, 135 private unit forms and 10 private examination definitions. |
+| `EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-mathematics.mjs mathematics` | Nine transitions, both cumulative papers, assessment privacy and 70 rounds at each of 390, 768 and 1440 px passed. |
+| PDFKit `extract` verification | Visually sampled Pashto fractions and light notes, English spelling notes and Urdu listening notes. |
+| Backend `go test ./...` and `go vet ./...` | Passed. |
+| Frontend `npm test && npm run lint && npm run build` | Passed. |
+| Read-only curriculum API regression | Earlier profiles returned 63 Grade 1, 60 Grade 2, 65 Grade 3 and nine established Grade 4 units. |
+
+Additional course-specific browser logs live under the ignored QA output directory. Viewport checks are browser simulations. V3 package installation, mobile physical-device behaviour and qualified subject or native-language review remain outside this verification.

@@ -373,6 +373,1015 @@
           "ps": "د دې اوونۍ لپاره یو ساده کار وټاکئ. وروسته ووایئ چې څه ګټه یې وکړه او څه به بدل کړئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 2,
+      "slug": "keeping-time-and-promises",
+      "state": "published",
+      "label": {
+        "en": "Respecting time and keeping commitments",
+        "ps": "د وخت خیال او د ژمنې پوره کول"
+      },
+      "description": {
+        "en": "Practise punctuality and plan a shared commitment with consideration.",
+        "ps": "پر وخت کار تمرین کړئ او د نورو په خیال ګډه ژمنه پوره کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Punctuality bullet 1, printed p. 36",
+          "label": {
+            "en": "Explain why time matters in everyday life.",
+            "ps": "ووایئ چې وخت په ورځني ژوند کې ولې مهم دی."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Punctuality bullet 2, printed p. 36",
+          "label": {
+            "en": "Recognise regular natural cycles as examples of how we organise time.",
+            "ps": "په طبیعت کې تکرارېدونکي وختونه وپېژنئ او ترې د وخت په سمبالولو کې کار واخلئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Punctuality bullet 4, printed p. 36",
+          "label": {
+            "en": "Follow a practical timetable in class or everyday life.",
+            "ps": "په ټولګي او ورځني ژوند کې پر یو عملي مهالوېش عمل وکړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Manners, Punctuality bullet 5, printed p. 36",
+          "label": {
+            "en": "Explain benefits of punctuality and practise it in ordinary activities.",
+            "ps": "د پر وخت کار ګټه ووایئ او په ورځنیو کارونو کې یې تمرین کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "time-and-others",
+          "label": {
+            "en": "Time is a shared responsibility",
+            "ps": "وخت ګډه ذمه واري ده"
+          },
+          "body": {
+            "en": "A class agrees to meet after break to return shared books. One pupil arrives promptly, but has to wait for the partner who has the list. Taking care of time helps both pupils keep the agreement. Asking for help and warning someone about a delay can be more responsible than staying silent. People can be late for reasons they cannot control, so ask what happened before judging them.\n\nThink of two activities that depend on several people being ready. Explain who is affected if a person arrives late. Then write a kind message you could use if you expected a delay.",
+            "ps": "ټولګی سلا کېږي چې له دمې وروسته ګډ کتابونه بېرته ورکړي. یو زده کوونکی پر وخت راځي خو له بل سره د کتابونو نوملړ دی، نو انتظار کوي. چې دواړه د وخت خیال وساتي، ژمنه پوره کېږي. که ناوخته کېږئ، له چا مرسته وغواړئ یا ورته خبر ورکړئ. کله کله خلک د داسې سبب له امله ناوخته کېږي چې په لاس کې یې نه وي. له ملامتولو مخکې ترې پوښتنه وکړئ.\n\nدوه کارونه یاد کړئ چې څو کسان ورته پر وخت چمتو وي. که یو کس ناوخته شي، پر چا یې اغېز کېږي؟ داسې مهربان پیغام ولیکئ چې د ناوخته کېدو خبر پرې ورکړئ."
+          }
+        },
+        {
+          "id": "cycles-and-plans",
+          "label": {
+            "en": "Use everyday patterns to plan",
+            "ps": "ورځنۍ نښې د پلان لپاره وکاروئ"
+          },
+          "body": {
+            "en": "Day and night repeat. The amount of daylight changes through the year, so sunrise does not always happen at the same clock time. Regular patterns help us notice time, while a clock and a timetable help us arrange shared activities more precisely. Before school, a pupil plans time to get ready, travel and settle in class. If travel often takes longer during rain, a small margin helps the pupil keep the commitment.\n\nSketch a simple day plan with a morning task, midday commitment and evening responsibility. Add a realistic buffer before one activity. Tell your partner why you put it there rather than removing rest or rushing unsafely.",
+            "ps": "ورځ او شپه بیا بیا راځي. د کال په اوږدو کې د رڼا وخت بدلېږي. لمر هره ورځ په هماغه وخت نه راخېژي. تکراري نښې د وخت په پېژندلو کې مرسته کوي. ساعت او مهالوېش ګډ کارونه په روښانه وخت سمبالوي. زده کوونکی له ښوونځي مخکې د تیارۍ، لارې او ټولګي ته د رسېدو وخت ټاکي. که په باران کې لاره ډېره وخت نیسي، لږ زیات وخت پرېږدي چې پر وخت ورسېږي.\n\nد سهار کار، د غرمې ژمنه او د ماښام ذمه واري په جدول کې وښیئ. د یوه کار مخکې لږ وخت زیات پرېږدئ. ملګري ته ووایئ چې ولې مو دا وخت زیات کړ او ولې دمه نه لرې کوئ او بېړه نه کوئ."
+          }
+        },
+        {
+          "id": "review-a-schedule",
+          "label": {
+            "en": "Review and improve a timetable",
+            "ps": "مهالوېش وګورئ او ښه یې کړئ"
+          },
+          "body": {
+            "en": "A study group sets aside time to read, share ideas and return materials. Its first plan leaves no time to collect books. The group tests it once, notices the problem, and starts collecting five minutes earlier the next day. Punctuality includes preparing for a commitment and learning from what happened. A timetable should remain realistic when someone needs support or a task takes longer.\n\nChoose one commitment you can practise for three days. Record the planned and actual time. If they differ, write the reason and one change you can try. Talk to your teacher about how regular responsibilities and times for worship are taught in your school. Ask a qualified educator for any religious timing or practice questions.",
+            "ps": "د سبق ډله د لوست، خبرو او د کتابونو بېرته ورکولو وخت ټاکي. په لومړي پلان کې د کتابونو د ټولولو وخت نشته. ډله یې یو ځل ازمويي، ستونزه ویني او بله ورځ ټولول پنځه دقیقې مخکې پیلوي. د وخت خیال دا هم دی چې کار ته ځان تیار کړئ او له خپلې تجربې زده کړه وکړئ. که څوک مرستې ته اړتیا لري یا کار زیات وخت نیسي، مهالوېش باید بیا هم عملي وي.\n\nیوه ژمنه وټاکئ چې درې ورځې یې تمرین کړئ. ټاکلی او اصلي وخت ولیکئ. که توپیر لري، علت او یوه لاره ولیکئ چې ازمویلای یې شئ. په ښوونځي کې د عبادت د وخت او ورځنیو ذمه وارۍ په اړه له ښوونکي سره خبرې وکړئ. د دیني وخت یا عمل پوښتنه له وړ ښوونکي وکړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "plan-the-shared-time",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Plan the shared time",
+            "ps": "ګډ وخت وټاکئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Two learners need one shared book. What helps them keep their agreement?",
+                "ps": "دوه زده کوونکي یو ګډ کتاب غواړي. څه یې ژمنه پوره کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Agree when to return it",
+                    "ps": "د بېرته ورکولو وخت وټاکئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Keep it until someone complains",
+                    "ps": "تر شکایت پورې یې وساتئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Leave without telling anyone",
+                    "ps": "بې خبرې لاړ شئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "One pupil expects to arrive ten minutes late. What is a considerate action?",
+                "ps": "یو زده کوونکی لس دقیقې ناوخته کېږي. ښه کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Wait until the others ask",
+                    "ps": "تر پوښتنې پورې انتظار وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Send an accurate message and agree a new plan",
+                    "ps": "سم خبر ورکړئ او پر نوې لارې سلا شئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Say that someone else is responsible",
+                    "ps": "ووایئ چې بل څوک ذمه وار دی"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How should you respond first when a classmate is late?",
+                "ps": "چې ملګری ناوخته شي، لومړی څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Assume they forgot you",
+                    "ps": "ګومان وکړئ چې تاسې یې هېر کړي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tell everyone they are careless",
+                    "ps": "ټولو ته ووایئ چې خیال نه ساتي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ask what happened and whether they need help",
+                    "ps": "وپوښتئ څه وشول او مرسته پکار ده که نه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Does sunrise occur at exactly the same clock time all year?",
+                "ps": "ایا لمر ټول کال په یو وخت راخېژي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, the clock time changes",
+                    "ps": "نه، د ساعت وخت بدلېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, it is fixed",
+                    "ps": "هو، وخت ثابت دی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only if clocks stop",
+                    "ps": "یوازې که ساعتونه ودرېږي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A bus journey often takes longer in rain. Which adjustment is realistic?",
+                "ps": "په باران کې بس زیات وخت نیسي. کوم بدلون عملي دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Plan no travel time",
+                    "ps": "د لارې وخت مه ټاکئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Leave a small amount of extra time",
+                    "ps": "لږ زیات وخت پرېږدئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Run across the road",
+                    "ps": "په منډه له سړکه واوړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can a timetable review compare?",
+                "ps": "د مهالوېش په کتلو کې څه پرتله کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the colour of the paper",
+                    "ps": "یوازې د پاڼې رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only who was earliest",
+                    "ps": "یوازې څوک ډېر مخکې راغی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Planned times, actual times and reasons for differences",
+                    "ps": "ټاکلي او اصلي وختونه او د فرق علتونه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "The reading group always leaves book collection until too late. What can they test?",
+                "ps": "د لوست ډله کتابونه تل ناوخته ټولوي. څه ازمویلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Start collecting a little sooner",
+                    "ps": "ټولول لږ مخکې پیل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Stop recording when books are due",
+                    "ps": "د کتاب د ورکولو وخت مه لیکئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Remove all breaks",
+                    "ps": "ټولې دمې بندې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the shared commitment and choose a realistic action.",
+                "ps": "ګډه ژمنه وګورئ او یو عملي کار وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A clock and a shared timetable.",
+          "ps": "ساعت او ګډ مهالوېش."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\"><circle cx=\"74\" cy=\"58\" r=\"42\" fill=\"#dcece7\" stroke=\"#3f665c\" stroke-width=\"4\"/><path d=\"M74 31v27l19 12\" fill=\"none\" stroke=\"#975332\" stroke-width=\"4\"/><rect x=\"147\" y=\"17\" width=\"182\" height=\"82\" rx=\"8\" fill=\"#f1e5c7\" stroke=\"#856332\" stroke-width=\"3\"/><path d=\"M170 34h135m-135 17h135m-135 17h135m-135 17h135m-85-51v51\" fill=\"none\" stroke=\"#856332\" stroke-width=\"2\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Describe a shared activity where being ready on time helps someone else.",
+          "ps": "یو ګډ کار بیان کړئ چې پر وخت تیاري پکې له بل سره مرسته کوي."
+        },
+        {
+          "en": "Write a helpful message for a group that will wait for you if your transport is late.",
+          "ps": "که ستاسې موټر ناوخته وي، انتظار کوونکې ډلې ته یو ښه پیغام ولیکئ."
+        },
+        {
+          "en": "Draw a day plan from morning to evening and show one place for a realistic margin.",
+          "ps": "له سهاره تر ماښامه جدول جوړ کړئ او یو ځای لږ زیات وخت وښیئ."
+        },
+        {
+          "en": "Record one recurring natural pattern across several days. Explain what it tells you about time.",
+          "ps": "څو ورځې یوه تکرارېدونکې طبیعي نښه ولیکئ. د وخت په اړه څه درښيي؟"
+        },
+        {
+          "en": "Plan a study period with preparation, work and cleanup. Explain why each part needs time.",
+          "ps": "د تیارۍ، سبق او ټولولو وختونه وټاکئ. ووایئ چې هرې برخې ته وخت ولې پکار دی."
+        },
+        {
+          "en": "Compare your planned and actual arrival for one commitment and explain any difference.",
+          "ps": "د یوې ژمنې ټاکلی او اصلي وخت پرتله کړئ او د فرق علت ووایئ."
+        },
+        {
+          "en": "Ask a family member which shared timetable helps at home. Suggest a kind way to improve it.",
+          "ps": "له خپلوانو وپوښتئ چې په کور کې کوم مهالوېش مرسته کوي. د ښه کولو یوه مهربانه لاره ووایئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 3,
+      "slug": "honesty-in-everyday-dealings",
+      "state": "published",
+      "label": {
+        "en": "Honesty in everyday dealings",
+        "ps": "په ورځنیو چارو کې دیانتداري"
+      },
+      "description": {
+        "en": "Explain what honesty means.",
+        "ps": "ووایئ چې دیانتداري څه ده."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Honesty bullet 1, printed p. 37",
+          "label": {
+            "en": "Explain what honesty means.",
+            "ps": "ووایئ چې دیانتداري څه ده."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Honesty bullet 2, printed p. 37",
+          "label": {
+            "en": "Explain why honesty matters in dealings.",
+            "ps": "ووایئ چې په راکړه ورکړه کې رښتیا ولې مهم دي."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Honesty bullet 3, printed p. 37",
+          "label": {
+            "en": "Distinguish honest and dishonest conduct.",
+            "ps": "سم او ناسم چلند بېل کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Honesty bullet 4, printed p. 37",
+          "label": {
+            "en": "Explain practical effects of honesty and apply it.",
+            "ps": "د رښتیا ګټه ووایئ او پرې عمل وکړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "return-what-is-not-yours",
+          "label": {
+            "en": "Return what is not yours",
+            "ps": "د بل شی بېرته ورکړئ"
+          },
+          "body": {
+            "en": "A shopkeeper gives Hina more change than the receipt shows. Hina compares the price, payment and change. She tells the shopkeeper calmly and returns the extra amount. If the amount is unclear, asking to count together is fair. Explain what would happen if neither person noticed the error until closing time.",
+            "ps": "دوکاندار حنا ته له حسابه زیاتې پیسې ورکوي. حنا بیه، ورکړه او پاتې پیسې سره پرتله کوي. دوکاندار ته په ارامه وايي او زیاتې پیسې بېرته ورکوي. که حساب روښانه نه وي، دواړه یې یو ځای شمېرلای شي. ووایئ چې که تر ماښامه هېچا تېروتنه نه وای لیدلې، څه به شوي وو."
+          }
+        },
+        {
+          "id": "correct-an-error",
+          "label": {
+            "en": "Correct an error openly",
+            "ps": "تېروتنه په ښکاره سمه کړئ"
+          },
+          "body": {
+            "en": "A group finds its equipment list shows four rulers, but only three were returned. A pupil remembers leaving one on another desk. Correcting the list and looking for the ruler can prevent another pupil being wrongly blamed. Write what you would say if you were unsure where it went.",
+            "ps": "د ډلې په نوملړ کې څلور خط کشونه لیکلي دي خو درې بېرته راغلي دي. یو زده کوونکی یادوي چې یو یې پر بل مېز پرېښی دی. نوملړ سمول او د خط کش لټول بل ماشوم له ناحقه پړې ساتي. که ډاډه نه یئ، ولیکئ چې څه به وایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "choices-honesty-in-everyday-dealings",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Honesty in everyday dealings",
+            "ps": "په ورځنیو چارو کې دیانتداري"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What should you do with extra change?",
+                "ps": "له زیاتو پاتې پیسو سره څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Return it after checking",
+                    "ps": "وګورئ او بېرته یې ورکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide it",
+                    "ps": "پټې یې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which reply is honest when you do not know?",
+                "ps": "که نه پوهېږئ، کوم ځواب رښتیا دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Make up an answer",
+                    "ps": "ځواب جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Say you are unsure",
+                    "ps": "ووایئ چې ډاډه نه یئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "A friend made the error. Which is fair?",
+                "ps": "ملګري تېروتنه کړې. کوم کار سم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Explain the error privately",
+                    "ps": "تېروتنه په یوازې ځان ورته ووایئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Blame someone else",
+                    "ps": "بل کس ملامت کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Why keep an accurate record?",
+                "ps": "سم حساب ولې ساتئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To avoid checking",
+                    "ps": "چې حساب ونه ګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To help others verify what happened",
+                    "ps": "چې نور وګوري څه شوي دي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What if a score includes an extra point?",
+                "ps": "که یوه نمره زیاته وي، څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask to correct it",
+                    "ps": "د سمولو غوښتنه وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Leave without saying anything",
+                    "ps": "بې خبره لاړ شئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A borrowed book is damaged. What is honest?",
+                "ps": "پور کتاب خراب شوی. سم کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Swap it secretly",
+                    "ps": "په پټه یې بدل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tell the owner what happened",
+                    "ps": "خاوند ته ووایئ چې څه شوي دي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Who benefits when records are truthful?",
+                "ps": "د سم حساب ګټه چا ته رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone using the shared materials",
+                    "ps": "ټولو ته چې ګډ سامان کاروي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only the quickest pupil",
+                    "ps": "یوازې چټک ماشوم ته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw steps for checking change.",
+          "ps": "د پاتې پیسو د کتلو ګامونه رسم کړئ."
+        },
+        {
+          "en": "Write a message admitting an error.",
+          "ps": "د خپلې تېروتنې منلو پیغام ولیکئ."
+        },
+        {
+          "en": "Explain why a lost pencil should be reported.",
+          "ps": "ووایئ چې د ورکې پنسل خبر ولې ورکوئ."
+        },
+        {
+          "en": "Invent a record that classmates can check.",
+          "ps": "داسې حساب جوړ کړئ چې ټولګیوال یې کتلی شي."
+        },
+        {
+          "en": "Compare correcting a score with hiding an error.",
+          "ps": "د نمرې سمول د تېروتنې له پټولو سره پرتله کړئ."
+        },
+        {
+          "en": "Explain why an uncertain answer should be labelled uncertain.",
+          "ps": "ووایئ چې بې ډاډه ځواب ولې بې ډاډه وښیئ."
+        },
+        {
+          "en": "Plan how to return borrowed equipment in good condition.",
+          "ps": "د پور سامان د سم بېرته ورکولو پلان جوړ کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Honesty in everyday dealings",
+          "ps": "په ورځنیو چارو کې دیانتداري"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><circle cx=\"72\" cy=\"54\" r=\"31\" fill=\"#e4bf84\"/><circle cx=\"287\" cy=\"54\" r=\"31\" fill=\"#87c7b4\"/><path d=\"M104 54h150m-18-12 18 12-18 12\" fill=\"none\" stroke=\"#305d58\" stroke-width=\"5\"/><rect x=\"153\" y=\"76\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#d3ad72\"/></svg>"
+      }
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 4,
+      "slug": "helping-with-care",
+      "state": "published",
+      "label": {
+        "en": "Helping with care",
+        "ps": "په پام سره مرسته"
+      },
+      "description": {
+        "en": "Explain service to other people.",
+        "ps": "له نورو سره د مرستې مانا ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Service to others bullet 1, printed p. 37",
+          "label": {
+            "en": "Explain service to other people.",
+            "ps": "له نورو سره د مرستې مانا ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Service to others bullet 2, printed p. 37",
+          "label": {
+            "en": "Explain why service matters.",
+            "ps": "ووایئ چې مرسته ولې مهمه ده."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Service to others bullet 3, printed p. 37",
+          "label": {
+            "en": "Identify different ways to help in daily life.",
+            "ps": "په ورځني ژوند کې بېلې مرستې وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Service to others bullet 5, printed p. 37",
+          "label": {
+            "en": "Recognise a local need and plan an appropriate response.",
+            "ps": "یوه اړتیا ومومئ او د مناسبې مرستې پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Social Conduct, Service to others bullet 6, printed p. 37",
+          "label": {
+            "en": "Practise service in everyday life.",
+            "ps": "په ورځني ژوند کې مرسته تمرین کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ask-before-helping",
+          "label": {
+            "en": "Ask before helping",
+            "ps": "له مرستې مخکې پوښتنه وکړئ"
+          },
+          "body": {
+            "en": "A pupil sees that a visitor is looking for the library. She asks if the visitor would like directions and points out two available routes. Service means doing something useful for another person. Let the person say which help is useful. Work with a partner to describe a different way to help a visitor who cannot read the sign.",
+            "ps": "یو ماشوم ویني چې مېلمه کتابتون لټوي. پوښتنه ترې کوي چې لاره وروښيي که نه. بیا دوې لارې ورته ښيي. خدمت دا دی چې له بل سره ګټوره مرسته وکړئ. له کس نه وپوښتئ چې کومه مرسته ورته پکار ده. له ملګري سره بله لاره ووایئ چې له نښې نه پوهېدونکي مېلمه سره مرسته وکړئ."
+          }
+        },
+        {
+          "id": "find-a-safe-action",
+          "label": {
+            "en": "Find a safe action",
+            "ps": "د مرستې خوندي کار ومومئ"
+          },
+          "body": {
+            "en": "After a lesson the class sees books blocking the doorway. They tell their teacher and return the books to the shelves with permission. Later they check that the doorway is clear. Their plan has a need, a safe action and a check. If they find broken glass, they should stand clear and tell an adult instead of picking it up. Choose a small classroom problem and write a matching plan.",
+            "ps": "له درس وروسته ټولګی ویني چې کتابونه د دروازې مخې ته پراته دي. ښوونکي ته خبر ورکوي او په اجازه یې المارۍ ته وړي. بیا ګوري چې دروازه خلاصه ده. په پلان کې اړتیا، خوندي کار او کتل شامل دي. که ماته ښیښه ووینئ، لرې ودرېږئ او مشر خبر کړئ. خپله یې مه پورته کوئ. د ټولګي یوه ستونزه وټاکئ او پلان ورته ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "choices-helping-with-care",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Helping with care",
+            "ps": "په پام سره مرسته"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What comes first when someone may need directions?",
+                "ps": "که چا ته لاره پکار وي، لومړی څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask if they would like help",
+                    "ps": "پوښتنه وکړئ چې مرسته غواړي که نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Take their bag without asking",
+                    "ps": "بې پوښتنې یې بکس واخلئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which action helps a pupil who missed the lesson?",
+                "ps": "کوم کار له پاتې ماشوم سره مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Hide the notes",
+                    "ps": "یادښتونه پټ کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Offer the notes with the teacher’s permission",
+                    "ps": "د ښوونکي په اجازه یادښتونه ورکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What should you do about broken glass?",
+                "ps": "له ماتې ښیښې سره څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Stand clear and tell an adult",
+                    "ps": "لرې ودرېږئ او مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pick it up with bare hands",
+                    "ps": "په لوڅو لاسونو یې پورته کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "How can you check that help was useful?",
+                "ps": "څنګه ګورئ چې مرسته ګټوره وه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Guess without asking",
+                    "ps": "بې پوښتنې اټکل وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ask the person and check the results",
+                    "ps": "کس وپوښتئ او پایله وګورئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which action respects a person’s choice?",
+                "ps": "کوم کار د کس خوښې ته درناوی کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Accept their answer when they decline help",
+                    "ps": "که مرسته نه غواړي، خبره یې ومنئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Insist that they accept",
+                    "ps": "زور پرې وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which example shows quiet service?",
+                "ps": "کومه بېلګه بې ځان ښودنې خدمت دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Photograph a pupil without asking",
+                    "ps": "بې اجازې د ماشوم عکس واخلئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Return shared pencils to their box",
+                    "ps": "ګډ پنسلونه بېرته بکس ته یوسئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What makes a helpful plan practical?",
+                "ps": "د مرستې پلان څنګه عملي کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Name a need and choose a safe action",
+                    "ps": "اړتیا ووایئ او خوندي کار وټاکئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Promise something impossible",
+                    "ps": "د ناشوني کار ژمنه وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "List three ways to help at school.",
+          "ps": "په ښوونځي کې د مرستې درې لارې ولیکئ."
+        },
+        {
+          "en": "Write a polite offer of help.",
+          "ps": "د مرستې یوه مهربانه پوښتنه ولیکئ."
+        },
+        {
+          "en": "Draw directions from a classroom to a library.",
+          "ps": "له ټولګي تر کتابتونه لاره رسم کړئ."
+        },
+        {
+          "en": "Plan how to clear a shared desk with permission.",
+          "ps": "په اجازه د ګډ مېز پاکولو پلان جوړ کړئ."
+        },
+        {
+          "en": "Explain how to respect a refusal of help.",
+          "ps": "ووایئ که څوک مرسته نه غواړي، څه کوئ."
+        },
+        {
+          "en": "Compare a safe task and a task that requires an adult.",
+          "ps": "خوندي کار له هغه کار سره پرتله کړئ چې مشر ته اړتیا لري."
+        },
+        {
+          "en": "Describe one useful action and how you checked it.",
+          "ps": "یو ګټور کار او د هغه د پایلې کتل بیان کړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Helping with care",
+          "ps": "په پام سره مرسته"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><circle cx=\"72\" cy=\"54\" r=\"31\" fill=\"#becee8\"/><circle cx=\"287\" cy=\"54\" r=\"31\" fill=\"#87c7b4\"/><path d=\"M104 54h150m-18-12 18 12-18 12\" fill=\"none\" stroke=\"#305d58\" stroke-width=\"5\"/><rect x=\"153\" y=\"76\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#d3ad72\"/></svg>"
+      }
     }
   ]
 }

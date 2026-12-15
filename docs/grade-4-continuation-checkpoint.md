@@ -1,6 +1,6 @@
 # Grade 4 continuation checkpoint
 
-Grade 4 is under development on `feature/complete-grade-4-v2` from Grade 3 baseline `36ae8df65a746af3edb634393c7e0a496050c20d`. The dedicated worktree is registered in the canonical EMA VS Code workspace and attached to the milestone chat. Target date is 14 December 2026, with overall V3 delivery targeted for 31 December.
+Grade 4 is under development on `feature/complete-grade-4-v2` from Grade 3 baseline `36ae8df65a746af3edb634393c7e0a496050c20d`. The dedicated worktree is registered in the canonical EMA VS Code workspace and attached to the milestone chat. Target date is 16 December 2026, with overall V3 delivery targeted for 31 December.
 
 ## Running local review
 
@@ -21,7 +21,11 @@ Grade 4 uses the separate `grade4-review` development profile with its own MySQL
 
 ## Curriculum state
 
-Three Mathematics units and one unit in each of the other six subjects are imported. Next in Mathematics is Multiplication and Division, followed by the remaining planned units and two cumulative exams. Computing now has a bounded visual-programming engine shared through the activity configuration. Continue with systematic debugging, varied input and output, offline data tasks, networks and physical-device evidence after authorised edition reconciliation. Advance English and Science against their available Stage 4 tables. Finish the provincial Grade IV crosswalks. The first Urdu unit maps four visible Reading outcomes. The first Islamiyat unit maps four non-quotation simplicity outcomes and retains qualified text and Nazra review. The first Pakistan Studies unit maps the initial Citizenship and Human Rights outcomes. See the [inventory](grade-4-content-inventory.json), [coverage matrix](grade-4-curriculum-coverage-matrix.md) and [QA record](grade-4-v2-full-quality-assurance.md).
+The accelerated branch recovered the Mathematics, English and Science courses and both private examinations for each. It also adds civic, Urdu, Islamiyat and Computing work, with interim review exams in Urdu and Pakistan Studies. The [completion report](grade-4-v2-completion-report.md) and [inventory](grade-4-content-inventory.json) distinguish this from full Grade 4 acceptance.
+
+Use the [accelerated review classroom](http://127.0.0.1:5398/grades/4) for the new units. Its API is on 8398 and its dedicated disposable profile is `grade4-accelerated-qa`. The established 5198/8198 review stays on the nine-unit checkpoint to preserve its current narration and learner state. The new QA profile uses its own database, private import and PDF directory. Use the QA profile for browser progression checks or assessment submissions during development.
+
+Outstanding work includes the remaining Urdu and Pakistan Studies outcomes, authorised Computing edition and course completion, and verified Islamiyat content with qualified Seerah and Nazra review. [Offline compatibility handoff](grade-4-offline-compatibility-handoff.md) · [Quality assurance](grade-4-v2-full-quality-assurance.md)
 
 ## Resume workflow
 

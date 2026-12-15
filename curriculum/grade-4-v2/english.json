@@ -323,6 +323,3020 @@
           "en": "Write and revise an alternative opening or ending. Have a reader identify a concrete clue and explain what it adds."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "words-sounds-and-spellings",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Words, sounds and spellings"
+      },
+      "description": {
+        "en": "Read unfamiliar words with several kinds of clues and test your own spelling rules."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rw.01",
+          "label": {
+            "en": "Combine sound, word parts, sentence grammar and context to read an unfamiliar word."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rw.02",
+          "label": {
+            "en": "Hear which syllables are stressed and which are weaker."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rw.03",
+          "label": {
+            "en": "Recognise frequent words, homophones and near-homophones on sight."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.01",
+          "label": {
+            "en": "Use silent letters and less predictable written vowel patterns."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.02",
+          "label": {
+            "en": "Apply several spelling patterns for plurals."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.03",
+          "label": {
+            "en": "Spell words with common prefixes and suffixes."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.04",
+          "label": {
+            "en": "Build related words from roots."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.05",
+          "label": {
+            "en": "Choose a homophone that fits the grammatical job in its sentence."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.06",
+          "label": {
+            "en": "Spell words that share a written letter group but sound different."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.07",
+          "label": {
+            "en": "Propose a spelling rule and test it with new words."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.08",
+          "label": {
+            "en": "Select useful spelling strategies for regular and unusual words."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ww.09",
+          "label": {
+            "en": "Check uncertain spellings and maintain a personal spelling log."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.02",
+          "label": {
+            "en": "Compare words with a common root and explain differences in meaning."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.04",
+          "label": {
+            "en": "Use enough first letters to order words and locate dictionary entries."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-with-four-clues",
+          "label": {
+            "en": "Read with four clues"
+          },
+          "body": {
+            "en": "The workshop sign said: 'Transport the young plants before dark. Leave their leaves uncovered.' Hussain first split transport into trans and port. He recognised port from portable. Then he read the whole sentence. Transport must name an action here, and the direction tells him to move the plants. He says trans-PORT when it is a verb, but the stress can move in the noun TRANS-port. If a first guess does not match the meaning or the grammar, try a different sound or divide the word in a different place.\n\nSay photograph, photographer and photographic slowly. Compare which syllable gets the strongest beat. Tap each beat and repeat the word within a sentence. With a partner, try portable, preparation and enormous. Circle the part you recognise before checking the word aloud against the sentence. Read these three short phrases without pausing: their pots, there are pots, they're carrying pots. The sound alone cannot tell you which written form matches which job. Ask whether the word shows possession, points to a place or stands for they are."
+          }
+        },
+        {
+          "id": "build-and-test",
+          "label": {
+            "en": "Build words and test the pattern"
+          },
+          "body": {
+            "en": "A root holds a shared idea. Sign, signal and signature belong to one family, but a signal is a message or action that gives information and a signature is a person's written name. A prefix goes before a word part. Preheat means heat beforehand; transplant means move a plant to a different place. A suffix can change the job of a word: collect becomes collection, and danger becomes dangerous. Compare prepare and preparation. The family helps us guess a meaning even when part of the spelling or pronunciation changes.\n\nSort tray, bush, berry, leaf and roof into possible plural patterns. We usually add s. A bush becomes bushes, a berry becomes berries, and a leaf becomes leaves. But roofs keeps the f. Write your own rule about consonant plus y, then test it on day and journey, which have a vowel before y. A rule is a useful guide, not a permission to stop checking. Independently add three test cases, including one likely exception, and give the spelling evidence."
+          }
+        },
+        {
+          "id": "run-a-word-check",
+          "label": {
+            "en": "Investigate spellings and keep a log"
+          },
+          "body": {
+            "en": "Hussain wrote: 'Our young group went through the gate with a tough rubber glove.' Young and glove have a vowel sound that their letters might not suggest to a new reader. Through, tough, trough and plough share the letters o-u-g-h, but say them aloud and hear four different endings. In knife and lamb, a letter is written without its own spoken sound. Make a memory phrase for a word that keeps catching you. Try 'A lamb has a quiet b' and then cover, write and check lamb without looking.\n\nWhen a word order is close, compare the next unmatched letter. Glove follows globe because the first different letters are v and b. Sort plant, planner, planted and plate before searching a printed dictionary or its on-screen equivalent. Put three words in a spelling log. For each word record your first attempt, correction, evidence from the tool and a test date. A green spellcheck mark cannot tell you whether you meant their or there. Read the complete sentence during the final check."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "words-sounds-and-spellings-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Word repair bench"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "In 'Transport the bulbs before lunch', what job does transport have?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It describes their colour."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It tells us to move the bulbs."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It names the bulbs."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the direction as an instruction."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which pair keeps the meaning of they are?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "They are ready / their ready."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "They are ready / there ready."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "They are ready / they're ready."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for the apostrophe that marks missing letters."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which spelling fits more than one berry?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "berries"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "berrys"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "berryes"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A consonant stands immediately before y."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is first in dictionary order?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "tray"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "trail"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "train"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare the letters after tra."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which two words share a root related to giving a sign?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "signal and single"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "signature and sister"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "signal and signature"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for a shared idea as well as shared letters."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which word has the same ending sound as cough?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "trough"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "plough"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "through"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Try saying each word with its usual meaning."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which comparison disproves the rule 'every f changes to ves'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "knife and wife"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "leaf and roof"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "leaf and shelf"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Say the plurals and look for an f that remains."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Words, sounds and spellings. Read: Sound and meaning. Build: Root and ending. Check: Rule and evidence."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Words, sounds and spellings</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Read</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Sound and meaning</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Build</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Root and ending</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Check</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Rule and evidence</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Mark the stress in the two uses of record in 'Please record the new plants in our record'. Read your version to someone or explain the stress shift in writing. Find another noun/verb pair."
+        },
+        {
+          "en": "Make three small cards for there, their and they're. Write a mini-conversation about trays in a greenhouse where all three written forms are needed. Explain how you recognised each job."
+        },
+        {
+          "en": "Build a new spelling table for bench, boy, city, shelf, and cliff. Group the plurals and state one rule and one limit of your rule."
+        },
+        {
+          "en": "Use pre-, trans-, -ation and -ous in four words linked to school projects. Underline the addition and explain what happened to each word's meaning or grammatical job."
+        },
+        {
+          "en": "Choose one group of letter patterns from the notes. Write four short meaningful sentences that help a reader pronounce the group correctly. Give a memory cue for one exception."
+        },
+        {
+          "en": "Put transport, transplanted, translation, transcript, and transparent into dictionary order. Circle the first different letter of every adjacent pair and check your result."
+        },
+        {
+          "en": "Keep a spelling log for five words you tried this week. Record your attempt, a reliable corrected form, the clue you used, and what you wrote on a later blind check."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "voices-and-stage-scenes",
+      "position": 3,
+      "state": "published",
+      "label": {
+        "en": "Voices and stage scenes"
+      },
+      "description": {
+        "en": "Read direct speech and turn a short story scene into a playscript."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.01",
+          "label": {
+            "en": "Use grammar and punctuation to make sense of an unfamiliar passage."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.02",
+          "label": {
+            "en": "Explain how commas and apostrophes work in a text."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.03",
+          "label": {
+            "en": "Recognise standard layout and punctuation for direct speech."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.09",
+          "label": {
+            "en": "Explain shifts between present, past and future verbs in a passage."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.10",
+          "label": {
+            "en": "Notice when a grammatical subject and its verb agree."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.01",
+          "label": {
+            "en": "Finish different kinds of sentence with accurate punctuation."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.02",
+          "label": {
+            "en": "Place commas to make a sentence clearer."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.03",
+          "label": {
+            "en": "Use an apostrophe to mark singular or plural possession."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.04",
+          "label": {
+            "en": "Use speech marks with appropriate punctuation."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.06",
+          "label": {
+            "en": "Choose past, present or future verbs accurately."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.07",
+          "label": {
+            "en": "Vary verb forms purposefully in speech and narration."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.08",
+          "label": {
+            "en": "Match forms of to be with their subjects."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.07",
+          "label": {
+            "en": "Write a short original playscript."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLm.04",
+          "label": {
+            "en": "Use visible gesture and expression for a communication purpose."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLp.03",
+          "label": {
+            "en": "Vary words, voice and movement to portray a dramatic character."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-a-scene",
+          "label": {
+            "en": "Read the lines and the layout"
+          },
+          "body": {
+            "en": "Yesterday, before the rehearsal, Rida set three blue lanterns beside the stage door. She checked the musicians' bench and rewound the opening recording. 'Is the front lantern ready?' Sami called from the corridor.\n\n'It was ready at lunch,' Rida replied, 'but I am changing the cover now. It will glow blue when I finish.'\n\n'Will everyone see it?' Sami asked.\n\n'Yes, if we move the tall screen.'\n\nEach new speaker begins a new paragraph. The question mark belongs to Sami's actual question and sits inside the speech marks. Compare Rida's timeline: was is past, am changing describes a present action, and will glow looks ahead. The narrator uses set and checked because those events already happened. The tense can change inside an accurately marked quote.\n\nRead both parts in pairs. Pause at the comma after Yesterday but keep the connected thought together when reading Rida's longer speech. Find the different jobs of the apostrophe in Rida's and musicians'. The position tells you which owner is intended."
+          }
+        },
+        {
+          "id": "edit-a-rehearsal-note",
+          "label": {
+            "en": "Edit for grammar and sense"
+          },
+          "body": {
+            "en": "A note written in a rush reads: 'last night our lanterns was ready do we need another cover' First identify the two sentences. The opening statement needs a capital letter and a full stop. The following question ends with a question mark. More than one lantern requires were. The revised version can read: 'Last night, our lanterns were ready. Do we need another cover?' If one lantern was ready, keep was. The nearest noun is not always the subject. In 'The box of lanterns is heavy', the subject is the box, so is agrees with one box.\n\nThe director says, 'Let's eat, musicians!' Without the comma, 'Let's eat musicians!' reads as if musicians were the meal. Practise reading the difference. Study the coach's card and the coaches' cards. One coach owns the first card; several coaches own the second set. Write two messages for the stage crew. Use a possessive apostrophe in each, once for one owner and once for several. Exchange messages and ask a reader to name the owners from the punctuation alone."
+          }
+        },
+        {
+          "id": "block-an-original-play",
+          "label": {
+            "en": "Block an original play"
+          },
+          "body": {
+            "en": "A playscript identifies speakers before their lines and puts movement or delivery instructions in stage directions. Stage directions are acted rather than read as dialogue. Read this short adaptation.\n\nSetting: A school hall just before the doors open. A screen hides a lantern.\n\nRIDA: The lantern was ready this morning. I am moving this screen, so the audience will see it clearly.\n\nSAMI: [Steps back, shading his eyes.] I can see it from here now!\n\nRIDA: [Smiles, then holds a finger to her lips.] Keep it a surprise.\n\nTest Sami's line with a delighted tone, then with an uncertain tone. What will each version lead the audience to think? Try Rida's line with and without the silent signal. A direction should help the actors communicate something the words do not already tell them. Independently draft six lines about a last-minute prop mistake. Include a setting, two speakers, relevant movements and an intentional time shift. Rehearse and revise after someone explains what the audience understood."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "voices-and-stage-scenes-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Stage cue repair"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which punctuation closes 'Are the doors open?' before the closing speech mark?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A full stop."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A question mark."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A comma."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the words as the character would say them."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which version shows that several dancers own the boots?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The dancer's boots."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The dancers boots."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The dancers' boots."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Place the possession mark after the plural s."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which direction can communicate worry without changing the dialogue?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "[Taps the card and looks at the door.]"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "[Reads her own name aloud.]"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "[Explains that worry means not being sure.]"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Imagine what can be seen on stage."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which sentence has the correct agreement?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The box of cards be heavy."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The box of cards was heavy."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The box of cards were heavy."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find out whether the subject is box or cards."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which version addresses a person called Noor?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Wait Noor."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Wait Noor,"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Wait, Noor."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Separate the person being addressed."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What belongs after the speaker label in a playscript?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The actual words the actor will speak."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A list of every other speaker."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The name of the audience."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "This text is spoken rather than enacted."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which phrase clearly signals a future action in 'We tied the ribbons. Later we ___ the door.'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "are opening right now"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "will open"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "opened yesterday"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare Later with the time of the first event."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Voices and stage scenes. Setting: Where and when. Speaker: Who says it. Stage direction: What actors do."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Voices and stage scenes</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Setting</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Where and when</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Speaker</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Who says it</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Stage direction</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">What actors do</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write down a short imaginary conversation about a lost bookmark. Put every change of speaker on a fresh line and punctuate one question and one reply."
+        },
+        {
+          "en": "Collect or write four noun phrases showing ownership. Use two singular owners, one regular plural owner and one irregular plural owner. Explain where each apostrophe belongs."
+        },
+        {
+          "en": "Write a rehearsal note with before, now and later events. Underline the verb in each clause and ask someone to check the intended order."
+        },
+        {
+          "en": "Write a comma contrast like 'Let's eat, musicians!' and explain exactly how a reader might misunderstand your version without the comma."
+        },
+        {
+          "en": "Turn the lantern scene into a six-line playscript for three people. Add a moment in which a silent action changes the audience's understanding."
+        },
+        {
+          "en": "Repair four agreements in an invented poster. In one sentence place a plural noun between a singular subject and its verb. Circle the word that actually governs the verb."
+        },
+        {
+          "en": "Read your scene twice with different delivery. List two changes your listener heard or saw and decide which version best serves the character."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "explain-how-things-work",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Explain how things work"
+      },
+      "description": {
+        "en": "Compare factual reports and explanations, then make a causal explanation of your own."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.04",
+          "label": {
+            "en": "Read varied types of non-fiction."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.06",
+          "label": {
+            "en": "Find information directly stated in a text."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.07",
+          "label": {
+            "en": "Identify words or phrases that carry the main points."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.13",
+          "label": {
+            "en": "Skim a text to choose its main idea."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.14",
+          "label": {
+            "en": "Locate and use details to answer a focused question."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.01",
+          "label": {
+            "en": "Work out a possible synonym for an unfamiliar word from context."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rs.01",
+          "label": {
+            "en": "Describe the stages of an explanation from opening to conclusion."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rs.03",
+          "label": {
+            "en": "Recognise how ideas are grouped in paragraphs and sections."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rs.04",
+          "label": {
+            "en": "Trace how points are sequenced and linked."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ws.01",
+          "label": {
+            "en": "Sequence ideas so their connections are clear."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ws.02",
+          "label": {
+            "en": "Group related ideas consistently into sections and paragraphs."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ws.03",
+          "label": {
+            "en": "Use links between paragraphs when they help a reader."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ws.04",
+          "label": {
+            "en": "Choose features such as steps or a bulleted list for a suitable purpose."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.01",
+          "label": {
+            "en": "Use precise topic vocabulary where it helps understanding."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wp.02",
+          "label": {
+            "en": "Take short notes from a text and use them to write."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.04",
+          "label": {
+            "en": "Explain what different connectives contribute to multi-clause sentences."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.05",
+          "label": {
+            "en": "Find connectives in a passage."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.05",
+          "label": {
+            "en": "Link clauses with connectives that express different relationships."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "classify-and-skim",
+          "label": {
+            "en": "Compare a recount with an explanation"
+          },
+          "body": {
+            "en": "The seed club's cloth shade\n\nOn Tuesday the seed club tied a cloth above its trays. It checked the plants at noon. By the end of the day the uncovered tray looked drier, but the club had not yet measured the amount of water. Next week it will make the trial fairer by using the same type of tray and the same amount of water.\n\nHow a cloth shade changes a tray\n\nA shade blocks some direct sunlight. The tray below may warm more slowly because less sunlight reaches it. Surface water can then evaporate more slowly. Evaporate means change from liquid water to water vapour. A cloth screen is not a lid: some air can still move around the tray. Other factors, including wind, can also affect drying.\n\nSkim both headings and openings. The recount records what happened. The explanation answers how and why, using sunlight, warming and evaporation as a causal chain. Work with a partner to mark one directly stated observation and one claim that still needs checking. A result described by a club is not automatically a scientific rule."
+          }
+        },
+        {
+          "id": "trace-the-links",
+          "label": {
+            "en": "Trace causes, conditions and contrasts"
+          },
+          "body": {
+            "en": "The explanation moves from the screen to the tray and then to the water. Circle because in 'The tray warms more slowly because it gets less direct sunlight.' Because introduces the reason. In 'Although the shade blocks light, air can move around it', although warns of a contrast. In 'If wind increases, the surface may dry faster', if sets a condition. First and next mainly show time or order, so they cannot replace because in every sentence.\n\nRead these opening lines: 'How a painted sign stays readable. A waterproof board does not soften when it rains. Although rain still lands on it, the surface keeps its shape.' Skim for the topic and scan for an exact answer to 'What stays the same?' Guess that waterproof here means keeps water out or resists damage from water. Check the guess against the second and third sentences. Compare waterproof with watertight: do not replace technical words blindly.\n\nMake a short cause–result table from the cloth text. Write only key words, then close the passage and explain the links aloud from your own notes."
+          }
+        },
+        {
+          "id": "write-an-explanation",
+          "label": {
+            "en": "Turn short notes into organised information"
+          },
+          "body": {
+            "en": "A rack with paper labels sits beside a box of seeds. Water can blur writing on ordinary paper, so the class chooses labels under clear covers. Start your explanation by naming the problem: 'Paper plant labels need to remain readable in rain.' Focus the next paragraph on the cause, then use a link such as 'If the cover slips' to explain when the system can fail. End by grouping the consequences instead of adding an unrelated fact.\n\nNotes for a model paragraph: sign in soil / clear cover stops drops reaching ink / edges must overlap / wind can lift loose cover. Turn the notes into a paragraph without copying their order word for word. Model: 'A clear cover can shelter the ink from raindrops because it holds water above the label. If its edges lift, drops can still reach the writing.' Add a second paragraph on fastening the cover and choose a suitable heading. For an equipment list, bullets help readers check items. Numbered steps fit a procedure. A linked paragraph is clearer for a chain of causes. Independently make a diagram and explanation of how a covered box keeps dust away."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "explain-how-things-work-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Explanation chain"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Put the light and water explanation into causal order."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The tray may warm more slowly."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Surface water can evaporate more slowly."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Cloth blocks some direct sunlight."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Start with the thing that creates shade."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Build a waterproofing explanation from opening to result."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The covered words may stay clear."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Paper labels must remain readable."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A cover shields the ink from drops."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Name the problem before the method."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Arrange these steps for finding one precise fact."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Skim the headings."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Scan the matching section for key words."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Read the sentence around the match."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Choose a place to search first."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Rebuild a condition and its result, then show its consequence."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "water can reach the paper,"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "so the written label may blur."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "If the edge of a cover lifts,"
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "The if-clause sets the situation."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Order these paragraph functions for an explanation of a pinwheel."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Explain why the wheel slows when the air is still."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Introduce the moving pinwheel."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Describe air pushing against the sails."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Open with the topic, then explain its cause and endpoint."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Order a note-making process before composing an explanation."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Read and identify the causal words."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Jot down key points in a cause–result chart."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Write and check your own explanation from the chart."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Reading comes before making and using notes."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order this report by when events happened."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It compared their dampness at noon."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It planned a fairer test for next week."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The seed club prepared two trays."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "The last point is a future step after the observation."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Explain how things work. Screen: Blocks direct light. Tray: Warms more slowly. Water: May dry more slowly."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Explain how things work</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Screen</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Blocks direct light</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Tray</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Warms more slowly</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Water</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">May dry more slowly</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Underline temporal links in a short diary entry and causal links in a short explanation. Write a reason for one difference in the two text choices."
+        },
+        {
+          "en": "Make two headings for information about storing classroom notices outdoors. Under each heading note three details and circle the most important phrase."
+        },
+        {
+          "en": "Use the shade notes to explain drying without looking at the source paragraph. Reopen it and check that you have not turned may into always."
+        },
+        {
+          "en": "Draw a cause–result diagram for a window screen. Add a labelled arrow and a brief paragraph that explains what could happen if the mesh tears."
+        },
+        {
+          "en": "Write one because, one although and one if sentence about a windy school yard. Mark the clause that gives a reason, contrast or condition."
+        },
+        {
+          "en": "Compare numbered steps and connected sentences for the same task: sheltering a packet from dust. Which format lets someone do the task and which explains how the shelter works?"
+        },
+        {
+          "en": "Write an illustrated explanation of how a folded paper stand supports a place card. Use original short notes, two linked sections and at least three precise words."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "stories-worlds-and-viewpoints",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Stories, worlds and viewpoints"
+      },
+      "description": {
+        "en": "Compare historical and fantasy fiction, then write from a character’s viewpoint."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.01",
+          "label": {
+            "en": "Distinguish fiction from non-fiction and use a classification label to find a book."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.02",
+          "label": {
+            "en": "Explore fiction, poems and playscripts and explain what a visual element contributes."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.03",
+          "label": {
+            "en": "Compare typical features of different fiction genres."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.09",
+          "label": {
+            "en": "Explain what a text suggests without saying it directly."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.16",
+          "label": {
+            "en": "Compare themes and features in two texts."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.17",
+          "label": {
+            "en": "Identify whose point of view shapes a story."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ra.04",
+          "label": {
+            "en": "Explain how details of a setting reflect its period or context."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.01",
+          "label": {
+            "en": "Write creatively in different fiction or poetry forms."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.02",
+          "label": {
+            "en": "Choose a planning method that fits what you need to write."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.03",
+          "label": {
+            "en": "Prepare a character profile for a story."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.04",
+          "label": {
+            "en": "Craft descriptions that help readers picture settings and characters."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.06",
+          "label": {
+            "en": "Convey a fictional viewpoint through a character’s opinions."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "two-imagined-worlds",
+          "label": {
+            "en": "Compare two worlds on the same evening"
+          },
+          "body": {
+            "en": "The station clock\n\nThe platform clock stopped just before the mail train. In the story's imagined railway town of the early twentieth century, Sara carried a handwritten message from the signal cabin. She waited beside the luggage trolley and frowned at the sleeping bell. A worker came out with a brass key. Sara thought the railway belonged to adults who never hurried. Then the worker ran the whole length of the platform with a fresh message.\n\nThe clock that borrowed a minute\n\nThe clock shimmered just before the mail train. I held my bag tightly. The minute hand slipped down the wall and whispered, 'You can keep one minute, if you promise to return it before sunrise.' I touched the brass frame. It was warmer than my hand. I wished I had asked whether the clock meant one of its minutes or one of mine.\n\nBoth stories make time important, but a talking minute hand is a fantasy feature. A handwritten message and a luggage trolley make the first scene feel rooted in its chosen time. These invented passages are fiction and cannot establish historical facts on their own."
+          }
+        },
+        {
+          "id": "infer-a-viewpoint",
+          "label": {
+            "en": "Compare the small details and the viewpoint"
+          },
+          "body": {
+            "en": "The first passage names Sara and reports her opinion of the adults. The second uses I; the reader shares the narrator's uncertainty, but does not know what other characters think. First person is a viewpoint technique, not proof that an account is true. Read the line about the worker running. It offers indirect evidence that Sara's first opinion may be mistaken. Track a visual clue in the unit diagram: the speech tail links one viewpoint to a speaker, while the clock icon belongs to the shared setting. A picture can add a clue or guide attention without doing all of the reading.\n\nCompare three ways the moment could be told. In a poem, 'The bell held its breath / and the platform waited' turns silence into an image. In a playscript, '[Looks twice at the clock.] SARA: The letter is late.' a physical action suggests worry. In narrative prose, a storyteller can name an inner thought plainly. Discuss which version makes the uncertainty most noticeable, and support the choice with the words and the visual or acting detail."
+          }
+        },
+        {
+          "id": "plan-a-genre-change",
+          "label": {
+            "en": "Plan a character and try a genre change"
+          },
+          "body": {
+            "en": "Imagine a second character who sees the same event differently. A profile can include an aim, a fear, one useful skill and a habit a reader might notice. Model: 'Amina wants the mail to leave on time. She fears wasting other people's time. She can read the platform timetable. When anxious she counts each bell strike.' The profile is for planning. In the story, show this habit through an action rather than listing all four notes.\n\nTry two planning methods. Sketch a three-frame storyboard to decide what changes, then make a character map to connect motivation, actions and opinions. A storyboard can show timing; a map can show why. Write an opening set in an earlier railway town, then make a short fantasy version. Give the setting purposeful details that suit each story. Avoid changing a genre merely by adding the word magical. In two closing sentences, explain which action showed your chosen viewpoint and how a detail anchored the setting. Use an appropriate fiction shelf label for both stories and suggest which non-fiction reference could check a period detail."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "stories-worlds-and-viewpoints-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Story archivist"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which line is evidence of the narrator’s first-person viewpoint?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A worker came out with a key."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "I touched the brass frame."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sara checked the clock."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find the pronoun of someone telling their own experience."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which detail especially signals fantasy?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The train carries mail."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A person holds a bag."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The minute hand speaks."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find an event that breaks familiar physical rules."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which phrase helps set the period in the first passage?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Handwritten message from the signal cabin."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Frowned at the sleeping bell."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Wished she could return."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for how messages are sent."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which response compares the texts’ shared concern?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Both are factual station manuals."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Both involve time and a decision under pressure."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only one story includes anything about time."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Identify something that matters in both plots."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Where should a reader look for a checkable historical fact?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The talking clock’s instructions."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A character’s private opinion."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A handbook or archive about railway communication."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for non-fiction evidence beyond the story."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is strongly suggested when the worker runs after Sara’s thought?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Her opinion that adults never hurry may be wrong."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The worker secretly owns the train."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The clock turns into a worker."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare her thought with his action."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does a whispering minute hand contribute to its story?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It replaces the narrator’s viewpoint with Sara’s."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It makes the clock a character with a secret request."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It proves the clock is a railway timetable."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Follow the strange speech and what it asks for."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Stories, worlds and viewpoints. Shared event: A clock stops. Sara’s view: Grown-ups move slowly. Another view: The minute speaks."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Stories, worlds and viewpoints</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Shared event</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">A clock stops</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Sara’s view</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Grown-ups move slowly</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Another view</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">The minute speaks</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Create two shelf labels for a library display, one for historical fiction and one for fantasy. Design a third label for non-fiction that could help check a historical detail."
+        },
+        {
+          "en": "Make a two-column chart for the two station scenes. Record two matching features and two differences, then use the chart to write a comparison sentence."
+        },
+        {
+          "en": "Draw a clock image inspired by one station scene and add a caption. Explain an inference your image supports and a detail readers still need from the words."
+        },
+        {
+          "en": "Write a profile for a character who fears missing a departure. Give them a specific goal, habit, skill and worry. Show the habit through a single action."
+        },
+        {
+          "en": "Retell a brief event through someone who notices movement rather than sound. Include two opinions and show how the same facts can feel different."
+        },
+        {
+          "en": "Plan a short historical opening using a storyboard. Check one period detail with a non-fiction reference and note what still needs verifying."
+        },
+        {
+          "en": "Create a fantasy opening with a rule the imagined world must obey. Plan it as a character map, then explain why that plan helped."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "poetry-and-word-choices",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Poetry and word choices"
+      },
+      "description": {
+        "en": "Explain the effect of sound and images. Draft and perform original poems."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rs.02",
+          "label": {
+            "en": "Recognise structural differences in poems, scripts, fiction and non-fiction."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.03",
+          "label": {
+            "en": "Record significant words and useful alternatives from reading."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.05",
+          "label": {
+            "en": "Explain how a writer uses a strong verb to influence the reader."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.06",
+          "label": {
+            "en": "Compare shades of meaning in adjectives and adverbs."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.07",
+          "label": {
+            "en": "Recognise and interpret similes and alliteration."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rv.08",
+          "label": {
+            "en": "Explain a sound or image’s effect on the reader."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.02",
+          "label": {
+            "en": "Choose a more precise alternative to an overused word."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.03",
+          "label": {
+            "en": "Select an adjective or adverb with a fitting intensity."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.04",
+          "label": {
+            "en": "Use deliberate verb choices for impact."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.05",
+          "label": {
+            "en": "Create fitting alliteration and similes."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wv.06",
+          "label": {
+            "en": "Use a personal word list and reference tools to improve vocabulary choices."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLp.01",
+          "label": {
+            "en": "Read with expression and choose pace and volume for the content."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLp.02",
+          "label": {
+            "en": "Read fluently and accurately with attention to punctuation."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-short-poems",
+          "label": {
+            "en": "Hear and analyse two original poems"
+          },
+          "body": {
+            "en": "First rain on the awning\n\nA soft shower slips along the street.\nDrops drum on my blue tin roof;\nthen pour past the drain\nlike thread through my grandmother's needle.\n\nWinter dawn at a bus shelter\n\nA white scarf hangs from the rail.\nThe buses crawl up the hill,\ntheir windows bright as kitchen lamps.\nWhen they stop,\none pair of wet footprints\nturns quietly towards home.\n\nRead both poems in shared and silent reading. The first uses repeated s sounds in 'soft shower slips' as a sound pattern; 'drops drum' repeats d more clearly and makes the roof sound like a place where a rhythm starts. The thread simile gives the moving water a thin, continuous shape. Compare the lamp simile in the second poem. It puts familiar warmth inside a cold outdoor setting. A poem does not have to rhyme. A line break can spotlight a word or prepare an image. Read 'then pour past the drain / like thread' without forcing a full stop where the writer has placed no punctuation."
+          }
+        },
+        {
+          "id": "compare-word-shades",
+          "label": {
+            "en": "Choose words for their exact effect"
+          },
+          "body": {
+            "en": "Replace 'the buses went up the hill' with 'the buses crawled up the hill'. Crawled suggests a slow struggle. Raced would give almost the opposite impression. In the second poem, quietly suggests an unobtrusive move towards home. Secretly would imply the person did not want anyone to know. Damp, wet and soaked all concern water but do not suggest equal amounts. In a poem about a brief drizzle, one damp sleeve may feel more believable than a soaked suitcase.\n\nBuild a word bank with four columns: sound, movement, light and touch. Under movement write slips, drifts, rushes and creeps. Arrange at least three by speed or force and tell your partner what makes the middle choice different. Try a dictionary or thesaurus to check shades of meaning. You may also use a print dictionary or teacher-provided word cards offline. A thesaurus match is a possibility, not an automatic replacement. Build a second alliterative line that keeps the mood of a light rain. Compare the gentler line with one using hard repeated consonants."
+          }
+        },
+        {
+          "id": "write-and-perform",
+          "label": {
+            "en": "Write, read and listen back"
+          },
+          "body": {
+            "en": "A poem can be shaped in short lines around images. A report uses sentences and sections to communicate information. A playscript normally names a speaker and may show directions. Compare 'CARA: [Cups a hand to her ear.] The water is loud tonight.' with 'Water hammered the tin.' The cue tells an actor how to portray Cara; the poem's verb makes a reader imagine a strong sound.\n\nPlan one poem about a quiet morning and another about a place while people are leaving. Use your word bank. In one poem, write a simile that links something unfamiliar to an image you know. In the other, use alliteration to help a listener hear movement. Review any rhythm or word choice that distracts from the mood. Read the first three lines quietly, then read the whole poem with a stronger or softer final line. A partner uses a short checklist: words clear, pauses follow punctuation, volume fits the scene and at least one reading choice has an explanation. For independent practice, revise two words and explain the difference to that listener."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "poetry-and-word-choices-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Poetry sound desk"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which line creates clear alliteration?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The water is narrow as thread."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Rain rattled round the railing."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Rain fell on the roof."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Listen for the same starting consonant sound."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word most suggests a bus is travelling slowly with difficulty?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "raced"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "soared"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "crawled"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Replace went and listen for effort."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does 'bright as kitchen lamps' add to the window image?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Warm, familiar brightness."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The literal smell of breakfast."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A strong sound of metal."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare the image created by lamps."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What feature especially signals a playscript?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Short lines grouped into a stanza."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A named speaker and a direction in brackets."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A simile about lamps."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find what the actor reads or performs."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which word fits a shirt that is only slightly wet?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "soaked"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "dry"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "damp"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Place the adjectives on a scale of wetness."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How might a reader perform the quieter final lines of 'Winter dawn'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Steady and softer, so the ending feels restful."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Louder and faster to hide the end of each word."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "With the same dramatic shout on every line."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the picture and emotion at the end."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which pair changes the mood most when replacing 'the leaves moved'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The leaves drifted / the leaves slipped gently."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The leaves drifted / the leaves thrashed."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The leaves drifted / the leaves moved slowly."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare force and speed."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Poetry and word choices. Hear: Drops drum. Picture: Like a thread. Perform: Match pace to mood."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Poetry and word choices</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Hear</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Drops drum</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Picture</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Like a thread</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Perform</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Match pace to mood</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Give two details showing the difference between 'First rain' and 'Winter dawn'. Mark the line break that most affects how you read each example aloud."
+        },
+        {
+          "en": "Fill a small word bank with five movement verbs. Put them in order of strength, write a sentence for the middle choice and explain why a stronger one would change its mood."
+        },
+        {
+          "en": "Describe a sound near your home using alliteration. Write another alliterative version to make the same sound feel comforting. Ask a listener to compare them."
+        },
+        {
+          "en": "Make two different similes for a passing light at dusk. Explain what each helps a reader picture. Keep the simile that is best supported by the scene."
+        },
+        {
+          "en": "Turn one poem line into a playscript direction and a short report sentence. Identify which form you choose if you need to explain how much rain fell."
+        },
+        {
+          "en": "Write a poem of five to eight short lines about a room before a school event. Give one image, one deliberate sound pattern and a reason for a line break."
+        },
+        {
+          "en": "Practise reading one original or teacher-provided poem aloud. Write down feedback on clarity, accurate phrasing and expression, then revise a reading choice."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "persuasive-choices-and-audience",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Persuasive choices and audience"
+      },
+      "description": {
+        "en": "Compare an advert and a report, then argue for a realistic action with evidence."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.05",
+          "label": {
+            "en": "Compare the purpose and features of non-fiction, including how it persuades."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ri.12",
+          "label": {
+            "en": "Distinguish checkable information from opinions."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.06",
+          "label": {
+            "en": "Explain what quantifiers such as either, neither and both contribute."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.07",
+          "label": {
+            "en": "Explain how adverbs and adverbial phrases add time, manner or emphasis."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Rg.08",
+          "label": {
+            "en": "Identify adverbs in context."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.09",
+          "label": {
+            "en": "Choose a quantifier appropriate for the people or options discussed."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wg.10",
+          "label": {
+            "en": "Use adverbs and adverbial phrases for a clear purpose."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.08",
+          "label": {
+            "en": "Match language and text features to the purpose of a text."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.09",
+          "label": {
+            "en": "Write in several forms with an identified audience in mind."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wc.10",
+          "label": {
+            "en": "Adopt a clear viewpoint in a non-fiction text suited to its audience."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wp.03",
+          "label": {
+            "en": "Present a text in a layout appropriate for handwritten, print or on-screen reading."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "compare-a-report-and-advert",
+          "label": {
+            "en": "Compare a notice and a report"
+          },
+          "body": {
+            "en": "Repair table report\n\nOn Friday a volunteer checked twenty pencil cases at school. Twelve needed a zip repair, five needed a loose seam fixed and three worked without repair. The class collected the cases on one table beside the office. Some pupils said they would use another repair table because it saved them from replacing cases.\n\nBring a pencil case back to life!\n\nVisit the repair table this Friday in the courtyard, ten minutes before lunch. Either bring your pencil case or help sort spare fabric from the craft box. A volunteer will check both the zip and the seams. You may be able to use your case for longer. Ask your teacher whether there is room at the table.\n\nThe report tells what happened. The advert asks a reader to do something. The count of twenty can be checked in the club's record. 'Our most exciting Friday yet' would be a judgement. An advert may use an exciting phrase, but this does not make its claim checkable. Highlight the action and the practical information a new pupil would need."
+          }
+        },
+        {
+          "id": "control-the-strength-of-a-claim",
+          "label": {
+            "en": "Control emphasis and include all readers"
+          },
+          "body": {
+            "en": "Both means the two together. Either names one option or the other, as in either bring your case or help sort. Neither means not one and not the other. A repair note saying 'Neither the zip nor the seam is damaged' describes a case that does not need either repair. An adverb such as carefully gives manner. A phrase such as ten minutes before lunch gives time. Compare 'Volunteers check the zip' with 'Before lunch, volunteers carefully check the zip'. The additions make the message more specific, but too many additions can hide the important action.\n\nPersuasion does not require exaggerated claims. 'Every case will become perfect!' promises more than the report supports. 'A volunteer can help identify a repair, if we have the right materials' is a more credible claim. Plan two versions of the appeal: a short pupil poster and a respectful request for a school committee. Decide which details and tone fit each audience. Both versions can retain the same evidence without using the same headline."
+          }
+        },
+        {
+          "id": "draft-and-test-an-appeal",
+          "label": {
+            "en": "Draft, present and test a new appeal"
+          },
+          "body": {
+            "en": "The school path has one confusing sign near the hall. A class counted eighteen people passing it. Six stopped to ask which door led to the reading club. Take the viewpoint that a clearer sign would help. Model: 'Please approve one larger arrow sign at the path junction. Six of the eighteen people we watched in one lunchtime asked about the reading club entrance. We suggest testing a clearer sign for one week.' This proposal has a checkable observation, a limited claim and a useful action.\n\nFor a printed poster place the headline where a quick reader can see it. Supply the time, place and action once, in obvious locations. For a handwritten request use paragraphs and a polite ending. For an on-screen message, keep the same essential information even when the view is narrow. You can sketch a screen on paper. Draft both a pupil-facing announcement and a short request to the office for a different improvement. Ask a partner to read for five seconds and tell you the action. Revise when the call to action or evidence is missed."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "persuasive-choices-and-audience-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Advert or evidence?"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which claim is directly checkable from the repair table report?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Friday was perfect for everyone."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Volunteers checked twenty cases."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The table had the best atmosphere in town."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for something someone could count."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is the main purpose of 'Bring a pencil case back to life'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Describe a train journey."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Record every tool in the school."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Persuade pupils to visit or help."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the action the wording invites."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which term includes the zip and the seams together?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "both"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "either"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "neither"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "There are two things, and the volunteer checks them together."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which highlighted idea in 'Carefully loosen the thread' tells the manner?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "loosen"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Carefully"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "the thread"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask how someone should loosen it."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which line makes a supported proposal?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A giant flashing arrow will solve all confusion forever."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "More arrows are just brilliant."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Try a larger arrow for a week because six people asked about the entrance."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find a limited action tied to an observation."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which feature serves a busy pupil seeing a printed advert?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A visible headline with clear time and location."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A long discussion of an unrelated policy."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Three competing titles with different times."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Ask what a reader must find quickly."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which phrase tells when the repair table opens?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "carefully and politely"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "ten minutes before lunch"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "with a loose seam"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for the time in the notice."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Persuasive choices and audience. Claim: The problem we see. Evidence: What we counted. Action: What readers can do."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Persuasive choices and audience</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Claim</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">The problem we see</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Evidence</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">What we counted</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Action</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">What readers can do</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a line between the claims you can check and the opinions you cannot verify by counting in an advert you write about a class activity."
+        },
+        {
+          "en": "Draft two headlines for a lost-property collection, one suitable for a wall and a calmer version for the school office. Explain your audience choices."
+        },
+        {
+          "en": "Use either, neither and both in three accurate notices about two possible meeting rooms. Check that each set of conditions is possible."
+        },
+        {
+          "en": "Find each adverbial idea in your repair announcement. Label where, when or how. Remove one that does not make the meaning clearer."
+        },
+        {
+          "en": "A teacher says eight of twenty pupils missed a direction. Write a one-paragraph plan that uses the observation and avoids claiming everyone was confused."
+        },
+        {
+          "en": "Sketch a handwritten request and an on-screen version for the same classroom improvement. Compare how paragraph breaks and headings help in each."
+        },
+        {
+          "en": "Make a convincing advert for a safe, practical pupil-led project. Ask a partner to find the action, supporting evidence and audience. Revise one unclear line."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "book-groups-and-revision",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Book groups and revision"
+      },
+      "description": {
+        "en": "Read independently, discuss real preferences and revise a recommendation or short review."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ra.01",
+          "label": {
+            "en": "Read and share fiction, poems, playscripts and non-fiction for enjoyment."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ra.02",
+          "label": {
+            "en": "Link a personal response to characters, events or settings."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Ra.03",
+          "label": {
+            "en": "Explain preferences and share a reading recommendation."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLg.01",
+          "label": {
+            "en": "Carry out an assigned role in a small group."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLg.02",
+          "label": {
+            "en": "Respond respectfully to a different view with a view of your own."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLg.03",
+          "label": {
+            "en": "Add relevant questions or comments to extend a discussion."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLg.04",
+          "label": {
+            "en": "Take turns and connect your contribution with earlier ideas."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLs.01",
+          "label": {
+            "en": "Show understanding by listening, responding and asking useful questions."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wp.01",
+          "label": {
+            "en": "Write fluently and legibly while gradually increasing speed."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wp.04",
+          "label": {
+            "en": "Review your own and a peer’s writing for meaning, accuracy and content."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4Wp.05",
+          "label": {
+            "en": "Proofread and correct grammar, spelling and punctuation with suitable tools."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "follow-your-reading-interests",
+          "label": {
+            "en": "Choose a text and explain a response"
+          },
+          "body": {
+            "en": "Choose a fiction extract, a poem, a playscript or an information text from the earlier units or a teacher's reading collection. Read alone for five minutes, stopping at a natural break. Then continue as shared reading. If the text describes an anxious character, connect that feeling to a comparable situation without assuming the character's choices are identical to yours. Model: 'I felt unsure like Sara when an important event changed unexpectedly, but Sara's decision depended on a train timetable.' For a science explanation you might connect a detail about watering plants to a tray you saw at home.\n\nWrite down title, genre, one specific feature and a possible reader. Avoid recommending something only because it is long or short. Compare 'I liked it' with 'I would recommend the poem to a reader who likes quiet endings, because the last line leaves space to imagine the footprints.' You can prefer one form and still explain an interesting feature in another text."
+          }
+        },
+        {
+          "id": "chair-listen-and-build",
+          "label": {
+            "en": "Take turns and build on ideas"
+          },
+          "body": {
+            "en": "Make a group with a chair who invites turns, a reader who finds short extracts, a questioner who asks for evidence and a recorder who notes decisions. Change roles after each discussion. Model exchange: 'I think the time pressure makes the station story exciting,' says Bilal. Ana replies, 'I agree about time pressure, but I found the grandmother's needle image more memorable. How did the needle change your picture of the rain?' The reply names Bilal's point and introduces a relevant new one. It neither repeats his words without purpose nor attacks his preference.\n\nChoose one teacher-provided text to recommend to a younger reader and another to someone who enjoys a challenge. The chair should invite anyone who has not spoken. Ask a clarifying question if a claim seems broad, such as 'Which sentence gave you that impression?' Use a new question to extend the group's thinking rather than to change the subject. Each person concludes by giving the strongest reason they heard from a peer."
+          }
+        },
+        {
+          "id": "write-and-polish",
+          "label": {
+            "en": "Turn the discussion into a polished recommendation"
+          },
+          "body": {
+            "en": "A first draft reads: 'i think the clock story are good. there are a funny clock and the ending is it.' To revise for sense, replace the unclear ending: 'I recommend the clock story to readers who like impossible events in familiar places.' Now add specific evidence. To proofread, check capital letters, punctuation and agreement, such as 'The clock story is surprising.' When a suggested correction changes your meaning, reject it or use a better one. A spelling tool will sometimes accept the wrong word because that word exists. A pencil and a dictionary work offline; an on-screen spelling checker supplies a second possible check.\n\nWrite your corrected review by hand. Aim for three minutes of comfortable writing while keeping spaces and letters readable. Let a peer point to a sentence they can read easily and one place that needs work. Compare your effort with a later sample from the same task length; work towards fluent writing over time, without sacrificing legibility. Give the writer one piece of praise, one accuracy check and one question about content."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "book-groups-and-revision-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Reading group decisions"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which comment explains a genuine reading preference?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It is short, so all other books are worse."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The ending suits someone who likes humour because the two characters swap jobs."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The book is good because books are good."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for a specific example and a possible reader."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which reply respectfully extends a different view?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Your answer is wrong, so I will speak next."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, I heard words about a clock."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "I heard your point about worry. What clue showed that the character was worried?"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find a reply that links ideas and asks for evidence."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Who should invite a quiet group member to take a turn?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The chair."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The person checking spelling outside the group."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No one."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the role that manages participation."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which change primarily improves content rather than punctuation?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Write a capital I."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Add an example showing what made the scene exciting."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Change a missing full stop."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Content is about what the text says."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which edit corrects the agreement in 'The shelves is full'?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The shelves be full."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The shelf are full."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The shelves are full."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "There is more than one shelf."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which check helps when a tool accepts a different existing word by mistake?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Read the whole sentence for meaning and revisit your intended word."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Accept every suggested word."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Shorten the page so the word disappears."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A spelling tool does not know the precise intended meaning."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is one useful goal for copy practice?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Keep every line identical in size without revising words."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Improve fluency while keeping the letters and spaces legible."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Write as quickly as possible regardless of readability."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask whether the next reader can still read it easily."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Book groups and revision. Read: Choose and notice. Discuss: Link to a peer. Revise: Sense then accuracy."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Book groups and revision</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Read</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Choose and notice</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Discuss</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Link to a peer</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Revise</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Sense then accuracy</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Choose four possible reading samples from previous lessons, one per form. Read two today, suggest who might enjoy each and give a specific reason."
+        },
+        {
+          "en": "Compare a character's experience with a real experience of your own. Explain one similarity and one important difference supported by the story."
+        },
+        {
+          "en": "Prepare three useful questions for a book group. Bring one exact phrase from your text and indicate which question it might help answer."
+        },
+        {
+          "en": "Keep a record of your group role and two occasions when you linked your contribution to a peer's comment. Suggest a role you would try next."
+        },
+        {
+          "en": "Write a 60-to-90-word book recommendation. Keep one example, a possible reader and a reason based on the text, then seek feedback on clarity."
+        },
+        {
+          "en": "Proofread your review in two passes, one for sense and one for punctuation, grammar and spelling. Record two corrections and explain which problem each solved."
+        },
+        {
+          "en": "Copy your polished paragraph by hand at a comfortable pace. Ask a reader to circle two easy-to-read words and underline one part worth practising again."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "english",
+      "slug": "present-to-a-real-audience",
+      "position": 9,
+      "state": "published",
+      "label": {
+        "en": "Present to a real audience"
+      },
+      "description": {
+        "en": "Plan a spoken group presentation, listen actively and revise delivery using feedback."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLm.01",
+          "label": {
+            "en": "Speak accurately and extend a contribution when the context calls for detail."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLm.02",
+          "label": {
+            "en": "Sequence ideas so listeners can follow the explanation."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLm.03",
+          "label": {
+            "en": "Use precise vocabulary to clarify meaning."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLm.05",
+          "label": {
+            "en": "Adapt language and tone to the audience."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLp.04",
+          "label": {
+            "en": "Plan and deliver a shared presentation to an audience beyond the immediate group."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLr.01",
+          "label": {
+            "en": "Evaluate your own and others’ talk and choose an improvement."
+          }
+        },
+        {
+          "reference": "Cambridge Primary English 0058, Stage 4, 4SLr.02",
+          "label": {
+            "en": "Explain how spoken and non-spoken communication shape meaning in different contexts."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "plan-a-real-talk",
+          "label": {
+            "en": "Plan a three-part group talk"
+          },
+          "body": {
+            "en": "A group wants to explain the book exchange to a visiting class. It could begin: 'Today we will show how to exchange a book.' Then name what listeners need to do: 'Check that your book is in good condition, write its title on this slip, and place it on the matching shelf.' Close by telling a listener where to get help. For a parent group, the same speakers might add how books are sorted and why pupils sign a slip. Accurate language means giving real instructions and using the same term for each thing. Use exchange rather than put when the meaning is to give one book and choose another.\n\nMake note cards with headings rather than memorising a whole page. Agree on an introduction, two linked steps and a closing recap. Each speaker should have a clear role and a link to the next. Rehearse the handover. Put a picture of the shelf beside the relevant step instead of using a picture the listeners cannot connect to your talk."
+          }
+        },
+        {
+          "id": "speak-so-listeners-can-follow",
+          "label": {
+            "en": "Adapt delivery and look for understanding"
+          },
+          "body": {
+            "en": "Speak an instruction slowly enough for a visitor to follow. The same words might be shortened when classmates who already know the exchange need a reminder. Model: to a first-time visitor, say 'Find a shelf with the same symbol as the picture on the book slip.' To a familiar class, say 'Match the symbols as usual.' The shorter direction makes assumptions about what the audience knows. A gesture such as pointing at a matching symbol can support the spoken words. Pointing at several shelves without explanation could instead confuse a listener.\n\nHave a listener draw a three-step flow from the rehearsal. Ask them to say what they would do first. If a listener asks, 'Do I keep the slip?', answer with the applicable rule before adding another detail. Let another speaker repeat the key warning or quote the speaker's main point. Give the group two minutes to reorder a part whose meaning was hard to follow. Record the change and the evidence that led to it."
+          }
+        },
+        {
+          "id": "present-and-evaluate",
+          "label": {
+            "en": "Perform and use specific feedback"
+          },
+          "body": {
+            "en": "Present a short group demonstration for classmates beyond your group, visiting learners or staff arranged by the teacher. Use a plan everyone has rehearsed. Listeners each note one clear idea, one question and one non-verbal detail with its effect. A non-verbal detail might be a pause, an expression or a sign everyone can see. Eye contact is one possible technique; speakers may instead address the audience clearly using a visual cue, steady voice or agreed assistive method. Avoid judging a person's accent, movement style or confidence in place of judging communication.\n\nGive specific comments: 'When you pointed at the blue dot, I could match my slip to the correct shelf' is more useful than 'good voice'. Evaluate your own contribution in a short note: where you placed your ideas, which word or gesture made the plan clearer, and an improvement for the next talk. Rehearse the improved part once. A teacher will need to observe actual delivery, accuracy, sequencing, audience awareness, responsiveness and participation. Your written answer can record that evidence but cannot stand in for the live performance."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "present-to-a-real-audience-practice",
+          "type": "sequencing",
+          "title": {
+            "en": "Presentation planner"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Build a clear presentation opening, middle and ending."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Demonstrate the three book-exchange steps."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Recap the action and point to help."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Tell listeners what they will learn."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Begin with the purpose, then details."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Arrange a useful group handover."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Allow the next speaker to begin."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Finish your step clearly."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Introduce the next speaker’s focus."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "A good handover helps listeners follow a new section."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Order a response to a genuine listener question."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Listen and identify the actual question."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Answer the relevant rule or fact first."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Check that the explanation made sense."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Respond to the question before adding unrelated information."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Arrange three reminders for people who have never seen the exchange."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Show how to match it with the slip."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Remind the audience to seek help if a symbol is missing."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Introduce the shelf symbol."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Explain the new idea before a person uses it."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Rebuild a talk revision cycle."
+              },
+              "choices": [
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Rehearse again and check its effect."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Hear a specific piece of feedback."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Choose the detail to change."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "Use a comment before trying the change."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Put an example of useful visual support in order."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Choose the place in the talk that needs a diagram."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Point to the relevant symbol while explaining it."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ask listeners to use the symbol in a quick check."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "A diagram should be linked to the idea it explains."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Order the planning decisions for a wider audience."
+              },
+              "choices": [
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Choose words and examples suited to them."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Practise the adapted version with a test listener."
+                  }
+                },
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Find out what the audience already knows."
+                  }
+                }
+              ],
+              "answer": [
+                "choice-1",
+                "choice-2",
+                "choice-3"
+              ],
+              "hint": {
+                "en": "A talk is adapted once you know who will hear it."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Present to a real audience. Open: Name the purpose. Explain: Show the sequence. Reflect: Act on one comment."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 109\"><rect width=\"472\" height=\"109\" rx=\"12\" fill=\"#f1f6fb\"/><g font-family=\"Arial,sans-serif\" fill=\"#172a49\"><text x=\"236\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">Present to a real audience</text><rect x=\"16\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#deecfb\"/><text x=\"84\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Open</text><text x=\"84\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Name the purpose</text><rect x=\"168\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#fceacb\"/><text x=\"236\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Explain</text><text x=\"236\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Show the sequence</text><rect x=\"320\" y=\"39\" width=\"136\" height=\"55\" rx=\"10\" fill=\"#dbf0e3\"/><text x=\"388\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">Reflect</text><text x=\"388\" y=\"80\" text-anchor=\"middle\" font-size=\"11\">Act on one comment</text><path d=\"M153 66h14m-5-4 5 4-5 4m143-4h14m-5-4 5 4-5 4\" fill=\"none\" stroke=\"#284f73\" stroke-width=\"1.5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Design one note card for a young visitor and one for a teacher hearing about the same club. Explain how much detail each audience needs."
+        },
+        {
+          "en": "Give a short familiar instruction to a partner, using one precise noun and one useful gesture. Ask what each contributed to understanding."
+        },
+        {
+          "en": "Sketch a visual aid that supports a single step in a demonstration. Supply the one sentence you would say while showing it."
+        },
+        {
+          "en": "Choose a topic your group knows well. Plan an introduction, two linked parts, and a recap. Assign who's responsible for each transition."
+        },
+        {
+          "en": "Listen to another speaker and record a faithful recap and a genuine question. Decide whether the speaker answered your question before adding other details."
+        },
+        {
+          "en": "Compare two ways of showing the same message without words, then explain how the audience might interpret each in a classroom setting."
+        },
+        {
+          "en": "Give an organised group presentation. Ask the educator to note one strength in your actual performance and one action you can practise before speaking again."
+        }
+      ]
     }
   ]
 }

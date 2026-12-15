@@ -1,0 +1,30 @@
+# Grade 4 English curriculum coverage
+
+EMA uses the Cambridge Primary English 0058 first-language framework, Stage 4, version 2.1 (June 2025). The Stage 4 objective tables are on printed pages 39–47. All 106 published identifiers match the older local framework inventory and each has one primary unit below. Learner-facing objectives are paraphrased. The digital course, resources and exams are authored for local technical verification. Completion of a digital form does not record actual reading aloud, handwriting or spoken performance. [Official Cambridge programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/english/) · [Version 2.1 framework, printed p. 39](https://studylib.net/doc/28550210/0058-english-curriculum-framework#p39)
+
+| Unit | Primary Stage 4 codes | Authored evidence |
+|---|---|---|
+| 1. Reading between the lines | 4Ri.08, 4Ri.10, 4Ri.11, 4Ri.15, 4Wc.05 | An original mystery, text-backed inferences and predictions, and a planned alternative ending. |
+| 2. Words, sounds and spellings | 4Rw.01, 4Rw.02, 4Rw.03, 4Ww.01, 4Ww.02, 4Ww.03, 4Ww.04, 4Ww.05, 4Ww.06, 4Ww.07, 4Ww.08, 4Ww.09, 4Rv.02, 4Rv.04 | Sound–meaning decoding, stress contrasts, word families, plural and suffix experiments, dictionary lookup and a dated independent spelling log. |
+| 3. Voices and stage scenes | 4Rg.01, 4Rg.02, 4Rg.03, 4Rg.09, 4Rg.10, 4Wg.01, 4Wg.02, 4Wg.03, 4Wg.04, 4Wg.06, 4Wg.07, 4Wg.08, 4Wc.07, 4SLm.04, 4SLp.03 | Dialogue reading, clause-level editing, possessive punctuation, performance choices and an original playscript. Teacher observes a pair rehearsal and records gesture, meaning and vocal changes. |
+| 4. Explain how things work | 4Ri.04, 4Ri.06, 4Ri.07, 4Ri.13, 4Ri.14, 4Rv.01, 4Rs.01, 4Rs.03, 4Rs.04, 4Ws.01, 4Ws.02, 4Ws.03, 4Ws.04, 4Wv.01, 4Wp.02, 4Rg.04, 4Rg.05, 4Wg.05 | Contrasts an original recount and explanation, uses skimming/scanning, interprets connectors and tests transfer with notes, sequence building and a fresh independent explanation. |
+| 5. Stories, worlds and viewpoints | 4Ri.01, 4Ri.02, 4Ri.03, 4Ri.09, 4Ri.16, 4Ri.17, 4Ra.04, 4Wc.01, 4Wc.02, 4Wc.03, 4Wc.04, 4Wc.06 | Historical and fantasy openings, linked prose/poetry/drama examples, a character profile, fiction classification, inference prompts and two independent writing forms. |
+| 6. Poetry and word choices | 4Rs.02, 4Rv.03, 4Rv.05, 4Rv.06, 4Rv.07, 4Rv.08, 4Wv.02, 4Wv.03, 4Wv.04, 4Wv.05, 4Wv.06, 4SLp.01, 4SLp.02 | Original contrasting poems, an independent word bank, dictionary or thesaurus check, drafting and an educator-recorded read-aloud. A teacher supplies an authorised second cultural or historical poetry sample for wider independent reading evidence. |
+| 7. Persuasive choices and audience | 4Ri.05, 4Ri.12, 4Rg.06, 4Rg.07, 4Rg.08, 4Wg.09, 4Wg.10, 4Wc.08, 4Wc.09, 4Wc.10, 4Wp.03 | Checks a factual claim against an original report, describes advert purpose, practises quantifiers and adverbials and revises different formats for pupil and adult audiences. |
+| 8. Book groups and revision | 4Ra.01, 4Ra.02, 4Ra.03, 4SLg.01, 4SLg.02, 4SLg.03, 4SLg.04, 4SLs.01, 4Wp.01, 4Wp.04, 4Wp.05 | Independent and shared reading of multiple forms, learner preference, assigned discussion roles, evidence-based turns, peer critique, proofreading and dated educator-checked handwriting samples. |
+| 9. Present to a real audience | 4SLm.01, 4SLm.02, 4SLm.03, 4SLm.05, 4SLp.04, 4SLr.01, 4SLr.02 | Plans and rehearses a presentation, adapts language for a second audience, gathers actual educator and peer observations, and improves one authentic spoken or non-verbal communication choice. |
+
+## Assessment and educator evidence
+
+Nine units contain 27 topics, nine original illustrations, nine locally executable activities with 63 rounds, 63 worksheet definitions and 27 distinct unit assessment forms. The lessons require no external video or live API for core teaching. Dictionary work can use a paper reference, and reading aloud can use the printed text. Figures for generated PDFs, completed narration and registrations belong in the consolidated checkpoint after generation and classroom integration.
+
+Each cumulative paper contains 13 questions and 26 marks. Eight determinate marks assess word/grammar choices and reading distinctions. The remaining 18 marks assess evidence-supported reading, imagery or presentation, synthesis, creative writing and audience-aware non-fiction. Each extended item has a private criterion for every mark. The two papers use different stimuli and prompts, and all 110 private prompts are distinct after normalisation. Neither paper should be interpreted as direct assessment of live performance. Formal progression remains under the existing two-distinct-unit-assessments rule.
+
+| Evidence requiring an educator | Suggested evidence and judgement |
+|---|---|
+| Reading aloud and phonics | Listen to an unfamiliar passage. Record correct decoding, stress, phrasing, marked pauses and one justified change in pace or volume over repeated readings. |
+| Talk, interaction and active listening | Watch a discussion and short group presentation. Record accuracy, sequence, relevant questions, connected turns, audience fit and two effective spoken or visual choices. Accept supported communication methods. |
+| Writing and handwriting | Read a dated sample and its revision. Check cohesion, evidence, clarity, punctuation and accuracy. Observe legibility and fluent pace in equivalent tasks rather than using marks from typed answers as handwriting evidence. |
+| Wider literary experience | Use teacher-provided or rights-cleared poems from different periods and cultural contexts, with at least one contrasting playscript and a library classification task. Observe personal response and recommendations. The local lessons include original samples rather than copies of external anthology texts. |
+
+Private assessment definitions and marking criteria are stored in the ignored Grade 4 private directory. Native listening and publication approval remain separate from content authoring and technical checks.

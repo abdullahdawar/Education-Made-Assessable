@@ -775,6 +775,1944 @@
           "ps": "یو سوله ییز ټولګی بیان کړئ چې ماشومان پکې بېل نظرونه لري. څنګه ګورئ چې ځان خوندي ګڼي؟"
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 3,
+      "slug": "culture-and-communication",
+      "state": "published",
+      "label": {
+        "en": "Culture and communication",
+        "ps": "کلتور او اړیکې"
+      },
+      "description": {
+        "en": "Compare cultural practices, civic manners and ways of exchanging messages.",
+        "ps": "دودونه، د خلکو اداب او د خبرو لارې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Common etiquettes 1",
+          "label": {
+            "en": "Show civic sense in shared places.",
+            "ps": "په ګډو ځایونو کې د ښې ښاریزې رویې بېلګې ورکړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Citizenship, Common etiquettes 2",
+          "label": {
+            "en": "Practise respect, helping others, discipline and dignity of labour.",
+            "ps": "درناوی، مرسته، نظم او د کار عزت په عمل کې وښیئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Definition and components of Culture 1",
+          "label": {
+            "en": "Explain culture and name examples.",
+            "ps": "کلتور په بېلګو تشریح کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Definition and components of Culture 2",
+          "label": {
+            "en": "Recognise different cultures in Pakistan.",
+            "ps": "د پاکستان بېلابېل کلتورونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Definition and components of Culture 3",
+          "label": {
+            "en": "Explain interfaith harmony and describe different celebrations.",
+            "ps": "د بېلابېلو دینونو تر منځ د سولې مانا او د اخترونو بېلګې وښیئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Diversity in cultures of Pakistan 1",
+          "label": {
+            "en": "Show respect for differences across regions.",
+            "ps": "د بېلابېلو سیمو د توپیرونو درناوی وکړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, The way we live together 1",
+          "label": {
+            "en": "Explain nation and nationality.",
+            "ps": "ملت او تابعیت تشریح کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, The way we live together 2",
+          "label": {
+            "en": "Explain ways people value and serve Pakistan.",
+            "ps": "ووایئ چې خلک د پاکستان قدر او خدمت څنګه کوي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Communication 1",
+          "label": {
+            "en": "Explain how a message is shared.",
+            "ps": "ووایئ چې پیغام څنګه رسېږي."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Culture and Diversity, Communication 2",
+          "label": {
+            "en": "Compare forms of communication and their purposes.",
+            "ps": "د اړیکو لارې او موخې پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "culture-in-daily-life",
+          "label": {
+            "en": "Culture in daily life",
+            "ps": "په ورځني ژوند کې کلتور"
+          },
+          "body": {
+            "en": "A family's stories, speech, food, music, dress and celebrations give examples of culture. Not every Pakhtun family, Punjabi family, Sindhi family or Baloch family follows the same customs. Families can share practices across regions and adopt new ones. Compare two examples of food or music from your community. Say what you have observed, and ask what you still need to learn.",
+            "ps": "د کورنۍ کیسې، ژبه، خواړه، موسیقي، جامې او خوشحالۍ د کلتور بېلګې دي. د پښتنو، پنجابیانو، سندیانو او بلوڅو ټولې کورنۍ یو شان دودونه نه لري. ځینې دودونه له نورو سیمو سره ګډ وي او نوي دودونه هم راځي. د خپلې سیمې د خوړو یا موسیقۍ دوه بېلګې پرتله کړئ. څه چې مو لیدلي هغه ووایئ او د نورو خبرو پوښتنه وکړئ."
+          }
+        },
+        {
+          "id": "civic-respect",
+          "label": {
+            "en": "Civic respect and belonging",
+            "ps": "ښاریز درناوی او تړاو"
+          },
+          "body": {
+            "en": "A nation can bring people together through a shared identity, history and civic life. Nationality is a person's formal membership of a country. Pakistani families may celebrate Eid, Christmas, Diwali or other occasions in different ways. Interfaith harmony means that people of different beliefs live peacefully and respect one another. Civic sense means caring for shared places, taking turns, keeping the street clear and helping others without looking down on their work. Explain how keeping a street clean helps people you have never met.",
+            "ps": "ملت خلک په ګډ هویت، تاریخ او ښاریز ژوند سره راټولوي. تابعیت له یو هېواد سره رسمي تړاو دی. پاکستانۍ کورنۍ اختر، کرسمس، دیوالي یا نورې خوشحالۍ په بېلو ډولونو لمانځي. د دینونو تر منځ سوله دا ده چې خلک له بېلو عقیدو سره په امن کې ژوند وکړي او یو بل ته درناوی وکړي. ښاریز احساس دا دی چې ګډ ځای پاک وساتو، وار ته انتظار وباسو او د هر کار درناوی وکړو. ووایئ چې د کوڅې پاک ساتل هغو خلکو ته څنګه ګټه رسوي چې تاسې یې نه پېژنئ."
+          }
+        },
+        {
+          "id": "choose-a-message",
+          "label": {
+            "en": "Choose a way to communicate",
+            "ps": "د پیغام د رسولو لاره"
+          },
+          "body": {
+            "en": "Communication is sharing a message. A drawing can help people who do not read the same words. A conversation lets a person ask questions. A letter, email or postcard can be read again. Radio, television and internet services can reach many people, but only if they can receive and understand the message. A family needs to tell an older relative about a change of time. Choose between a call and a poster and explain your choice. Do not put a person's phone number on a public poster.",
+            "ps": "اړیکه د پیغام رسول دي. انځور له هغو خلکو سره مرسته کوي چې یوه ژبه نه لولي. په خبرو کې کس پوښتنه کولای شي. لیک، برېښنالیک او پوسټ کارډ بیا لوستل کېدای شي. راډیو، ټلویزیون او انټرنېټ ډېرو خلکو ته رسېږي، خو خلک باید پیغام ترلاسه او پرې پوه شي. یوه کورنۍ غواړي یو مشر د وخت له بدلون خبر کړي. ټیلیفون او اعلان پرتله کړئ. د چا شخصي شمېره په عام اعلان کې مه لیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "culture-and-communication-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Culture and message choices",
+            "ps": "کلتور او د پیغام لارې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "A visitor cannot read a signs-only notice. Which change helps?",
+                "ps": "مېلمه یوازې لیکلی اعلان نه شي لوستلای. څه مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Add a simple illustration",
+                    "ps": "ساده انځور ورزیات کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Use smaller print",
+                    "ps": "لیک وړوکی کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Hide the notice",
+                    "ps": "اعلان پټ کړئ"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think of another way to show the same message.",
+                "ps": "فکر وکړئ چې هماغه خبره په بله لاره څنګه څرګندېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which action respects a different festival?",
+                "ps": "کوم کار د بلې خوشحالۍ درناوی کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Guess that every family celebrates alike",
+                    "ps": "ګومان وکړئ چې ټول یو شان لمانځي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ask politely about one family’s practice",
+                    "ps": "په ادب د یوې کورنۍ د دود پوښتنه وکړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Laugh at an unfamiliar food",
+                    "ps": "پر نابلده خوراک وخاندئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Families can be different.",
+                "ps": "کورنۍ بېلېدای شي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What best shows civic sense at a bus stop?",
+                "ps": "د بس په تمځای کې ښه رویه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Block the path",
+                    "ps": "لاره بنده کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Push past others",
+                    "ps": "له نورو مخکې په ټېلو لاړ شئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Queue and clear the walking space",
+                    "ps": "په قطار کې ودرېږئ او لاره خلاصه کړئ"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "A bus stop is shared.",
+                "ps": "تمځای د ټولو دی."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A change must reach one person who can respond immediately. Choose.",
+                "ps": "بدلون یوه کس ته ورسوئ چې ژر ځواب ویلی شي. کومه لاره؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Call the person",
+                    "ps": "کس ته زنګ ووهئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Paint an unrelated picture",
+                    "ps": "بې اړخې انځور جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Leave an old postcard at school",
+                    "ps": "زوړ کارت په ښوونځي کې پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think about timing and who receives it.",
+                "ps": "د وخت او اخیستونکي خیال وساتئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What shows formal membership of a country?",
+                "ps": "له هېواد سره رسمي تړاو څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Preferred meal",
+                    "ps": "د خوښې خواړه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Nationality",
+                    "ps": "تابعیت"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Type of radio",
+                    "ps": "د راډیو ډول"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "A preference is personal.",
+                "ps": "خوښه شخصي وي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which action values dignity of labour?",
+                "ps": "کوم کار د کار عزت ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Ridicule the cleaner",
+                    "ps": "پر صفاکار وخاندئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ignore the person",
+                    "ps": "د کس پروا مه کوئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Thank the cleaner and put litter in its place",
+                    "ps": "مننه وکړئ او کثافات په سم ځای کې واچوئ"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Every useful job deserves respect.",
+                "ps": "هر ګټور کار د درناوي وړ دی."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "For a permanent invitation people may read again, choose.",
+                "ps": "خلک چې بلنه بیا ولولي، څه غوره کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A clear written card",
+                    "ps": "روښانه لیکلی کارډ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A private thought",
+                    "ps": "پټ فکر"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A loud noise without words",
+                    "ps": "بې خبرو غږ"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Choose a lasting message.",
+                "ps": "داسې پیغام وټاکئ چې پاتې شي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Two speech boxes exchange a message.",
+          "ps": "د خبرو دوه بکسونه پیغام سره بدلوي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M42 32H140V88H90L65 110V88H42zM260 32h96v56h-28v22l-28-22h-40z\" fill=\"#c7e9df\" stroke=\"#336c60\" stroke-width=\"4\"/><path d=\"M150 65h104m-76-12l-20 12 20 12m50-24l20 12-20 12\" fill=\"none\" stroke=\"#99562e\" stroke-width=\"5\"/><circle cx=\"72\" cy=\"58\" r=\"5\"/><circle cx=\"92\" cy=\"58\" r=\"5\"/><circle cx=\"112\" cy=\"58\" r=\"5\"/><path d=\"M280 53h53m-53 15h53\" stroke=\"#336c60\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Interview a family member about one custom and record two details without assuming all families share it.",
+          "ps": "له خپلوانو یو دود وپوښتئ او دوه خبرې یې ولیکئ، پر ټولو کورنیو یې مه تپئ."
+        },
+        {
+          "en": "Draw an inclusive festival display that lets several families describe their own practice.",
+          "ps": "داسې ننداره رسم کړئ چې بېلې کورنۍ خپل دود بیان کړي."
+        },
+        {
+          "en": "Observe a shared path and propose two ways to make it easier for others to use.",
+          "ps": "ګډه لاره وګورئ او د نورو د آسانتیا دوې لارې ولیکئ."
+        },
+        {
+          "en": "Write a short note thanking a person whose work helps your class.",
+          "ps": "د هغه کس لپاره د مننې لیک ولیکئ چې له ټولګي سره مرسته کوي."
+        },
+        {
+          "en": "Compare a call with a letter for sending a meeting change and justify your choice.",
+          "ps": "د وخت بدلون لپاره زنګ او لیک پرتله کړئ او دلیل ووایئ."
+        },
+        {
+          "en": "Use a drawing and a label to carry the same school message.",
+          "ps": "د ښوونځي یوه خبره په رسم او لیک دواړو وښیئ."
+        },
+        {
+          "en": "Explain two ways a child can serve a shared community while respecting different customs.",
+          "ps": "ووایئ چې ماشوم ټولنې ته په کومو دوو لارو خدمت او د دودونو درناوی کولای شي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 4,
+      "slug": "government-and-decisions",
+      "state": "published",
+      "label": {
+        "en": "Government and shared decisions",
+        "ps": "حکومت او ګډې پرېکړې"
+      },
+      "description": {
+        "en": "Government and shared decisions",
+        "ps": "حکومت او ګډې پرېکړې"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, State and Government, State and Government 1–2",
+          "label": {
+            "en": "Compare a state and its government",
+            "ps": "ریاست او حکومت پرتله کړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, State and Government, Constitution 1–2; rights and responsibilities 1",
+          "label": {
+            "en": "Explain the constitution and citizens’ responsibilities",
+            "ps": "اساسي قانون او د وګړو ذمه وارۍ بیان کړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, State and Government, Organs of Government 1–2",
+          "label": {
+            "en": "Distinguish three functions of government and compare laws with rules",
+            "ps": "د حکومت درې کارونه او قوانین له قاعدو سره پرتله کړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, State and Government, Formation of democratic government 1–4",
+          "label": {
+            "en": "Explain democracy, leadership, elections and manifestos",
+            "ps": "ولسواکي، مشري، ټاکنې او منشور بیان کړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Compare a state and its government",
+            "ps": "ریاست او حکومت پرتله کړئ"
+          },
+          "body": {
+            "en": "A state includes its people, territory and governing institutions. A government organises public decisions at a particular time. A change in leaders does not erase the state. Imagine two elections in one country, with different winners. Explain which part changed.",
+            "ps": "ریاست خلک، خاوره او د واک ادارې لري. حکومت په ټاکلي وخت کې عامې پرېکړې سمبالوي. د مشرانو په بدلون ریاست نه ختمېږي. په یوه هېواد کې دوه ټاکنې په فکر کې ونیسئ چې بېل کسان یې وګټي. ووایئ څه بدل شول."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Explain the constitution and citizens’ responsibilities",
+            "ps": "اساسي قانون او د وګړو ذمه وارۍ بیان کړئ"
+          },
+          "body": {
+            "en": "A constitution describes how government is organised and gives a framework for rights. Pakistan’s constitution provides for a parliamentary federal system. A classroom rule about returning books serves a local purpose. Citizens can respect others’ rights, follow laws and take part in public discussions. Compare that classroom rule with the purposes of a national constitution.",
+            "ps": "اساسي قانون ښيي چې حکومت څنګه جوړ دی او حقونه څنګه ساتل کېږي. د پاکستان اساسي قانون وفاقي پارلماني نظام بیانوي. د کتاب بېرته ورکولو قاعده یوازې ټولګي ته ده. وګړي د نورو حقونه ساتلای شي، پر قانون عمل کولای شي او په ګډو خبرو کې ګډون کولای شي."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Distinguish three functions of government and compare laws with rules",
+            "ps": "د حکومت درې کارونه او قوانین له قاعدو سره پرتله کړئ"
+          },
+          "body": {
+            "en": "The legislature makes laws. The executive carries them out. The judiciary interprets laws and decides cases. Imagine a law about safer roads. Match lawmaking, arranging road signs and deciding a disputed case to the three functions. Compare a school rule with a law that applies in the community.",
+            "ps": "مقننه قانون جوړوي. اجرائیه پرې عمل کوي. عدلیه قانون تشریح کوي او پر قضیو پرېکړه کوي. د خوندي سړک لپاره قانون په فکر کې ونیسئ. قانون جوړول، د سړک نښې لګول او د شخړې فیصله له دریو کارونو سره وتړئ."
+          }
+        },
+        {
+          "id": "topic-4",
+          "label": {
+            "en": "Explain democracy, leadership, elections and manifestos",
+            "ps": "ولسواکي، مشري، ټاکنې او منشور بیان کړئ"
+          },
+          "body": {
+            "en": "In a democracy people choose representatives and can ask them to explain decisions. General elections choose many representatives at one time. Political parties gather people around shared proposals and publish manifestos. Compare two fictional promises to improve a library. A good leader listens, explains reasons and reports progress. Which promise can voters check later?",
+            "ps": "په ولسواکۍ کې خلک استازي ټاکي او له هغوی د پرېکړې دلیل غوښتلای شي. په عامو ټاکنو کې ډېر استازي په یوه وخت ټاکل کېږي. ګوندونه ګډ وړاندیزونه په منشور کې خپروي. د کتابتون لپاره دوې خیالي ژمنې پرتله کړئ. ښه مشر غوږ نیسي، دلیل وایي او خلک له کاره خبروي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "government-and-decisions-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence workshop",
+            "ps": "د دلیل کارځای"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which can change after an election?",
+                "ps": "له ټاکنو وروسته څه بدلېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The people all vanish",
+                    "ps": "ټول خلک ورکېږي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The land vanishes",
+                    "ps": "خاوره ورکېږي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The government",
+                    "ps": "حکومت"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which sets the basic framework of Pakistan’s government?",
+                "ps": "د حکومت بنسټیزه لاره څه ټاکي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A playground rule",
+                    "ps": "د لوبغالي قاعده"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The constitution",
+                    "ps": "اساسي قانون"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A shop timetable",
+                    "ps": "د دوکان وخت"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Who decides a disputed case?",
+                "ps": "د شخړې فیصله څوک کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The judiciary",
+                    "ps": "عدلیه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The road crew",
+                    "ps": "د سړک کارکوونکي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A shopkeeper",
+                    "ps": "دوکاندار"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What records a party’s plans?",
+                "ps": "د ګوند پلانونه چېرته لیکل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A road map",
+                    "ps": "د سړک نقشه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "An exercise book",
+                    "ps": "کتابچه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A manifesto",
+                    "ps": "منشور"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which response best uses the facts from this unit?",
+                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Decide from the first guess",
+                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Compare details before deciding",
+                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Ignore all differences",
+                    "ps": "ټول توپیرونه پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What makes a pupil’s explanation clearer?",
+                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The longest possible sentence",
+                    "ps": "تر ټولو اوږده جمله"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A reason and a suitable example",
+                    "ps": "دلیل او سمه بېلګه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The same word repeated",
+                    "ps": "یوه کلمه بیا بیا ویل"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should you do when another explanation disagrees with yours?",
+                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Refuse to read it",
+                    "ps": "له لوستلو انکار وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ask which detail supports it",
+                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Repeat your answer more loudly",
+                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three cards joined along one line.",
+          "ps": "درې کارډونه پر یوه کرښه سره یو ځای دي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M70 112h260M88 38h55v54H88zm85 0h55v54h-55zm85 0h55v54h-55z\" fill=\"#ddcb9c\" stroke=\"#36594e\" stroke-width=\"3\"/><path d=\"M105 58h20m-20 14h20m65-14h20m-20 14h20m65-14h20m-20 14h20\" stroke=\"#36594e\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain with an example: Compare a state and its government.",
+          "ps": "په بېلګه کې تشریح کړئ: ریاست او حکومت پرتله کړئ۔"
+        },
+        {
+          "en": "Explain with an example: Explain the constitution and citizens’ responsibilities.",
+          "ps": "په بېلګه کې تشریح کړئ: اساسي قانون او د وګړو ذمه وارۍ بیان کړئ۔"
+        },
+        {
+          "en": "Explain with an example: Distinguish three functions of government and compare laws with rules.",
+          "ps": "په بېلګه کې تشریح کړئ: د حکومت درې کارونه او قوانین له قاعدو سره پرتله کړئ۔"
+        },
+        {
+          "en": "Explain with an example: Explain democracy, leadership, elections and manifestos.",
+          "ps": "په بېلګه کې تشریح کړئ: ولسواکي، مشري، ټاکنې او منشور بیان کړئ۔"
+        },
+        {
+          "en": "Explain which two ideas in this lesson work together and give a new example.",
+          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+        },
+        {
+          "en": "Draw three related details and add a short caption to each.",
+          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+        },
+        {
+          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
+          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 5,
+      "slug": "needs-goods-and-trade",
+      "state": "published",
+      "label": {
+        "en": "Needs, goods and trade",
+        "ps": "اړتیاوې، شیان او تجارت"
+      },
+      "description": {
+        "en": "Needs, goods and trade",
+        "ps": "اړتیاوې، شیان او تجارت"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Economics, The choices we make 1–2",
+          "label": {
+            "en": "Explain economic choices under a budget",
+            "ps": "په ټاکلو پیسو کې اقتصادي پرېکړې وښیئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Economics, Goods and services 1; consumers and producers 1–2",
+          "label": {
+            "en": "Connect goods, services, producers and consumers",
+            "ps": "شیان، خدمتونه، جوړوونکي او اخیستونکي سره وتړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Economics, Trade 1–2",
+          "label": {
+            "en": "Explain business, imports and exports",
+            "ps": "کاروبار، واردات او صادرات وښیئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Economics, Entrepreneurship 1; Evolution of money 1; Bank 1–2",
+          "label": {
+            "en": "Plan savings and explain business initiative and banking",
+            "ps": "سپما، کاروباري هڅه او بانک تشریح کړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Explain economic choices under a budget",
+            "ps": "په ټاکلو پیسو کې اقتصادي پرېکړې وښیئ"
+          },
+          "body": {
+            "en": "An economy includes how people make, share and use goods and services. Economics studies decisions about limited resources. A pupil has one hundred rupees and needs an exercise book and a snack. If both cannot be bought, compare the need, cost and what must be given up.",
+            "ps": "اقتصاد د شیانو او خدمتونو جوړولو، وېشلو او کارولو ته وایي. اقتصادي زده کړه د لږو وسایلو د کارولو پرېکړې څېړي. ماشوم سل روپۍ لري او کتابچه او خوراک غواړي. که دواړه نه شي اخیستلای، اړتیا، بیه او پرېښودل شوی شی پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Connect goods, services, producers and consumers",
+            "ps": "شیان، خدمتونه، جوړوونکي او اخیستونکي سره وتړئ"
+          },
+          "body": {
+            "en": "A loaf is a good that can be handled. Repairing an oven is a service. Bakers produce bread; families consume it. The baker depends on buyers and on the repair worker. If most prices rise over time and spending money stays the same, it buys less. Compare a basket before and after a rise in several prices.",
+            "ps": "ډوډۍ یو شی دی چې په لاس نیول کېږي. د تنور جوړول خدمت دی. نانوای ډوډۍ جوړوي او کورنۍ یې اخلي. نانوای اخیستونکو او ترمیم کوونکي ته اړتیا لري. که ډېرې بیې لوړې شي او پیسې هماغه وي، لږ شیان پرې اخلو."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Explain business, imports and exports",
+            "ps": "کاروبار، واردات او صادرات وښیئ"
+          },
+          "body": {
+            "en": "Trade is exchanging goods or services. A business organises work to offer goods or services. An export leaves a country for a buyer elsewhere; an import enters it from another country. Pakistan exports textile products and rice and imports some fuels and machinery. These are examples, not fixed rankings. Trace a bag of rice sold overseas and a machine bought from abroad.",
+            "ps": "تجارت د شیانو یا خدمتونو راکړه ورکړه ده. کاروبار د شیانو یا خدمتونو د وړاندې کولو لپاره کار برابروي. صادرات بل هېواد ته ځي او واردات له بل هېواده راځي. پاکستان ټوکر او وریجې بهر پلوري او ځینې تېل او ماشینونه راوړي. د وریجو او ماشین بېلګې تعقیب کړئ."
+          }
+        },
+        {
+          "id": "topic-4",
+          "label": {
+            "en": "Plan savings and explain business initiative and banking",
+            "ps": "سپما، کاروباري هڅه او بانک تشریح کړئ"
+          },
+          "body": {
+            "en": "An entrepreneur starts or improves a venture. One person may repair bags for income; a social venture may organise low-cost repairs to reduce waste. A bank can hold deposits and transfer money. A pupil saves twenty rupees each week for four weeks and compares the eighty rupees saved with the price of a book.",
+            "ps": "کاروباري کس نوی کار پیلوي یا پخوانی ښه کوي. یو کس د ګټې لپاره بکسونه جوړوي او بله ډله د کثافاتو د کمولو لپاره ارزانه ترمیم کوي. بانک پیسې ساتي او لېږلای یې شي. ماشوم څلور اوونۍ هره اوونۍ شل روپۍ سپموي او اتیا روپۍ د کتاب له بیې سره پرتله کوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "needs-goods-and-trade-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence workshop",
+            "ps": "د دلیل کارځای"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which is a resource the pupil must manage?",
+                "ps": "ماشوم کومه وسیله سنبالوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Next year’s weather",
+                    "ps": "د بل کال هوا"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The moon",
+                    "ps": "سپوږمۍ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Available money",
+                    "ps": "شته پیسې"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which is a service?",
+                "ps": "کوم یو خدمت دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A bag of flour",
+                    "ps": "د اوړو کڅوړه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Repairing an oven",
+                    "ps": "د تنور جوړول"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A loaf",
+                    "ps": "ډوډۍ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is an import for Pakistan?",
+                "ps": "د پاکستان لپاره کوم یو واردات دي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A machine arriving from abroad",
+                    "ps": "له بهر راغلی ماشین"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Rice sent abroad",
+                    "ps": "بهر ته تللې وریجې"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Rice sold next door",
+                    "ps": "ګاونډ کې پلورل شوې وریجې"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a banking service?",
+                "ps": "کوم یو د بانک خدمت دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Baking bread",
+                    "ps": "ډوډۍ پخول"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Painting walls",
+                    "ps": "دېوال رنګول"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Keeping deposits",
+                    "ps": "د پیسو ساتل"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which response best uses the facts from this unit?",
+                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Decide from the first guess",
+                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Compare details before deciding",
+                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Ignore all differences",
+                    "ps": "ټول توپیرونه پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What makes a pupil’s explanation clearer?",
+                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The longest possible sentence",
+                    "ps": "تر ټولو اوږده جمله"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A reason and a suitable example",
+                    "ps": "دلیل او سمه بېلګه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The same word repeated",
+                    "ps": "یوه کلمه بیا بیا ویل"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should you do when another explanation disagrees with yours?",
+                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Refuse to read it",
+                    "ps": "له لوستلو انکار وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ask which detail supports it",
+                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Repeat your answer more loudly",
+                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three cards joined along one line.",
+          "ps": "درې کارډونه پر یوه کرښه سره یو ځای دي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M70 112h260M88 38h55v54H88zm85 0h55v54h-55zm85 0h55v54h-55z\" fill=\"#b8d9d0\" stroke=\"#36594e\" stroke-width=\"3\"/><path d=\"M105 58h20m-20 14h20m65-14h20m-20 14h20m65-14h20m-20 14h20\" stroke=\"#36594e\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain with an example: Explain economic choices under a budget.",
+          "ps": "په بېلګه کې تشریح کړئ: په ټاکلو پیسو کې اقتصادي پرېکړې وښیئ۔"
+        },
+        {
+          "en": "Explain with an example: Connect goods, services, producers and consumers.",
+          "ps": "په بېلګه کې تشریح کړئ: شیان، خدمتونه، جوړوونکي او اخیستونکي سره وتړئ۔"
+        },
+        {
+          "en": "Explain with an example: Explain business, imports and exports.",
+          "ps": "په بېلګه کې تشریح کړئ: کاروبار، واردات او صادرات وښیئ۔"
+        },
+        {
+          "en": "Explain with an example: Plan savings and explain business initiative and banking.",
+          "ps": "په بېلګه کې تشریح کړئ: سپما، کاروباري هڅه او بانک تشریح کړئ۔"
+        },
+        {
+          "en": "Explain which two ideas in this lesson work together and give a new example.",
+          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+        },
+        {
+          "en": "Draw three related details and add a short caption to each.",
+          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+        },
+        {
+          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
+          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 6,
+      "slug": "early-civilisations",
+      "state": "published",
+      "label": {
+        "en": "Rivers and early civilisations",
+        "ps": "سیندونه او پخواني تمدنونه"
+      },
+      "description": {
+        "en": "Rivers and early civilisations",
+        "ps": "سیندونه او پخواني تمدنونه"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Beginning of civilization 1–2",
+          "label": {
+            "en": "Use evidence to explain history and early settlement",
+            "ps": "د تاریخ او پخوانیو مېنو دلیلونه وکاروئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Beginning of civilization 3",
+          "label": {
+            "en": "Locate river civilisations and compare approximate dates",
+            "ps": "د سیندونو تمدنونه او اټکلي وختونه پرتله کړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Beginning of civilization 4",
+          "label": {
+            "en": "Compare city life and changes in ancient societies",
+            "ps": "د لرغونو ښارونو ژوند او بدلون پرتله کړئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Use evidence to explain history and early settlement",
+            "ps": "د تاریخ او پخوانیو مېنو دلیلونه وکاروئ"
+          },
+          "body": {
+            "en": "History studies the past using evidence. Early settlements often formed near water, farmland and routes. An excavated pot can show what people made or traded. It cannot tell us by itself who ruled. Compare the evidence offered by a pot, a drain and a written account.",
+            "ps": "تاریخ د دلیلونو په مرسته تېر وخت څېړي. پخوانۍ مېنې اوبو، کروندې او لارو ته نږدې جوړېدې. موندل شوی لوښی د جوړولو یا تجارت نښه کېدای شي، خو یوازې دا نه ښيي چې واکمن څوک و. لوښی، ویاله او لیکلی خبر پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Locate river civilisations and compare approximate dates",
+            "ps": "د سیندونو تمدنونه او اټکلي وختونه پرتله کړئ"
+          },
+          "body": {
+            "en": "Mesopotamia developed between the Tigris and Euphrates. Ancient Egypt developed along the Nile, with a united kingdom around 3100 BCE. The mature Indus civilisation, around 2600 to 1900 BCE, stretched across the Indus plain and beyond. On an atlas trace the rivers separately and mark the modern region beside each. The dates describe different milestones and several civilisations overlapped.",
+            "ps": "بین النهرین د دجلې او فرات تر منځ و. لرغونی مصر د نیل پر غاړه جوړ شو او شاوخوا درې زره سل کاله له میلاد وړاندې یو موټی سلطنت شو. د سند تمدن د میلاد نه شاوخوا دوه زره شپږ سوه تر نولس سوه کاله وړاندې د سند په میدان او نورو سیمو کې و. هر سیند په اطلس کې پیدا کړئ. وختونه د بېلو پېښو دي او ځینې سره یو وخت وو."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Compare city life and changes in ancient societies",
+            "ps": "د لرغونو ښارونو ژوند او بدلون پرتله کړئ"
+          },
+          "body": {
+            "en": "Irrigation helped Mesopotamian farmers. The Nile's floodplain supported agriculture. Planned streets and drains are evidence of urban organisation at Indus sites such as Mohenjo-daro. Cities changed for many reasons. Shifts in rivers, trade, political control or rainfall could affect different regions in different ways. Compare one shared advantage of river valleys and one feature special to a named site.",
+            "ps": "اوبولګونې د بین النهرین بزګرانو سره مرسته کوله. د نیل هواره ځمکه د کر لپاره ښه وه. په موهنجو دړو کې منظمې کوڅې او ویالې د ښار د سمبالښت نښې دي. ښارونه په بېلو سببونو بدلېدل. سیند، تجارت، واک او باران پر بېلو سیمو بېل اثر لرلای شي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "early-civilisations-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence workshop",
+            "ps": "د دلیل کارځای"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which object can be direct evidence of earlier craft?",
+                "ps": "کوم شی د پخواني کسب نښه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A new plastic toy",
+                    "ps": "نوې پلاستیکي لوبه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Today’s bus timetable",
+                    "ps": "د نن بس وخت"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "An excavated pot",
+                    "ps": "موندل شوی لوښی"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which river is associated with ancient Egypt?",
+                "ps": "له لرغوني مصر سره کوم سیند تړلی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The Euphrates",
+                    "ps": "فرات"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The Nile",
+                    "ps": "نیل"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The Indus",
+                    "ps": "سند"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does a system of drains help us infer?",
+                "ps": "د ویالو له نظامه څه معلومېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Some streets and water routes were planned",
+                    "ps": "کوڅې او لارې په پلان جوړې وې"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Everyone had one job",
+                    "ps": "ټولو یو کار درلود"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "There was no water",
+                    "ps": "هلته اوبه نه وې"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which response best uses the facts from this unit?",
+                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Decide from the first guess",
+                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Compare details before deciding",
+                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Ignore all differences",
+                    "ps": "ټول توپیرونه پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What makes a pupil’s explanation clearer?",
+                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The longest possible sentence",
+                    "ps": "تر ټولو اوږده جمله"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A reason and a suitable example",
+                    "ps": "دلیل او سمه بېلګه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The same word repeated",
+                    "ps": "یوه کلمه بیا بیا ویل"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should you do when another explanation disagrees with yours?",
+                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Refuse to read it",
+                    "ps": "له لوستلو انکار وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ask which detail supports it",
+                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Repeat your answer more loudly",
+                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What will help a partner check your conclusion?",
+                "ps": "ملګری ستاسې پایله څنګه کتلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Leave out the details",
+                    "ps": "خبرې مه ښیئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Show where the details came from",
+                    "ps": "وښیئ چې خبرې له کومه راغلې"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Copy only the title",
+                    "ps": "یوازې سرلیک ولیکئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three cards joined along one line.",
+          "ps": "درې کارډونه پر یوه کرښه سره یو ځای دي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M70 112h260M88 38h55v54H88zm85 0h55v54h-55zm85 0h55v54h-55z\" fill=\"#c6a883\" stroke=\"#36594e\" stroke-width=\"3\"/><path d=\"M105 58h20m-20 14h20m65-14h20m-20 14h20m65-14h20m-20 14h20\" stroke=\"#36594e\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain with an example: Use evidence to explain history and early settlement.",
+          "ps": "په بېلګه کې تشریح کړئ: د تاریخ او پخوانیو مېنو دلیلونه وکاروئ۔"
+        },
+        {
+          "en": "Explain with an example: Locate river civilisations and compare approximate dates.",
+          "ps": "په بېلګه کې تشریح کړئ: د سیندونو تمدنونه او اټکلي وختونه پرتله کړئ۔"
+        },
+        {
+          "en": "Explain with an example: Compare city life and changes in ancient societies.",
+          "ps": "په بېلګه کې تشریح کړئ: د لرغونو ښارونو ژوند او بدلون پرتله کړئ۔"
+        },
+        {
+          "en": "Explain which two ideas in this lesson work together and give a new example.",
+          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+        },
+        {
+          "en": "Draw three related details and add a short caption to each.",
+          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+        },
+        {
+          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
+          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+        },
+        {
+          "en": "Write a short message explaining one example to a younger pupil.",
+          "ps": "یو کوچني زده کوونکي ته په لنډ پیغام کې یوه بېلګه بیان کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 7,
+      "slug": "maps-and-environments",
+      "state": "published",
+      "label": {
+        "en": "Maps and environments",
+        "ps": "نقشې او چاپېریال"
+      },
+      "description": {
+        "en": "Maps and environments",
+        "ps": "نقشې او چاپېریال"
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Globe and map skills 1, 3–4",
+          "label": {
+            "en": "Use map features, cardinal directions and BOLTS",
+            "ps": "د نقشې نښې، جهتونه او BOLTS وکاروئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Globe and map skills 2; Major Land Forms 1",
+          "label": {
+            "en": "Locate continents and oceans and compare landforms",
+            "ps": "وچې، سمندرونه او د ځمکې بڼې پرتله کړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Interaction between land and people 1–4",
+          "label": {
+            "en": "Connect environment, occupations and food security",
+            "ps": "چاپېریال، روزګار او د خوراک خوندیتوب سره وتړئ"
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Weather and Climate 1–3",
+          "label": {
+            "en": "Distinguish weather and climate and explain influences",
+            "ps": "هوا او اقلیم جلا کړئ او لاملونه وښیئ"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "topic-1",
+          "label": {
+            "en": "Use map features, cardinal directions and BOLTS",
+            "ps": "د نقشې نښې، جهتونه او BOLTS وکاروئ"
+          },
+          "body": {
+            "en": "A globe is a model of the round Earth. A map shows an area on a flat surface. Start with BOLTS: border, orientation, legend, title and scale. The title identifies the area. A north arrow fixes orientation. The scale compares a map length with distance on the ground. Draw a map of a fictional school with all five features. Explain the route east from a gate.",
+            "ps": "کره د ګردې ځمکې بېلګه ده. نقشه سیمه پر هواره پاڼه ښيي. په نقشه کې چوکاټ، جهت، د نښو مانا، نوم او پیمانه وګورئ. نوم سیمه ښيي، د شمال غشی جهت ښيي او پیمانه د کاغذ او اصلي لارې اوږدوالی پرتله کوي. د خیالي ښوونځي نقشه جوړه کړئ او له دروازې ختیځ ته لار بیان کړئ."
+          }
+        },
+        {
+          "id": "topic-2",
+          "label": {
+            "en": "Locate continents and oceans and compare landforms",
+            "ps": "وچې، سمندرونه او د ځمکې بڼې پرتله کړئ"
+          },
+          "body": {
+            "en": "Locate Asia, Africa, Europe, North America, South America, Antarctica and Australia on a classroom globe. Locate the Pacific, Atlantic, Indian, Arctic and Southern oceans. On an approved atlas of Pakistan, compare high mountains in the north, the Indus plains, the Balochistan plateau, the Thar desert and the Arabian Sea coast. Use the atlas legend rather than guessing height from a colour.",
+            "ps": "پر کره آسیا، افریقا، اروپا، شمالي امریکا، جنوبي امریکا، انټارکټیکا او استرالیا ومومئ. آرام، اطلس، هند، شمالي یخ او جنوبي سمندرونه پیدا کړئ. د پاکستان په منظور شوي اطلس کې شمالي غرونه، د سند میدان، د بلوچستان لوړه سیمه، د تهر دښته او د عرب سمندر ساحل پرتله کړئ. له رنګه لوړوالی مه اټکلوئ؛ د نښو مانا وګورئ."
+          }
+        },
+        {
+          "id": "topic-3",
+          "label": {
+            "en": "Connect environment, occupations and food security",
+            "ps": "چاپېریال، روزګار او د خوراک خوندیتوب سره وتړئ"
+          },
+          "body": {
+            "en": "Farms use land and water. Mines extract materials, while factories make products. Dams can store water but also change river flow and affect communities. Clearing trees may create space for fields but can increase erosion. Food security means people can reliably obtain enough suitable food. Compare what happens when a flood cuts a road and when stored grain reaches a market by another route.",
+            "ps": "کروندې ځمکه او اوبه کاروي. کانونه مواد راباسي او کارخانې توکي جوړوي. بند اوبه ساتي، خو د سیند بهیر بدلوي او پر خلکو اثر کوي. د ونو پرېکول کر ته ځای جوړوي خو خاوره وړل زیاتولای شي. د خوراک خوندیتوب دا دی چې خلک تل کافي مناسب خوراک موندلای شي. د سیلاب له امله تړلې لاره له بدیلې لارې پرتله کړئ."
+          }
+        },
+        {
+          "id": "topic-4",
+          "label": {
+            "en": "Distinguish weather and climate and explain influences",
+            "ps": "هوا او اقلیم جلا کړئ او لاملونه وښیئ"
+          },
+          "body": {
+            "en": "Weather describes day-to-day conditions, such as temperature, rain and wind. Climate describes typical conditions across many years. Higher elevations often have lower temperatures. Distance from the coast and seasonal winds can influence rainfall and temperature. Compare two places with a stated height and distance from the sea. One rainy school day cannot establish the climate.",
+            "ps": "هوا د ورځې حالت دی لکه تودوخه، باران او باد. اقلیم د ډېرو کلونو عادي حالت ښيي. لوړ ځایونه ډېر وخت یخ وي. له ساحله واټن او موسمي بادونه پر باران او تودوخې اثر لري. دوه ځایونه د لوړوالي او له ساحله د واټن له مخې پرتله کړئ. د یوې باراني ورځې له مخې اقلیم مه ټاکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "maps-and-environments-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence workshop",
+            "ps": "د دلیل کارځای"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which feature explains a map symbol?",
+                "ps": "د نقشې نښه څه تشریح کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A title only",
+                    "ps": "یوازې نوم"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A compass needle alone",
+                    "ps": "یوازې د قطب نما ستنه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A legend",
+                    "ps": "د نښو لړ"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which landform is a broad area of relatively level ground?",
+                "ps": "کومه ځمکه له ډېره هواره وي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A sea trench",
+                    "ps": "د سمندر ژوره کنده"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A plain",
+                    "ps": "میدان"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A mountain summit",
+                    "ps": "د غره څوکه"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What can a blocked road affect?",
+                "ps": "تړلې لاره پر څه اثر کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Food reaching a market",
+                    "ps": "بازار ته د خوراک رسېدل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The direction of north",
+                    "ps": "د شمال جهت"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The number of continents",
+                    "ps": "د وچو شمېر"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What describes typical conditions over many years?",
+                "ps": "د ډېرو کلونو عادي حالت څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "This morning’s weather",
+                    "ps": "د نن سهار هوا"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The current wind gust",
+                    "ps": "د اوس باد"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Climate",
+                    "ps": "اقلیم"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Use a detail from the example.",
+                "ps": "د بېلګې یوه خبره وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which response best uses the facts from this unit?",
+                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Decide from the first guess",
+                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Compare details before deciding",
+                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Ignore all differences",
+                    "ps": "ټول توپیرونه پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What makes a pupil’s explanation clearer?",
+                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The longest possible sentence",
+                    "ps": "تر ټولو اوږده جمله"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A reason and a suitable example",
+                    "ps": "دلیل او سمه بېلګه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "The same word repeated",
+                    "ps": "یوه کلمه بیا بیا ویل"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should you do when another explanation disagrees with yours?",
+                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Refuse to read it",
+                    "ps": "له لوستلو انکار وکړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ask which detail supports it",
+                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Repeat your answer more loudly",
+                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Look for a checkable reason.",
+                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Three cards joined along one line.",
+          "ps": "درې کارډونه پر یوه کرښه سره یو ځای دي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M70 112h260M88 38h55v54H88zm85 0h55v54h-55zm85 0h55v54h-55z\" fill=\"#b6d8de\" stroke=\"#36594e\" stroke-width=\"3\"/><path d=\"M105 58h20m-20 14h20m65-14h20m-20 14h20m65-14h20m-20 14h20\" stroke=\"#36594e\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain with an example: Use map features, cardinal directions and BOLTS.",
+          "ps": "په بېلګه کې تشریح کړئ: د نقشې نښې، جهتونه او BOLTS وکاروئ۔"
+        },
+        {
+          "en": "Explain with an example: Locate continents and oceans and compare landforms.",
+          "ps": "په بېلګه کې تشریح کړئ: وچې، سمندرونه او د ځمکې بڼې پرتله کړئ۔"
+        },
+        {
+          "en": "Explain with an example: Connect environment, occupations and food security.",
+          "ps": "په بېلګه کې تشریح کړئ: چاپېریال، روزګار او د خوراک خوندیتوب سره وتړئ۔"
+        },
+        {
+          "en": "Explain with an example: Distinguish weather and climate and explain influences.",
+          "ps": "په بېلګه کې تشریح کړئ: هوا او اقلیم جلا کړئ او لاملونه وښیئ۔"
+        },
+        {
+          "en": "Explain which two ideas in this lesson work together and give a new example.",
+          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+        },
+        {
+          "en": "Draw three related details and add a short caption to each.",
+          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+        },
+        {
+          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
+          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+        }
+      ]
     }
   ]
 }
