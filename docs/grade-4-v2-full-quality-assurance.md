@@ -21,11 +21,14 @@ All integration runs target the disposable `grade4-accelerated-qa` profile. Port
 
 | Executed check | Observed result |
 | --- | --- |
-| `python3 curriculum/tools/build-grade-2-review.py --grade 4 --output output/local/grade4-accelerated-qa --preserve-generated …` | Incremental full build and duplicate-prompt gate passed for 45 units and 624 PDFs. |
-| `python3 curriculum/tools/audit-grade4-offline-resources.py output/local/grade4-accelerated-qa --output …` | Verified 45 offline inventories with SVG/PDF checks, resource and lesson hashes. |
-| Go `content import` against the disposable socket | Accepted 45 units, 135 private unit forms and 10 private examination definitions. |
+| `python3 curriculum/tools/build-grade-2-review.py --grade 4 --output output/local/grade4-accelerated-qa --preserve-generated …` | Incremental full build and duplicate-prompt gate passed for 46 units and 632 PDFs. |
+| `python3 curriculum/tools/audit-grade4-offline-resources.py output/local/grade4-accelerated-qa --output …` | Verified 46 offline inventories with SVG/PDF checks, resource and lesson hashes. |
+| Go `content import` against the disposable socket | Accepted 46 units, 138 private unit forms and 10 private examination definitions. |
 | `EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-mathematics.mjs mathematics` | Nine transitions, both cumulative papers, assessment privacy and 70 rounds at each of 390, 768 and 1440 px passed. |
-| PDFKit `extract` verification | Visually sampled Pashto fractions and light notes, English spelling notes and Urdu listening notes. |
+| `EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-english.mjs` | Both cumulative forms, eight progression transitions, and all 63 rounds at each viewport passed. |
+| `EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 node frontend/tests/browser/grade3-mathematics.mjs science` | Both cumulative forms, nine progression transitions and all 70 rounds at each viewport passed. Supervised lab work remains educator evidence. |
+| Provincial and Computing browser suites | The authored Pakistan Studies, Urdu, Islamiyat and Computing units passed their progression and activity checks. The Pakistan Studies and Urdu interim exams passed structural import and browser submission checks. |
+| PDFKit `extract` verification | Visually sampled Pashto fractions and light notes, English spelling notes and Urdu listening and dictation notes. |
 | Backend `go test ./...` and `go vet ./...` | Passed. |
 | Frontend `npm test && npm run lint && npm run build` | Passed. |
 | Read-only curriculum API regression | Earlier profiles returned 63 Grade 1, 60 Grade 2, 65 Grade 3 and nine established Grade 4 units. |

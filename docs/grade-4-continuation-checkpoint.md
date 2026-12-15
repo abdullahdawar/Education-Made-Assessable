@@ -21,7 +21,7 @@ Grade 4 uses the separate `grade4-review` development profile with its own MySQL
 
 ## Curriculum state
 
-The accelerated branch recovered the Mathematics, English and Science courses and both private examinations for each. It also adds civic, Urdu, Islamiyat and Computing work, with interim review exams in Urdu and Pakistan Studies. The [completion report](grade-4-v2-completion-report.md) and [inventory](grade-4-content-inventory.json) distinguish this from full Grade 4 acceptance.
+The accelerated branch recovered and technically accepted Mathematics, English and Science, including both private examinations for each. Other courses remain partially aligned. It also adds civic, Urdu, Islamiyat and Computing work, with interim review exams in Urdu and Pakistan Studies. The [completion report](grade-4-v2-completion-report.md) and [inventory](grade-4-content-inventory.json) distinguish this from full Grade 4 acceptance.
 
 Use the [accelerated review classroom](http://127.0.0.1:5398/grades/4) for the new units. Its API is on 8398 and its dedicated disposable profile is `grade4-accelerated-qa`. The established 5198/8198 review stays on the nine-unit checkpoint to preserve its current narration and learner state. The new QA profile uses its own database, private import and PDF directory. Use the QA profile for browser progression checks or assessment submissions during development.
 
@@ -32,16 +32,18 @@ Outstanding work includes the remaining Urdu and Pakistan Studies outcomes, auth
 Set `EMA_PLAYWRIGHT_ROOT` to the local Playwright tooling directory and `EMA_CHROME_PATH` to the local Chrome executable. Set `EMA_NARRATION_LAB` to the independent existing Narration Lab.
 
 ```sh
-# Start only if the Grade 4 classroom is stopped.
-bash scripts/grade4-review.sh start
-python3 curriculum/tools/build-grade-2-review.py --grade 4 --preserve-generated \
+qa="$PWD/output/local/grade4-accelerated-qa"
+python3 curriculum/tools/build-grade-2-review.py --grade 4 --output "$qa" --preserve-generated \
   --playwright "$EMA_PLAYWRIGHT_ROOT" --chrome "$EMA_CHROME_PATH"
-bash scripts/grade4-review.sh import
-EMA_BROWSER_GRADE=4 EMA_BROWSER_URL=http://127.0.0.1:5198 \
-  node frontend/tests/browser/grade3-mathematics.mjs
+python3 curriculum/tools/audit-grade4-offline-resources.py "$qa" --output "$qa/offline-inventory.json"
+# Run only if the disposable QA profile is stopped.
+EMA_DEV_PROFILE=grade4-accelerated-qa EMA_BUNDLE="$qa/import.json" EMA_ASSETS="$qa" \
+  EMA_WEB_PORT=5398 EMA_API_PORT=8398 bash scripts/dev.sh start
+EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 EMA_BROWSER_URL=http://127.0.0.1:5398 \
+  node frontend/tests/browser/grade3-mathematics.mjs mathematics
 ```
 
-For changes to an existing unit use `--reprint UNIT_SLUG` for that unit only. Check the current narration worker and lock before resuming. Each renderer saves source-matched completed jobs. The Peshawari Pashto worker caches completed segments and registers finished eligible tracks. The English wrapper validates and imports a complete snapshot. During rendering, use its `import` mode to register the latest finished tracks. The local continuation processes rescan the latest bundle after the active locks clear, reusing valid tracks and saved segments.
+If QA is already running, import the new bundle using its own socket and CLI. Check that both QA ports and the saved QA socket are inactive before moving a stale runtime lock aside. For changes to an existing unit use `--reprint UNIT_SLUG` for that unit only. Check the current narration worker and lock before resuming. The accelerated English batch uses the disposable QA asset directory, an immutable copy of the import and a separate manifest. Its progress is under that directory. Each renderer saves source-matched completed jobs. The Peshawari Pashto worker caches completed segments and registers finished eligible tracks. The English wrapper validates and imports a complete snapshot. During rendering, use its `import` mode to register the latest finished tracks. The local continuation processes rescan the latest bundle after the active locks clear, reusing valid tracks and saved segments.
 
 ```sh
 EMA_ENGLISH_REVIEW_GRADE=4 bash narration/grade3-english-review.sh generate

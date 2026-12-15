@@ -24,3 +24,7 @@ The federal NNCP 2026 schedule covers Islamabad Capital Territory and federal in
 4. Define educator, language and assessment review evidence as each subject is mapped. Use existing progression and protected private assessments. Preserve all narration holds and continue Grade 1–3 review on their established worktrees.
 
 The [coverage matrix](grade-4-curriculum-coverage-matrix.md) records objective references and authored evidence. The [checkpoint](grade-4-continuation-checkpoint.md) records the live classroom and the remaining development.
+
+## Accelerated review status
+
+The [completion report](grade-4-v2-completion-report.md) records the recovered subject inventory and outstanding alignment. Use the [accelerated QA classroom](http://127.0.0.1:5398/grades/4) for the new curriculum. Computing still needs the authorised Stage 4 progression grid, and Islamiyat needs qualified local source and Nazra review.

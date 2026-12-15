@@ -2,7 +2,7 @@
   "grade": 4,
   "checkpointDate": "2026-12-15",
   "registeredSubjects": 7,
-  "technicallyAcceptedCourses": 1,
+  "technicallyAcceptedCourses": 3,
   "scope": "isolated accelerated QA import",
   "subjects": {
     "computer-science": {
@@ -29,7 +29,7 @@
     },
     "english": {
       "publishedUnits": 9,
-      "technicallyAccepted": false,
+      "technicallyAccepted": true,
       "curriculumObjectivesMapped": 106,
       "topics": 27,
       "illustrations": 9,
@@ -117,7 +117,7 @@
     },
     "science": {
       "publishedUnits": 10,
-      "technicallyAccepted": false,
+      "technicallyAccepted": true,
       "curriculumObjectivesMapped": 63,
       "topics": 30,
       "illustrations": 10,
@@ -138,24 +138,24 @@
       "heldNarrationSources": {}
     },
     "urdu": {
-      "publishedUnits": 3,
+      "publishedUnits": 4,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 15,
-      "topics": 9,
-      "illustrations": 3,
-      "activities": 3,
-      "gameRounds": 21,
-      "notesPdfs": 3,
-      "homeworkPdfs": 21,
-      "privateUnitAssessmentForms": 9,
+      "curriculumObjectivesMapped": 19,
+      "topics": 12,
+      "illustrations": 4,
+      "activities": 4,
+      "gameRounds": 28,
+      "notesPdfs": 4,
+      "homeworkPdfs": 28,
+      "privateUnitAssessmentForms": 12,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 9
+        "urdu": 12
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 9
+        "urdu": 12
       }
     }
   }

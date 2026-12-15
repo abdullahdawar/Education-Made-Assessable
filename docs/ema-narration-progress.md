@@ -46,3 +46,11 @@ Nine imported units produced 48 exact-source scripts. Of these, 21 English scrip
 At 23:57 PKT on 13 December 2026, the Grade 4 manifest contained 16 validated English tracks and the isolated classroom database contained 15 registered English tracks. Bella and Adam passed browser playback on the first Mathematics and Computing lessons. The Grade 4 OmniVoice renderer was still working on its first complete track. The initial queue contains six jobs, and the continuation process will admit the full 18 after the active lock clears. The workers cache source-matched outputs and remain independent of the Grade 1–3 review profiles. Native listening is pending. [Grade 4 checkpoint](grade-4-continuation-checkpoint.md) · [OmniVoice licensing](omnivoice-grade-1-6-review.md)
 
 Earlier in this Grade 4 development session the active earlier-grade manifests contained 28 Grade 2 and 33 Grade 3 technically generated Pashto recordings with zero logged synthesis failures. The 15 and 25 held sources remained held. These manifest counts describe rendered files. Classroom availability depends on registration and learner progression.
+
+## Grade 4 accelerated resumption, 15 December
+
+The disposable accelerated review now contains 241 source scripts. There are 118 English scripts admitted by subject policy for Bella and Adam, 91 nonreligious Pashto candidates and 32 Urdu or Islamiyat holds. The strict OmniVoice preflight admitted 80 scripts and held 11 Mathematics scripts containing numbers outside the reviewed spoken vocabulary. Ten Islamiyat Pashto rows also remained held. Source-hashed drafts and native listening decisions remain separate.
+
+As of 20:16 PKT, the accelerated English manifest held 56 recordings, with 55 registered in the disposable QA database. The batch retains 48 previously generated tracks and resumes eligible Mathematics, English and Science lessons with periodic validation and registration. The established Grade 4 review retained 42 English and one Pashto recording. No audio was published. Grade 2 and Grade 3 Pashto manifests held 79 and 71 recordings at the same reading. The existing priority worker continued under its own profile.
+
+The [offline compatibility handoff](grade-4-offline-compatibility-handoff.md) describes resource and source hashes. It carries no private audio, official questions or marking definitions.
