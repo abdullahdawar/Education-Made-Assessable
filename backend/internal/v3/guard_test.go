@@ -1,0 +1,72 @@
+package v3
+
+import (
+	"bytes"
+	"database/sql"
+	"log/slog"
+	"net/http"
+	"net/http/httptest"
+	"testing"
+	"time"
+)
+
+func TestGuard(t *testing.T) {
+	c := fixtureConfig(t, &sql.DB{})
+	c.Origins = []string{"*"}
+	if _, e := NewHandler(c); e == nil {
+		t.Fatal("wildcard")
+	}
+	c.Origins = []string{"capacitor://localhost"}
+	var logs bytes.Buffer
+	c.Logger = slog.New(slog.NewJSONHandler(&logs, nil))
+	c.Limits = map[string]int{"GET /api/v3/changes": 1}
+	now := c.Now()
+	c.Now = func() time.Time { return now }
+	h, e := NewHandler(c)
+	check(t, e)
+	call := func(method, origin string, want int) {
+		r := httptest.NewRequest(method, "https://localhost/api/v3/changes?role=admin", nil)
+		r.Header.Set("Origin", origin)
+		r.Header.Set("Authorization", "Bearer private-marker")
+		w := httptest.NewRecorder()
+		h.ServeHTTP(w, r)
+		if w.Code != want || want == 429 && w.Header().Get("Retry-After") == "" || want == 204 && w.Header().Get("Access-Control-Allow-Origin") != origin {
+			t.Fatal(w.Code, w.Header())
+		}
+	}
+	call("GET", "https://untrusted.example", 403)
+	call("OPTIONS", c.Origins[0], 204)
+	call("GET", c.Origins[0], 400)
+	call("GET", c.Origins[0], 429)
+	now = now.Add(time.Minute)
+	call("GET", c.Origins[0], 400)
+	if bytes.Contains(logs.Bytes(), []byte("private-marker")) || bytes.Contains(logs.Bytes(), []byte("role=")) {
+		t.Fatal("sensitive logging")
+	}
+	c.MaxConcurrent = 1
+	g, e := newGuard(c)
+	check(t, e)
+	g.slots <- struct{}{}
+	w := httptest.NewRecorder()
+	g.protect(http.NotFoundHandler()).ServeHTTP(w, httptest.NewRequest("GET", "https://localhost", nil))
+	if w.Code != 429 {
+		t.Fatal(w.Code)
+	}
+}
+
+func TestTrustedPeer(t *testing.T) {
+	r := httptest.NewRequest("GET", "https://localhost", nil)
+	r.Header.Set("X-Real-IP", "192.0.2.1")
+	r.RemoteAddr = "192.0.2.2:1122"
+	if peer(r, true) != "" || peer(r, false) != "192.0.2.2" {
+		t.Fatal("untrusted proxy")
+	}
+	r.RemoteAddr = "127.0.0.1:1122"
+	if peer(r, true) != "192.0.2.1" {
+		t.Fatal("local proxy")
+	}
+	r.Header.Add("X-Real-IP", "192.0.2.2")
+	if peer(r, true) != "" {
+		t.Fatal("ambiguous peer")
+	}
+}

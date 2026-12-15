@@ -8,6 +8,7 @@ import (
 	"database/sql"
 	"encoding/binary"
 	"encoding/json"
+	"errors"
 	"regexp"
 )
 
@@ -30,8 +31,22 @@ func (q *request) Resolve(ctx context.Context, course string, revision int, unit
 		return nil, err
 	}
 	var options map[string]bool
-	err = json.Unmarshal(raw, &options)
-	return options, err
+	if json.Unmarshal(raw, &options) != nil {
+		return nil, errors.New("invalid practice definition")
+	}
+	correct := 0
+	for choice, ok := range options {
+		if choice == "" || len(choice) > 256 {
+			return nil, errors.New("invalid practice choice")
+		}
+		if ok {
+			correct++
+		}
+	}
+	if correct != 1 {
+		return nil, errors.New("invalid practice scoring")
+	}
+	return options, nil
 }
 
 func ingest(q *request) (response, error) {
@@ -52,12 +67,16 @@ func ingest(q *request) (response, error) {
 		return nil, err
 	}
 	receipts := make([]Receipt, 0, len(in.Events))
+	granted := map[string]bool{}
 	for _, e := range in.Events {
 		if !uuidPattern.MatchString(e.ID) || !slug.MatchString(e.Course) || !slug.MatchString(e.Unit) || !slug.MatchString(e.Form) || e.Version <= 0 || e.Revision <= 0 || len(e.Choice) > 256 {
 			return nil, bad
 		}
-		if err := q.entitled(e.Course); err != nil {
-			return nil, err
+		if !granted[e.Course] {
+			if err := q.entitled(e.Course); err != nil {
+				return nil, err
+			}
+			granted[e.Course] = true
 		}
 		result, err := q.record(e, &seq)
 		if err != nil {
@@ -82,6 +101,7 @@ func (q *request) record(e Event, seq *int64) (Receipt, error) {
 	result := Receipt{ID: e.ID}
 	if err == nil {
 		if !bytes.Equal(old, d) {
+			q.conflicts++
 			result.Status = "conflict"
 			return result, nil
 		}
@@ -89,6 +109,7 @@ func (q *request) record(e Event, seq *int64) (Receipt, error) {
 			return result, err
 		}
 		if result.Status == "accepted" {
+			q.duplicates++
 			result.Status = "duplicate"
 		}
 		return result, nil

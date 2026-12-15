@@ -6,6 +6,7 @@ import (
 	"database/sql"
 	"strings"
 
+	"filippo.io/edwards25519"
 	"github.com/go-sql-driver/mysql"
 )
 
@@ -22,7 +23,7 @@ func (q *request) tokens() (Session, error) {
 }
 
 func enroll(q *request) (response, error) {
-	var in struct{ EnrollmentCode, DevicePublicKey string }
+	var in struct{ EnrollmentCode, DevicePublicKey, RecoveryProof string }
 	if strict(q.body, &in) != nil || len(in.EnrollmentCode) < 16 {
 		return nil, bad
 	}
@@ -31,12 +32,19 @@ func enroll(q *request) (response, error) {
 		return nil, bad
 	}
 	h := digest([]byte(in.EnrollmentCode))
-	err := q.row("SELECT learner FROM v3_invites WHERE digest=? AND consumed=0 AND expires>? FOR UPDATE", h, q.now).Scan(&q.learner)
+	if in.RecoveryProof != "" {
+		return q.recoverSession(in.EnrollmentCode, pub, in.RecoveryProof)
+	}
+	var expires int64
+	err := q.row("SELECT learner,expires FROM v3_invites WHERE digest=? AND consumed=0 AND expires>? FOR UPDATE", h, q.now).Scan(&q.learner, &expires)
 	if err == sql.ErrNoRows {
 		return nil, unauthorized
 	}
 	if err != nil {
 		return nil, err
+	}
+	if !validDeviceKey(pub) {
+		return nil, bad
 	}
 	if err = q.exec("UPDATE v3_invites SET consumed=1 WHERE digest=?", h); err != nil {
 		return nil, err
@@ -53,11 +61,22 @@ func enroll(q *request) (response, error) {
 	if err != nil {
 		return nil, err
 	}
+	q.device = id
+	if err = q.remember(id, h, false, expires); err != nil {
+		return nil, err
+	}
 	return reply(t)
 }
 
+// Check imported and previously enrolled keys too. Reject non-canonical
+// encodings and points whose entire order divides the cofactor.
+func validDeviceKey(pub []byte) bool {
+	p, err := new(edwards25519.Point).SetBytes(pub)
+	return err == nil && bytes.Equal(p.Bytes(), pub) && new(edwards25519.Point).MultByCofactor(p).Equal(edwards25519.NewIdentityPoint()) == 0
+}
+
 func signed(pub []byte, msg, sig string) bool {
-	return len(pub) == 32 && ed25519.Verify(pub, []byte(msg), decode64(sig, 64))
+	return validDeviceKey(pub) && ed25519.Verify(pub, []byte(msg), decode64(sig, 64))
 }
 
 func (q *request) authorize(active bool) error {
@@ -133,15 +152,26 @@ func verify(q *request) (response, error) {
 	if err = q.exec("UPDATE v3_devices SET active=1,challenge=NULL,challenge_until=NULL WHERE id=?", q.device); err != nil {
 		return nil, err
 	}
+	if err = q.exec("DELETE FROM v3_recovery WHERE device=?", q.device); err != nil {
+		return nil, err
+	}
 	return reply(map[string]bool{"verified": true})
 }
 
 func rotate(q *request) (response, error) {
-	var in struct{ RefreshToken, Proof string }
+	var in struct{ RefreshToken, Proof, RecoveryProof string }
 	if strict(q.body, &in) != nil || decode64(in.RefreshToken, 32) == nil {
 		return nil, bad
 	}
-	err := q.row("SELECT id,learner,pub FROM v3_devices WHERE refresh_hash=? AND active=1 AND revoked=0 AND refresh_until>? FOR UPDATE", digest([]byte(in.RefreshToken)), q.now).Scan(&q.device, &q.learner, &q.pub)
+	if in.RecoveryProof != "" {
+		if in.Proof != "" {
+			return nil, bad
+		}
+		return q.recoverSession(in.RefreshToken, nil, in.RecoveryProof)
+	}
+	var expires int64
+	spent := digest([]byte(in.RefreshToken))
+	err := q.row("SELECT id,learner,pub,refresh_until FROM v3_devices WHERE refresh_hash=? AND active=1 AND revoked=0 AND refresh_until>? FOR UPDATE", spent, q.now).Scan(&q.device, &q.learner, &q.pub, &expires)
 	if err == sql.ErrNoRows {
 		return nil, unauthorized
 	}
@@ -151,11 +181,22 @@ func rotate(q *request) (response, error) {
 	if !signed(q.pub, "refresh\n"+hash([]byte(in.RefreshToken)), in.Proof) {
 		return nil, forbidden
 	}
+	if err = q.remember(q.device, spent, true, expires); err != nil {
+		return nil, err
+	}
+	return q.replaceTokens()
+}
+
+func (q *request) replaceTokens() (response, error) {
 	t, err := q.tokens()
 	if err != nil {
 		return nil, err
 	}
-	if err = q.exec("UPDATE v3_devices SET access_hash=?,refresh_hash=?,access_until=?,refresh_until=? WHERE id=?", digest([]byte(t.AccessToken)), digest([]byte(t.RefreshToken)), q.now+900, q.now+365*86400, q.device); err != nil {
+	// Active proofs bind the old token hash. Device row lock excludes concurrent authorization.
+	if err = q.exec("DELETE FROM v3_nonces WHERE device=?", q.device); err != nil {
+		return nil, err
+	}
+	if err = q.exec("UPDATE v3_devices SET challenge=NULL,challenge_until=NULL,access_hash=?,refresh_hash=?,access_until=?,refresh_until=? WHERE id=?", digest([]byte(t.AccessToken)), digest([]byte(t.RefreshToken)), q.now+900, q.now+365*86400, q.device); err != nil {
 		return nil, err
 	}
 	return reply(t)

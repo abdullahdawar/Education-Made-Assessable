@@ -96,9 +96,19 @@ func isolated(t *testing.T) *sql.DB {
 	if os.Getenv("EMA_V3_TEST") != "1" {
 		t.Skip("set EMA_V3_TEST=1 only for the isolated socket")
 	}
-	dir, err := filepath.Abs("../../../output/local/v3")
+	base := os.Getenv("EMA_V3_DIR")
+	if base == "" {
+		base = "v3"
+	} else if !strings.HasPrefix(base, "v3.") || filepath.Base(base) != base {
+		t.Fatal("invalid test directory")
+	}
+	dir, err := filepath.Abs("../../../output/local/" + base)
 	check(t, err)
-	db, err := sql.Open("mysql", "root@unix("+dir+"/test.sock)/ema_v3_backend_test")
+	socket := dir + "/test.sock"
+	if base != "v3" {
+		socket = dir + "/s"
+	}
+	db, err := sql.Open("mysql", "root@unix("+socket+")/ema_v3_backend_test")
 	check(t, err)
 	t.Cleanup(func() { db.Close() })
 	var name, path string

@@ -13,6 +13,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"log/slog"
 	"net/http"
 	"strings"
 	"time"
@@ -20,6 +21,13 @@ import (
 )
 
 type Config struct {
+	TrustLocalProxy bool
+	Publishing      *PublishingPolicy
+	Limits          map[string]int
+	MaxConcurrent   int
+	Origins         []string
+	Logger          *slog.Logger
+
 	DB         *sql.DB
 	Now        func() time.Time
 	Random     io.Reader
@@ -30,17 +38,19 @@ type Config struct {
 
 type server struct {
 	Config
+	guard   *guard
 	catalog map[string]*release
 }
 
 type request struct {
 	*server
 	*http.Request
-	tx              *sql.Tx
-	body            []byte
-	now             int64
-	device, learner string
-	pub             []byte
+	duplicates, conflicts int
+	tx                    *sql.Tx
+	body                  []byte
+	now                   int64
+	device, learner       string
+	pub                   []byte
 }
 
 type response func(http.ResponseWriter)
@@ -168,7 +178,15 @@ func NewHandler(c Config) (http.Handler, error) {
 		c.Random = rand.Reader
 	}
 	s := &server{Config: c, catalog: map[string]*release{}}
+	g, err := newGuard(c)
+	if err != nil {
+		return nil, err
+	}
+	s.guard = g
 	if err := s.load(); err != nil {
+		if c.Logger != nil {
+			c.Logger.Error("package verification failed")
+		}
 		return nil, err
 	}
 	mux := http.NewServeMux()
@@ -180,19 +198,23 @@ func NewHandler(c Config) (http.Handler, error) {
 	} {
 		mux.HandleFunc(pattern, s.wrap(fn))
 	}
-	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		w.Header().Set("Cache-Control", "private, no-store")
-		w.Header().Set("X-Content-Type-Options", "nosniff")
-		if r.TLS == nil {
-			failure(w, forbidden)
-			return
-		}
-		mux.ServeHTTP(w, r)
-	}), nil
+	return g.protect(mux), nil
 }
 
 func (s *server) wrap(fn endpoint) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
+		network := peer(r, s.TrustLocalProxy)
+		if network == "" {
+			failure(w, forbidden)
+			return
+		}
+		if !s.guard.admit(w, r, "ip:"+network) {
+			return
+		}
+		if !validRequest(r) {
+			failure(w, bad)
+			return
+		}
 		body, err := io.ReadAll(http.MaxBytesReader(w, r.Body, 256<<10))
 		if err != nil {
 			failure(w, problem(413))
@@ -200,6 +222,7 @@ func (s *server) wrap(fn endpoint) http.HandlerFunc {
 		}
 		ctx, cancel := context.WithTimeout(r.Context(), 10*time.Second)
 		defer cancel()
+		start := time.Now()
 		tx, err := s.DB.BeginTx(ctx, &sql.TxOptions{Isolation: sql.LevelReadCommitted})
 		if err != nil {
 			failure(w, err)
@@ -218,13 +241,25 @@ func (s *server) wrap(fn endpoint) http.HandlerFunc {
 			failure(w, err)
 			return
 		}
+		if q.device != "" && !s.guard.admit(w, r, "device:"+q.device, "learner:"+q.learner) {
+			return
+		}
 		send, err := fn(q)
+		if err == nil && q.device != "" && (r.Pattern == "POST /api/v3/sessions" || r.Pattern == "POST /api/v3/sessions/refresh") && !s.guard.admit(w, r, "device:"+q.device, "learner:"+q.learner) {
+			return
+		}
 		if err == nil {
 			err = tx.Commit()
+		}
+		if s.Logger != nil {
+			s.Logger.Info("transaction", "id", w.Header().Get("X-Request-ID"), "elapsed_us", time.Since(start).Microseconds(), "committed", err == nil)
 		}
 		if err != nil {
 			failure(w, err)
 			return
+		}
+		if s.Logger != nil && r.Pattern == "POST /api/v3/sync" {
+			s.Logger.Info("receipts", "id", w.Header().Get("X-Request-ID"), "duplicates", q.duplicates, "conflicts", q.conflicts)
 		}
 		send(w)
 	}
