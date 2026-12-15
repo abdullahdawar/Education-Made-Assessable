@@ -1,4 +1,9 @@
-# Mobile foundation
-Independent mobile/ React entry point isolates V2 builds. Capacitor bundles dist into Android and iOS. Use community SQLite natively and idb in browsers. Use only installed local English speech voices. No recording export. Production web builds precache the shell through a service worker. Development mode requires the origin. Run npx playwright test after building with Chrome installed.
- 
-From mobile run npm ci, npm test, npm run build and npx cap sync. Open each shell with npx cap open android or ios using a configured SDK. Use npm run dev on loopback 5293. Reserve 8293 and ema_v3_dev for future disposable backend work. Keep generated review outputs under output/local/v3. Never use classroom credentials. Generalize lessons by renderer type and course manifest for 39 courses. Require educator review per language.
+# Mobile integration · 15 December
+
+React uses Portal for profile enrollment, lock, recovery, grade and subject selection, sync and history. Practice renders signed counter and sequence activities. Reader renders localized lesson sections and bounded visual programs. Narrator plays verified recordings or local voices. A service worker precaches the production web shell. IndexedDB and native SQLite share the encrypted vault contract. No classroom service is required for an installed lesson.
+
+The client uses the HTTPS origin of the browser by default. For a real native build supply VITE_EMA_ORIGIN as the exact HTTPS service origin and VITE_EMA_PIN as the base64url Ed25519 verification key for key ID pilot. A plain build has no release trust configured. Fail closed on missing pins. The test harness generates a disposable pin and service. Never promote its dist output. No private keys belong in Vite variables.
+
+From mobile use npm ci, npm test, npm run build and npx cap sync. The integration Vite dev server uses loopback 5393. Keep the original worktree preview on 5293. The TLS test harness binds 8493 only for its run. The isolated backend suite uses 8393. See native-device-verification.md.
+
+The legacy ?demo path retains the original anonymous two-unit regression fixture. Never use it for identifiable work. Its separate store is not automatically attributed to authenticated learners.

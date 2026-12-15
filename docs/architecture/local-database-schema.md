@@ -13,3 +13,6 @@ erDiagram
  EVENT ||--o| RECEIPT : confirms
  LEARNER ||--o{ CREDIT : earns
 ```
+
+## Implemented integrated profile storage
+The earlier records schema applies to the anonymous demo. Authenticated profiles use IndexedDB ema-integrated/profiles or SQLite ema_integrated profiles(id TEXT PRIMARY KEY, seq INTEGER NOT NULL, body TEXT NOT NULL). The browser key is id. Each versioned encrypted envelope includes salt, IV and ciphertext. The profile snapshot holds the session, ordered event history with receipt state, cursor, pending chunks, installed revisions, retry schedule, playback positions and reading collections. Version 2 adds books. Version 1 upgrades on unlock in a single conditional write. Unsupported schemas fail closed. Backup export re-encrypts event identities and choices separately without session tokens.

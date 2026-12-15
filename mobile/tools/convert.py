@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "output/local/int/candidates"
-G4 = "3fa48fb233c33965706b1b71a356e1bccc492507"
+G4 = "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
 subjects = "mathematics english science urdu pakistan-studies islamiyat computer-science".split()
 
 
