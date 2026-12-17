@@ -90,6 +90,7 @@ async function exchange(
   key: string,
   credential: string,
   devicePublicKey?: string,
+  interrupted = false,
 ): Promise<Session> {
   const path = devicePublicKey ? "sessions" : "sessions/refresh";
   const identity = devicePublicKey
@@ -105,11 +106,12 @@ async function exchange(
     ensure(data.learnerId && data.accessToken && data.refreshToken);
     return data;
   }
+  if(!interrupted){
   try {
     return await send(normal);
   } catch (e) {
     if (e instanceof HTTPError) throw e;
-  }
+  }}
   try {
     return await send(normal);
   } catch (e) {
@@ -155,12 +157,19 @@ export function client(v: Vault) {
   let refreshing: Promise<void> | undefined;
   async function refresh() {
     const { refreshToken, key, learnerId } = v.state.session;
-    const next = await exchange(key, refreshToken);
+    const interrupted = v.state.rotating === true;
+    // Persist intent before sending. CAS prevents stale tabs from rotating.
+    await v.edit((d) => {
+      ensure(d.session.refreshToken === refreshToken);
+      d.rotating = true;
+    });
+    const next = await exchange(key, refreshToken, undefined, interrupted);
     ensure(
       next.learnerId === learnerId && next.accessToken && next.refreshToken,
     );
     await v.edit((d) => {
       ensure(d.session.refreshToken === refreshToken);
+      delete d.rotating;
       d.session.accessToken = next.accessToken;
       d.session.refreshToken = next.refreshToken;
     });
@@ -195,6 +204,7 @@ export function client(v: Vault) {
       const s = await enroll(invite);
       await v.edit((d) => {
         ensure(d.session.learnerId === s.learnerId);
+        delete d.rotating;
         d.session = s;
       });
     },

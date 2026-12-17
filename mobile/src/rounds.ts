@@ -1,0 +1,78 @@
+import { ensure, type Locale } from "./vault.ts";
+type Text = Partial<Record<Locale, string>>;
+export type Round = {
+  id: string;
+  prompt: Text;
+  tiles: Text[];
+  take: number;
+  solution: number[];
+  hint: Text;
+  explain: Text;
+  grid?: { start: number; goal: number; blocked: number; moves: string[] };
+};
+export function position(g: NonNullable<Round["grid"]>, picked: number[]) {
+  let cell = g.start;
+  for (const i of picked) {
+    const direction = g.moves[i];
+    const x =
+      (cell % 2) + Number(direction === "right") - Number(direction === "left");
+    const y =
+      Math.floor(cell / 2) +
+      Number(direction === "down") -
+      Number(direction === "up");
+    if (x >= 0 && x < 2 && y >= 0 && y < 2 && y * 2 + x !== g.blocked)
+      cell = y * 2 + x;
+  }
+  return cell;
+}
+export function response(r: Round, picks: number[]) {
+  ensure(
+    picks.length === r.take &&
+      picks.every((i) => Number.isInteger(i) && i >= 0 && i < r.tiles.length),
+  );
+  return picks.join(".");
+}
+export function checkRound(r: Round) {
+  ensure(
+    /^[a-z0-9_-]{1,80}$/.test(r.id) &&
+      Number.isInteger(r.take) &&
+      r.take >= 1 &&
+      r.take <= 4 &&
+      r.tiles.length >= 2 &&
+      r.tiles.length <= 6 &&
+      r.tiles.length ** r.take <= 256,
+  );
+  for (const field of [r.prompt, r.explain, r.hint, ...r.tiles]) {
+    ensure(
+      field.en &&
+        Object.entries(field).every(
+          ([k, s]) =>
+            ["en", "ps", "ur"].includes(k) &&
+            typeof s === "string" &&
+            s.trim() &&
+            s.length < 4096,
+        ),
+    );
+  }
+  response(r, r.solution);
+  const g = r.grid;
+  if (g) {
+    const cells = [g.start, g.goal, g.blocked];
+    ensure(
+      new Set(cells).size === 3 &&
+        cells.every((n) => Number.isInteger(n) && n >= 0 && n < 4) &&
+        g.moves.length === r.tiles.length &&
+        g.moves.every((m) => ["up", "down", "right", "left"].includes(m)) &&
+        position(g, r.solution) === g.goal,
+    );
+  }
+}
+export function checkForm(r: Round, choices: string[], correct: string) {
+  ensure(
+    choices.length === r.tiles.length ** r.take &&
+      new Set(choices).size === choices.length &&
+      correct === response(r, r.solution),
+  );
+  for (const value of choices)
+    ensure(response(r, value.split(".").map(Number)) === value);
+}

@@ -11,8 +11,14 @@ type Base = typeof pack;
 type Unit = Base["units"][number];
 export type Locale = "en" | "ur" | "ps";
 export type Course = Omit<Base, "units"> & {
-  units: (Omit<Unit, "forms"> & {
-    forms: (Unit["forms"][number] & { version?: number })[];
+  units: (Omit<Unit, "forms" | "target" | "challenge"> & {
+    target?: number;
+    challenge?: string;
+    rounds?: import("./rounds.ts").Round[];
+    numberNames?: Partial<Record<Locale, string[]>>;
+    alt?: Partial<Record<Locale, string>>;
+    documents?: Partial<Record<Locale, { notes: string; homework: string }>>;
+    forms: (Unit["forms"][number] & { version?: number; round?: string })[];
     translations?: Partial<Record<Locale, { lesson: string; title: string }>>;
     illustration?: string;
     notes?: string;
@@ -50,6 +56,8 @@ export type Release = {
 };
 export type State = {
   schema: 2;
+  language?: Locale;
+  rotating?: boolean;
   books: Record<
     string,
     {
@@ -74,10 +82,12 @@ export function enc(bytes: Uint8Array) {
     str += String.fromCharCode(...bytes.subarray(i, i + 8192));
   return btoa(str).replaceAll("+", "-").replaceAll("/", "_").replace(/=+$/, "");
 }
-export const dec = (s: string) =>
-  Uint8Array.from(atob(s.replaceAll("-", "+").replaceAll("_", "/")), (c) =>
-    c.charCodeAt(0),
-  );
+export function dec(s:string){
+ const raw=atob(s.replaceAll("-","+").replaceAll("_","/"));
+ const b=new Uint8Array(raw.length);
+ for(let i=0;i<b.length;i++)b[i]=raw.charCodeAt(i);
+ return b;
+}
 export const random = (n: number) => crypto.getRandomValues(new Uint8Array(n));
 export async function hash(data: string | Uint8Array<ArrayBuffer>) {
   return Array.from(
@@ -102,7 +112,8 @@ type Row = {
 };
 export interface Storage {
   read: (id: string) => Promise<Row | undefined>;
-  write: (row: Row) => Promise<void>;
+  write: (row: Row, library?: Row) => Promise<void>;
+  split?: boolean;
 }
 async function connect(): Promise<Storage> {
   if (!Capacitor.isNativePlatform()) {
@@ -113,10 +124,12 @@ async function connect(): Promise<Storage> {
     });
     return {
       read: (id) => db.get("profiles", id),
-      async write(row) {
+      split: true,
+      async write(row, library) {
         const tx = db.transaction("profiles", "readwrite");
         const old = await tx.store.get(row.id);
         ensure((old?.seq ?? 0) === row.seq - 1);
+        if (library) await tx.store.put(library);
         await tx.store.put(row);
         await tx.done;
       },
@@ -242,6 +255,38 @@ export async function vault(
         attempts: 0,
         retry: 0,
       };
+  // A profile and its library move together in one IndexedDB transaction.
+  // An interleaved reopen fails closed on sequence mismatch.
+  const root = state as State & { librarySeq?: number };
+  let librarySeq = root.librarySeq;
+  const libraryId = id + ".library";
+  if (librarySeq !== undefined) {
+    const library = await db.read(libraryId);
+    ensure(library && library.id === libraryId && library.seq === librarySeq);
+    const data = await unseal(key, library);
+    state.books = data.books;
+    state.courses = data.courses;
+    delete root.librarySeq;
+  }
+  function same(a: unknown, b: unknown): boolean {
+    if (a === b) return true;
+    if (
+      !a ||
+      !b ||
+      typeof a !== "object" ||
+      typeof b !== "object" ||
+      Array.isArray(a) !== Array.isArray(b)
+    )
+      return false;
+    const keys = Object.keys(a);
+    return (
+      keys.length === Object.keys(b).length &&
+      keys.every(
+        (k) =>
+          Object.hasOwn(b, k) && same(Reflect.get(a, k), Reflect.get(b, k)),
+      )
+    );
+  }
   const migrate = Number(state.schema) === 1;
   ensure(migrate || state.schema === 2);
   let tail = Promise.resolve();
@@ -249,7 +294,30 @@ export async function vault(
     const job = tail.then(async () => {
       const draft = structuredClone(state);
       fn(draft);
-      await db.write(await seal(key, id, seq + 1, salt, draft));
+      if (
+        db.split &&
+        (librarySeq !== undefined ||
+          Object.keys(draft.books).length ||
+          Object.keys(draft.courses).length)
+      ) {
+        const { books, courses, ...mutable } = draft;
+        const changed =
+          librarySeq === undefined ||
+          !same(books, state.books) ||
+          !same(courses, state.courses);
+        const version = changed ? seq + 1 : librarySeq!;
+        const library = changed
+          ? await seal(key, libraryId, version, salt, { books, courses })
+          : undefined;
+        await db.write(
+          await seal(key, id, seq + 1, salt, {
+            ...mutable,
+            librarySeq: version,
+          }),
+          library,
+        );
+        librarySeq = version;
+      } else await db.write(await seal(key, id, seq + 1, salt, draft));
       seq++;
       state = draft;
     });
