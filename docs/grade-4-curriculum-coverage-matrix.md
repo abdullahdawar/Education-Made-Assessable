@@ -88,7 +88,7 @@ The two Mathematics examinations are cumulative review papers. Record a learner'
 
 ## Remaining edition and educator decisions
 
-- [Pakistan Studies coverage](grade-4-pakistan-studies-coverage.md) lists the authored domains and gaps in named leaders, disaster readiness, population and WASH. Both review exams sample authored content.
-- Urdu has four imported units covering reading, writing, listening and speaking, and dictation and number words, with two interim review exams. The fourth unit covers Writing SLOs 1, 2, 4 and 5 on printed p. 32. The wider reading and writing outcomes, dictation, language work and additional oral evidence remain open.
+- [Pakistan Studies coverage](grade-4-pakistan-studies-coverage.md) lists the expanded authored domains and remaining atlas and assessment evidence. Both review exams sample authored content.
+- Urdu has five imported units covering reading, writing, listening and speaking, dictation and number words, and vocabulary and grammar, with two interim review exams. The fourth unit covers Writing SLOs 1, 2, 4 and 5 on printed p. 32. The fifth maps Language Cognition SLOs 1–6 and 10 on printed p. 34. The wider reading and writing outcomes, dictation, language work and additional oral evidence remain open.
 - Islamiyat has four practice units covering simplicity, time, honesty and helping. Keep quotation, Seerah, recitation and the school-specific Nazra allocation with qualified reviewers. Cumulative exams remain open.
 - Computing has two practice units on loops and tracing. The [Cambridge teaching guide](https://cambridge-community.org.uk/guide-to/cambridge-primary/computing/) corroborates 4P.02 and 4P.03. Full acceptance depends on the authorised Stage 4 progression grid or scheme of work, including the exact networks, data and physical computing outcomes.

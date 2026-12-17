@@ -53,3 +53,7 @@ bash scripts/pashto-review-batch.sh 4 "$PWD/output/local/grade4-review" \
 ```
 
 Keep native listening separate from technical validation. Religious review and Arabic recitation holds remain in place. Do not publish private narration or begin Grade 5 before Grade 4 acceptance.
+
+## 17 December Stream A handoff
+
+The isolated accelerated bundle now includes nine Pakistan Studies units and five Urdu units. Grade 4 remains at three technically accepted courses. The [Stream B inventory](grade-4-stream-b-inventory.json) records those accepted courses' public practice configuration, assessment versions and private-review narration metadata. The [dependency register](grade-4-external-dependency-register.md) names the school owners and required source editions for the remaining reviews. Keep the accelerated and established profiles separate.

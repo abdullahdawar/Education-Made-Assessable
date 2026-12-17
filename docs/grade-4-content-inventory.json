@@ -1,6 +1,6 @@
 {
   "grade": 4,
-  "checkpointDate": "2026-12-15",
+  "checkpointDate": "2026-12-17",
   "registeredSubjects": 7,
   "technicallyAcceptedCourses": 3,
   "scope": "isolated accelerated QA import",
@@ -94,25 +94,25 @@
       "heldNarrationSources": {}
     },
     "pakistan-studies": {
-      "publishedUnits": 7,
+      "publishedUnits": 9,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 37,
-      "topics": 24,
-      "illustrations": 7,
-      "activities": 7,
-      "gameRounds": 49,
-      "notesPdfs": 14,
-      "homeworkPdfs": 98,
-      "privateUnitAssessmentForms": 21,
+      "curriculumObjectivesMapped": 45,
+      "topics": 30,
+      "illustrations": 9,
+      "activities": 9,
+      "gameRounds": 63,
+      "notesPdfs": 18,
+      "homeworkPdfs": 126,
+      "privateUnitAssessmentForms": 27,
       "examinations": 2,
       "narrationScripts": {
-        "english": 24,
-        "peshawariPashto": 24
+        "english": 30,
+        "peshawariPashto": 30
       },
       "eligibleTrackJobs": {
-        "english": 48
+        "english": 60
       },
-      "pashtoSourcesPendingAdmission": 24,
+      "pashtoSourcesPendingAdmission": 30,
       "heldNarrationSources": {}
     },
     "science": {
@@ -138,24 +138,24 @@
       "heldNarrationSources": {}
     },
     "urdu": {
-      "publishedUnits": 4,
+      "publishedUnits": 5,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 19,
-      "topics": 12,
-      "illustrations": 4,
-      "activities": 4,
-      "gameRounds": 28,
-      "notesPdfs": 4,
-      "homeworkPdfs": 28,
-      "privateUnitAssessmentForms": 12,
+      "curriculumObjectivesMapped": 26,
+      "topics": 15,
+      "illustrations": 5,
+      "activities": 5,
+      "gameRounds": 35,
+      "notesPdfs": 5,
+      "homeworkPdfs": 35,
+      "privateUnitAssessmentForms": 15,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 12
+        "urdu": 15
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 12
+        "urdu": 15
       }
     }
   }

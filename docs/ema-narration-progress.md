@@ -54,3 +54,9 @@ The disposable accelerated review now contains 241 source scripts. There are 118
 As of 20:16 PKT, the accelerated English manifest held 56 recordings, with 55 registered in the disposable QA database. The batch retains 48 previously generated tracks and resumes eligible Mathematics, English and Science lessons with periodic validation and registration. The established Grade 4 review retained 42 English and one Pashto recording. No audio was published. Grade 2 and Grade 3 Pashto manifests held 79 and 71 recordings at the same reading. The existing priority worker continued under its own profile.
 
 The [offline compatibility handoff](grade-4-offline-compatibility-handoff.md) describes resource and source hashes. It carries no private audio, official questions or marking definitions.
+
+## 17 December Stream A inventory
+
+The accelerated bundle contains 256 lesson-language scripts. It includes 124 English candidates for two existing voice profiles and 97 nonreligious Pashto preprocessing candidates. The 35 religious and Urdu holds remain in the queue. The cumulative count of existing recordings is a separate measure. Earlier checkpoints retain the 333 Grade 1 tracks, 216 Grade 2 English and 224 Grade 3 English. The resumed Pashto manifests showed 79 Grade 2 tracks and 73 Grade 3 tracks when inspected. The original Grade 4 Pashto review manifest showed one recording. The active Grade 4 workers retained their existing locks and manifests.
+
+The accelerated English manifest contained 209 recordings at the inspection point, and the disposable database held 200 English and one Pashto registration. The [Stream B inventory](grade-4-stream-b-inventory.json) records source-matched database metadata for accepted courses. Grade 4 English rendering continues locally, with a follow-on covering the two added Pakistan Studies units after the existing English worker releases its lock. No distribution clearance has been recorded.

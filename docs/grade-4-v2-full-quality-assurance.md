@@ -34,3 +34,7 @@ All integration runs target the disposable `grade4-accelerated-qa` profile. Port
 | Read-only curriculum API regression | Earlier profiles returned 63 Grade 1, 60 Grade 2, 65 Grade 3 and nine established Grade 4 units. |
 
 Additional course-specific browser logs live under the ignored QA output directory. Viewport checks are browser simulations. V3 package installation, mobile physical-device behaviour and qualified subject or native-language review remain outside this verification.
+
+## 17 December course regression
+
+The isolated 5398/8398 profile imported 49 units, 147 unit forms and ten cumulative or review papers. The materialization run produced 672 PDFs, and the offline audit verified 49 unit inventories. The Pakistan Studies run verified eight unlock transitions, both review exams, and all 63 rounds at each of three viewport widths. The Urdu run verified four unlock transitions, two review exams, and all 35 rounds at the same widths. The new Pashto, English and Urdu lecture samples were visually inspected. Frontend tests, lint, production build, Go tests and vet passed. The previously accepted Mathematics, English and Science source files match the prior accepted checkpoint. The earlier classroom ports were unavailable during the read-only check, so live Grade 1–3 classroom regression could not be repeated in this pass.
