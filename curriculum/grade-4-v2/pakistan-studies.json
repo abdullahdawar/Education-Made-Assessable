@@ -1434,106 +1434,106 @@
             {
               "id": "round-5",
               "prompt": {
-                "en": "Which response best uses the facts from this unit?",
-                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+                "en": "Which group interprets laws in a dispute?",
+                "ps": "په شخړه کې څوک قانون تشریح کوي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Decide from the first guess",
-                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                    "en": "Voters",
+                    "ps": "رایه ورکوونکي"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Compare details before deciding",
-                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                    "en": "Courts",
+                    "ps": "محکمې"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Ignore all differences",
-                    "ps": "ټول توپیرونه پرېږدئ"
+                    "en": "Campaign teams",
+                    "ps": "د ټاکنیز کمپاین ډلې"
                   }
                 }
               ],
               "answer": "c2",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Think of a judge hearing both sides.",
+                "ps": "د دواړو خواوو خبرې اورېدونکی قاضي په یاد کړئ."
               }
             },
             {
               "id": "round-6",
               "prompt": {
-                "en": "What makes a pupil’s explanation clearer?",
-                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+                "en": "What helps voters compare two candidates’ plans?",
+                "ps": "رایه ورکوونکي د دوو نوماندانو پلانونه څنګه پرتله کولای شي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "The longest possible sentence",
-                    "ps": "تر ټولو اوږده جمله"
+                    "en": "Count their posters",
+                    "ps": "د هغوی انځورونه وشمېري"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "A reason and a suitable example",
-                    "ps": "دلیل او سمه بېلګه"
+                    "en": "Choose a colour",
+                    "ps": "یو رنګ وټاکي"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "The same word repeated",
-                    "ps": "یوه کلمه بیا بیا ویل"
+                    "en": "Read both manifestos",
+                    "ps": "د دواړو منشورونه ولولي"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c3",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Look for written promises.",
+                "ps": "لیکل شوې ژمنې ولټوئ."
               }
             },
             {
               "id": "round-7",
               "prompt": {
-                "en": "What should you do when another explanation disagrees with yours?",
-                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+                "en": "After an election a new government takes office. What continues?",
+                "ps": "له ټاکنو وروسته نوی حکومت راځي. څه پر ځای پاتې کېږي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Refuse to read it",
-                    "ps": "له لوستلو انکار وکړئ"
+                    "en": "The state",
+                    "ps": "دولت"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Ask which detail supports it",
-                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                    "en": "Every minister’s job",
+                    "ps": "د هر وزیر دنده"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Repeat your answer more loudly",
-                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                    "en": "The election campaign",
+                    "ps": "ټاکنیز کمپاین"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c1",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Distinguish the country from its current leaders.",
+                "ps": "هېواد له اوسنیو مشرانو جلا وګڼئ."
               }
             }
           ]
@@ -1564,16 +1564,16 @@
           "ps": "په بېلګه کې تشریح کړئ: ولسواکي، مشري، ټاکنې او منشور بیان کړئ۔"
         },
         {
-          "en": "Explain which two ideas in this lesson work together and give a new example.",
-          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+          "en": "Compare a library rule with a traffic law. Who applies each one?",
+          "ps": "د کتابتون قاعده له ترافیکي قانون سره پرتله کړئ. هر یو څوک پلي کوي؟"
         },
         {
-          "en": "Draw three related details and add a short caption to each.",
-          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+          "en": "Write two class election promises. Explain how classmates could check one after a month.",
+          "ps": "د ټولګي د ټاکنو لپاره دوه ژمنې ولیکئ. ټولګیوال یوه ژمنه یوه میاشت وروسته څنګه ارزولای شي؟"
         },
         {
-          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
-          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+          "en": "Draw three panels showing how a law is made, put into action and interpreted.",
+          "ps": "په درې انځورونو کې د قانون جوړول، پلي کول او تشریح کول وښایئ."
         }
       ]
     },
@@ -1819,106 +1819,106 @@
             {
               "id": "round-5",
               "prompt": {
-                "en": "Which response best uses the facts from this unit?",
-                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+                "en": "A baker buys flour and sells bread. What does the baker produce?",
+                "ps": "نانوای اوړه اخلي او ډوډۍ پلوري. څه تولیدوي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Decide from the first guess",
-                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                    "en": "Flour",
+                    "ps": "اوړه"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Compare details before deciding",
-                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                    "en": "Bread",
+                    "ps": "ډوډۍ"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Ignore all differences",
-                    "ps": "ټول توپیرونه پرېږدئ"
+                    "en": "Wheat",
+                    "ps": "غنم"
                   }
                 }
               ],
               "answer": "c2",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Follow what leaves the oven.",
+                "ps": "وګورئ له تناره څه راوځي."
               }
             },
             {
               "id": "round-6",
               "prompt": {
-                "en": "What makes a pupil’s explanation clearer?",
-                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+                "en": "Pakistan sells mangoes abroad. What is this for Pakistan?",
+                "ps": "پاکستان بهر ته امونه پلوري. دا د پاکستان لپاره څه دي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "The longest possible sentence",
-                    "ps": "تر ټولو اوږده جمله"
+                    "en": "An import",
+                    "ps": "واردات"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "A reason and a suitable example",
-                    "ps": "دلیل او سمه بېلګه"
+                    "en": "A bank deposit",
+                    "ps": "بانکي زېرمه"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "The same word repeated",
-                    "ps": "یوه کلمه بیا بیا ویل"
+                    "en": "An export",
+                    "ps": "صادرات"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c3",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Follow the goods across the border.",
+                "ps": "وګورئ توکي له پولې کوم لوري ته ځي."
               }
             },
             {
               "id": "round-7",
               "prompt": {
-                "en": "What should you do when another explanation disagrees with yours?",
-                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+                "en": "You have 90 rupees and need 65 for a book. How much can you save after buying it?",
+                "ps": "۹۰ روپۍ لرئ او کتاب په ۶۵ روپیو دی. له پېرلو وروسته څومره سپمولای شئ؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Refuse to read it",
-                    "ps": "له لوستلو انکار وکړئ"
+                    "en": "25 rupees",
+                    "ps": "۲۵ روپۍ"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Ask which detail supports it",
-                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                    "en": "65 rupees",
+                    "ps": "۶۵ روپۍ"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Repeat your answer more loudly",
-                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                    "en": "155 rupees",
+                    "ps": "۱۵۵ روپۍ"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c1",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Subtract the cost once.",
+                "ps": "بیه یو ځل منفي کړئ."
               }
             }
           ]
@@ -1949,16 +1949,16 @@
           "ps": "په بېلګه کې تشریح کړئ: سپما، کاروباري هڅه او بانک تشریح کړئ۔"
         },
         {
-          "en": "Explain which two ideas in this lesson work together and give a new example.",
-          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+          "en": "Trace cotton from field to shirt. Label two producers and the final consumer.",
+          "ps": "له پټي تر کمیسه د پنبې لاره وښایئ. دوه تولیدوونکي او وروستی مصرفوونکی په نښه کړئ."
         },
         {
-          "en": "Draw three related details and add a short caption to each.",
-          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+          "en": "Draw arrows for rice sold abroad and machinery bought from abroad. Label each from Pakistan’s viewpoint.",
+          "ps": "بهر ته د پلورل شوو وریجو او له بهر څخه د اخیستل شوو ماشینونو لپاره غشي رسم کړئ. د پاکستان له نظره یې ونوموئ."
         },
         {
-          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
-          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+          "en": "Plan a pretend 120-rupee budget with a need, a want and savings. Revise it if the need costs 10 more.",
+          "ps": "د ۱۲۰ روپیو خیالي بودیجه د اړتیا، غوښتنې او سپما لپاره جوړه کړئ. که اړتیا لس روپۍ ګرانه شي، بودیجه بدله کړئ."
         }
       ]
     },
@@ -2151,141 +2151,141 @@
             {
               "id": "round-4",
               "prompt": {
-                "en": "Which response best uses the facts from this unit?",
-                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+                "en": "Which discovery best supports a claim about drainage?",
+                "ps": "کومه موندنه د اوبو د ایستلو په اړه ښه ثبوت دی؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Decide from the first guess",
-                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                    "en": "Channels beside streets",
+                    "ps": "د کوڅو تر څنګ ویالې"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Compare details before deciding",
-                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                    "en": "A painted bead",
+                    "ps": "رنګینه مرۍ"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Ignore all differences",
-                    "ps": "ټول توپیرونه پرېږدئ"
+                    "en": "A clay toy",
+                    "ps": "د خټو نانځکه"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c1",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Trace where used water could flow.",
+                "ps": "وګورئ کارول شوې اوبه چېرې تللای شي."
               }
             },
             {
               "id": "round-5",
               "prompt": {
-                "en": "What makes a pupil’s explanation clearer?",
-                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+                "en": "Which river supported ancient Egyptian farms?",
+                "ps": "د لرغوني مصر کروندو ته کوم سیند اوبه ورکولې؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "The longest possible sentence",
-                    "ps": "تر ټولو اوږده جمله"
+                    "en": "Indus",
+                    "ps": "اباسین"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "A reason and a suitable example",
-                    "ps": "دلیل او سمه بېلګه"
+                    "en": "Nile",
+                    "ps": "نیل"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "The same word repeated",
-                    "ps": "یوه کلمه بیا بیا ویل"
+                    "en": "Tigris",
+                    "ps": "دجله"
                   }
                 }
               ],
               "answer": "c2",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Locate Egypt in Africa.",
+                "ps": "مصر په افریقا کې ومومئ."
               }
             },
             {
               "id": "round-6",
               "prompt": {
-                "en": "What should you do when another explanation disagrees with yours?",
-                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+                "en": "Which date comes first on a timeline?",
+                "ps": "پر مهال کرښه کومه نېټه مخکې راځي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Refuse to read it",
-                    "ps": "له لوستلو انکار وکړئ"
+                    "en": "1500 BCE",
+                    "ps": "له میلاد مخکې ۱۵۰۰"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Ask which detail supports it",
-                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                    "en": "500 BCE",
+                    "ps": "له میلاد مخکې ۵۰۰"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Repeat your answer more loudly",
-                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                    "en": "2500 BCE",
+                    "ps": "له میلاد مخکې ۲۵۰۰"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c3",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Years before the common era count down towards it.",
+                "ps": "له میلاد مخکې کلونه میلاد ته په نږدې کېدو کمېږي."
               }
             },
             {
               "id": "round-7",
               "prompt": {
-                "en": "What will help a partner check your conclusion?",
-                "ps": "ملګری ستاسې پایله څنګه کتلای شي؟"
+                "en": "Which find suggests links between distant towns?",
+                "ps": "کومه موندنه د لرو ښارونو اړیکې ښيي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Leave out the details",
-                    "ps": "خبرې مه ښیئ"
+                    "en": "A seal made in the other town",
+                    "ps": "په بل ښار کې جوړه شوې ټاپه"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Show where the details came from",
-                    "ps": "وښیئ چې خبرې له کومه راغلې"
+                    "en": "Local soil",
+                    "ps": "ځايي خاوره"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Copy only the title",
-                    "ps": "یوازې سرلیک ولیکئ"
+                    "en": "Fresh rain",
+                    "ps": "تازه باران"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c1",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Look for something that travelled.",
+                "ps": "هغه څه ولټوئ چې سفر یې کړی وي."
               }
             }
           ]
@@ -2312,20 +2312,20 @@
           "ps": "په بېلګه کې تشریح کړئ: د لرغونو ښارونو ژوند او بدلون پرتله کړئ۔"
         },
         {
-          "en": "Explain which two ideas in this lesson work together and give a new example.",
-          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+          "en": "Sketch a street with a drain. Label what an archaeologist could see and what they might infer.",
+          "ps": "له ویالې سره کوڅه رسم کړئ. لرغونپوه څه لیدلای شي او څه اټکل کولای شي؟"
         },
         {
-          "en": "Draw three related details and add a short caption to each.",
-          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+          "en": "Compare a Nile farm with an Indus farm. Show one benefit and one risk of a nearby river.",
+          "ps": "د نیل او اباسین کروندې پرتله کړئ. د نږدې سیند یوه ګټه او یو خطر وښایئ."
         },
         {
-          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
-          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+          "en": "Place 800, 1800 and 2800 BCE on a timeline. Explain the spacing.",
+          "ps": "له میلاد مخکې ۸۰۰، ۱۸۰۰ او ۲۸۰۰ پر مهال کرښه وښایئ. د واټن دلیل ولیکئ."
         },
         {
-          "en": "Write a short message explaining one example to a younger pupil.",
-          "ps": "یو کوچني زده کوونکي ته په لنډ پیغام کې یوه بېلګه بیان کړئ."
+          "en": "Suggest two ways a distant town’s bead could arrive in a city. What evidence might distinguish them?",
+          "ps": "د لرې ښار مرۍ په کومو دوو لارو دلته رسېدای شي؟ کوم ثبوت یې توپیر ښودلای شي؟"
         }
       ]
     },
@@ -2571,106 +2571,106 @@
             {
               "id": "round-5",
               "prompt": {
-                "en": "Which response best uses the facts from this unit?",
-                "ps": "کوم ځواب د درس خبرې ښې کاروي؟"
+                "en": "A north-up map shows the well left of the school. Which way is the well from school?",
+                "ps": "د نقشې پورته شمال دی. څاه د ښوونځي کیڼ لور ته ده. څاه کوم لوري ته ده؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Decide from the first guess",
-                    "ps": "له لومړي اټکل پرېکړه وکړئ"
+                    "en": "East",
+                    "ps": "ختیځ"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Compare details before deciding",
-                    "ps": "تر پرېکړې مخکې خبرې پرتله کړئ"
+                    "en": "West",
+                    "ps": "لوېدیځ"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Ignore all differences",
-                    "ps": "ټول توپیرونه پرېږدئ"
+                    "en": "South",
+                    "ps": "سوېل"
                   }
                 }
               ],
               "answer": "c2",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Align your compass with the north arrow.",
+                "ps": "قطب نما د شمال له غشي سره برابره کړئ."
               }
             },
             {
               "id": "round-6",
               "prompt": {
-                "en": "What makes a pupil’s explanation clearer?",
-                "ps": "د زده کوونکي بیان په څه روښانه کېږي؟"
+                "en": "Which record describes climate?",
+                "ps": "کوم ریکارډ اقلیم بیانوي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "The longest possible sentence",
-                    "ps": "تر ټولو اوږده جمله"
+                    "en": "Today’s wind",
+                    "ps": "د نن باد"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "A reason and a suitable example",
-                    "ps": "دلیل او سمه بېلګه"
+                    "en": "One cold night",
+                    "ps": "یوه سړه شپه"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "The same word repeated",
-                    "ps": "یوه کلمه بیا بیا ویل"
+                    "en": "Rainfall patterns over thirty years",
+                    "ps": "د دېرشو کلونو د باران بڼه"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c3",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Check how long each record covers.",
+                "ps": "د هر ریکارډ موده وګورئ."
               }
             },
             {
               "id": "round-7",
               "prompt": {
-                "en": "What should you do when another explanation disagrees with yours?",
-                "ps": "که بل بیان ستاسې له خبرې سره توپیر لري، څه وکړئ؟"
+                "en": "A landslide blocks the only road to a market. What is the immediate effect on food access?",
+                "ps": "ځمکه ښوېږي او بازار ته یوازینۍ لار بندوي. خوړو ته لاسرسی سمدستي څنګه اغېزمنېږي؟"
               },
               "choices": [
                 {
                   "id": "c1",
                   "label": {
-                    "en": "Refuse to read it",
-                    "ps": "له لوستلو انکار وکړئ"
+                    "en": "Deliveries may be delayed",
+                    "ps": "رسونه ځنډېدای شي"
                   }
                 },
                 {
                   "id": "c2",
                   "label": {
-                    "en": "Ask which detail supports it",
-                    "ps": "وپوښتئ چې کومه خبره یې ملاتړ کوي"
+                    "en": "All crops stop growing",
+                    "ps": "ټول فصلونه وده بندوي"
                   }
                 },
                 {
                   "id": "c3",
                   "label": {
-                    "en": "Repeat your answer more loudly",
-                    "ps": "خپل ځواب په لوړ غږ بیا ووایئ"
+                    "en": "Local rainfall doubles",
+                    "ps": "ځايي باران دوه برابره کېږي"
                   }
                 }
               ],
-              "answer": "c2",
+              "answer": "c1",
               "hint": {
-                "en": "Look for a checkable reason.",
-                "ps": "داسې دلیل وګورئ چې کتل کېدای شي."
+                "en": "Follow a food delivery truck.",
+                "ps": "د خوړو د لارۍ لاره تعقیب کړئ."
               }
             }
           ]
@@ -2701,16 +2701,764 @@
           "ps": "په بېلګه کې تشریح کړئ: هوا او اقلیم جلا کړئ او لاملونه وښیئ۔"
         },
         {
-          "en": "Explain which two ideas in this lesson work together and give a new example.",
-          "ps": "د درس دوه تړلې خبرې وټاکئ او نوې بېلګه ورکړئ."
+          "en": "Draw a school, a shop to its east and a garden north of the shop. Add a key and north arrow.",
+          "ps": "ښوونځی، ختیځ ته یې هټۍ او د هټۍ شمال ته باغ رسم کړئ. نښې او د شمال غشی ورزیات کړئ."
         },
         {
-          "en": "Draw three related details and add a short caption to each.",
-          "ps": "درې تړلې خبرې رسم کړئ او هرې یوې ته لنډ نوم ورکړئ."
+          "en": "Write a weather report for one day. Explain what more you need to describe the region’s climate.",
+          "ps": "د یوې ورځې د هوا راپور ولیکئ. د سیمې د اقلیم د بیان لپاره نور څه ته اړتیا لرئ؟"
         },
         {
-          "en": "Describe a disagreement about one example and explain what evidence could settle it.",
-          "ps": "د یوې بېلګې اختلاف بیان کړئ او ووایئ چې کوم دلیل یې حل کولای شي."
+          "en": "Draw a farm-to-market route across a plain. Explain how a mountain pass could change travel time.",
+          "ps": "په هواره ځمکه له کروندې تر بازاره لار رسم کړئ. غرنی کوتل د سفر وخت څنګه بدلولای شي؟"
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 8,
+      "slug": "hazards-population-and-wash",
+      "state": "published",
+      "label": {
+        "en": "Hazards, population and WASH",
+        "ps": "خطرونه، ابادي، اوبه او پاکوالی"
+      },
+      "description": {
+        "en": "Explain local hazards and use census evidence to plan shared services.",
+        "ps": "سیمه ییز خطرونه بیان کړئ او د سرشمېرنې په مرسته ګډ خدمتونه پلان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Natural disasters and safety measures 1",
+          "label": {
+            "en": "Explain floods, earthquakes, cyclones and avalanches.",
+            "ps": "سېلابونه، زلزلې، سمندري توپانونه او د واورې ښوېدنه بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Natural disasters and safety measures 2",
+          "label": {
+            "en": "Plan before, during and after an earthquake.",
+            "ps": "له زلزلې مخکې، پر مهال او وروسته خوندي کارونه وټاکئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Population 1–2",
+          "label": {
+            "en": "Define population and census, and explain how counts help communities.",
+            "ps": "ابادي او سرشمېرنه تعریف کړئ او د شمېر ګټه بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Population 3–4",
+          "label": {
+            "en": "Compare patterns of settlement and explain pressure on services.",
+            "ps": "د ابادۍ بڼې پرتله کړئ او پر خدمتونو فشار بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, Geography, Population 5",
+          "label": {
+            "en": "Connect safe water, sanitation and hygiene.",
+            "ps": "پاکې اوبه، تشناب او پاکوالی سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "four-hazards",
+          "label": {
+            "en": "How hazards happen",
+            "ps": "خطرونه څنګه پېښېږي"
+          },
+          "body": {
+            "en": "Floods cover normally dry ground when water builds up or overflows. Earthquakes shake the ground when rocks suddenly slip along a fault. Tropical cyclones form over warm seas and can bring heavy rain, strong winds and rising coastal water. An avalanche occurs when snow slides rapidly down a slope. A hazard becomes a disaster when it causes severe harm and disruption. Make a table with each hazard, what moves and an area it might affect.",
+            "ps": "سېلاب هغه وخت وچ ځای پټوي چې اوبه ډېرې شي او تر خپل ځای واوړي. زلزله هغه وخت ځمکه ښوروي چې ډبرې د درز پر غاړه ناڅاپه وښوېږي. سمندري توپان پر تود سمندر جوړېږي او ډېر باران، سخت باد او د غاړې د اوبو پورته کېدل ورسره راتلای شي. د واورې ښوېدنه هغه وخت وي چې واوره پر ځوړ په تېزۍ ښکته شي. خطر هغه وخت ناورین شي چې خلکو ته سخت زیان ورسوي. په جدول کې خطر، خوځېدونکی شی او اغېزمن ځای ولیکئ."
+          }
+        },
+        {
+          "id": "earthquake-plan",
+          "label": {
+            "en": "Earthquake safety plan",
+            "ps": "د زلزلې خوندي پلان"
+          },
+          "body": {
+            "en": "Before shaking, practise your school plan with an adult and identify sturdy shelter and a meeting point. Indoors when shaking starts, drop, cover your head and neck under a sturdy table if nearby, and hold on until the shaking stops. Stay away from windows. After the shaking, follow your teacher or local authorities, stay clear of damaged buildings and expect aftershocks. Explain why trying to run outside during shaking can expose you to falling debris.",
+            "ps": "له زلزلې مخکې له یوه مشر سره د ښوونځي پلان تمرین کړئ او کلک مېز او د راټولېدو ځای وپېژنئ. که په ودانۍ کې یاست او ځمکه وښوري، ټیټ شئ، که کلک مېز نږدې وي ترې لاندې خپل سر او غاړه پټ کړئ او تر درېدو پورې یې ونیسئ. له کړکیو لرې اوسئ. له درېدو وروسته د ښوونکي یا ځایي چارواکو خبره ومنئ، له زیانمنو ودانیو لرې اوسئ او د بیا ټکان لپاره تیار اوسئ. ووایئ چې د ټکان پر مهال بهر منډه ولې خطر لري."
+          }
+        },
+        {
+          "id": "census-and-services",
+          "label": {
+            "en": "People, places and services",
+            "ps": "خلک، ځایونه او خدمتونه"
+          },
+          "body": {
+            "en": "Population is the number of people living in a place. A census is an official count taken at a stated time. Density compares the number of people with the area. In the 2023 census Lahore District averaged about 7,339 people per square kilometre. On a classroom map, find Lahore and your district and compare a census density key. A dark district on a density map can still contain open land. Crowded places may need additional schools, transport or water supply. Water, sanitation and hygiene work together: safe water supports handwashing, toilets and safe waste handling protect water, and washing hands with soap helps limit the spread of germs. Sketch one change your school could make and explain two benefits.",
+            "ps": "ابادي په یوه ځای کې د اوسېدونکو شمېر دی. سرشمېرنه په ټاکلي وخت کې رسمي شمېر دی. د ابادۍ ګڼوالی د خلکو شمېر له مساحت سره پرتله کوي. د ۲۰۲۳ په سرشمېرنه کې د لاهور ضلعې په هر مربع کیلومتر کې په منځنۍ توګه شاوخوا ۷۳۳۹ کسان وو. په ښوونیزه نقشه کې لاهور او خپله ضلعه پیدا کړئ او د ګڼوالي نښې پرتله کړئ. د نقشې په تیاره سیمه کې هم تشه ځمکه کېدای شي. ګڼ ځایونه نورو ښوونځیو، ټرانسپورټ یا اوبو ته اړتیا لرلای شي. پاکې اوبه د لاسونو په وینځلو کې کارېږي، خوندي تشناب او د کثافاتو ساتنه اوبه پاکې ساتي، او په صابون لاس وینځل د جراثیمو خپرېدل کموي. د ښوونځي یو ګټور بدلون رسم کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "hazards-population-and-wash-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Plan safer places",
+            "ps": "خوندي ځایونه جوړ کړئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which hazard is rapidly sliding snow?",
+                "ps": "په تېزۍ ښکته کېدونکې واوره کوم خطر دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Flood",
+                    "ps": "سېلاب"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Avalanche",
+                    "ps": "د واورې ښوېدنه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Cyclone",
+                    "ps": "سمندري توپان"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Think of a snowy slope.",
+                "ps": "د واورې ځوړ په یاد راوړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which hazard forms over warm seas?",
+                "ps": "کوم خطر پر تود سمندر جوړېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Cyclone",
+                    "ps": "سمندري توپان"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Earthquake",
+                    "ps": "زلزله"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Avalanche",
+                    "ps": "د واورې ښوېدنه"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Look for a storm.",
+                "ps": "توپان په پام کې ونیسئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which action is appropriate indoors during shaking?",
+                "ps": "په ودانۍ کې د ټکان پر مهال کوم کار سم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Stand beside glass",
+                    "ps": "ښیښې ته نږدې ودرېږئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Run onto stairs",
+                    "ps": "پر زینو منډه وهئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Drop, cover and hold on",
+                    "ps": "ټیټ شئ، ځان پټ او کلک شی ونیسئ"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Protect the head and neck.",
+                "ps": "سر او غاړه وساتئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What does a census count?",
+                "ps": "سرشمېرنه څه شمېري؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "People in a place",
+                    "ps": "په ځای کې خلک"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Clouds over a place",
+                    "ps": "ورېځې"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Days in a week",
+                    "ps": "د اوونۍ ورځې"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think about population.",
+                "ps": "ابادي په یاد راوړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What does density compare?",
+                "ps": "ګڼوالی څه پرتله کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Rain and wind",
+                    "ps": "باران او باد"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "People and area",
+                    "ps": "خلک او مساحت"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Roads and time",
+                    "ps": "لارې او وخت"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "A larger district may have more space.",
+                "ps": "لویه ضلعه زیات ځای لرلای شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which change helps prevent germs spreading after using the toilet?",
+                "ps": "له تشناب وروسته څه د جراثیمو خپرېدل کموي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Wash hands with soap",
+                    "ps": "لاسونه په صابون ووینځئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Wipe shoes only",
+                    "ps": "یوازې بوټان پاک کړئ"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Share a used tissue",
+                    "ps": "کارول شوی دستمال شریک کړئ"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think of hygiene.",
+                "ps": "پاکوالی په پام کې ونیسئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What might a growing neighbourhood need?",
+                "ps": "زیاتېدونکی ګاونډ څه ته اړتیا لرلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Fewer water points",
+                    "ps": "د اوبو لږ ځایونه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "No schools",
+                    "ps": "هېڅ ښوونځی"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "More school places",
+                    "ps": "په ښوونځي کې زیات ځایونه"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Plan for the people living there.",
+                "ps": "د اوسېدونکو لپاره پلان جوړ کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A schematic landscape with a slope, river and settlement.",
+          "ps": "د غونډۍ، سیند او کورونو ساده انځور."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M18 101h365M30 96l72-67 58 67m20 0h170\" fill=\"none\" stroke=\"#32685c\" stroke-width=\"4\"/><g fill=\"#cf926a\"><rect x=\"195\" y=\"56\" width=\"34\" height=\"37\"/><rect x=\"241\" y=\"43\" width=\"34\" height=\"50\"/><rect x=\"287\" y=\"31\" width=\"34\" height=\"62\"/></g><path d=\"M48 104q40-15 80 0t75 0\" fill=\"none\" stroke=\"#4880a3\" stroke-width=\"6\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a river on an ordinary day and again after it overflows.",
+          "ps": "سیند په عادي ورځ او د اوبو له اوښتو وروسته رسم کړئ."
+        },
+        {
+          "en": "Compare a cyclone and an avalanche in a two-column table.",
+          "ps": "توپان او د واورې ښوېدنه په دوه ستونو کې پرتله کړئ."
+        },
+        {
+          "en": "Make a family earthquake card with one action for each phase.",
+          "ps": "د زلزلې هر پړاو لپاره د کورنۍ یو کار ولیکئ."
+        },
+        {
+          "en": "Use the teacher's census table to compare two districts.",
+          "ps": "د ښوونکي د سرشمېرنې پر جدول دوې ضلعې پرتله کړئ."
+        },
+        {
+          "en": "Draw a key with three levels for a practice population map.",
+          "ps": "د ابادۍ نقشې ته د درې کچو نښې جوړې کړئ."
+        },
+        {
+          "en": "Suggest where a growing community could add a shared service and why.",
+          "ps": "ووایئ چې نوی ګډ خدمت چېرې جوړ شي او ولې."
+        },
+        {
+          "en": "Draw arrows connecting safe water, a toilet and handwashing.",
+          "ps": "پاکې اوبه، تشناب او لاس وینځل په غشو سره وتړئ."
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 9,
+      "slug": "making-of-pakistan",
+      "state": "published",
+      "label": {
+        "en": "The making of Pakistan",
+        "ps": "د پاکستان جوړېدل"
+      },
+      "description": {
+        "en": "Compare people, regional contributions and primary evidence.",
+        "ps": "خلک، سیمو ونډې او اصلي اسناد پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Contribution of Federating Units in the making of Pakistan 1",
+          "label": {
+            "en": "Describe different regional contributions to the creation of Pakistan.",
+            "ps": "د پاکستان په جوړېدو کې د سیمو بېلې ونډې بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Contribution of Federating Units in the making of Pakistan 2",
+          "label": {
+            "en": "Describe a documented contribution from a minority representative.",
+            "ps": "د لږکۍ د استازي یوه ثبت شوې ونډه بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies Grades IV–V (2020), §3.1 Grade IV, History, Historical personalities of Pakistan 1",
+          "label": {
+            "en": "Explain roles of Jinnah, Iqbal and Fatima Jinnah.",
+            "ps": "د جناح، اقبال او فاطمه جناح ونډې تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ideas-and-organisation",
+          "label": {
+            "en": "Ideas and organisation",
+            "ps": "فکرونه او تنظیم"
+          },
+          "body": {
+            "en": "At Allahabad in 1930, Allama Muhammad Iqbal set out proposals for Muslim-majority areas in northwestern British India. Later, Muhammad Ali Jinnah, called Quaid-e-Azam, led the Muslim League in campaigning and negotiations over political representation and the transfer of power. Fatima Jinnah helped organise the League's Women's Wing in the 1940s. Her archived speeches and writings discuss women's participation and later work supporting the new country. Compare an idea, a negotiation and an example of organising people.",
+            "ps": "علامه محمد اقبال په ۱۹۳۰ کې په اله اباد کې د برتانوي هند د شمال لوېدیځ د مسلمانو اکثریتي سیمو لپاره وړاندیزونه وکړل. وروسته محمد علي جناح، چې قائد اعظم بلل کېږي، د مسلم لیګ د سیاسي استازولۍ او د واک د لېږد په مبارزه او خبرو کې مشري وکړه. فاطمه جناح په څلوېښتمه لسیزه کې د مسلم لیګ د ښځو د څانګې په تنظیم کې مرسته وکړه. د هغې ساتل شوې ویناوې د ښځو د ګډون او د نوي هېواد د مرستې په اړه دي. یو فکر، یوه سیاسي خبره او د خلکو د تنظیم یوه بېلګه پرتله کړئ."
+          }
+        },
+        {
+          "id": "regions-and-elections",
+          "label": {
+            "en": "Regional evidence",
+            "ps": "د سیمو شواهد"
+          },
+          "body": {
+            "en": "Political organisation differed across regions. The Muslim League's results in provincial elections in 1946, including in Punjab, Bengal and Sindh, strengthened its position in negotiations. The North-West Frontier Province, now Khyber Pakhtunkhwa, had a referendum in 1947. Karachi in Sindh hosted the first Constituent Assembly. Bengal's eastern part became East Pakistan in 1947 and later became Bangladesh. Election results, a referendum and an assembly venue describe different contributions. They do not tell us that every person in any province agreed.",
+            "ps": "سیاسي تنظیم په هره سیمه کې بېل و. د ۱۹۴۶ صوبايي ټاکنو کې د مسلم لیګ پایلو، لکه په پنجاب، بنګال او سند کې، د خبرو پر مهال د ګوند دریځ پیاوړی کړ. په شمال لوېدیځ سرحدي صوبه کې، چې اوس خیبر پښتونخوا ده، په ۱۹۴۷ کې ټولپوښتنه وشوه. د پاکستان لومړۍ قانون جوړوونکې غونډه د سند په کراچۍ کې وشوه. ختیځ بنګال په ۱۹۴۷ کې ختیځ پاکستان شو او وروسته بنګله دېش شو. ټاکنې، ټولپوښتنه او د غونډې ځای بېلابېلې ونډې ښيي. له دې نه دا نه معلومېږي چې ټول خلک پر یوه خبره سلا وو."
+          }
+        },
+        {
+          "id": "read-an-assembly-record",
+          "label": {
+            "en": "Read an assembly record",
+            "ps": "د غونډې سند ولولئ"
+          },
+          "body": {
+            "en": "The official record of 10 August 1947 shows that Jogendra Nath Mandal, a representative from a minority community, was elected temporary chair at the Constituent Assembly's opening meeting. Jinnah was elected president of the assembly at the next meeting. The record tells us who chaired the meeting and when it took place. It does not record the views of all members of any community. Make two evidence cards, one for the meeting record and one for an election or referendum, and describe what each source can establish.",
+            "ps": "د ۱۹۴۷ د اګست د لسمې په رسمي سند کې لیکلي دي چې د لږکۍ استازی جوګېندرا نات منډل د لومړۍ قانون جوړوونکې غونډې لنډمهالی مشر وټاکل شو. په بله غونډه کې جناح د اسمبلۍ مشر وټاکل شو. سند ښيي چې د غونډې مشري چا وکړه او غونډه کله وشوه. د یوې ټولنې د ټولو غړو نظرونه پکې نه دي ثبت. د غونډې او د ټاکنو یا ټولپوښتنې لپاره دوه کارډونه جوړ کړئ او ووایئ هر سند څه ثابتوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "making-of-pakistan-lab",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence and events",
+            "ps": "شواهد او پېښې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who presented proposals at Allahabad?",
+                "ps": "په اله اباد کې چا وړاندیزونه وکړل؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Iqbal",
+                    "ps": "اقبال"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Mandal",
+                    "ps": "منډل"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "A census officer",
+                    "ps": "د سرشمېرنې مامور"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think of the earlier proposal.",
+                "ps": "پخوانی وړاندیز په یاد راوړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Who helped organise the Women's Wing?",
+                "ps": "د ښځو د څانګې په تنظیم کې چا مرسته وکړه؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A district mapmaker",
+                    "ps": "نقشه جوړوونکی"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Fatima Jinnah",
+                    "ps": "فاطمه جناح"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Mandal",
+                    "ps": "منډل"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Compare the roles.",
+                "ps": "ونډې پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which year had the provincial elections described here?",
+                "ps": "یادې صوبايي ټاکنې په کوم کال وشوې؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "1930",
+                    "ps": "۱۹۳۰"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "1947",
+                    "ps": "۱۹۴۷"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "1946",
+                    "ps": "۱۹۴۶"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Find the event before the transfer of power.",
+                "ps": "د واک له لېږد مخکې پېښه پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which city hosted the first Assembly meeting?",
+                "ps": "لومړۍ غونډه په کوم ښار کې وشوه؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Karachi",
+                    "ps": "کراچۍ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Lahore",
+                    "ps": "لاهور"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Allahabad",
+                    "ps": "اله اباد"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Think of the Sindh Assembly building.",
+                "ps": "د سند اسمبلي په یاد راوړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Who chaired the opening meeting temporarily?",
+                "ps": "لومړۍ غونډه لنډمهال چا اداره کړه؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Iqbal",
+                    "ps": "اقبال"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Mandal",
+                    "ps": "منډل"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Fatima Jinnah",
+                    "ps": "فاطمه جناح"
+                  }
+                }
+              ],
+              "answer": "c2",
+              "hint": {
+                "en": "Use the meeting record.",
+                "ps": "د غونډې سند وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can a dated meeting record show?",
+                "ps": "نېټه لرونکی ریکارډ څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Everyone's private opinion",
+                    "ps": "د ټولو پټ نظر"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Future election results",
+                    "ps": "د راتلونکو ټاکنو پایلې"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Who took a recorded role",
+                    "ps": "چا ثبت شوې دنده لرله"
+                  }
+                }
+              ],
+              "answer": "c3",
+              "hint": {
+                "en": "Separate recorded fact from guesswork.",
+                "ps": "ثابت معلومات له اټکل نه جلا کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which was first?",
+                "ps": "کومه پېښه لومړی وشوه؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Allahabad address",
+                    "ps": "د اله اباد وینا"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Assembly opening",
+                    "ps": "د اسمبلۍ لومړۍ غونډه"
+                  }
+                },
+                {
+                  "id": "c3",
+                  "label": {
+                    "en": "Frontier referendum",
+                    "ps": "د سرحد ټولپوښتنه"
+                  }
+                }
+              ],
+              "answer": "c1",
+              "hint": {
+                "en": "Put the years in order.",
+                "ps": "کلونه په ترتیب کېږدئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Timeline of three years in the course.",
+          "ps": "د درې کلونو مهال کرښه."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\"><rect width=\"400\" height=\"140\" rx=\"14\" fill=\"#eef7f3\"/><path d=\"M40 72h320\" stroke=\"#32685c\" stroke-width=\"5\"/><g fill=\"#c98761\"><circle cx=\"63\" cy=\"72\" r=\"6\"/><circle cx=\"321\" cy=\"72\" r=\"6\"/><circle cx=\"337\" cy=\"72\" r=\"6\"/></g><g font-size=\"16\" fill=\"#234f45\" text-anchor=\"middle\"><text x=\"63\" y=\"110\">1930</text><text x=\"307\" y=\"110\">1946</text><text x=\"343\" y=\"46\">1947</text></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Order the Allahabad address, provincial elections and opening Assembly meeting.",
+          "ps": "د اله اباد وینا، صوبايي ټاکنې او لومړۍ غونډه په ترتیب ولیکئ."
+        },
+        {
+          "en": "Compare how Iqbal and Jinnah contributed in different ways.",
+          "ps": "د اقبال او جناح بېلې ونډې پرتله کړئ."
+        },
+        {
+          "en": "Describe one activity Fatima Jinnah helped organise.",
+          "ps": "هغه کار بیان کړئ چې فاطمه جناح یې په تنظیم کې مرسته وکړه."
+        },
+        {
+          "en": "Write a question that the first Assembly record can answer.",
+          "ps": "داسې پوښتنه ولیکئ چې د لومړۍ غونډې سند یې ځوابوي."
+        },
+        {
+          "en": "Explain why one election result does not reveal every person's opinion.",
+          "ps": "ووایئ چې د ټاکنو پایله ولې د هر کس نظر نه ښيي."
+        },
+        {
+          "en": "Identify one event for Sindh and one for the former North-West Frontier Province.",
+          "ps": "د سند او پخوانۍ سرحدي صوبې یوه یوه پېښه وښیئ."
+        },
+        {
+          "en": "Make three evidence cards for an idea, an election and an Assembly decision.",
+          "ps": "د یوه فکر، ټاکنو او د اسمبلۍ پرېکړې درې کارډونه جوړ کړئ."
         }
       ]
     }
