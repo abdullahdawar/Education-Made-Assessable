@@ -35,3 +35,7 @@ A short local startup microbenchmark on an Intel i9-9880H used generated plain t
 ```sh
 EMA_V3_TEST=0 GOMAXPROCS=2 go test -run '^$' -bench '^BenchmarkDirectoryVerify$' -benchtime=3x -benchmem .
 ```
+
+## Document admission · 21 December
+
+The integrated loader also accepts restricted static SVG up to 64 KiB and student PDFs up to 4 MiB. Require Approval.ReviewedFiles with the exact relative path and lowercase SHA-256 in addition to the signed inventory, review and rights evidence. Never produce this allowlist automatically from unreviewed files for release. Use a document review environment to inspect all pages, remove test sections, hidden content, annotations, embedded files and active features, and review the exact exported bytes. PDF marker checks are a secondary screen. The SVG subset permits simple geometry, groups and text only. The client must use inert image rendering. See TestReviewedDocuments. Replacement exams and protected schemes must remain outside the build.

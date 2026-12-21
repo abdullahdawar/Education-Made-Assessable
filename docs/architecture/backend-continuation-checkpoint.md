@@ -1,0 +1,7 @@
+# Stream C closure · 21 December 2026
+
+Resume only for integration defects or new owner evidence. Use the registered ema-backend checkout, branch feature/v3-backend-services. Verify git status -sb, git log -3 --oneline and git ls-remote origin refs/heads/feature/v3-backend-services before editing. The closure code commit is 0d136ef0570a36d6f458a1202b5aa33d8d3f445e with a follow-up documentation and request-validation regression commit. Use the branch tip containing this file. Keep the Stream B engineering checkpoint and mobile worktree independent.
+
+Read backend-operational-readiness.md for commands and limitations, security-remediation-register.md for disposition, assessment-retirement-register.md for the owner actions and backend-integration-handoff.md for compatibility. Stream B progressed from b375fb3 to cdd68af and 801fd74 during this review. No application API extension or DB migration. The shared document adapter matches cdd68af. Reconcile the complete branch with the current integration tip before testing. Never use a single intermediate commit as the full handoff.
+
+Keep disposable V3 sockets in output/local, use backend port 8393 only, leave integration 8493 and previews alone. Do not rerun large loads or active development without a specific need. The hold is source-level only. No owner deployment, verified retirement inventory, replacement approval, physical-device test or off-site recovery was observed.

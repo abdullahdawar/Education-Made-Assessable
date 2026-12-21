@@ -100,3 +100,22 @@ func TestDelayedWindow(t *testing.T) {
 		t.Fatal("rate window moved backward")
 	}
 }
+
+func TestAmbiguousSignedRequest(t *testing.T) {
+	for _, key := range []string{"Authorization", "X-Nonce", "X-Proof", "Range"} {
+		r := httptest.NewRequest("GET", "https://localhost/api/v3/changes", nil)
+		r.Pattern = "GET /api/v3/changes"
+		r.Header.Add(key, "first")
+		r.Header.Add(key, "second")
+		if validRequest(r) {
+			t.Fatal("duplicate", key)
+		}
+	}
+	for _, query := range []string{"after=a&after=b", "after=%zz", "after=a&role=staff", "base=other"} {
+		r := httptest.NewRequest("GET", "https://localhost/api/v3/changes?"+query, nil)
+		r.Pattern = "GET /api/v3/changes"
+		if validRequest(r) {
+			t.Fatal("ambiguous query accepted")
+		}
+	}
+}
