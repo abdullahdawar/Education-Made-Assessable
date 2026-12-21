@@ -85,6 +85,9 @@ def main():
                 print_style += "img{max-height:34mm;margin:4mm auto}h2{margin-top:5mm}p{margin:0 0 3mm}"
             if '<blockquote lang="ar"' in markup:
                 print_style += 'blockquote[lang="ar"]{break-inside:avoid;margin-block:3mm;line-height:1.7}'
+            if target.parent.name == "grade-4-urdu-reading-lab-review" and target.name == "lecture-ur.pdf":
+                # Start the poem on a fresh page so its four lines stay together.
+                print_style += "h2:nth-of-type(2){break-before:page}"
             path.write_text(markup.replace("</style>", f"{print_style}</style>"), encoding="utf-8")
             files.append([str(path), str(target)])
         manifest = Path(scratch) / "jobs.json"

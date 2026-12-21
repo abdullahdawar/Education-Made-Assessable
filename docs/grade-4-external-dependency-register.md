@@ -13,3 +13,7 @@
 | Cambridge Primary Mathematics 0096, English 0058 and Science 0097 curriculum frameworks | Preserve existing accepted Stage 4 mappings at 6c99dd0. No new objective dependency identified for regression. | School coordinator to confirm editions before external release. | Preserve all 29 units and six papers. No regeneration authorized by an edition check alone. |
 
 School adoption of any later federal framework requires written direction. The new register does not switch baselines. Evidence searched included the registered worktree, local framework snapshots, accessible Drive titles and public authority pages. No staff credentials requested or used.
+
+## Autonomous decision update
+
+The source choices and escalation boundaries in the [acceptance categories](grade-4-acceptance-categories.md) supersede routine owner-selection requests in the earlier register. Public PBS map reading is available without a commercial atlas. Downloadable boundary data still require an authorized official base and applicable publication permissions. The federal Nazra schedule contains conflicting Grade IV references, so the teacher record carries no assumed passage allocation. Independent educational and religious reviews are recorded separately from technical verification.

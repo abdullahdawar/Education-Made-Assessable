@@ -29,3 +29,7 @@ For Pakistan Studies, review the two newly authored units against the official 1
 - **Islamiyat:** Review the two private practice papers against the approved translation and school scope. Confirm Seerah, quotation and Nazra evidence separately with the qualified reviewer and recitation examiner.
 - **Computing:** Use the two review papers with the published programming units. Moderate the trace and repair explanations and verify the full Stage 4 map after the school's Cambridge coordinator supplies the adopted framework.
 - **Mathematics, English and Science:** Preserve the accepted units. Review pupil explanations, independently observed oral evidence and supervised investigations. Record native Pashto pronunciation and intelligibility independently of the subject checks.
+
+## Reading and configurable religious observation
+
+In [Urdu](http://127.0.0.1:5398/courses/25), use the reading lab after the sentence workshop. Observe a one-minute reading, then listen to the learner explain an original poem and justify a conclusion from the illustrated register. Mark the observation separately from the automated activity. For Islamiyat, use the [Nazra teacher record](grade-4-nazra-educator-record.md) with the locally assigned passage and a qualified assessor. Use the PBS linked map activity in the [source decisions](grade-4-acceptance-categories.md) for Pakistan Studies.

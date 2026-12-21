@@ -138,24 +138,24 @@
       "heldNarrationSources": {}
     },
     "urdu": {
-      "publishedUnits": 6,
+      "publishedUnits": 7,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 33,
-      "topics": 18,
-      "illustrations": 6,
-      "activities": 6,
-      "gameRounds": 42,
-      "notesPdfs": 6,
-      "homeworkPdfs": 42,
-      "privateUnitAssessmentForms": 18,
+      "curriculumObjectivesMapped": 38,
+      "topics": 21,
+      "illustrations": 7,
+      "activities": 7,
+      "gameRounds": 49,
+      "notesPdfs": 7,
+      "homeworkPdfs": 49,
+      "privateUnitAssessmentForms": 21,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 18
+        "urdu": 21
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 18
+        "urdu": 21
       }
     }
   }

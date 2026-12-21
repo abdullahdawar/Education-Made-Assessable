@@ -63,3 +63,7 @@ The isolated accelerated bundle now includes nine Pakistan Studies units and fiv
 The disposable 5398/8398 profile imports 50 units, 150 private unit forms and 14 private exams. Four private Computing and Islamiyat review papers were recovered from the local checkpoint. The new Urdu sentence workshop covers seven mapped outcomes, adds eight PDFs and updates both interim Urdu papers. Rebuild with `--preserve-generated` and retain the private definitions on the review host.
 
 Keep the acceptance count at three. Use the [coverage matrix](grade-4-curriculum-coverage-matrix.md), [educator pack](grade-4-educator-review-pack.md) and [dependency register](grade-4-external-dependency-register.md) to close the remaining verified scope before any Grade 5 work. The [narration report](ema-narration-progress.md) records the restarted exact-source Pashto queue and the remaining English jobs. Resume the frozen queue from its manifest and segment cache.
+
+## Autonomous authoring continuation
+
+The latest Urdu reading lab closes five previously unmapped Reading rows and records observed reading separately from digital practice. Keep the [category-by-category acceptance record](grade-4-acceptance-categories.md) current. Continue with the remaining numbered Urdu rows in the matrix, use the PBS linked map path for map-reading practice and retain the [no-default configurable Nazra record](grade-4-nazra-educator-record.md). The eligible Grade 4 narration worker still uses its frozen intake, and the three new Urdu sources remain on the experimental-voice hold.

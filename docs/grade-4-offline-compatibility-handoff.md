@@ -35,3 +35,7 @@ Narration entries include source and audio hashes, duration, language, narrator 
 ## 21 December Stream B checkpoint
 
 The offline audit verified 50 unit inventories, including the Urdu sentence workshop. The refreshed committed Stream B export remains scoped to the 29 units in the three accepted courses. It uses the latest published assessment version per slot and source-matched narration metadata from the disposable database snapshot. Keep the new Urdu unit and the recovered Computing and Islamiyat papers in V2 review pending course acceptance. V3 package installation and device acceptance remain open.
+
+## Urdu reading lab
+
+The offline resource audit now includes 51 units. The latest Urdu unit adds eight local PDFs and an original SVG. The accepted Stream B inventory remains scoped to the same three courses. The online PBS viewing exercise may be linked as an optional educator resource. Its map imagery and classified layers are outside the offline package.

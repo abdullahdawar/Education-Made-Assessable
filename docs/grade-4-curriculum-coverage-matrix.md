@@ -104,3 +104,21 @@ The sixth Urdu unit, `urdu-sentence-workshop`, maps the remaining seven Language
 | 11, 12 | `time-and-instructions` | Rewrite a simple sentence in a different tense and distinguish commands from prohibitions. |
 
 The two Computing review papers cover the published programming units. Wider Stage 4 coverage still requires the school-authorised progression grid and scheme. [Cambridge school support](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/classroom-support/)
+
+## Urdu reading closure against the 2020 baseline
+
+The seventh unit, `urdu-reading-lab`, maps Reading SLOs 1, 4, 5, 7 and 9 on printed p. 31. It includes a passage for timed practice, an original poem, a digital reading exercise using the lesson display and a pictorial register. The teacher marks observed fluency and oral reading. Both interim examination supplements use original prompts. The nine published Reading references now all have authored evidence. [SNC 2020 Grade IV reading, PDF page 38](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=38)
+
+| Strand | Remaining numbered rows missing from the authored map |
+| --- | --- |
+| Listening | 2, 3, 5, 7, 8 |
+| Speaking | 1, 5–10 |
+| Reading | All nine mapped. Observe fluency, poetry delivery and independent digital reading. |
+| Writing | 3, 10, 11, 13, 14 |
+| Speech | 1–3 |
+| Creative writing | 1–5 |
+| Language cognition | All fourteen mapped. |
+| Appreciation | 1–4 |
+| Life skills | 1–18 |
+
+See [source decisions](grade-4-acceptance-categories.md) for edition rationale and the 2026 crosswalk requirement.
