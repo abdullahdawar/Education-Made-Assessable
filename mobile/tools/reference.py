@@ -48,9 +48,16 @@ def main(out):
             raw = subprocess.check_output(["node","--input-type=module","-e",
                 "import {countingRounds} from './frontend/src/games/rounds.ts';console.log(JSON.stringify(countingRounds))"],cwd=ROOT)
             unit["tasks"] = [dict(mode=r["layout"],count=r["count"],choices=r["choices"],object=r["object"]) for r in json.loads(raw)]
+            # Use public game configurations, independent of legacy test prompts.
+            unit["forms"] = [
+                {"id": f"tray-{i}", "version": 1, "task": i,
+                 "question": "Count the objects", "choices": list(map(str, unit["tasks"][i]["choices"])),
+                 "correct": str(unit["tasks"][i]["count"])} for i in (1, 4)
+            ]
         else:
             data = json.loads(source("grade-1-mathematics-number-names.json" if n==2 else f"grade-1-maths/{n}.json",1))
             bodies = {lang:"\n\n".join("\n".join(l[k][lang] for k in ("title","model","explain","diagram","example","check") if k in l) for l in data["lessons"]) for lang in LANGS}
+            unit["checks"] = [localized(lesson["check"]) for lesson in data["lessons"] if "check" in lesson]
             if n == 2:
                 # Public NumberExplorer modes, scoped to the publisher rather than the app.
                 unit["tasks"] = []

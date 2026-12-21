@@ -33,6 +33,12 @@ export function Practice({
 }: {
   app: {
     course: Course;
+    review?: (
+      unit: string,
+      check: number,
+      response: string,
+      language: Locale,
+    ) => Promise<void>;
     activities?: Record<string, number[]>;
     finish?: (key: string, n: number) => Promise<void>;
     positions?: Record<string, number>;
@@ -210,6 +216,53 @@ export function Practice({
             {new TextDecoder().decode(dec(files[unit.notes]))}
           </details>
         )}
+        {unit.checks && app.review && (
+          <details key={activityKey + locale} className="review">
+            <summary>Lesson checks · local teacher review</summary>
+            <p>
+              No automatic marks. Show these responses to your teacher on this
+              device.
+            </p>
+            {unit.checks.map(
+              (q, i) =>
+                q[locale] && (
+                  <form
+                    key={i}
+                    onSubmit={async (e) => {
+                      e.preventDefault();
+                      const form = e.currentTarget;
+                      const field = form.elements.namedItem(
+                        "response",
+                      ) as HTMLTextAreaElement;
+                      saving(true);
+                      try {
+                        await app.review!(unit.id, i, field.value, locale);
+                        form.reset();
+                        report("Saved for teacher review on this device.");
+                      } catch {
+                        report(
+                          "Could not save. Check your response and available storage.",
+                        );
+                      } finally {
+                        saving(false);
+                      }
+                    }}
+                  >
+                    <label>
+                      {q[locale]}
+                      <textarea
+                        disabled={busy}
+                        name="response"
+                        required
+                        maxLength={2000}
+                      />
+                    </label>
+                    <button disabled={busy}>Save for review</button>
+                  </form>
+                ),
+            )}
+          </details>
+        )}
         <h2>Try it</h2>
         {total && (
           <p className="progress">
@@ -283,20 +336,28 @@ export function Practice({
           unit. You can try again.
         </p>
         {unit.forms.map((f) => {
+          const tray = f.task === undefined ? undefined : unit.tasks?.[f.task];
           const round = f.round
             ? unit.rounds?.find((r) => r.id === f.round)
             : undefined;
           return (
             <fieldset
               key={unit.id + ":" + f.id}
-              lang={round ? locale : "en"}
-              dir={round && locale !== "en" ? "rtl" : "ltr"}
+              lang={round || tray ? locale : "en"}
+              dir={(round || tray) && locale !== "en" ? "rtl" : "ltr"}
             >
               <legend>
                 {app.completed[index].has(f.id) ? "✓ " : ""}
-                {round ? translate(round.prompt, locale) : f.question}
+                {round
+                  ? translate(round.prompt, locale)
+                  : tray && locale === "ps"
+                    ? "شیان وشمېرئ"
+                    : f.question}
               </legend>
-              {!round && locale !== "en" && <small>English practice</small>}
+              {tray && <p dir="ltr">{"● ".repeat(tray.count)}</p>}
+              {!round && !tray && locale !== "en" && (
+                <small>English practice</small>
+              )}
               {round ? (
                 <Tiles
                   round={round}

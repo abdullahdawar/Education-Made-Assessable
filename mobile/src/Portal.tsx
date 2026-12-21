@@ -89,9 +89,42 @@ function Library({ v }: { v: Vault }) {
   const id = "g" + grade + "-" + subject;
   const state = v.state,
     r = state.courses[id]?.at(-1),
-    course = r?.data,
-    book = state.books[id]?.data,
-    revision = Math.max(course?.revision ?? 0, book?.revision ?? 0);
+    reading = state.books[id],
+    revision = Math.max(r?.data.revision ?? 0, reading?.data.revision ?? 0);
+  const expiry = Math.min(
+    ...[reading?.expires, r?.expires].filter(
+      (x): x is number => x !== undefined && x > Date.now() / 1000,
+    ),
+  );
+  useEffect(() => {
+    const refresh = () => tick((i) => i + 1);
+    let timer: number | undefined;
+    const schedule = () => {
+      timer = Number.isFinite(expiry)
+        ? window.setTimeout(
+            () => {
+              if (expiry * 1000 > Date.now()) schedule();
+              else refresh();
+            },
+            Math.max(1, Math.min(86400000, expiry * 1000 - Date.now() + 1)),
+          )
+        : undefined;
+    };
+    schedule();
+    window.addEventListener("pageshow", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("pageshow", refresh);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, [expiry, state]);
+  const course =
+    r && (!r.expires || r.expires > Date.now() / 1000) ? r.data : undefined;
+  const book =
+    reading && (!reading.expires || reading.expires > Date.now() / 1000)
+      ? reading.data
+      : undefined;
   const pending = state.history.filter((h) => h.status === "pending");
   async function act(fn: () => Promise<void>, done: string) {
     wait(true);
@@ -191,6 +224,12 @@ function Library({ v }: { v: Vault }) {
             }{" "}
             confirmed
           </p>
+          {((r && !course) || (reading && !book)) && (
+            <p role="alert">
+              Content access expired. Connect and check for updates. Your
+              history is retained.
+            </p>
+          )}
           <small>Online actions · practice only</small>
           <button
             disabled={busy}
@@ -207,6 +246,17 @@ function Library({ v }: { v: Vault }) {
             Sync now
           </button>
           <p role="status">{busy ? "Working…" : notice}</p>
+          {state.reviews?.length ? (
+            <details>
+              <summary>Pending teacher review ({state.reviews.length})</summary>
+              {state.reviews.map((x) => (
+                <p key={x.id}>
+                  {x.course} · {x.unit} · r{x.revision} · {x.check + 1}{" "}
+                  <bdi>{x.response}</bdi>
+                </p>
+              ))}
+            </details>
+          ) : null}
           <details>
             <summary>Practice history ({state.history.length})</summary>
             {state.history
@@ -291,7 +341,7 @@ function Library({ v }: { v: Vault }) {
           lang={lang}
         />
       )}
-      {course && (
+      {r && course && (
         <div dir={lang === "en" ? "ltr" : "rtl"} lang={lang}>
           <Practice
             key={id + course.revision}
@@ -299,6 +349,29 @@ function Library({ v }: { v: Vault }) {
             lang={lang}
             app={{
               course,
+              review: async (unit, check, response, language) => {
+                await v.edit((d) => {
+                  if (
+                    !response.trim() ||
+                    response.length > 2000 ||
+                    !course.units.find((u) => u.id === unit)?.checks?.[check]?.[
+                      language
+                    ]
+                  )
+                    throw Error("Invalid response");
+                  (d.reviews ??= []).push({
+                    id: crypto.randomUUID(),
+                    course: id,
+                    revision: course.revision,
+                    unit,
+                    check,
+                    language,
+                    response,
+                    status: "pending-review",
+                  });
+                });
+                tick((i) => i + 1);
+              },
               activities: state.activities,
               finish: async (key, n) => {
                 try {

@@ -107,3 +107,85 @@ test("profile encoding remains unpadded base64url across block boundaries", () =
     assert.equal(enc(bytes), Buffer.from(bytes).toString("base64url"));
   }
 });
+
+test("aborting after staging the library preserves both old rows and pending responses", async () => {
+  const v = await vault("interrupted", pass, async () => ({
+    learnerId: "fixture",
+  }));
+  await v.edit((d) => {
+    d.courses[pack.course] = [{ data: pack, digest: "old", files: {} }];
+    d.activities = { "g1-mathematics:1:counting": [1, 2] };
+    d.reviews = [
+      {
+        id: "local",
+        course: pack.course,
+        unit: "names",
+        check: 0,
+        revision: 1,
+        language: "en",
+        response: "Kept locally",
+        status: "pending-review",
+      },
+    ];
+  });
+  const db = await openDB("ema-integrated", 1);
+  const interrupted = await vault("interrupted", pass, undefined, {
+    split: true,
+    read: (id) => db.get("profiles", id),
+    async write(row, library) {
+      assert.ok(library);
+      const tx = db.transaction("profiles", "readwrite");
+      await tx.store.put(library);
+      tx.abort();
+      await tx.done;
+    },
+  });
+  await assert.rejects(
+    interrupted.edit((d) => {
+      d.courses[pack.course][0].digest = "changed";
+      d.reviews = [];
+    }),
+    { name: "AbortError" },
+  );
+  const reopened = await vault("interrupted", pass);
+  assert.deepEqual(reopened.state, v.state);
+  assert.equal(reopened.state.history.length, 0);
+  assert.doesNotMatch(
+    JSON.stringify(await db.getAll("profiles")),
+    /Kept locally/,
+  );
+});
+
+test("ordered and binary practice preserve versioned choices and two distinct credits", async () => {
+  const { credits, submit } = await import("../src/sync.ts");
+  const course = structuredClone(pack);
+  const forms = course.units[0].forms;
+  Object.assign(forms[0], {
+    choices: ["0.1", "1.0"],
+    correct: "1.0",
+    version: 3,
+  });
+  Object.assign(forms[1], {
+    choices: ["true", "false"],
+    correct: "false",
+    version: 2,
+  });
+  const state = {
+    courses: { [course.course]: [{ data: course }] },
+    history: [],
+  };
+  assert.equal(submit(state, course, 0, "a", "0.1"), 0);
+  assert.equal(submit(state, course, 0, "a", "1.0"), 1);
+  assert.throws(() => submit(state, course, 1, "a", "16"));
+  assert.throws(() => submit(state, course, 0, "b", "TRUE"));
+  assert.equal(submit(state, course, 0, "b", "false"), 1);
+  assert.equal(credits(state, course)[0].size, 2);
+  assert.deepEqual(
+    state.history.map((h) => [h.event.version, h.event.choice]),
+    [
+      [3, "0.1"],
+      [3, "1.0"],
+      [2, "false"],
+    ],
+  );
+});

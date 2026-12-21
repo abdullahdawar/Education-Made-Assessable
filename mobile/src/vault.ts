@@ -15,12 +15,17 @@ export type Course = Omit<Base, "units"> & {
     target?: number;
     challenge?: string;
     rounds?: import("./rounds.ts").Round[];
+    checks?: Partial<Record<Locale, string>>[];
     models?: { columns: number; cells: number; filled: number[] }[];
     tasks?: import("./Quantity.tsx").Task[];
     numberNames?: Partial<Record<Locale, string[]>>;
     alt?: Partial<Record<Locale, string>>;
     documents?: Partial<Record<Locale, { notes: string; homework: string }>>;
-    forms: (Unit["forms"][number] & { version?: number; round?: string })[];
+    forms: (Unit["forms"][number] & {
+      version?: number;
+      task?: number;
+      round?: string;
+    })[];
     translations?: Partial<Record<Locale, { lesson: string; title: string }>>;
     illustration?: string;
     notes?: string;
@@ -52,6 +57,7 @@ export type Session = {
   key: string;
 };
 export type Release = {
+  expires?: number;
   data: Course;
   digest: string;
   files: Record<string, string>;
@@ -59,11 +65,22 @@ export type Release = {
 export type State = {
   schema: 2;
   language?: Locale;
+  reviews?: {
+    id: string;
+    course: string;
+    revision: number;
+    unit: string;
+    check: number;
+    language: Locale;
+    response: string;
+    status: "pending-review";
+  }[];
   activities?: Record<string, number[]>;
   rotating?: boolean;
   books: Record<
     string,
     {
+      expires?: number;
       data: import("./reader.ts").Book;
       digest: string;
       files: Record<string, string>;

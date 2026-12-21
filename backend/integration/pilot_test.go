@@ -313,7 +313,7 @@ func TestPilot(t *testing.T) {
 	if credit != 26 || accepted != 26 {
 		t.Fatal("practice mismatch", credit, accepted)
 	}
-	if !recoveredInvite.Load() || !recoveredRefresh.Load() || !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 26 || !refreshed.Load() || !delta.Load() {
+	if !recoveredInvite.Load() || !recoveredRefresh.Load() || !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 27 || !refreshed.Load() || !delta.Load() {
 		t.Fatal("missing evidence", count, refreshed.Load(), delta.Load())
 	}
 }

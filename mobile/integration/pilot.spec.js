@@ -116,9 +116,13 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
     await audio.evaluate((a) => a.pause());
     for (let i = 0; i < 8; i++) await button(p, "+ Add").click();
     await expect(p.getByText(/You made it/)).toBeVisible();
-    await button(p.locator("fieldset").first(), "0").click();
-    await button(p.locator("fieldset").nth(1), "12").click();
+    await button(p.locator("fieldset").first(), "2").click();
+    await expect(p.getByText(/Saved. Try again/)).toBeVisible();
+    await button(p.locator("fieldset").first(), "3").click();
     await expect(p.getByText(/2 pending/)).toBeVisible();
+    await expect(p.locator("nav button").nth(1)).toBeDisabled();
+    await button(p.locator("fieldset").nth(1), "9").click();
+    await expect(p.getByText(/3 pending/)).toBeVisible();
     await ctx.close();
     ctx = await start(true);
     p = await open(ctx);
@@ -130,9 +134,18 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
     );
     await p.getByRole("button", { name: /2. Number/ }).click();
     await discovery(units[1]);
+    await p.locator(".review summary").click();
+    await p
+      .locator(".review textarea")
+      .first()
+      .fill("Original learner observation");
+    await button(p, "Save for review").first().click();
+    await expect(p.getByText("Pending teacher review (1)")).toBeVisible();
+    await expect(p.locator("nav button").nth(2)).toBeDisabled();
+    await expect(p.getByText(/3 pending/)).toBeVisible();
     await button(p.locator("fieldset").first(), "16").click();
     await button(p.locator("fieldset").nth(1), "10").click();
-    await expect(p.getByText(/4 pending/)).toBeVisible();
+    await expect(p.getByText(/5 pending/)).toBeVisible();
     async function play(scope, round, submit) {
       for (const index of round.solution)
         await scope.locator('[data-tile="' + index + '"]').click();
@@ -169,7 +182,7 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
       for (let j = 0; j < 2; j++) {
         await play(p.locator("fieldset").nth(j), unit.rounds[j], true);
         await expect(
-          p.getByText(new RegExp(2 * i + j + 1 + " pending")),
+          p.getByText(new RegExp(2 * i + j + 2 + " pending")),
         ).toBeVisible();
       }
     }
@@ -185,24 +198,27 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
     ctx = await start(true);
     p = await open(ctx);
     await expect(p.getByLabel("Lesson language")).toHaveValue("ps");
-    await expect(p.getByText(/26 pending/)).toBeVisible();
+    await expect(p.getByText(/27 pending/)).toBeVisible();
+    await p.getByText("Pending teacher review (1)").click();
+    await expect(p.getByText("Original learner observation")).toBeVisible();
     await p.getByLabel("Lesson language").selectOption("en");
     await p.locator("nav button").last().click();
     await expect(p.locator(".progress")).toContainText("6/6");
     await ctx.setOffline(false);
-    await expect(p.getByText(/26 confirmed/)).toBeVisible({ timeout: 15000 });
+    await expect(p.getByText(/27 confirmed/)).toBeVisible({ timeout: 15000 });
     await button(p, "Check for updates").click();
     await expect(p.getByText(/Operation incomplete/)).toBeVisible();
     await button(p, "Check for updates").click();
     await expect(
-      p.getByText(/Installed revision 2.*26 confirmed/),
+      p.getByText(/Installed revision 2.*27 confirmed/),
     ).toBeVisible();
     await expect(p.locator("nav button").nth(12)).toBeEnabled();
+    await expect(p.locator(".progress")).toContainText("12/12");
     await ctx.close();
     ctx = await start(false, "two");
     p = await open(ctx, process.env.EMA_SECOND);
     await button(p, "Sync now").click();
-    await expect(p.getByText(/26 confirmed/)).toBeVisible();
+    await expect(p.getByText(/27 confirmed/)).toBeVisible();
     await button(p, "Download course").click();
     await expect(p.locator("nav button").nth(12)).toBeEnabled();
     // The next release contains reading units only. Keep the installed
@@ -231,7 +247,7 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
           : "Download course",
       ).click();
       await expect(
-        p.getByText(/Installed revision 3.*26 confirmed/),
+        p.getByText(/Installed revision 3.*27 confirmed/),
       ).toBeVisible();
       await expect(
         p
@@ -264,8 +280,13 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
         .getByRole("combobox", { name: "Unit", exact: true })
         .selectOption(String(n - 1));
       await expect(p.locator("article h2").first()).toBeVisible();
-      await expect(p.getByText(/0 pending · 26 confirmed/)).toBeVisible();
+      await expect(p.getByText(/0 pending · 27 confirmed/)).toBeVisible();
     }
+    await p.clock.setFixedTime(new Date(Date.now() + 800 * 86400000));
+    await p.evaluate(() => window.dispatchEvent(new Event("pageshow")));
+    await expect(p.getByRole("alert")).toContainText("Content access expired");
+    await expect(p.locator("article")).toHaveCount(0);
+    await expect(p.getByText(/27 confirmed/)).toBeVisible();
   } finally {
     await ctx.close();
   }

@@ -142,8 +142,35 @@ export function validate(c: Course, m: Manifest) {
         u.forms.length === ref.forms.length &&
         new Set(u.forms.map((f) => f.id)).size === u.forms.length,
     );
+    if (u.checks !== undefined)
+      ensure(
+        Array.isArray(u.checks) &&
+          u.checks.length > 0 &&
+          u.checks.length <= 50 &&
+          u.checks.every(
+            (q) =>
+              text(q.en) &&
+              Object.entries(q).every(
+                ([lang, s]) =>
+                  ["en", "ur", "ps"].includes(lang) &&
+                  text(s) &&
+                  s.length <= 4096,
+              ),
+          ),
+      );
     u.forms.forEach((f, j) => {
       const spec = ref.forms[j];
+      if (f.task !== undefined) {
+        const t = u.tasks?.[f.task];
+        ensure(
+          Number.isInteger(f.task) &&
+            t &&
+            t.mode === "tray" &&
+            f.round === undefined &&
+            f.correct === String(t.count) &&
+            JSON.stringify(f.choices) === JSON.stringify(t.choices.map(String)),
+        );
+      }
       if (f.round !== undefined) {
         const round = u.rounds?.find((r) => r.id === f.round);
         ensure(round);
@@ -272,6 +299,7 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
     course,
     old?.digest,
   );
+  const expires = Math.min(...m.files.map((f) => f.rightsExpiry));
   const full = res.headers.get("X-Full-Digest") ?? "";
   ensure(digest.test(full) && (m.baseDigest || full === (await hash(raw))));
   if (old && m.revision === old.data.revision) {
@@ -380,7 +408,7 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
             d.courses[course]?.at(-1)?.data.revision ?? 0,
           ),
       );
-      d.books[course] = { data: book, digest: full, files };
+      d.books[course] = { data: book, digest: full, files, expires };
       delete d.chunks[m.files[0].sha256];
     });
     return;
@@ -415,7 +443,20 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
         d.books[course]?.data.revision ?? 0,
       ) < m.revision,
     );
-    previous.push({ data, digest: full, files });
+    const prior = previous.at(-1)?.data;
+    if (prior && d.activities)
+      for (const u of data.units) {
+        const oldUnit = prior.units.find((x) => x.id === u.id);
+        const done = d.activities[[course, prior.revision, u.id].join(":")];
+        if (
+          done &&
+          oldUnit &&
+          JSON.stringify(oldUnit.tasks ?? oldUnit.rounds) ===
+            JSON.stringify(u.tasks ?? u.rounds)
+        )
+          d.activities[[course, data.revision, u.id].join(":")] = [...done];
+      }
+    previous.push({ data, digest: full, files, expires });
     for (const f of m.files) delete d.chunks[f.sha256];
   });
 }
