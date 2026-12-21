@@ -1,16 +1,17 @@
-# V3 owner acceptance gates · 15 December
+# Stream B owner acceptance · 21 December 2026
 
-| Gate | Evidence or outstanding action |
+**Hold release and course expansion.** Review the [reference evidence](offline-functional-coverage-matrix.md) now. The full reference gate remains open.
+
+| Gate | Result and next decision |
 | --- | --- |
-| Browser pilot | Passed on local Chrome with TLS, isolated MySQL, five downloaded reading courses and two graded practice units |
-| Recovery and sync | Truncated credential responses, duplicate retry and second device passed. Exercise process death during rotation and concurrent WebViews |
-| Data resilience | Accelerated simulation, quota failures and encrypted history migration passed. Measure real hardware, reinstall, backup restoration and eviction |
-| Android | Owner license acceptance required before SDK installation. Build, emulator, signing and phone checks outstanding |
-| iOS | Full Xcode, SDK, provisioning, simulator and physical checks outstanding |
-| Content | 25 reading candidates. Grade 4 incomplete. Grades 5–6 unavailable. Map remaining practice, activities, illustrations and worksheets and obtain explicit review |
-| Narration | Synthetic PCM playback and resume passed. Clearance, voice quality and device tests outstanding |
-| Security | Release keys, origin allowlist, TLS, provisioning, logging, privacy review and production load evidence outstanding |
-| Accessibility | Initial automated screen check only. Manual RTL, keyboard, screen reader and font scaling across courses outstanding |
-| Operations | Staging, monitoring, rollback rehearsal and owner decision outstanding |
+| Reference mathematics | 13 units passed the browser journey. Stream A and the owner must review the original visuals, game equivalence, language fallback, practice choices and student PDFs. |
+| Approved narration | Blocked. Media owner must supply a distribution-approved source-linked recording inventory, rights period and reviewed WAVs. Verify playback and recovery for each approved language. No classroom audio was exported. |
+| Assessment | 26 public objective forms and two-distinct-form progression passed. Local teacher responses remain device-only. Stream C review required before introducing any teacher-response transport. Keep the historical counting incident open. |
+| Signed resources | Local signatures, authorization tests, hashes, partial download, failed update recovery and expiry passed. Stream C needs to adopt the document policy. Independent content and document safety review and release pins remain outstanding. |
+| Data reliability | Two offline restarts, quota and transaction fault injection, schema migration, duplicate recovery and reconnect tests passed. Test profile eviction, hardware loss, cross-tab rotation and whole-profile rollback on target devices. |
+| Tests | 30 frontend tests, lint and production build passed. 13 mobile tests, lint, TypeScript, Vite and two anonymous browser tests passed. Go checks, isolated MySQL, race suite, authenticated pilot and opt-in load cases passed. |
+| Accessibility | Initial automated screen audit, simulated touch, keyboard and RTL exercised in Chrome. Manual screen reader, text scaling and device checks remain open. |
+| Native | Preserve Capacitor preparation. No SDK licenses accepted. Android owner approval, full Xcode, signing and device access remain separate gates. |
+| Production | Trusted TLS, origin restrictions, provisioning, monitoring, retention, privacy assessment, rollback rehearsal and owner approval remain outstanding. No public deployment. |
 
-Hold the release. Reassess before the 24 December core target and 26 December freeze. Do not merge to main or deploy without owner authorization. The 31 December decision belongs to the owner.
+After owner acceptance only, follow the prescribed Grade 1 remainder, Grade 2, Grade 3 and accepted Grade 4 sequence with verified Stream A handoffs.

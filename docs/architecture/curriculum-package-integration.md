@@ -37,3 +37,9 @@ TestPilot generated a new projection in a private directory, granted one synthet
 | Grade 4 Computer Science | 2 |
 
 The original Grade 4 snapshot was 3fa48fb. Only Grade 4 Urdu changed at 6c99dd0. The 25-course checker verified the updated four-unit Urdu projection. The five browser-tested projections remained byte-identical. The original snapshot produced 233 units and 633 sections. The updated snapshot adds one unit and three sections. These are review fixtures; official course completion, practice parity and language review remain separate.
+
+## Signed reference revision · 21 December 2026
+
+The 15 December reading projections above remain regression fixtures. The new reference converter in mobile/tools/reference.py reads the public mathematics lessons, diagrams, checks, number-name chart, game data and original figures. It builds a separate practice release under an ignored private directory. pypdf copies student worksheet pages 1–7 only, drops annotations and actions and rejects unexpected page counts or encrypted input. Source PDFs remain unchanged. Check the [coverage matrix](offline-functional-coverage-matrix.md) for current totals.
+
+The pilot signs two practice revisions and a later reading revision with ephemeral test credentials. The reading update retains prior practice and history. A separate, synthetic test tone is added by the test harness. Neither signing nor a classroom-use decision authorizes recording redistribution. For release require exact approved per-language script hashes, reviewed compliant WAV digests, rights expiry and educational and voice approval. No automatic conversion of held MP3s or transfer of classroom credentials.

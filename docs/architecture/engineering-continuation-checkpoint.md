@@ -1,7 +1,35 @@
-# Integration restart · 15 December 2026
+# Stream B continuation · 21 December 2026
 
-Resume the existing integration/ema-v3 checkout at ~/.codex/worktrees/ema-int/Education-Made-Assessable. Verify git status -sb and git log -4 --oneline before changes. Implementation milestones include 0b62c07, 80ec43a, a27d4a3, fb098ff and 34b5fa4. The documentation checkpoint advances the Grade 4 Urdu projection to 6c99dd0. The backend handoff at 90e8752 is integrated. Keep the 5293 preview and other classroom worktrees independent. The integration ports are 5393 and 8493.
+Use the registered ema-int checkout on integration/ema-v3. Start with git status -sb and git log -5 --oneline. Remote and local began at b375fb3. Stream C was at 90e8752. The interrupted 17 December reference implementation and passing parity17c.log were recovered. cdd68af checkpoints the signed reference, resource policy, games and browser journey. 801fd74 adds local review, rights expiry, credit replay evidence and storage regressions. No preview listener was identified on the integration ports at recovery. Keep any existing demos and classroom services independent.
 
-Read mobile-backend-integration-report.md, curriculum-package-integration.md, native-device-verification.md, security-findings.md and release-readiness-checklist.md. Retain output/local/int/log evidence (files ending in .log directly under int), including finalpilot.log, unit15.log, go-hardening.log, frontend.log, native.log, grade4.log and catalog15.log. Reuse passing results unless the covered paths change. The isolated instance uses output/local/int/db, its own socket and an integration marker. Use backend/integration/verify.sh to start and stop it for a new browser test.
+**Stay at Grade 1 Mathematics.** See the [matrix](offline-functional-coverage-matrix.md). The next evidence needed is a per-track rights decision from the owner and media team. Obtain script hashes for the exact bilingual release, independently approved canonical WAVs, a digest allowlist and a rights window. Verify playback, restart, withdrawal and expiry with these assets. Keep classroom-only tracks out. Request Stream A review of game fidelity, labels, public practice and PDFs. Request Stream C review of the ReviewedFiles admission policy and any future local-review transport. No objective API changes were needed. Do not expand on the strength of a tone test.
 
-Next verify the owner's Android SDK license decision before any acceptance. Full Xcode and device access remain separate dependencies. Follow up on cross-tab rotation, signed reader rights expiry, storage performance and reviewed practice mappings. Never transfer unsigned candidates or ephemeral fixture keys into a release.
+## Reproduction
+
+Use existing Node 24, Go, Chrome and MySQL tools. Keep generated material under output/local/int. The existing Python environment contains pypdf 6.21.4. Create it only when missing. Use the pinned Grade 4 object already in the repository. The existing candidate directory contains the earlier reading fixtures. On a fresh checkout create those with python3 -B mobile/tools/convert.py 1 before running the catalog check.
+
+```sh
+umask 077
+mkdir -p output/local/int
+if [ ! -x output/local/int/pdf21/bin/python ]; then
+  python3 -m venv output/local/int/pdf21
+  output/local/int/pdf21/bin/python -m pip install pypdf==6.21.4
+fi
+ref=$(mktemp -d "$PWD/output/local/int/reference-XXXXXX")
+output/local/int/pdf21/bin/python -B mobile/tools/reference.py "$ref"
+python3 -B mobile/tools/coverage.py 3 "$ref" >output/local/int/recheck21.json
+cmp docs/architecture/offline-functional-coverage.json output/local/int/recheck21.json
+(cd mobile && npm test && node_modules/.bin/oxlint src tests integration && node_modules/.bin/tsx tools/check-candidates.mjs)
+(cd mobile && EMA_BENCH_REFERENCE="$ref" node --experimental-strip-types tools/profile-bench.mjs)
+(cd frontend && npm test && npm run lint && npm run build)
+(cd backend && go test ./... && go vet ./... && go test -race ./internal/v3/...)
+GOMAXPROCS=2 backend/internal/v3/verify.sh
+EMA_PDF_PYTHON="$PWD/output/local/int/pdf21/bin/python" bash backend/integration/verify.sh
+(cd mobile && node_modules/.bin/playwright test tests/offline.spec.js)
+```
+
+The integration script checks the instance marker and datadir, uses socket-only ema_v3_backend_test and starts loopback TLS on 8493. The mobile production build uses an ephemeral pilot pin. Never distribute it. The anonymous test uses 5393. Keep 5293 independent. The Go harness removes its temporary projection. Preserve the separate benchmark directory and local logs. This session used the available local pypdf 6.x wheel and confirmed the resolved version above.
+
+Local evidence under output/local/int includes frontend21.log, go21.log, backend21.log, test-final21.log, catalog21.log, demo21.log, initial21.log, ts-error21.log, run21.log, base21.log, bench21.log and real21.log. The first expanded run had 26 events. A TypeScript guard error during the expiry change was fixed by checking the installed release before rendering its files. The final 27-event run supersedes both. Runtime credentials, test keys, browser profiles, PDFs and logs stay outside Git.
+
+The standalone optional load run used the freshly created backend verification directory, restarted with networking disabled and its datadir checked. From backend the command was `EMA_V3_DIR=v3.Ha6MuI GOMAXPROCS=2 EMA_V3_TEST=1 EMA_V3_LOAD=1 EMA_V3_EXTENDED=1 go test -count=1 -v -run '^TestReconnectLoad$' ./internal/v3`. The temporary instance was shut down afterwards. See load21.log. For a fresh isolated rerun use `EMA_V3_LOAD=1 EMA_V3_EXTENDED=1 GOMAXPROCS=2 backend/internal/v3/verify.sh` from the repository root.

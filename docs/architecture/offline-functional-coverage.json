@@ -1,0 +1,682 @@
+{
+  "courses": [
+    {
+      "course": "g1-mathematics",
+      "status": "reference-under-review",
+      "accepted": false,
+      "units": 13,
+      "sections": 66,
+      "translatedSections": {
+        "en": 66,
+        "ps": 66,
+        "ur": 0
+      },
+      "v2Activities": {},
+      "source": "363caf769024823473f92036cac28c7a1e324c29",
+      "approvedRecordings": 0,
+      "publicPracticeForms": 26,
+      "orderedRounds": 70,
+      "discoveryTasks": 35,
+      "learnerPDFs": 52,
+      "illustrations": 2,
+      "unitCoverage": [
+        {
+          "unit": "counting",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 12,
+          "practiceForms": 2,
+          "teacherChecks": 0,
+          "svg": false
+        },
+        {
+          "unit": "names",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 23,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": false
+        },
+        {
+          "unit": "maths-3",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": false
+        },
+        {
+          "unit": "maths-4",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 7,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": false
+        },
+        {
+          "unit": "maths-5",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 2,
+          "svg": false
+        },
+        {
+          "unit": "maths-6",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": false
+        },
+        {
+          "unit": "maths-7",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 7,
+          "practiceForms": 2,
+          "teacherChecks": 4,
+          "svg": false
+        },
+        {
+          "unit": "maths-8",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 1,
+          "svg": false
+        },
+        {
+          "unit": "maths-9",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 7,
+          "practiceForms": 2,
+          "teacherChecks": 4,
+          "svg": false
+        },
+        {
+          "unit": "maths-10",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 1,
+          "svg": false
+        },
+        {
+          "unit": "maths-11",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 7,
+          "practiceForms": 2,
+          "teacherChecks": 4,
+          "svg": false
+        },
+        {
+          "unit": "maths-12",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": true
+        },
+        {
+          "unit": "maths-13",
+          "languages": [
+            "en",
+            "ps"
+          ],
+          "activities": 6,
+          "practiceForms": 2,
+          "teacherChecks": 3,
+          "svg": true
+        }
+      ]
+    },
+    {
+      "course": "g1-english",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 36,
+      "translatedSections": {
+        "en": 36,
+        "ps": 0,
+        "ur": 0
+      },
+      "v2Activities": {},
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g1-science",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 8,
+      "sections": 23,
+      "translatedSections": {
+        "en": 23,
+        "ps": 23,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 8
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g1-urdu",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 27,
+      "translatedSections": {
+        "en": 27,
+        "ps": 27,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 12
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 8,
+      "sections": 16,
+      "translatedSections": {
+        "en": 16,
+        "ps": 16,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 8
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g1-islamiyat",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 20,
+      "translatedSections": {
+        "en": 20,
+        "ps": 20,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 10
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-mathematics",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 13,
+      "sections": 38,
+      "translatedSections": {
+        "en": 38,
+        "ps": 38,
+        "ur": 0
+      },
+      "v2Activities": {
+        "place-value-workshop": 1,
+        "number-trail": 1,
+        "stage-two-number-explorer": 1,
+        "part-whole-lab": 1,
+        "array-foundry": 1,
+        "rupee-purses": 1,
+        "fraction-workshop": 1,
+        "clock-calendar": 1,
+        "shape-explorer-stage-two": 1,
+        "measurement-lab": 1,
+        "turns-and-mirrors": 1,
+        "data-explorer": 1,
+        "pattern-chance-lab": 1
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-english",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 24,
+      "translatedSections": {
+        "en": 24,
+        "ps": 0,
+        "ur": 0
+      },
+      "v2Activities": {
+        "word-construction": 5,
+        "sequencing": 3,
+        "sorting": 1,
+        "drag-and-drop": 2,
+        "classification": 1
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-science",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 30,
+      "translatedSections": {
+        "en": 30,
+        "ps": 30,
+        "ur": 0
+      },
+      "v2Activities": {
+        "drag-and-drop": 10
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-urdu",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 20,
+      "translatedSections": {
+        "en": 0,
+        "ps": 0,
+        "ur": 20
+      },
+      "v2Activities": {
+        "word-construction": 1,
+        "sorting": 1,
+        "sequencing": 3,
+        "drag-and-drop": 2,
+        "matching": 2,
+        "classification": 1
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-pakistan-studies",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 8,
+      "sections": 16,
+      "translatedSections": {
+        "en": 16,
+        "ps": 16,
+        "ur": 0
+      },
+      "v2Activities": {
+        "matching": 2,
+        "drag-and-drop": 2,
+        "classification": 2,
+        "sequencing": 2
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g2-islamiyat",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 7,
+      "sections": 14,
+      "translatedSections": {
+        "en": 14,
+        "ps": 14,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 2,
+        "matching": 3,
+        "drag-and-drop": 1,
+        "classification": 1
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-mathematics",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 35,
+      "translatedSections": {
+        "en": 35,
+        "ps": 35,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 12
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-english",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 36,
+      "translatedSections": {
+        "en": 36,
+        "ps": 0,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 4,
+        "drag-and-drop": 8
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-science",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 12,
+      "sections": 24,
+      "translatedSections": {
+        "en": 24,
+        "ps": 24,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 4,
+        "multiple-choice": 4,
+        "drag-and-drop": 4
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-urdu",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 29,
+      "translatedSections": {
+        "en": 0,
+        "ps": 0,
+        "ur": 29
+      },
+      "v2Activities": {
+        "multiple-choice": 3,
+        "drag-and-drop": 3,
+        "sequencing": 4
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-pakistan-studies",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 8,
+      "sections": 17,
+      "translatedSections": {
+        "en": 17,
+        "ps": 17,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 6,
+        "multiple-choice": 2
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g3-islamiyat",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 11,
+      "sections": 25,
+      "translatedSections": {
+        "en": 25,
+        "ps": 25,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 8,
+        "multiple-choice": 3
+      },
+      "source": "363caf769024823473f92036cac28c7a1e324c29"
+    },
+    {
+      "course": "g4-mathematics",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 31,
+      "translatedSections": {
+        "en": 31,
+        "ps": 31,
+        "ur": 0
+      },
+      "v2Activities": {
+        "sequencing": 3,
+        "multiple-choice": 5,
+        "classification": 1,
+        "sorting": 1
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-english",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 9,
+      "sections": 27,
+      "translatedSections": {
+        "en": 27,
+        "ps": 0,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 7,
+        "sequencing": 2
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-science",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 10,
+      "sections": 30,
+      "translatedSections": {
+        "en": 30,
+        "ps": 30,
+        "ur": 0
+      },
+      "v2Activities": {
+        "classification": 10
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-urdu",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 4,
+      "sections": 12,
+      "translatedSections": {
+        "en": 0,
+        "ps": 0,
+        "ur": 12
+      },
+      "v2Activities": {
+        "multiple-choice": 4
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-pakistan-studies",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 7,
+      "sections": 24,
+      "translatedSections": {
+        "en": 24,
+        "ps": 24,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 7
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-islamiyat",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 4,
+      "sections": 10,
+      "translatedSections": {
+        "en": 10,
+        "ps": 10,
+        "ur": 0
+      },
+      "v2Activities": {
+        "multiple-choice": 4
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g4-computer-science",
+      "status": "reading-candidate",
+      "accepted": false,
+      "units": 2,
+      "sections": 6,
+      "translatedSections": {
+        "en": 6,
+        "ps": 6,
+        "ur": 0
+      },
+      "v2Activities": {
+        "visual-programming": 2
+      },
+      "source": "6c99dd04e19d22a0682ac5d7577545308f1b9edb"
+    },
+    {
+      "course": "g5-mathematics",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-english",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-science",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-urdu",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-pakistan-studies",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-islamiyat",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g5-computer-science",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-mathematics",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-english",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-science",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-urdu",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-pakistan-studies",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-islamiyat",
+      "status": "unavailable",
+      "accepted": false
+    },
+    {
+      "course": "g6-computer-science",
+      "status": "unavailable",
+      "accepted": false
+    }
+  ],
+  "v2Activities": {
+    "multiple-choice": 81,
+    "place-value-workshop": 1,
+    "number-trail": 1,
+    "stage-two-number-explorer": 1,
+    "part-whole-lab": 1,
+    "array-foundry": 1,
+    "rupee-purses": 1,
+    "fraction-workshop": 1,
+    "clock-calendar": 1,
+    "shape-explorer-stage-two": 1,
+    "measurement-lab": 1,
+    "turns-and-mirrors": 1,
+    "data-explorer": 1,
+    "pattern-chance-lab": 1,
+    "word-construction": 6,
+    "sequencing": 49,
+    "sorting": 3,
+    "drag-and-drop": 32,
+    "classification": 16,
+    "matching": 7,
+    "visual-programming": 2
+  }
+}

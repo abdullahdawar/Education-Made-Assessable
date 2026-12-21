@@ -51,3 +51,7 @@ All passed. Thirteen backend tests passed in the explicit MySQL run. TestReconne
 - No approved Android license, Xcode SDK or physical-device evidence. See native-device-verification.md. No real student credentials, production keys or restricted media were used.
 
 At the last resource check the Intel Mac had 382 GiB free, 16 available CPUs, no thermal warning and no throttled memory pages. Load averages fluctuated around 10–16. Backend concurrency was constrained to two Go processors and Chrome used one worker. Outputs stay under ignored output/local. No public deployment or main merge.
+
+## 21 December reference update
+
+The [functional matrix](offline-functional-coverage-matrix.md), [endurance report](offline-endurance-report.md) and [continuation commands](engineering-continuation-checkpoint.md) supersede the two-unit counts above. The signed practice package now spans all 13 Grade 1 Mathematics units and supports separate, local teacher-review responses. The last signed browser run preserved 27 acknowledged objective events with 26 distinct credits. Release and expansion remain held.

@@ -35,3 +35,7 @@ A short local startup microbenchmark on an Intel i9-9880H used generated plain t
 ```sh
 EMA_V3_TEST=0 GOMAXPROCS=2 go test -run '^$' -bench '^BenchmarkDirectoryVerify$' -benchtime=3x -benchmem .
 ```
+
+## Integration extension · 21 December
+
+Stream B added Approval.ReviewedFiles for exact path to digest pins on learner PDFs and passive SVG files in the integration branch. Stream C must review and carry this change before independent backend releases serve these resources. The PDF header, trailer and tag checks are preliminary. Require review of the exact rendered document and a trusted sanitization process before release. The SVG allowlist rejects executable elements and external references. The test harness computes synthetic approvals for isolated fixtures. Never use that shortcut to approve production assets.

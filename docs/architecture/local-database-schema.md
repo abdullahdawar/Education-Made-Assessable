@@ -16,3 +16,7 @@ erDiagram
 
 ## Implemented integrated profile storage
 The earlier records schema applies to the anonymous demo. Authenticated profiles use IndexedDB ema-integrated/profiles or SQLite ema_integrated profiles(id TEXT PRIMARY KEY, seq INTEGER NOT NULL, body TEXT NOT NULL). The browser key is id. Each versioned encrypted envelope includes salt, IV and ciphertext. The profile snapshot holds the session, ordered event history with receipt state, cursor, pending chunks, installed revisions, retry schedule, playback positions and reading collections. Version 2 adds books. Version 1 upgrades on unlock in a single conditional write. Unsupported schemas fail closed. Backup export re-encrypts event identities and choices separately without session tokens.
+
+## Integrated browser revision · 21 December
+
+Schema 2 permits an encrypted companion library row under the profile ID plus .library. The root stores the expected library sequence. Write both rows in the same conditional transaction on changes, otherwise reuse the encrypted library. Old single-row profiles remain readable. A mismatched sequence fails closed. Native storage continues using one encrypted row. Optional activity sets and pending teacher responses live in the mutable profile. History export covers objective events only. Reinstallation can lose device-only reviews, activity flags, playback positions and unsent edits outside that export.
