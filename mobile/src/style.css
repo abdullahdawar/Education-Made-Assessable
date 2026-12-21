@@ -116,3 +116,56 @@ body {
 main + main {
   padding-top: 0;
 }
+.lesson {
+  white-space: pre-line;
+  unicode-bidi: plaintext;
+  line-height: 1.8;
+}
+.documents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-block: 16px;
+}
+.documents a,
+.nameCard {
+  display: inline-block;
+  color: #10464b;
+  background: #e1f2eb;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 3px;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(2, 60px);
+  text-align: center;
+  font-size: 32px;
+  gap: 4px;
+}
+.board span {
+  background: #e6f2f1;
+  border-radius: 8px;
+}
+.tiles button {
+  margin: 4px;
+  min-height: 44px;
+}
+:lang(ps),
+:lang(ur) {
+  line-height: 1.9;
+}
+.dot-model {
+  display: grid;
+  max-width: 190px;
+  font-size: 24px;
+  text-align: center;
+  margin-block: 14px;
+  border: 1px solid #597775;
+  border-radius: 10px;
+}
+.counters {display:grid;gap:4px;min-height:60px;padding:8px;border:2px dashed #648a83;border-radius:14px}
+.counters button{min-width:0;min-height:44px;margin:0;padding:2px}
+.counters button[aria-pressed=true]{background:#ffe29d;color:#123d36}
+.quantity{margin-block:15px}
+.options button{margin:4px}

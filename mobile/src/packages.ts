@@ -1,3 +1,4 @@
+import { checkRound, checkForm } from "./rounds.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
 import type { API } from "./client.ts";
@@ -75,7 +76,7 @@ export async function verify(
   let size = 0;
   for (const f of m.files) {
     ensure(
-      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav)$/.test(
+      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav|pdf|svg)$/.test(
         f.path,
       ) &&
         digest.test(f.sha256) &&
@@ -87,6 +88,8 @@ export async function verify(
       [
         "application/json",
         "image/png",
+        "image/svg+xml",
+        "application/pdf",
         "image/jpeg",
         "text/plain",
         "audio/wav",
@@ -95,6 +98,8 @@ export async function verify(
     const types: Record<string, string> = {
       json: "application/json",
       png: "image/png",
+      pdf: "application/pdf",
+      svg: "image/svg+xml",
       jpg: "image/jpeg",
       txt: "text/plain",
       wav: "audio/wav",
@@ -123,9 +128,14 @@ export function validate(c: Course, m: Manifest) {
         u.id === ref.id &&
         text(u.lesson) &&
         text(u.title) &&
-        text(u.challenge) &&
-        natural(u.target) &&
-        u.target <= 20,
+        (u.rounds
+          ? u.rounds.length > 0 &&
+            u.rounds.length <= 100 &&
+            new Set(u.rounds.map((r) => r.id)).size === u.rounds.length
+          : text(u.challenge) &&
+            u.target !== undefined &&
+            natural(u.target) &&
+            u.target <= 20),
     );
     ensure(
       u.forms.length >= 2 &&
@@ -134,6 +144,12 @@ export function validate(c: Course, m: Manifest) {
     );
     u.forms.forEach((f, j) => {
       const spec = ref.forms[j];
+      if (f.round !== undefined) {
+        const round = u.rounds?.find((r) => r.id === f.round);
+        ensure(round);
+        checkRound(round);
+        checkForm(round, f.choices, f.correct);
+      }
       ensure(
         spec.id === f.id &&
           slug.test(f.id) &&
@@ -146,6 +162,55 @@ export function validate(c: Course, m: Manifest) {
           f.choices.includes(f.correct),
       );
     });
+    u.rounds?.forEach(checkRound);
+    for (const [lang, docs] of Object.entries(u.documents ?? {})) {
+      ensure(["en", "ps", "ur"].includes(lang));
+      for (const path of [docs.notes, docs.homework])
+        ensure(
+          m.files.some((f) => f.path === path && f.mime === "application/pdf"),
+        );
+    }
+    if (u.tasks) {
+      ensure(u.tasks.length > 0 && u.tasks.length <= 100);
+      for (const t of u.tasks) {
+        const bounded = (v: number) => Number.isInteger(v) && v >= 0 && v <= 20;
+        ensure(
+          ["tray", "rearrange", "names", "order", "quick", "estimate"].includes(
+            t.mode,
+          ) &&
+            bounded(t.count) &&
+            t.choices.length >= 2 &&
+            t.choices.length <= 10 &&
+            new Set(t.choices).size === t.choices.length &&
+            t.choices.every(bounded) &&
+            t.choices.includes(t.count),
+        );
+        if (t.mode === "quick") ensure(t.count >= 1 && t.count <= 10);
+        if (t.mode === "names")
+          for (const lang of [
+            "en",
+            ...Object.keys(u.translations ?? {}),
+          ] as import("./vault.ts").Locale[])
+            ensure(t.choices.every((c) => text(u.numberNames?.[lang]?.[c])));
+      }
+    }
+    if (u.models) {
+      ensure(u.models.length <= 10);
+      for (const m of u.models)
+        ensure(
+          natural(m.columns) &&
+            m.columns <= 10 &&
+            natural(m.cells) &&
+            m.cells <= 100 &&
+            new Set(m.filled).size === m.filled.length &&
+            m.filled.every((i) => Number.isInteger(i) && i >= 0 && i < m.cells),
+        );
+    }
+    if (u.numberNames)
+      for (const names of Object.values(u.numberNames))
+        ensure(
+          Array.isArray(names) && names.length <= 100 && names.every(text),
+        );
     if (u.illustration)
       ensure(
         m.files.some(
@@ -221,7 +286,11 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
       bytes = dec(old.files[f.path]);
     while (bytes.length < f.bytes) {
       const start = bytes.length,
-        end = Math.min(start + 65536, f.bytes) - 1;
+        end =
+          Math.min(
+            start + (f.mime === "application/pdf" ? 262144 : 65536),
+            f.bytes,
+          ) - 1;
       const r = await api("blobs/" + f.sha256, undefined, {
         Range: "bytes=" + start + "-" + end,
       });
@@ -248,6 +317,37 @@ export async function update(v: Vault, api: API, course: string, pin: string) {
       throw Error("Integrity failure");
     }
     if (f.mime === "audio/wav") pcm(bytes);
+    if (f.mime === "application/pdf") {
+      ensure(
+        f.bytes <= 4 * 1024 * 1024 &&
+          new TextDecoder().decode(bytes.slice(0, 5)) === "%PDF-" &&
+          new TextDecoder()
+            .decode(bytes.slice(-32))
+            .trimEnd()
+            .endsWith("%%EOF"),
+      );
+    }
+    if (f.mime === "image/svg+xml") {
+      ensure(f.bytes <= 65536);
+      const svg = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+      ensure(!/[<!][!?]|url\s*\(/i.test(svg));
+      const doc = new DOMParser().parseFromString(svg, "image/svg+xml");
+      ensure(
+        doc.documentElement.localName === "svg" &&
+          doc.documentElement.namespaceURI === "http://www.w3.org/2000/svg",
+      );
+      for (const el of Array.from(doc.querySelectorAll("*"))) {
+        ensure(
+          ["svg", "g", "text", "circle", "rect", "path"].includes(el.localName),
+        );
+        for (const a of Array.from(el.attributes))
+          ensure(
+            /^(xmlns|viewBox|width|height|r|x|y|rx|cx|cy|stroke|stroke-linecap|stroke-width|fill|fill-opacity|font-family|font-size|text-anchor|d)$/.test(
+              a.name,
+            ),
+          );
+      }
+    }
     files[f.path] = enc(bytes);
   }
   ensure(

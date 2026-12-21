@@ -100,3 +100,10 @@ test("restart after lost committed rotation uses the saved device binding", asyn
     "rotated",
   );
 });
+
+test("profile encoding remains unpadded base64url across block boundaries", () => {
+  for (const size of [0, 1, 2, 3, 4, 255, 256, 8191, 8192, 8193, 1048577]) {
+    const bytes = Uint8Array.from({ length: size }, (_, i) => i % 256);
+    assert.equal(enc(bytes), Buffer.from(bytes).toString("base64url"));
+  }
+});

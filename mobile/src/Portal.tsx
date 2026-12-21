@@ -80,7 +80,7 @@ export function Portal() {
 function Library({ v }: { v: Vault }) {
   const [grade, G] = useState(1),
     [subject, S] = useState(subjects[0]),
-    [lang, L] = useState<Locale>("en"),
+    [lang, L] = useState<Locale>(v.state.language ?? "en"),
     [notice, say] = useState(""),
     [busy, wait] = useState(false),
     [, tick] = useState(0);
@@ -164,7 +164,18 @@ function Library({ v }: { v: Vault }) {
           </label>
           <label>
             Lesson language{" "}
-            <select value={lang} onChange={(e) => L(e.target.value as Locale)}>
+            <select
+              value={lang}
+              onChange={(e) => {
+                const value = e.target.value as Locale;
+                L(value);
+                void v
+                  .edit((d) => {
+                    d.language = value;
+                  })
+                  .catch(() => say("Language could not be saved."));
+              }}
+            >
               <option value="en">English</option>
               <option value="ps">پښتو</option>
               <option value="ur">اردو</option>
@@ -283,11 +294,25 @@ function Library({ v }: { v: Vault }) {
       {course && (
         <div dir={lang === "en" ? "ltr" : "rtl"} lang={lang}>
           <Practice
-            key={id + course.revision + lang}
+            key={id + course.revision}
             files={r.files}
             lang={lang}
             app={{
               course,
+              activities: state.activities,
+              finish: async (key, n) => {
+                try {
+                  await v.edit((d) => {
+                    const done = ((d.activities ??= {})[key] ??= []);
+                    if (!done.includes(n)) done.push(n);
+                  });
+                  tick((i) => i + 1);
+                } catch {
+                  say(
+                    "Activity progress could not be saved. Reopen the profile or check storage.",
+                  );
+                }
+              },
               positions: state.positions,
               savePosition: (id, n) =>
                 void v

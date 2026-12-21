@@ -15,6 +15,8 @@ export type Course = Omit<Base, "units"> & {
     target?: number;
     challenge?: string;
     rounds?: import("./rounds.ts").Round[];
+    models?: { columns: number; cells: number; filled: number[] }[];
+    tasks?: import("./Quantity.tsx").Task[];
     numberNames?: Partial<Record<Locale, string[]>>;
     alt?: Partial<Record<Locale, string>>;
     documents?: Partial<Record<Locale, { notes: string; homework: string }>>;
@@ -57,6 +59,7 @@ export type Release = {
 export type State = {
   schema: 2;
   language?: Locale;
+  activities?: Record<string, number[]>;
   rotating?: boolean;
   books: Record<
     string,
@@ -76,17 +79,31 @@ export type State = {
   positions: Record<string, number>;
 };
 export const utf = (s: string) => new TextEncoder().encode(s);
+const alphabet = utf(
+  "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
+);
 export function enc(bytes: Uint8Array) {
-  let str = "";
-  for (let i = 0; i < bytes.length; i += 8192)
-    str += String.fromCharCode(...bytes.subarray(i, i + 8192));
-  return btoa(str).replaceAll("+", "-").replaceAll("/", "_").replace(/=+$/, "");
+  // Encode directly into ASCII. Avoid expanding large encrypted rows into
+  // intermediate number arrays and several full-size replacement strings.
+  const output = new Uint8Array(Math.ceil((bytes.length * 4) / 3));
+  let j = 0;
+  for (let i = 0; i < bytes.length; i += 3) {
+    const a = bytes[i],
+      b = bytes[i + 1] ?? 0,
+      c = bytes[i + 2] ?? 0;
+    output[j++] = alphabet[a >>> 2];
+    output[j++] = alphabet[((a & 3) << 4) | (b >>> 4)];
+    if (i + 1 < bytes.length)
+      output[j++] = alphabet[((b & 15) << 2) | (c >>> 6)];
+    if (i + 2 < bytes.length) output[j++] = alphabet[c & 63];
+  }
+  return new TextDecoder().decode(output);
 }
-export function dec(s:string){
- const raw=atob(s.replaceAll("-","+").replaceAll("_","/"));
- const b=new Uint8Array(raw.length);
- for(let i=0;i<b.length;i++)b[i]=raw.charCodeAt(i);
- return b;
+export function dec(s: string) {
+  const raw = atob(s.replaceAll("-", "+").replaceAll("_", "/"));
+  const b = new Uint8Array(raw.length);
+  for (let i = 0; i < b.length; i++) b[i] = raw.charCodeAt(i);
+  return b;
 }
 export const random = (n: number) => crypto.getRandomValues(new Uint8Array(n));
 export async function hash(data: string | Uint8Array<ArrayBuffer>) {

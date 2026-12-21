@@ -1,4 +1,7 @@
 /// <reference types="vite/client" />
+import { Activities, Tiles } from "./Tiles.tsx";
+import { translate } from "./reader.ts";
+import { Quantity } from "./Quantity.tsx";
 import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Capacitor } from "@capacitor/core";
@@ -30,6 +33,8 @@ export function Practice({
 }: {
   app: {
     course: Course;
+    activities?: Record<string, number[]>;
+    finish?: (key: string, n: number) => Promise<void>;
     positions?: Record<string, number>;
     savePosition?: (id: string, n: number) => void;
     pending: unknown[];
@@ -48,12 +53,39 @@ export function Practice({
     [steps, step] = useState(0);
   const unit = app.course.units[index];
   const local = unit.translations?.[lang] ?? unit;
+  const locale = local === unit ? "en" : lang;
+  const docs = unit.documents?.[locale];
   const items = unit.activity?.items;
+  const activityKey = [app.course.course, app.course.revision, unit.id].join(
+    ":",
+  );
+  const done = app.activities?.[activityKey] ?? [];
+  const progress = {
+    done,
+    finish: (n: number) => {
+      if (!done.includes(n)) void app.finish?.(activityKey, n);
+    },
+  };
+  const total = unit.tasks?.length ?? unit.rounds?.length;
+  async function answer(id: string, value: string) {
+    saving(true);
+    try {
+      report(
+        (await app.submit(unit.id, id, value))
+          ? "Correct! Saved."
+          : "Saved. Try again.",
+      );
+    } catch {
+      report("Could not save. Check device storage.");
+    } finally {
+      saving(false);
+    }
+  }
   const [chosen, choose] = useState("");
   const tracks = unit.recordings?.filter((r) => r.lang === lang) ?? [];
   const track = tracks.find((r) => r.path === chosen) ?? tracks[0];
   return (
-    <main>
+    <main dir={locale === "en" ? "ltr" : "rtl"} lang={locale}>
       <header>
         EMA / {app.course.title}
         <small>{app.pending.length} saved locally</small>
@@ -80,7 +112,52 @@ export function Practice({
       </nav>
       <section>
         <h1>{local.title}</h1>
-        <p>{local.lesson}</p>
+        {locale !== lang && (
+          <small lang="en" dir="ltr">
+            English fallback · translation unavailable
+          </small>
+        )}
+        <p className="lesson">{local.lesson}</p>
+        {unit.numberNames?.[locale]?.map((s, i) => (
+          <span className="nameCard" key={i}>
+            <bdi>{i}</bdi> · {s}
+          </span>
+        ))}
+        {unit.models?.map((model, i) => (
+          <div
+            key={i}
+            dir="ltr"
+            className="dot-model"
+            role="img"
+            aria-label={
+              model.filled.length + (locale === "ps" ? " ټکي" : " dots")
+            }
+            style={{ gridTemplateColumns: "repeat(" + model.columns + ",1fr)" }}
+          >
+            {Array.from({ length: model.cells }, (_, k) => (
+              <span key={k}>{model.filled.includes(k) ? "●" : "○"}</span>
+            ))}
+          </div>
+        ))}
+        {docs && (
+          <div className="documents">
+            {[
+              ["Notes PDF", docs.notes],
+              ["Homework PDF", docs.homework],
+            ].map(([label, path]) => (
+              <a
+                key={path}
+                download={path}
+                href={
+                  "data:application/pdf;base64," +
+                  files[path].replaceAll("-", "+").replaceAll("_", "/")
+                }
+              >
+                {label}
+              </a>
+            ))}
+          </div>
+        )}
         {tracks.length > 1 && (
           <select
             aria-label="Recording"
@@ -114,10 +191,14 @@ export function Practice({
         />
         {unit.illustration && (
           <img
-            alt={local.title}
+            alt={unit.alt?.[locale] ?? local.title}
             src={
               "data:image/" +
-              (unit.illustration.endsWith(".png") ? "png" : "jpeg") +
+              (unit.illustration.endsWith(".svg")
+                ? "svg+xml"
+                : unit.illustration.endsWith(".png")
+                  ? "png"
+                  : "jpeg") +
               ";base64," +
               files[unit.illustration].replaceAll("-", "+").replaceAll("_", "/")
             }
@@ -130,7 +211,31 @@ export function Practice({
           </details>
         )}
         <h2>Try it</h2>
-        {items ? (
+        {total && (
+          <p className="progress">
+            {locale === "ps" ? "بشپړ شوي تمرینونه" : "Activities completed"}{" "}
+            <bdi>
+              {done.length}/{total}
+            </bdi>
+          </p>
+        )}
+        {unit.tasks && (
+          <Quantity
+            {...progress}
+            key={unit.id}
+            tasks={unit.tasks}
+            lang={locale}
+            names={unit.numberNames?.[locale]}
+          />
+        )}
+        {unit.rounds ? (
+          <Activities
+            {...progress}
+            key={unit.id}
+            lang={locale}
+            rounds={unit.rounds}
+          />
+        ) : items ? (
           <div>
             {unit.challenge}
             <p>{items.slice(0, steps).join(" → ")}</p>
@@ -173,37 +278,46 @@ export function Practice({
       </section>
       <section>
         <h2>Practice · {app.completed[index].size}/2</h2>
-        <p>Finish both sets to complete this unit. You can try again.</p>
-        {unit.forms.map((f) => (
-          <fieldset key={f.id}>
-            <legend>
-              {app.completed[index].has(f.id) ? "✓ " : ""}
-              {f.question}
-            </legend>
-            {f.choices.map((c) => (
-              <button
-                key={c}
-                disabled={busy}
-                onClick={async () => {
-                  saving(true);
-                  try {
-                    report(
-                      (await app.submit(unit.id, f.id, c))
-                        ? "Correct! Saved."
-                        : "Saved. Try counting again.",
-                    );
-                  } catch {
-                    report("Could not save. Check device storage.");
-                  } finally {
-                    saving(false);
-                  }
-                }}
-              >
-                {c}
-              </button>
-            ))}
-          </fieldset>
-        ))}
+        <p>
+          Offline practice only. Finish two different sets to complete this
+          unit. You can try again.
+        </p>
+        {unit.forms.map((f) => {
+          const round = f.round
+            ? unit.rounds?.find((r) => r.id === f.round)
+            : undefined;
+          return (
+            <fieldset
+              key={unit.id + ":" + f.id}
+              lang={round ? locale : "en"}
+              dir={round && locale !== "en" ? "rtl" : "ltr"}
+            >
+              <legend>
+                {app.completed[index].has(f.id) ? "✓ " : ""}
+                {round ? translate(round.prompt, locale) : f.question}
+              </legend>
+              {!round && locale !== "en" && <small>English practice</small>}
+              {round ? (
+                <Tiles
+                  round={round}
+                  lang={locale}
+                  busy={busy}
+                  submit={(c) => answer(f.id, c)}
+                />
+              ) : (
+                f.choices.map((c) => (
+                  <button
+                    key={c}
+                    disabled={busy}
+                    onClick={() => answer(f.id, c)}
+                  >
+                    {c}
+                  </button>
+                ))
+              )}
+            </fieldset>
+          );
+        })}
         <strong role="status">
           {feedback} {app.completed[index].size === 2 ? "Unit complete!" : ""}
         </strong>

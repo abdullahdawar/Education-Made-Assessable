@@ -106,9 +106,17 @@ func TestPilot(t *testing.T) {
 	_, e = rand.Read(cursor)
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
-	node := exec.Command("node", "--input-type=module", "-e", "import {pack} from './src/course.ts';console.log(JSON.stringify(pack))")
-	node.Dir = "../../mobile"
-	raw, e := node.Output()
+	reference, e := os.MkdirTemp(out, "reference-")
+	check(e)
+	defer os.RemoveAll(reference)
+	python := os.Getenv("EMA_PDF_PYTHON")
+	if python == "" {
+		python = "python3"
+	}
+	cmd := exec.Command(python, "-B", "../../mobile/tools/reference.py", reference)
+	cmd.Stderr = os.Stderr
+	check(cmd.Run())
+	raw, e := os.ReadFile(filepath.Join(reference, "course.json"))
 	check(e)
 	var pack map[string]any
 	check(json.Unmarshal(raw, &pack))
@@ -121,7 +129,7 @@ func TestPilot(t *testing.T) {
 			u := unit.(map[string]any)
 			ref := v3.Unit{ID: u["id"].(string)}
 			if i == 0 {
-				u["translations"] = map[string]any{"ur": map[string]string{"title": "گنتی", "lesson": "ہر نقطے کو ایک بار گنیں۔"}, "ps": map[string]string{"title": "شمېرل", "lesson": "هر ټکی یو ځل وشمېرئ."}}
+
 				u["notes"] = "notes.txt"
 				u["recordings"] = []map[string]string{{"lang": "en", "path": "test.wav", "name": "Synthetic tone", "digest": sha(tone()), "source": sha([]byte(u["lesson"].(string)))}}
 			}
@@ -144,6 +152,26 @@ func TestPilot(t *testing.T) {
 		add("course.json", "application/json", marshal(pack))
 		add("notes.txt", "text/plain", []byte("Count once for every dot."+strings.Repeat(" ", 70000)))
 		add("test.wav", "audio/wav", tone())
+		reviewed := map[string]string{}
+		entries, err := os.ReadDir(reference)
+		check(err)
+		for _, entry := range entries {
+			name := entry.Name()
+			if name == "course.json" {
+				continue
+			}
+			mime := map[string]string{".pdf": "application/pdf", ".svg": "image/svg+xml"}[filepath.Ext(name)]
+			if mime == "" || !entry.Type().IsRegular() {
+				t.Fatal("unexpected resource")
+			}
+			b, e := os.ReadFile(filepath.Join(reference, name))
+			check(e)
+			add(name, mime, b)
+			reviewed[name] = sha(b)
+		}
+		if len(reviewed) != 54 {
+			t.Fatal("missing files")
+		}
 		sign := func() v3.Package {
 			b := marshal(m)
 			return v3.Package{Manifest: b, Signature: ed25519.Sign(private, b)}
@@ -155,7 +183,7 @@ func TestPilot(t *testing.T) {
 		for id, data := range blobs {
 			check(os.WriteFile(filepath.Join(directory, id), data, 0400))
 		}
-		policy := &v3.PublishingPolicy{Store: v3.DirectoryStore(directory), Active: map[string]v3.Approval{course: {FullDigest: sha(p.Manifest), Revision: rev, ReviewID: "synthetic", RightsID: "synthetic", PublicPracticeOnly: true, AudioSources: map[string]string{"test.wav": sha(tone())}}}}
+		policy := &v3.PublishingPolicy{Store: v3.DirectoryStore(directory), Active: map[string]v3.Approval{course: {FullDigest: sha(p.Manifest), Revision: rev, ReviewID: "synthetic", RightsID: "synthetic", PublicPracticeOnly: true, ReviewedFiles: reviewed, AudioSources: map[string]string{"test.wav": sha(tone())}}}}
 		packages := []v3.Package{p}
 		if rev == 2 {
 			m.BaseDigest = base
@@ -276,10 +304,16 @@ func TestPilot(t *testing.T) {
 	s.StartTLS()
 	defer s.Close()
 	cert := sha256.Sum256(s.Certificate().RawSubjectPublicKeyInfo)
-	mobile([]string{"EMA_CERT=" + base64.StdEncoding.EncodeToString(cert[:]), "EMA_INVITE=" + invite, "EMA_SECOND=" + second}, "exec", "--", "playwright", "test", "--config=pilot.config.js")
+	mobile([]string{"EMA_REFERENCE=" + filepath.Join(reference, "course.json"), "EMA_CERT=" + base64.StdEncoding.EncodeToString(cert[:]), "EMA_INVITE=" + invite, "EMA_SECOND=" + second}, "exec", "--", "playwright", "test", "--config=pilot.config.js")
 	var count int
 	check(db.QueryRow("SELECT COUNT(*) FROM v3_events WHERE learner=?", learner).Scan(&count))
-	if !recoveredInvite.Load() || !recoveredRefresh.Load() || !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 3 || !refreshed.Load() || !delta.Load() {
+	var credit, accepted int
+	check(db.QueryRow("SELECT COUNT(*) FROM v3_credit WHERE learner=?", learner).Scan(&credit))
+	check(db.QueryRow("SELECT COUNT(*) FROM v3_events WHERE learner=? AND JSON_UNQUOTE(JSON_EXTRACT(result,'$.status'))='accepted' AND JSON_EXTRACT(result,'$.score')=1", learner).Scan(&accepted))
+	if credit != 26 || accepted != 26 {
+		t.Fatal("practice mismatch", credit, accepted)
+	}
+	if !recoveredInvite.Load() || !recoveredRefresh.Load() || !duplicate.Load() || !interrupted.Load() || !corrupt.Load() || count != 26 || !refreshed.Load() || !delta.Load() {
 		t.Fatal("missing evidence", count, refreshed.Load(), delta.Load())
 	}
 }

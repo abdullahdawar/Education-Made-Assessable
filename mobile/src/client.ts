@@ -106,12 +106,13 @@ async function exchange(
     ensure(data.learnerId && data.accessToken && data.refreshToken);
     return data;
   }
-  if(!interrupted){
-  try {
-    return await send(normal);
-  } catch (e) {
-    if (e instanceof HTTPError) throw e;
-  }}
+  if (!interrupted) {
+    try {
+      return await send(normal);
+    } catch (e) {
+      if (e instanceof HTTPError) throw e;
+    }
+  }
   try {
     return await send(normal);
   } catch (e) {
