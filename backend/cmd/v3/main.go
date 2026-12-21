@@ -113,6 +113,34 @@ func ready(ctx context.Context, db *sql.DB) bool {
 	return db.QueryRowContext(ctx, "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema=DATABASE() AND table_name IN ('v3_learners','v3_grants','v3_recovery','v3_events','v3_credit','v3_nonces','v3_devices','v3_invites','v3_practice')").Scan(&n) == nil && n == 9
 }
 
+// Keep concurrent readiness requests from competing with learner traffic
+// for the entire SQL pool. Liveness does not depend on the database.
+func serviceHandler(api http.Handler, probe func(context.Context) bool) http.Handler {
+	mux := http.NewServeMux()
+	mux.Handle("/", api)
+	slot := make(chan struct{}, 1)
+	mux.HandleFunc("GET /livez", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Cache-Control", "no-store")
+		w.WriteHeader(http.StatusNoContent)
+	})
+	mux.HandleFunc("GET /readyz", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Cache-Control", "no-store")
+		select {
+		case slot <- struct{}{}:
+			defer func() { <-slot }()
+		default:
+			w.WriteHeader(http.StatusServiceUnavailable)
+			return
+		}
+		if !probe(r.Context()) {
+			w.WriteHeader(http.StatusServiceUnavailable)
+			return
+		}
+		w.WriteHeader(http.StatusNoContent)
+	})
+	return mux
+}
+
 func run(ctx context.Context) error {
 	d, c, e := settings(os.Getenv)
 	if e != nil {
@@ -137,16 +165,7 @@ func run(ctx context.Context) error {
 	if !ready(ctx, db) {
 		return errors.New("schema unavailable")
 	}
-	mux := http.NewServeMux()
-	mux.Handle("/", api)
-	mux.HandleFunc("GET /livez", func(w http.ResponseWriter, r *http.Request) { w.WriteHeader(204) })
-	mux.HandleFunc("GET /readyz", func(w http.ResponseWriter, r *http.Request) {
-		if !ready(r.Context(), db) {
-			w.WriteHeader(503)
-			return
-		}
-		w.WriteHeader(204)
-	})
+	mux := serviceHandler(api, func(ctx context.Context) bool { return ready(ctx, db) })
 	var connections atomic.Int64
 	srv := &http.Server{Addr: "127.0.0.1:8393", Handler: mux, ReadHeaderTimeout: 5 * time.Second, ReadTimeout: 15 * time.Second, WriteTimeout: 2 * time.Minute, IdleTimeout: 45 * time.Second, MaxHeaderBytes: 16384, TLSConfig: &tls.Config{MinVersion: tls.VersionTLS12}, ErrorLog: log.New(io.Discard, "", 0),
 		ConnState: func(c net.Conn, state http.ConnState) {

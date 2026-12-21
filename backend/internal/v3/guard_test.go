@@ -91,3 +91,12 @@ func TestEmbeddedPilotOrigin(t *testing.T) {
 		}
 	}
 }
+
+func TestDelayedWindow(t *testing.T) {
+	const route = "POST /api/v3/sessions"
+	g, err := newGuard(Config{Limits: map[string]int{route: 1}})
+	check(t, err)
+	if !g.allow(route, 120, "ip:one") || g.allow(route, 119, "ip:one") || g.allow(route, 121, "ip:one") || !g.allow(route, 180, "ip:one") {
+		t.Fatal("rate window moved backward")
+	}
+}

@@ -81,7 +81,8 @@ func (g *guard) allow(pattern string, now int64, subjects ...string) bool {
 		limit = defaults[pattern]
 	}
 	g.Lock()
-	if now/60 != g.minute {
+	// Delayed requests from an older window must not reset the current counters.
+	if now/60 > g.minute {
 		g.minute = now / 60
 		clear(g.counts)
 	}

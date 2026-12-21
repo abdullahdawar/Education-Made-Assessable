@@ -29,7 +29,8 @@ type Approval struct {
 	RightsID           string
 	PublicPracticeOnly bool
 	// Path to approved source recording digest. No transcoding is accepted.
-	AudioSources map[string]string
+	AudioSources  map[string]string
+	ReviewedFiles map[string]string
 }
 
 // Pin resolves a digest to an immutable object version. Every open must
@@ -130,6 +131,14 @@ func verifyAsset(open OpenBlob, f File, a Approval) error {
 		}
 	case "text/plain", "image/png", "image/jpeg":
 		if strings.SplitN(http.DetectContentType(head), ";", 2)[0] != f.MIME {
+			return invalidPackage
+		}
+	case "application/pdf", "image/svg+xml":
+		if a.ReviewedFiles[f.Path] != f.SHA256 || f.Bytes > 4<<20 {
+			return invalidPackage
+		}
+		raw, err := io.ReadAll(io.MultiReader(bytes.NewReader(head), stream))
+		if err != nil || !safeDocument(f, raw) {
 			return invalidPackage
 		}
 	case "audio/wav":
