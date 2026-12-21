@@ -33,12 +33,24 @@ try {
       const begun = await context.request.post(origin + '/api/v2/assessments/' + form.id + '/attempts', { data: {}, headers })
       assert.equal(begun.status(), 201)
       const attempt = await begun.json()
-      assert.ok(attempt.questions.every(q => q.answer === undefined))
+      assert.ok(attempt.questions.every(q => !('answer' in q) && !('rubric' in q)))
       const responses = Object.fromEntries(attempt.questions.map(q => [q.id, q.type === 'long_answer' ? 'Trace each move.' : '1']))
       const submitted = await context.request.post(origin + '/api/v2/attempts/' + attempt.id + '/submit', { data: { responses }, headers })
       assert.ok(submitted.ok())
       const result = await submitted.json()
       assert.equal(result.pendingMarks, attempt.questions.filter(q => q.type === 'long_answer').reduce((marks, q) => marks + q.marks, 0))
+    }
+    if (process.env.EMA_FULL_COURSE === '1') {
+      const exams = await get('/courses/' + course.id + '/examinations')
+      assert.equal(exams.length, 2)
+      assert.equal(new Set(exams.map(exam => exam.id)).size, 2)
+      const nextPath = origin + '/api/v2/units/' + units[1].id
+      for (const exam of exams) {
+        assert.equal((await context.request.get(nextPath)).status(), 403)
+        await submit(exam)
+        assert.equal((await context.request.get(nextPath)).status(), 403)
+      }
+      console.log('PASS two Computing review papers preserve progression at ' + width + 'px')
     }
     for (const [unitIndex, unit] of units.entries()) {
       const [activity] = authored[unitIndex].activities

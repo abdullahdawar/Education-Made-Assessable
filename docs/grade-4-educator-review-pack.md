@@ -21,3 +21,11 @@ Use the [disposable accelerated classroom](http://127.0.0.1:5398/grades/4) for t
 Give priority to Urdu listening without a visible transcript and independently observed speaking, English oral and written performance, supervised Science enquiry, Pakistan Studies atlas and historical evidence, and Islamiyat wording, attributions and local Nazra allocation. Confirm enduring curriculum evidence with the subject teachers. Urdu and Pakistan Studies interim papers cover their current imported lessons.
 
 For Pakistan Studies, review the two newly authored units against the official 1947 Assembly record, Punjab hazard guidance and PBS 2023 census evidence. Supply the approved territorial and provincial population map for the atlas task. For Urdu, verify that the new vocabulary and grammar unit uses idiomatic Pakistani Urdu and collect independent evidence for remaining language and oral outcomes. Both courses' review papers now include items from the added units.
+
+## 21 December educator checks
+
+- **Urdu:** Review the new sentence workshop for authentic idiom, punctuation and vowel marks. Ask learners to explain why a pronoun changes form, then rewrite a sentence in a new tense and give one instruction and one prohibition. Use observed reading, listening and speaking alongside written results.
+- **Pakistan Studies:** Verify map edition, legend, boundaries, census context and atlas reproduction permission. Moderate the historical source and viewpoint questions against the approved school materials.
+- **Islamiyat:** Review the two private practice papers against the approved translation and school scope. Confirm Seerah, quotation and Nazra evidence separately with the qualified reviewer and recitation examiner.
+- **Computing:** Use the two review papers with the published programming units. Moderate the trace and repair explanations and verify the full Stage 4 map after the school's Cambridge coordinator supplies the adopted framework.
+- **Mathematics, English and Science:** Preserve the accepted units. Review pupil explanations, independently observed oral evidence and supervised investigations. Record native Pashto pronunciation and intelligibility independently of the subject checks.

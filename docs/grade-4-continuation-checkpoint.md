@@ -38,7 +38,7 @@ python3 curriculum/tools/build-grade-2-review.py --grade 4 --output "$qa" --pres
 python3 curriculum/tools/audit-grade4-offline-resources.py "$qa" --output "$qa/offline-inventory.json"
 # Run only if the disposable QA profile is stopped.
 EMA_DEV_PROFILE=grade4-accelerated-qa EMA_BUNDLE="$qa/import.json" EMA_ASSETS="$qa" \
-  EMA_WEB_PORT=5398 EMA_API_PORT=8398 bash scripts/dev.sh start
+  EMA_WEB_PORT=5398 EMA_API_PORT=8398 EMA_EXPERIMENTAL_NARRATION=1 bash scripts/dev.sh start
 EMA_BROWSER_GRADE=4 EMA_FULL_COURSE=1 EMA_BROWSER_URL=http://127.0.0.1:5398 \
   node frontend/tests/browser/grade3-mathematics.mjs mathematics
 ```
@@ -57,3 +57,9 @@ Keep native listening separate from technical validation. Religious review and A
 ## 17 December Stream A handoff
 
 The isolated accelerated bundle now includes nine Pakistan Studies units and five Urdu units. Grade 4 remains at three technically accepted courses. The [Stream B inventory](grade-4-stream-b-inventory.json) records those accepted courses' public practice configuration, assessment versions and private-review narration metadata. The [dependency register](grade-4-external-dependency-register.md) names the school owners and required source editions for the remaining reviews. Keep the accelerated and established profiles separate.
+
+## 21 December Stream A continuation
+
+The disposable 5398/8398 profile imports 50 units, 150 private unit forms and 14 private exams. Four private Computing and Islamiyat review papers were recovered from the local checkpoint. The new Urdu sentence workshop covers seven mapped outcomes, adds eight PDFs and updates both interim Urdu papers. Rebuild with `--preserve-generated` and retain the private definitions on the review host.
+
+Keep the acceptance count at three. Use the [coverage matrix](grade-4-curriculum-coverage-matrix.md), [educator pack](grade-4-educator-review-pack.md) and [dependency register](grade-4-external-dependency-register.md) to close the remaining verified scope before any Grade 5 work. The [narration report](ema-narration-progress.md) records the restarted exact-source Pashto queue and the remaining English jobs. Resume the frozen queue from its manifest and segment cache.

@@ -60,3 +60,26 @@ The [offline compatibility handoff](grade-4-offline-compatibility-handoff.md) de
 The accelerated bundle contains 256 lesson-language scripts. It includes 124 English candidates for two existing voice profiles and 97 nonreligious Pashto preprocessing candidates. The 35 religious and Urdu holds remain in the queue. The cumulative count of existing recordings is a separate measure. Earlier checkpoints retain the 333 Grade 1 tracks, 216 Grade 2 English and 224 Grade 3 English. The resumed Pashto manifests showed 79 Grade 2 tracks and 73 Grade 3 tracks when inspected. The original Grade 4 Pashto review manifest showed one recording. The active Grade 4 workers retained their existing locks and manifests.
 
 The accelerated English manifest contained 209 recordings at the inspection point, and the disposable database held 200 English and one Pashto registration. The [Stream B inventory](grade-4-stream-b-inventory.json) records source-matched database metadata for accepted courses. Grade 4 English rendering continues locally, with a follow-on covering the two added Pakistan Studies units after the existing English worker releases its lock. No distribution clearance has been recorded.
+
+## 21 December reconciliation
+
+Counts are a point-in-time snapshot. A pending job is admitted and unfinished. A held source needs review before generation, and a held English source would normally have two voice jobs. Generated and registered counts are separate. Grades 1–3 registrations below use historical evidence from their review checkpoints because those classroom databases were offline. The Grade 4 registrations were counted in the disposable review database.
+
+| Grade / language | Generated | Technical validation evidence | Registered | Eligible unfinished | Held sources |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 / English | 238 | 238 historical | 238 last confirmed | 0 | — |
+| 1 / Pashto | 79 | 79 historical | 79 last confirmed | 0 | 15 Islamiyat exceptions |
+| 1 / Urdu | 16 | 16 historical excerpt checks | 16 last confirmed | 0 approved jobs | Production voice hold |
+| 2 / English | 216 | 216 historical | 216 last confirmed | 0 | 14 religious |
+| 2 / Pashto | 79 | 79 manifest technical passes | 53 last persisted registration count | 4 | 15 |
+| 2 / Urdu | 0 | 0 | 0 | 0 | 20 |
+| 3 / English | 224 | 224 historical | 224 last confirmed | 0 | 25 religious |
+| 3 / Pashto | 73 | 73 manifest technical passes | 60 last persisted registration count | 3 | 25 religious |
+| 3 / Urdu | 0 course tracks | 0 course tracks | 0 | 0 | 29 |
+| 4 / English | 242 | 236 on completed validation snapshot | 236 | 6 | 10 religious |
+| 4 / Pashto | 43 | 43 manifest technical passes | 43 | 39 | 25 |
+| 4 / Urdu | 0 | 0 | 0 | 0 | 18 |
+
+The 42 existing Grade 4 Pashto recordings and segment caches were recovered. Before restarting the worker, the recreated 82 admitted and 25 held rows matched the frozen queue byte for byte. Fifteen of those holds require reviewed spoken number forms and ten require religious wording review. The resumed pinned CLI produced and registered another track. Grade 4 Bella and Adam are rendering the two added Pakistan Studies units. Grade 2 and Grade 3 Pashto retries are scheduled behind the active Grade 4 CLI lane, gated on exact saved admission matches and existing pause markers. Offline databases can defer registration of newly completed tracks. Earlier logs include segment timeout failures for Grades 2–3. No Grade 4 Pashto failures were logged in the checked manifest run.
+
+Technical validation and local playback do not establish native-listening or release approval. No new human approval was recorded this session. Preserve existing internal review approvals, source-level holds, rights clearance requirements and the two Grade 2 Arabic recitation holds. Do not treat Urdu excerpts as production course tracks.

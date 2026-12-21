@@ -1,6 +1,6 @@
 {
   "grade": 4,
-  "checkpointDate": "2026-12-17",
+  "checkpointDate": "2026-12-21",
   "registeredSubjects": 7,
   "technicallyAcceptedCourses": 3,
   "scope": "isolated accelerated QA import",
@@ -16,7 +16,7 @@
       "notesPdfs": 4,
       "homeworkPdfs": 28,
       "privateUnitAssessmentForms": 6,
-      "examinations": 0,
+      "examinations": 2,
       "narrationScripts": {
         "english": 6,
         "peshawariPashto": 6
@@ -59,7 +59,7 @@
       "notesPdfs": 8,
       "homeworkPdfs": 56,
       "privateUnitAssessmentForms": 12,
-      "examinations": 0,
+      "examinations": 2,
       "narrationScripts": {
         "english": 10,
         "peshawariPashto": 10
@@ -138,24 +138,24 @@
       "heldNarrationSources": {}
     },
     "urdu": {
-      "publishedUnits": 5,
+      "publishedUnits": 6,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 26,
-      "topics": 15,
-      "illustrations": 5,
-      "activities": 5,
-      "gameRounds": 35,
-      "notesPdfs": 5,
-      "homeworkPdfs": 35,
-      "privateUnitAssessmentForms": 15,
+      "curriculumObjectivesMapped": 33,
+      "topics": 18,
+      "illustrations": 6,
+      "activities": 6,
+      "gameRounds": 42,
+      "notesPdfs": 6,
+      "homeworkPdfs": 42,
+      "privateUnitAssessmentForms": 18,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 15
+        "urdu": 18
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 15
+        "urdu": 18
       }
     }
   }

@@ -31,3 +31,7 @@ The V2 two-distinct-tests rule remains server enforced. Offline practice events 
 The [Grade 4 Stream B inventory](grade-4-stream-b-inventory.json) is the committed handoff for Mathematics, English and Science. It includes stable course, unit and lesson keys, mapped objectives, languages present in each unit, lesson and asset hashes, and locally playable practice configurations. Assessment entries carry only their slots, version numbers and states from the disposable review database. The assessment version numbers describe that database and may differ in another environment.
 
 Narration entries include source and audio hashes, duration, language, narrator and registration status. They omit storage paths, reviewer identities and audio bytes. Every included track matched a current lesson source at export. Distribution, native listening and educator approval remain pending. Use the current inventory as a versioned reference and regenerate it when technical acceptance or source versions change.
+
+## 21 December Stream B checkpoint
+
+The offline audit verified 50 unit inventories, including the Urdu sentence workshop. The refreshed committed Stream B export remains scoped to the 29 units in the three accepted courses. It uses the latest published assessment version per slot and source-matched narration metadata from the disposable database snapshot. Keep the new Urdu unit and the recovered Computing and Islamiyat papers in V2 review pending course acceptance. V3 package installation and device acceptance remain open.

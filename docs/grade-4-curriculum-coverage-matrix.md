@@ -89,6 +89,18 @@ The two Mathematics examinations are cumulative review papers. Record a learner'
 ## Remaining edition and educator decisions
 
 - [Pakistan Studies coverage](grade-4-pakistan-studies-coverage.md) lists the expanded authored domains and remaining atlas and assessment evidence. Both review exams sample authored content.
-- Urdu has five imported units covering reading, writing, listening and speaking, dictation and number words, and vocabulary and grammar, with two interim review exams. The fourth unit covers Writing SLOs 1, 2, 4 and 5 on printed p. 32. The fifth maps Language Cognition SLOs 1–6 and 10 on printed p. 34. The wider reading and writing outcomes, dictation, language work and additional oral evidence remain open.
-- Islamiyat has four practice units covering simplicity, time, honesty and helping. Keep quotation, Seerah, recitation and the school-specific Nazra allocation with qualified reviewers. Cumulative exams remain open.
+- Urdu has six imported units covering reading, writing, listening and speaking, dictation and number words, and vocabulary and grammar, with two interim review exams. The fourth unit covers Writing SLOs 1, 2, 4 and 5 on printed p. 32. The fifth maps Language Cognition SLOs 1–6 and 10 on printed p. 34. The wider reading and writing outcomes, dictation, language work and additional oral evidence remain open.
+- Islamiyat has four practice units covering simplicity, time, honesty and helping. Keep quotation, Seerah, recitation and the school-specific Nazra allocation with qualified reviewers. Two private interim papers cover the authored material only.
 - Computing has two practice units on loops and tracing. The [Cambridge teaching guide](https://cambridge-community.org.uk/guide-to/cambridge-primary/computing/) corroborates 4P.02 and 4P.03. Full acceptance depends on the authorised Stage 4 progression grid or scheme of work, including the exact networks, data and physical computing outcomes.
+
+## Urdu language cognition continuation, 21 December
+
+The sixth Urdu unit, `urdu-sentence-workshop`, maps the remaining seven Language Cognition outcomes on printed p. 34. This closes authoring coverage for that strand. Other Urdu strands still need an outcome-by-outcome review and further resources for reading, writing and observed oral performance. [Grade IV Urdu framework, PDF p. 41](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=41)
+
+| Printed SLO | Lesson | Evidence |
+| --- | --- | --- |
+| 7, 14 | `punctuation-and-meaning` | Place quotation marks and parentheses. Explain how vowel marks distinguish meanings. |
+| 8, 9, 13 | `roles-and-links` | Mark the doer and recipient, connect ideas, and choose the grammatical form of a pronoun. |
+| 11, 12 | `time-and-instructions` | Rewrite a simple sentence in a different tense and distinguish commands from prohibitions. |
+
+The two Computing review papers cover the published programming units. Wider Stage 4 coverage still requires the school-authorised progression grid and scheme. [Cambridge school support](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/classroom-support/)
