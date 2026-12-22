@@ -1153,6 +1153,740 @@
           "ps": "له تکراري او جلا بلاکونو اته ګامه لاره جوړه کړئ. له ملګري سره یې لاره او اټکل پرتله کړئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "computer-science",
+      "position": 3,
+      "slug": "collect-sort-and-explain-data",
+      "state": "published",
+      "label": {
+        "en": "Collect, Sort and Explain Data",
+        "ps": "معلومات راټولول او سمول"
+      },
+      "description": {
+        "en": "Collect anonymous categories with a consistent form.",
+        "ps": "بې نومه معلومات په یوه شان فورمه کې راټول کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 4 Computing — Managing Data: collect and organize",
+          "label": {
+            "en": "Collect anonymous categories with a consistent form.",
+            "ps": "بې نومه معلومات په یوه شان فورمه کې راټول کړئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 4 Computing — Managing Data: interpret",
+          "label": {
+            "en": "Sort, count and explain categorized records.",
+            "ps": "معلومات ډلبندي کړئ، ویې شمېرئ او پایله ووایئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 4 Computing — Computational Thinking: compare methods",
+          "label": {
+            "en": "Test two ways of organising data and defend a choice.",
+            "ps": "د معلوماتو د سمولو دوې لارې وازمویئ او یوه په دلیل وټاکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "form-fields",
+          "label": {
+            "en": "Ask the same question",
+            "ps": "یوه شان پوښتنه وکړئ"
+          },
+          "body": {
+            "en": "A class wants to choose a plant to grow. A form asks each learner to pick one of bean, pea or sunflower. One row records one choice. Ask the same question every time and leave names out. A blank entry means the choice is missing. It is different from a count of zero for a plant.",
+            "ps": "ټولګی غواړي یو بوټی وکري. په فورمه کې هر زده کوونکی لوبیا، مټر یا لمرګلی ټاکي. په هره کرښه کې یو انتخاب لیکل کېږي. له ټولو یوه شان پوښتنه وکړئ او نوم مه لیکئ. تش ځواب دا ښيي چې انتخاب نشته. دا له صفر شمېر سره فرق لري."
+          }
+        },
+        {
+          "id": "sort-and-check",
+          "label": {
+            "en": "Sort and check",
+            "ps": "معلومات سم کړئ او وګورئ"
+          },
+          "body": {
+            "en": "The records are pea, bean, pea, sunflower, pea, bean. Group equal choices. The counts are three, two and one. Add the counts to check that all six rows were included. Try tallies and sorted cards. Both should give the same totals.",
+            "ps": "ځوابونه مټر، لوبیا، مټر، لمرګلی، مټر او لوبیا دي. یو شان انتخابونه سره یو ځای کړئ. شمېرې درې، دوه او یو دي. سره یې جمع کړئ چې شپږ واړه ځوابونه پکې وي. په نښو او کارډونو دواړو یې وازمویئ."
+          }
+        },
+        {
+          "id": "report-limits",
+          "label": {
+            "en": "Give a careful conclusion",
+            "ps": "پایله په پام سره ووایئ"
+          },
+          "body": {
+            "en": "Pea was the most common choice in this class. A different class may choose another plant. For comparing totals, a tally is quick. For finding and correcting an individual row, sorted cards keep each response visible. Try both on six anonymous slips and explain which method helps each task.",
+            "ps": "په دې ټولګي کې ډېرو ماشومانو مټر وټاکل. بل ټولګی بل بوټی ټاکلی شي. د شمېر د پرتله کولو لپاره نښې چټکې دي. د یوې کرښې د سمولو لپاره کارډونه ښه دي. په شپږو بې نومه پاڼو دواړه لارې وازمویئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Collect, Sort and Explain Data",
+          "ps": "معلومات راټولول او سمول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M38 29h70v62H38zm112 0h58v62h-58zm109 0h62v62h-62zM110 60h35m66 0h44\" fill=\"none\" stroke=\"#346b62\" stroke-width=\"4\"/><path d=\"M47 43h45m-45 13h36m-36 13h45m115-28h-43m43 12h-43m43 13h-43m69 12h38m-38-12h27m-27-13h13\" stroke=\"#846335\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write a three-choice anonymous question.",
+          "ps": "یوه بې نومه پوښتنه له درې انتخابونو سره ولیکئ."
+        },
+        {
+          "en": "Make five practice records using your categories.",
+          "ps": "په خپلو ډلو کې پنځه تمریني ځوابونه ولیکئ."
+        },
+        {
+          "en": "Sort six slips and label each pile.",
+          "ps": "شپږ کارډونه سم کړئ او هرې ډلې ته نوم ورکړئ."
+        },
+        {
+          "en": "Make and check a tally for the cards.",
+          "ps": "د کارډونو لپاره نښې جوړې کړئ او ویې ګورئ."
+        },
+        {
+          "en": "Compare a missing row and a zero total.",
+          "ps": "تش ځواب له صفر شمېر سره پرتله کړئ."
+        },
+        {
+          "en": "Choose a method for finding a mistaken row and explain why.",
+          "ps": "د غلطې کرښې د موندلو لاره په دلیل وټاکئ."
+        },
+        {
+          "en": "Report a result with one limit on what it tells you.",
+          "ps": "پایله ووایئ او یوه خبره ولیکئ چې ترې نه معلومېږي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "collect-sort-and-explain-data-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Collect, Sort and Explain Data",
+            "ps": "معلومات راټولول او سمول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which field is needed for the plant survey?",
+                "ps": "د بوټي پوښتنې ته څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Plant choice",
+                    "ps": "د بوټي انتخاب"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Home address",
+                    "ps": "د کور پته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Full birthday",
+                    "ps": "د زېږېدو نېټه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "One pupil has not answered. How should that row be recorded?",
+                "ps": "یو ماشوم ځواب نه دی ورکړی. څه ولیکو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Choose for them",
+                    "ps": "د هغه لپاره انتخاب وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Count two votes",
+                    "ps": "دوه رایې وشمېرئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Missing choice",
+                    "ps": "انتخاب نشته"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which tally belongs to pea, bean, pea, pea?",
+                "ps": "مټر، لوبیا، مټر، مټر کې څو مټر دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Four pea choices",
+                    "ps": "څلور ځله مټر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Three pea choices",
+                    "ps": "درې ځله مټر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One pea choice",
+                    "ps": "یو ځله مټر"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should the totals add up to after six valid choices?",
+                "ps": "له شپږو ځوابونو د ټولو مجموعه څو ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Six",
+                    "ps": "شپږ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Three",
+                    "ps": "درې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Twelve",
+                    "ps": "دولس"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which method keeps each individual row visible?",
+                "ps": "په کومه لاره هر ځواب جلا ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Keep only a total",
+                    "ps": "یوازې ټول شمېر وساتئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Erase the rows",
+                    "ps": "کرښې پاکې کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sort the cards",
+                    "ps": "کارډونه سم کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which statement fits the sample data?",
+                "ps": "کومه خبره له بېلګې سره سمه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Pea had zero votes",
+                    "ps": "مټر هېڅ رایه نه لرله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pea led in this class",
+                    "ps": "په دې ټولګي کې مټر ډېر وو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every pupil in Pakistan chose pea",
+                    "ps": "په ټول پاکستان کې ټولو مټر خوښ کړل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Two methods give different totals. What next?",
+                "ps": "دوې لارې بېل شمېر ښيي. اوس څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check for a missing or doubled row",
+                    "ps": "ورکه یا دوه ځله شمېرل شوې کرښه وګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pick the larger count",
+                    "ps": "غټه شمېره وټاکئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Add another vote",
+                    "ps": "بله رایه ورزیاته کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "computer-science",
+      "position": 4,
+      "slug": "messages-and-computing-systems",
+      "state": "published",
+      "label": {
+        "en": "Messages and Computing Systems",
+        "ps": "پیغامونه او کمپیوټري سیستمونه"
+      },
+      "description": {
+        "en": "Trace a message between connected devices.",
+        "ps": "د تړلو وسایلو ترمنځ د پیغام لاره وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 4 Computing — Networks: model connections",
+          "label": {
+            "en": "Trace a message between connected devices.",
+            "ps": "د تړلو وسایلو ترمنځ د پیغام لاره وښیئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 4 Computing — Computer Systems: input and output",
+          "label": {
+            "en": "Identify input, processing and output.",
+            "ps": "داخلېدونکي معلومات، پرې کار او پایله وپېژنئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 4 Computing — Computational Thinking: diagnose",
+          "label": {
+            "en": "Test a model and find the first point of failure.",
+            "ps": "نمونه وازمویئ او د خرابۍ لومړی ځای ومومئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "input-and-result",
+          "label": {
+            "en": "From input to output",
+            "ps": "له داخلې نه تر پایلې"
+          },
+          "body": {
+            "en": "Press a classroom timer button. The press is input. Its program counts seconds. The display and alarm are outputs. If there is no sound but the display is correct, test the sound before changing the program. Draw the three parts for a doorway counter.",
+            "ps": "د ټولګي د ساعت تڼۍ کېکاږئ. د تڼۍ کېکاږل داخله ده. پروګرام ثانیې شمېري. پرده او غږ پایلې دي. که پرده سمه وي خو غږ نه وي، لومړی غږ وګورئ. د دروازې د شمېرونکي درې برخې رسم کړئ."
+          }
+        },
+        {
+          "id": "model-a-network",
+          "label": {
+            "en": "Model a local connection",
+            "ps": "د تړلې لارې نمونه"
+          },
+          "body": {
+            "en": "Three learners act as a tablet, a shared connection point and a printer. The tablet writes a short labelled message. The middle learner passes it to the right device. The printer returns a receipt. A local connection can work in one room without internet access. Use pretend data only.",
+            "ps": "درې ماشومان ټیبلیټ، د اړیکې منځنی ځای او چاپګر جوړوي. ټیبلیټ لنډ پیغام او پته لیکي. منځنی ماشوم پیغام سم وسیلې ته وړي. چاپګر د رسېدو خبر ورکوي. د خونې اړیکه له انټرنېټ پرته هم کار کولی شي. یوازې خیالي معلومات وکاروئ."
+          }
+        },
+        {
+          "id": "test-one-change",
+          "label": {
+            "en": "Change one thing",
+            "ps": "یو شی بدل کړئ"
+          },
+          "body": {
+            "en": "Test a paper route from desk to printer. Remove one connection and try the same message again. Record where it stops. Restore the connection, repeat the same test and explain the difference. A failed message can also have a wrong address. Check the address before blaming a device.",
+            "ps": "له مېز نه تر چاپګر د کاغذ لاره وازمویئ. یوه اړیکه لرې کړئ او هماغه پیغام بیا ولېږئ. ولیکئ چې چېرته ودرېد. اړیکه بېرته جوړه کړئ او ازموینه تکرار کړئ. ناسمه پته هم پیغام درولای شي. لومړی پته وګورئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Messages and Computing Systems",
+          "ps": "پیغامونه او کمپیوټري سیستمونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M33 30h69v55H33zm127 12h43v37h-43zm97-9h69v55h-69zM104 59h53m48 0h49\" stroke=\"#416876\" stroke-width=\"5\" fill=\"none\"/><path d=\"m143 51 14 8-14 8m97-16 14 8-14 8\" stroke=\"#94703a\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw the input, process and output of a pretend door counter.",
+          "ps": "د خیالي دروازې شمېرونکي داخله، کار او پایله رسم کړئ."
+        },
+        {
+          "en": "Label the output and input on a school bell diagram.",
+          "ps": "د ښوونځي د زنګ داخله او پایله په شکل کې وښیئ."
+        },
+        {
+          "en": "Draw three desks with two safe paper-message routes.",
+          "ps": "درې مېزونه او د کاغذي پیغام دوې خوندي لارې رسم کړئ."
+        },
+        {
+          "en": "Give a pretend printer and tablet different labels.",
+          "ps": "خیالي چاپګر او ټیبلیټ ته بېلې پتې ورکړئ."
+        },
+        {
+          "en": "Replay a message after removing one paper link.",
+          "ps": "یوه اړیکه لرې او پیغام بېرته ولېږئ."
+        },
+        {
+          "en": "Record the result before and after restoring a link.",
+          "ps": "له اړیکې جوړولو مخکې او وروسته پایله ولیکئ."
+        },
+        {
+          "en": "Explain which check would find a wrong address.",
+          "ps": "ووایئ په کوم کتلو ناسمه پته موندل کېږي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "messages-and-computing-systems-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Messages and Computing Systems",
+            "ps": "پیغامونه او کمپیوټري سیستمونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the input when a timer button is pressed?",
+                "ps": "د ساعت تڼۍ کېکاږو. داخله څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The press",
+                    "ps": "تڼۍ کېکاږل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The displayed time",
+                    "ps": "پر پرده وخت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The alarm sound",
+                    "ps": "د ساعت غږ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which part counts the seconds?",
+                "ps": "څه شی ثانیې شمېري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The desk",
+                    "ps": "مېز"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The label",
+                    "ps": "نښه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The program",
+                    "ps": "پروګرام"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is an output of the classroom timer?",
+                "ps": "د ټولګي د ساعت پایله کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A blank cable",
+                    "ps": "تش تار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "An alarm sound",
+                    "ps": "د ساعت غږ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A finger press",
+                    "ps": "د ګوتې کېکاږل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What helps the middle device choose the destination?",
+                "ps": "منځنۍ وسیله څنګه سم ځای ټاکي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A destination label",
+                    "ps": "د ځای پته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A random colour",
+                    "ps": "بې ټاکنې رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A longer message",
+                    "ps": "اوږد پیغام"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Can a local classroom network work without internet access?",
+                "ps": "د ټولګي اړیکه له انټرنېټ پرته کار کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, no devices can connect",
+                    "ps": "نه، وسایل نه تړل کېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only if everyone uses a real address",
+                    "ps": "که ټول رښتینې پته وکاروي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Yes, if the local devices can connect",
+                    "ps": "هو، که دلته وسایل سره تړلي وي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "A route stops at a missing connection. What do you test?",
+                "ps": "لاره په ورکه اړیکه کې ودرېده. څه ازمویئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Do not try again",
+                    "ps": "بیا هڅه مه کوئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Restore that connection and repeat",
+                    "ps": "اړیکه بېرته جوړه او بیا یې وازمویئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Change every address and device",
+                    "ps": "ټولې پتې او وسایل بدل کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which data belong in the classroom network model?",
+                "ps": "په تمریني اړیکه کې کوم معلومات کاروو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Pretend classroom labels",
+                    "ps": "د ټولګي خیالي پتې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Private passwords",
+                    "ps": "پټ پاسورډونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Real home addresses",
+                    "ps": "د کورونو رښتینې پتې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

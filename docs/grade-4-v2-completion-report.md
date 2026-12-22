@@ -7,17 +7,17 @@
 | Mathematics | 10 | 46 | 31 | 30 | 2 |
 | English | 9 | 106 | 27 | 27 | 2 |
 | Science | 10 | 63 | 30 | 30 | 2 |
-| Urdu | 8 | 43 | 24 | 24 | 2 interim |
-| Islamiyat | 5 | 22 | 13 | 15 | 2 review |
-| Pakistan Studies | 9 | 45 | 30 | 27 | 2 review |
-| Computer Science | 2 | 2 | 6 | 6 | 2 review |
-| **Total** | **53** | **327** | **161** | **159** | **14** |
+| Urdu | 13 | 85 | 39 | 39 | 2 |
+| Islamiyat | 6 | 24 | 16 | 18 | 2 review |
+| Pakistan Studies | 10 | 47 | 33 | 30 | 2 review |
+| Computer Science | 4 | 8 | 12 | 12 | 2 |
+| **Total** | **62** | **379** | **188** | **186** | **14** |
 
-The bundle contains 53 original illustrations, 53 interactive activities, 371 rounds, 89 notes PDFs and 623 homework PDFs. The [machine-readable inventory](grade-4-content-inventory.json) records lesson sources and assessment totals. Provincial row locators show the scope mapped to imported content and do not imply full curriculum coverage. Urdu and Pakistan Studies review papers sample the existing units.
+The bundle contains 62 original illustrations, 62 interactive activities, 434 rounds, 102 notes PDFs and 714 homework PDFs. The [machine-readable inventory](grade-4-content-inventory.json) records lesson sources and assessment totals. Provincial row locators show the scope mapped to imported content and do not imply full curriculum coverage. Urdu and Pakistan Studies review papers sample the existing units.
 
-**Three of seven courses reached technical acceptance in the disposable classroom.** Mathematics, English and Science passed their progression, cumulative paper and three-viewport activity checks. The [QA record](grade-4-v2-full-quality-assurance.md) records completed and pending checks. Digital acceptance remains separate from classroom observation, subject specialist feedback, pronunciation review and rights clearance.
+**Five of seven courses reached internal technical acceptance in the disposable classroom.** Mathematics, English and Science retain acceptance. Urdu covers the selected SNC 2020 framework. Computing is accepted against the four-unit internal EMA scope across five strands. Its verified Cambridge Stage 4 mapping comprises 4P.02 and 4P.03. The [QA record](grade-4-v2-full-quality-assurance.md) records completed and pending checks. Digital acceptance remains separate from classroom observation, subject specialist feedback, pronunciation review and rights clearance.
 
-The complete seven-course milestone remains open. Urdu needs the remaining reading, writing, oral and language outcomes, including broader observed dictation evidence. Pakistan Studies now addresses history, named leaders, population, hazards and WASH. Its school-approved atlas and full paper-to-objective review remain outstanding. Computing needs the authorised Stage 4 detailed framework for the remaining objective mapping. Islamiyat needs exact sourced and qualified review of Seerah, quotation and Nazra material. The four recovered Computing and Islamiyat review papers passed structural and disposable import checks. All eight papers for courses awaiting acceptance are interim or review papers. Expand them against the remaining verified scope before full-course sign-off.
+The complete seven-course milestone remains open. Urdu has authored coverage for the numbered listening, speaking, speech, reading, writing, creative writing, appreciation and language cognition rows. All 18 Life Skills rows are now mapped and both papers cover the completed course scope. Pakistan Studies adds an offline schematic map with scale and now has an atlas-independent route exercise. Verified political-boundary interpretation and a full paper-to-objective review remain open. Computing now covers all five public Cambridge strands with two verified programming objectives and six labelled EMA objectives. Complete formal Stage 4 alignment remains unverified. Islamiyat adds the Taif account, with wider Seerah, worship and scripture requirements still open. The four recovered Computing and Islamiyat review papers passed structural and disposable import checks. Pakistan Studies and Islamiyat retain four review papers. Expand them against the outstanding scope before full-course sign-off.
 
 The [acceptance categories and source decisions](grade-4-acceptance-categories.md) separate technical checks of the published scope from whole-course alignment and external reviews. Grade 5 readiness remains pending.
 

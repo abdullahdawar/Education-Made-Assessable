@@ -30,12 +30,22 @@ try {
     assert.deepEqual(units.map(unit => unit.slug), authored.map(unit => unit.slug))
     async function submit(form) {
       const headers = { Origin: origin }
-      const begun = await context.request.post(origin + '/api/v2/assessments/' + form.id + '/attempts', { data: {}, headers })
+      async function post(path, data) {
+        const send = () => context.request.post(origin + '/api/v2' + path, { data, headers })
+        let response = await send()
+        if (response.status() === 429) {
+          const seconds = Number(response.headers()['retry-after'] || 1)
+          await new Promise(resolve => setTimeout(resolve, (seconds + 1) * 1000))
+          response = await send()
+        }
+        return response
+      }
+      const begun = await post('/assessments/' + form.id + '/attempts', {})
       assert.equal(begun.status(), 201)
       const attempt = await begun.json()
       assert.ok(attempt.questions.every(q => !('answer' in q) && !('rubric' in q)))
       const responses = Object.fromEntries(attempt.questions.map(q => [q.id, q.type === 'long_answer' ? 'Trace each move.' : '1']))
-      const submitted = await context.request.post(origin + '/api/v2/attempts/' + attempt.id + '/submit', { data: { responses }, headers })
+      const submitted = await post('/attempts/' + attempt.id + '/submit', { responses })
       assert.ok(submitted.ok())
       const result = await submitted.json()
       assert.equal(result.pendingMarks, attempt.questions.filter(q => q.type === 'long_answer').reduce((marks, q) => marks + q.marks, 0))
@@ -56,7 +66,7 @@ try {
       const [activity] = authored[unitIndex].activities
       const path = '/units/' + unit.id
       const details = await get(path)
-      assert.equal(details.lessons.length, 3)
+      assert.equal(details.lessons.length, authored[unitIndex].lessons.length)
       for (const language of ['en', 'ps']) {
         assert.equal(details.resources.filter(r => r.language === language && r.kind === 'notes').length, 1)
         assert.equal(details.resources.filter(r => r.language === language && r.kind === 'homework').length, 7)
@@ -70,33 +80,44 @@ try {
       const game = page.locator('.activity-panel').filter({ hasText: activity.title[lang] })
       const command = (name) => game.getByRole('button', { name, exact: true })
       const press = (name) => mobile ? command(name).tap() : command(name).press('Space')
-      const run = () => press(tr('Run program', 'پروګرام وچلوئ'))
-      const board = game.getByRole('group', { name: tr('Program board', 'د پروګرام تخته') })
-      assert.equal(await board.getAttribute('dir'), 'ltr')
       assert.equal(await page.locator('html').getAttribute('dir'), tr('ltr', 'rtl'))
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
 
-      await press(activity.rounds[0].choices[0].label[lang])
-      if (activity.rounds[0].program.maxBlocks === 1) assert.equal(await command(activity.rounds[0].choices[1].label[lang]).isDisabled(), true)
-      await run()
-      const retry = unitIndex === 0 ? tr('Try again.', 'بیا هڅه وکړئ.') : tr('The robot hit a boundary or a blocked cell.', 'روبوټ له پولې یا بند ځای سره ولګېد.')
+      const program = solutions[unit.slug]
+      const [first] = activity.rounds
+      const check = () => press(program ? tr('Run program', 'پروګرام وچلوئ') : tr('Check response', 'ځواب وګورئ'))
+      const board = program ? game.getByRole('group', { name: tr('Program board', 'د پروګرام تخته') }) : null
+      if (board) assert.equal(await board.getAttribute('dir'), 'ltr')
+      const incorrect = program ? first.choices[0] : first.choices.find(choice => choice.id !== first.answer)
+      await press(incorrect.label[lang])
+      if (program && first.program.maxBlocks === 1) assert.equal(await command(first.choices[1].label[lang]).isDisabled(), true)
+      await check()
+      const retry = program && unitIndex > 0
+        ? tr('The robot hit a boundary or a blocked cell.', 'روبوټ له پولې یا بند ځای سره ولګېد.')
+        : tr('Try again.', 'بیا هڅه وکړئ.')
       await game.getByText(retry, { exact: true }).waitFor()
       await press(tr('Hint', 'لارښوونه'))
-      await game.getByText(activity.rounds[0].hint[lang], { exact: true }).waitFor()
-      await press(tr('Undo selection', 'وروستی ټاکنه بېرته واخلئ'))
+      await game.getByText(first.hint[lang], { exact: true }).waitFor()
+      if (program) await press(tr('Undo selection', 'وروستی ټاکنه بېرته واخلئ'))
 
+      assert.equal(activity.rounds.length, 7)
       for (const [index, round] of activity.rounds.entries()) {
-        for (const choice of solutions[unit.slug][index]) await press(round.choices[choice].label[lang])
-        await run()
+        const choices = program
+          ? program[index].map(choice => round.choices[choice])
+          : [round.choices.find(choice => choice.id === round.answer)]
+        for (const choice of choices) await press(choice.label[lang])
+        await check()
         await game.getByText(tr('Correct!', 'سم دی!'), { exact: true }).waitFor()
-        const landing = await board.locator('.maze-position .program-cell-number').textContent()
-        assert.equal(Number(landing), round.program.goal + 1)
+        if (board) {
+          const landing = await board.locator('.maze-position .program-cell-number').textContent()
+          assert.equal(Number(landing), round.program.goal + 1)
+        }
         await press(tr('Continue', 'دوام ورکړئ'))
       }
       await game.getByText(tr('Activity complete.', 'فعالیت بشپړ شو.'), { exact: true }).waitFor()
       await press(tr('Play again', 'بیا لوبه وکړئ'))
       await game.getByText(activity.rounds[0].prompt[lang], { exact: true }).waitFor()
-      console.log('PASS seven Computing programs, correction, route display and replay at ' + width + 'px · ' + unit.slug)
+      console.log('PASS seven Computing rounds, correction and replay at ' + width + 'px · ' + unit.slug)
       if (units[unitIndex + 1]) {
         const nextPath = origin + '/api/v2/units/' + units[unitIndex + 1].id
         for (const form of [forms[0], forms[0], forms[1]]) {

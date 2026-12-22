@@ -1714,6 +1714,366 @@
         },
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 105\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"90\" rx=\"8\" fill=\"#f5edd8\"/><path d=\"M19 76l43-49 42 49zm28 0 15-20 15 20z\" fill=\"#8d7151\" fill-rule=\"evenodd\"/><path d=\"M151 79V37h58v42m-47 0V50h36v29\" stroke=\"#496658\" fill=\"none\" stroke-width=\"5\"/><path d=\"m263 72 48-40 9 10-48 40-14 4z\" fill=\"#2d6965\"/><path d=\"M105 58h27m85 0h28\" stroke=\"#ac965e\" stroke-width=\"4\" stroke-dasharray=\"4 6\"/></svg>"
       }
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 6,
+      "slug": "patience-on-the-journey-to-taif",
+      "state": "published",
+      "label": {
+        "en": "Patience on the Journey to Taif",
+        "ps": "د طایف په سفر کې صبر"
+      },
+      "description": {
+        "en": "Describe the purpose of the journey and the response reported in the account.",
+        "ps": "د سفر موخه او په روایت کې راغلی ځواب بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, Journey to Taif bullet 1, printed p. 35",
+          "label": {
+            "en": "Describe the purpose of the journey and the response reported in the account.",
+            "ps": "د سفر موخه او په روایت کې راغلی ځواب بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, Journey to Taif bullet 2, printed p. 35",
+          "label": {
+            "en": "Explain patience and restraint through an appropriate example.",
+            "ps": "صبر او زغم په مناسبه بېلګه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "purpose-and-response",
+          "label": {
+            "en": "An invitation and a refusal",
+            "ps": "بلنه او نه منل"
+          },
+          "body": {
+            "en": "The Prophet Muhammad ﷺ sought people who would hear his invitation and support it. In the account told to Aishah, he recalled receiving a refusal from Ibn Abd Yalil. Discuss the difference between giving an invitation and forcing agreement. Source: Sahih al-Bukhari, Hadith 3231. This lesson is a summary for study.",
+            "ps": "رسول الله ﷺ داسې خلک لټول چې بلنه یې واوري او مرسته ورسره وکړي. حضرت عایشې رضي الله عنها ته یې د ابن عبد یالیل د نه منلو پېښه بیان کړه. د بلنې ورکولو او په زور د یوې خبرې منلو فرق ووایئ. سرچینه: صحیح البخاري، حدیث ۳۲۳۱. دا د زده کړې لنډ بیان دی."
+          }
+        },
+        {
+          "id": "choose-restraint",
+          "label": {
+            "en": "Choosing restraint",
+            "ps": "زغم غوره کول"
+          },
+          "body": {
+            "en": "The account records the Angel of the Mountains offering a response against those who had rejected the Prophet. He chose restraint and expressed hope that later people would worship Allah. Describe why hope about the future can change how someone responds today. Source: Sahih al-Bukhari, Hadith 3231.",
+            "ps": "په روایت کې د غرونو فرښتې رسول الله ﷺ ته د رد کوونکو په اړه وړاندیز وکړ. هغه زغم غوره کړ او هیله یې وکړه چې وروسته خلک به د الله عبادت وکړي. ووایئ چې د راتلونکي هیله د نن ځواب څنګه بدلولی شي. سرچینه: صحیح البخاري، حدیث ۳۲۳۱."
+          }
+        },
+        {
+          "id": "safe-patience",
+          "label": {
+            "en": "Practise patience safely",
+            "ps": "په خوندي ډول صبر تمرین کړئ"
+          },
+          "body": {
+            "en": "Patience can mean taking time to choose a calm response. If someone refuses your suggestion, listen and give a reason without insulting them. If anyone threatens or hurts you, move somewhere safe and tell a trusted adult. Asking for help is compatible with patience. Practise saying a calm sentence and naming a safe next step.",
+            "ps": "صبر دا هم دی چې د ارام ځواب لپاره لږ وخت واخلئ. که څوک ستاسو وړاندیز رد کړي، خبره یې واورئ او په بدو خبرو پرته دلیل ووایئ. که څوک ګواښ یا زیان درته رسوي، خوندي ځای ته لاړ شئ او باوري مشر خبر کړئ. مرسته غوښتل له صبر سره سمون لري. ارامه جمله او یو خوندي ګام تمرین کړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Patience on the Journey to Taif",
+          "ps": "د طایف په سفر کې صبر"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"m24 85 51-46 28 24 21-16 33 38zm162 0 48-53 31 31 17-18 44 40z\" fill=\"#b6cabc\" stroke=\"#39634e\" stroke-width=\"4\"/><path d=\"M128 93q48-51 110-20\" fill=\"none\" stroke=\"#936c39\" stroke-width=\"4\" stroke-dasharray=\"6 5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain the difference between an invitation and a demand.",
+          "ps": "بلنه او په زور غوښتنه سره بېلې کړئ."
+        },
+        {
+          "en": "Summarise the refusal in one respectful sentence.",
+          "ps": "د نه منلو خبره په یوه درنه جمله کې لنډه کړئ."
+        },
+        {
+          "en": "Explain one way hope can help a person show restraint.",
+          "ps": "ووایئ چې هیله څنګه له زغم سره مرسته کوي."
+        },
+        {
+          "en": "Write two calm responses to a declined game suggestion.",
+          "ps": "د لوبې د رد شوي وړاندیز لپاره دوه ارام ځوابونه ولیکئ."
+        },
+        {
+          "en": "Name a trusted adult you could tell if a situation is unsafe.",
+          "ps": "یو باوري مشر وښیئ چې د خطر خبره ورته کولی شئ."
+        },
+        {
+          "en": "Make a three-part diagram for invitation, refusal and response.",
+          "ps": "د بلنې، نه منلو او ځواب درې برخې رسم کړئ."
+        },
+        {
+          "en": "Record the Hadith reference used in this unit and one idea you learned.",
+          "ps": "د درس د حدیث سرچینه او یوه زده کړې خبره ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "patience-on-the-journey-to-taif-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Patience on the Journey to Taif",
+            "ps": "د طایف په سفر کې صبر"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What did the Prophet ﷺ hope people would hear?",
+                "ps": "رسول الله ﷺ غوښتل خلک څه واوري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The invitation",
+                    "ps": "بلنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A market price",
+                    "ps": "د بازار بیه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A school schedule",
+                    "ps": "د ښوونځي وخت"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What response from Ibn Abd Yalil is recalled in the account?",
+                "ps": "په روایت کې د ابن عبد یالیل کوم ځواب یاد دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A class lesson",
+                    "ps": "د ټولګي درس"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A travel map",
+                    "ps": "د سفر نقشه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A refusal",
+                    "ps": "نه منل"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What response did the Prophet ﷺ choose?",
+                "ps": "رسول الله ﷺ کوم ځواب غوره کړ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A quarrel",
+                    "ps": "جنجال"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Restraint",
+                    "ps": "زغم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Mockery",
+                    "ps": "ملنډې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What hope is recorded in the account?",
+                "ps": "په روایت کې کومه هیله راغلې؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "People would later worship Allah",
+                    "ps": "وروسته به خلک د الله عبادت کوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "People would own more books",
+                    "ps": "خلک به ډېر کتابونه ولري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Everyone would travel at once",
+                    "ps": "ټول به یو دم سفر کوي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "A classmate rejects your game suggestion. What is a patient response?",
+                "ps": "ملګری ستا لوبه نه خوښوي. د صبر ځواب څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Shout over them",
+                    "ps": "چغه پرې ووهئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide their schoolbag",
+                    "ps": "بکس یې پټ کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ask about another idea calmly",
+                    "ps": "په ارامه د بل فکر پوښتنه وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should you do if someone is threatening you?",
+                "ps": "که څوک ګواښ کوي، څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Threaten them back",
+                    "ps": "بېرته ګواښ ورته وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Get to safety and tell a trusted adult",
+                    "ps": "خوندي ځای ته لاړ شئ او باوري مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Stay alone without telling anyone",
+                    "ps": "یوازې پاتې شئ او چا ته مه وایئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which named source records the account used here?",
+                "ps": "دلته د روایت کومه سرچینه کارول شوې؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sahih al-Bukhari 3231",
+                    "ps": "صحیح البخاري ۳۲۳۱"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A classroom timetable",
+                    "ps": "د ټولګي مهال وېش"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A weather diary",
+                    "ps": "د هوا کتابچه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

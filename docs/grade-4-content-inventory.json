@@ -2,30 +2,31 @@
   "grade": 4,
   "checkpointDate": "2026-12-22",
   "registeredSubjects": 7,
-  "technicallyAcceptedCourses": 3,
+  "technicallyAcceptedCourses": 5,
   "scope": "isolated accelerated QA import",
   "subjects": {
     "computer-science": {
-      "publishedUnits": 2,
-      "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 2,
-      "topics": 6,
-      "illustrations": 2,
-      "activities": 2,
-      "gameRounds": 14,
-      "notesPdfs": 4,
-      "homeworkPdfs": 28,
-      "privateUnitAssessmentForms": 6,
+      "publishedUnits": 4,
+      "technicallyAccepted": true,
+      "curriculumObjectivesMapped": 8,
+      "topics": 12,
+      "illustrations": 4,
+      "activities": 4,
+      "gameRounds": 28,
+      "notesPdfs": 8,
+      "homeworkPdfs": 56,
+      "privateUnitAssessmentForms": 12,
       "examinations": 2,
       "narrationScripts": {
-        "english": 6,
-        "peshawariPashto": 6
+        "english": 12,
+        "peshawariPashto": 12
       },
       "eligibleTrackJobs": {
-        "english": 12
+        "english": 24
       },
-      "pashtoSourcesPendingAdmission": 6,
-      "heldNarrationSources": {}
+      "pashtoSourcesPendingAdmission": 12,
+      "heldNarrationSources": {},
+      "curriculumAlignment": "two-verified-cambridge-objectives-plus-six-ema-objectives"
     },
     "english": {
       "publishedUnits": 9,
@@ -46,30 +47,32 @@
         "english": 54
       },
       "pashtoSourcesPendingAdmission": 0,
-      "heldNarrationSources": {}
+      "heldNarrationSources": {},
+      "curriculumAlignment": "verified-stage-4-map"
     },
     "islamiyat": {
-      "publishedUnits": 5,
+      "publishedUnits": 6,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 22,
-      "topics": 13,
-      "illustrations": 5,
-      "activities": 5,
-      "gameRounds": 35,
-      "notesPdfs": 10,
-      "homeworkPdfs": 70,
-      "privateUnitAssessmentForms": 15,
+      "curriculumObjectivesMapped": 24,
+      "topics": 16,
+      "illustrations": 6,
+      "activities": 6,
+      "gameRounds": 42,
+      "notesPdfs": 12,
+      "homeworkPdfs": 84,
+      "privateUnitAssessmentForms": 18,
       "examinations": 2,
       "narrationScripts": {
-        "english": 13,
-        "peshawariPashto": 13
+        "english": 16,
+        "peshawariPashto": 16
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "english": 13,
-        "peshawariPashto": 13
-      }
+        "english": 16,
+        "peshawariPashto": 16
+      },
+      "curriculumAlignment": "partial-snc-2020-grade-iv-map"
     },
     "mathematics": {
       "publishedUnits": 10,
@@ -91,29 +94,31 @@
         "english": 62
       },
       "pashtoSourcesPendingAdmission": 31,
-      "heldNarrationSources": {}
+      "heldNarrationSources": {},
+      "curriculumAlignment": "verified-stage-4-map"
     },
     "pakistan-studies": {
-      "publishedUnits": 9,
+      "publishedUnits": 10,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 45,
-      "topics": 30,
-      "illustrations": 9,
-      "activities": 9,
-      "gameRounds": 63,
-      "notesPdfs": 18,
-      "homeworkPdfs": 126,
-      "privateUnitAssessmentForms": 27,
+      "curriculumObjectivesMapped": 47,
+      "topics": 33,
+      "illustrations": 10,
+      "activities": 10,
+      "gameRounds": 70,
+      "notesPdfs": 20,
+      "homeworkPdfs": 140,
+      "privateUnitAssessmentForms": 30,
       "examinations": 2,
       "narrationScripts": {
-        "english": 30,
-        "peshawariPashto": 30
+        "english": 33,
+        "peshawariPashto": 33
       },
       "eligibleTrackJobs": {
-        "english": 60
+        "english": 66
       },
-      "pashtoSourcesPendingAdmission": 30,
-      "heldNarrationSources": {}
+      "pashtoSourcesPendingAdmission": 33,
+      "heldNarrationSources": {},
+      "curriculumAlignment": "partial-snc-2020-grade-iv-map"
     },
     "science": {
       "publishedUnits": 10,
@@ -135,28 +140,30 @@
         "english": 60
       },
       "pashtoSourcesPendingAdmission": 30,
-      "heldNarrationSources": {}
+      "heldNarrationSources": {},
+      "curriculumAlignment": "verified-stage-4-map"
     },
     "urdu": {
-      "publishedUnits": 8,
-      "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 43,
-      "topics": 24,
-      "illustrations": 8,
-      "activities": 8,
-      "gameRounds": 56,
-      "notesPdfs": 8,
-      "homeworkPdfs": 56,
-      "privateUnitAssessmentForms": 24,
+      "publishedUnits": 13,
+      "technicallyAccepted": true,
+      "curriculumObjectivesMapped": 85,
+      "topics": 39,
+      "illustrations": 13,
+      "activities": 13,
+      "gameRounds": 91,
+      "notesPdfs": 13,
+      "homeworkPdfs": 91,
+      "privateUnitAssessmentForms": 39,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 24
+        "urdu": 39
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 24
-      }
+        "urdu": 39
+      },
+      "curriculumAlignment": "mapped-snc-2020-grade-iv-85-rows"
     }
   }
 }

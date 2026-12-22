@@ -93,3 +93,11 @@ Grade 4 English reached 248 generated, validated and registered tracks out of 24
 The live Grade 4 worker and manifests survived the interruption. The disposable database confirmed 248 English and 74 Pashto tracks registered, matching the generated technical-pass manifests. Eight of 82 admitted Grade 4 Pashto jobs remained. English had no eligible backlog, and the writing studio added three Urdu scripts to the experimental-voice hold (24 Urdu sources held). Grade 2 and Grade 3 retries remain behind the active queue, subject to exact admission checks. No new approvals were recorded.
 
 The final classroom bundle has 271 exact-source script entries after adding First Revelation. Its six new English and Pashto sources are held for religious wording review. The previously admitted Pashto queue is unchanged.
+
+## Closure batch reconciliation
+
+The current Grade 4 curriculum has 304 exact-source rows. The 133 eligible English sources correspond to 266 Bella and Adam jobs. Eighteen jobs from the new nonreligious units entered the single English lane. Pashto preflight admitted 91 rows and held 31. The 82 admitted rows on the active frozen queue were preserved byte for byte per row, and nine new source-matched rows are queued behind the existing Pashto and recovery workers. Thirty-three Urdu sources remain on voice hold, and 16 English and 16 Pashto Islamiyat sources remain on religious wording hold. The Pashto preflight held count includes the latter 16. No new native-listening or distribution approvals were recorded.
+
+The final 62-unit source queue contains 310 rows. The Urdu Life Skills units account for six additional Urdu sources, increasing its voice hold to 39. The pinned renderer, existing manifests and the source-hash admission semantics were preserved.
+
+The Grade 4 review database and manifests agreed on 266 generated, validated and registered English tracks and 76 Pashto tracks at snapshot time. Of the 91 admitted Pashto jobs, 15 remained, including the nine new queued jobs. Earlier-grade manifests and registration evidence remain as in the prior reconciliation.

@@ -7,12 +7,12 @@
 | Mathematics | Complete | Accepted | Accepted Stage 4 map | Educator and native-language review remain separate | Media clearance and release acceptance pending |
 | English | Complete | Accepted | Accepted Stage 4 map | Educator review remains separate | Media clearance and release acceptance pending |
 | Science | Complete | Accepted | Accepted Stage 4 map | Educator and native-language review remain separate | Media clearance and release acceptance pending |
-| Urdu | Partial | Published units, games and review papers tested | Selected SNC 2020 outcomes mapped | Pakistani Urdu educator and observed performance review pending | Urdu production voice and release clearance pending |
+| Urdu | Complete for the selected SNC 2020 outcomes | Internal technical acceptance | All 85 selected outcomes mapped | Pakistani Urdu educator and observed performance review pending | Urdu production voice and release clearance pending |
 | Pakistan Studies | Partial | Published units, games and review papers tested | Published Social Studies outcomes mapped to authored material | Educator and native-language review pending | Boundary resource permissions and release clearance pending |
 | Islamiyat | Partial | Published units, games and review papers tested | Provincial outcomes mapped for current practice units | Educator, native-language and religious specialist review pending | Recitation holds and release clearance pending |
-| Computer Science | Partial | Published units, programming activities and review papers tested | Stage 4 objectives 4P.02 and 4P.03 verified | Educator and native-language review pending | Media clearance and release acceptance pending |
+| Computer Science | Complete for the internal five-strand EMA scope | Internal technical acceptance | Stage 4 objectives 4P.02 and 4P.03 verified. Six objectives are EMA-authored. | Educator and native-language review pending | Media clearance and release acceptance pending |
 
-Technical QA of the imported scope records demonstrated implementation. Grade 4 whole-course acceptance also requires complete coverage of the selected, verified requirements. Qualifying technical evidence can be recorded ahead of independent reviews or distribution clearance.
+Technical QA of the imported scope records demonstrated implementation. Internal course acceptance requires a coherent implemented scope and verified technical behaviour. Cambridge certification and independent moderation are separate checks. Qualifying technical evidence can be recorded ahead of independent reviews or distribution clearance.
 
 ## Curriculum and resource decisions
 

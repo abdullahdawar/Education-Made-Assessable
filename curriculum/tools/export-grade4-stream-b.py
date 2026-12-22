@@ -27,10 +27,12 @@ def export(bundle, acceptance, versions, tracks):
     courses = {}
     for unit in source:
         subject, slug = unit["subject"], unit["slug"]
-        if not acceptance["subjects"][subject]["technicallyAccepted"]:
+        evidence = acceptance["subjects"][subject]
+        if not evidence["technicallyAccepted"]:
             continue
         course = courses.setdefault(subject, dict(id=f"grade-4/{subject}", subject=subject,
                                                   technicalAcceptance="passed",
+                                                  curriculumAlignment=evidence.get("curriculumAlignment", "see-coverage-matrix"),
                                                   educatorApproval="pending",
                                                   distributionApproval="pending", units=[]))
         checked = verified[subject, slug]

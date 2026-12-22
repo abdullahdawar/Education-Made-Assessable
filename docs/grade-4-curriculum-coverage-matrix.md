@@ -111,15 +111,15 @@ The seventh unit, `urdu-reading-lab`, maps Reading SLOs 1, 4, 5, 7 and 9 on prin
 
 | Strand | Remaining numbered rows missing from the authored map |
 | --- | --- |
-| Listening | 2, 3, 5, 7, 8 |
-| Speaking | 1, 5–10 |
+| Listening | All numbered rows mapped. |
+| Speaking | All numbered rows mapped. |
 | Reading | All nine mapped. Observe fluency, poetry delivery and independent digital reading. |
 | Writing | All fourteen mapped. Collect authentic writing samples and apply teacher marking. |
-| Speech | 1–3 |
-| Creative writing | 1–5 |
+| Speech | All numbered rows mapped. |
+| Creative writing | All numbered rows mapped. |
 | Language cognition | All fourteen mapped. |
-| Appreciation | 1–4 |
-| Life skills | 1–18 |
+| Appreciation | All numbered rows mapped. |
+| Life skills | All eighteen mapped, with teacher-observed scenarios. |
 
 See [source decisions](grade-4-acceptance-categories.md) for edition rationale and the 2026 crosswalk requirement.
 
@@ -130,3 +130,21 @@ The eighth unit, `urdu-writing-studio`, maps the remaining Writing rows 3, 10, 1
 ## Islamiyat first revelation, 22 December
 
 The fifth Islamiyat unit maps all five First Revelation rows, printed p. 34. Its three lessons cover Hira, Khadijah's reassurance and the importance of learning. The first two use Aishah's account as recorded in Sahih al-Bukhari 3. The third explains the educational connection to Al-Alaq 96:1–5. This adds practice and one distinct item to each interim paper. The remaining Seerah domains, worship, assigned Quran passages and specialist review remain open. [SNC Grade IV, PDF page 41](https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/Islamyat_Book_8th_Sep.pdf#page=41) · [Sahih al-Bukhari 3](https://sunnah.com/bukhari:3) · [Al-Alaq 96:1–5](https://quran.com/al-alaq/1-5)
+
+## Coordinated closure work
+
+| Added unit | Alignment evidence |
+| --- | --- |
+| Urdu Listening Circle | Listening 2, 3, 5, 7 and 8, printed p. 30. |
+| Urdu Speaking for an Audience | Speaking 1 and 5–10, printed pp. 30–31, and Speech 1–3, printed p. 33. |
+| Urdu Creative Notebook | Creative Writing 1–5, printed p. 33, and Appreciation and Criticism 1–4, printed p. 35. |
+| Pakistan Studies Read and Compare Maps | BOLTS, directions and comparison of map types, Geography, printed p. 21. The original grid teaches route distance without asserting political boundaries. |
+| Islamiyat Patience on the Journey to Taif | Printed p. 35, Journey to Taif bullets 1–2, supported by the identified Hadith account. |
+| Computing Collect, Sort and Explain Data | Three EMA objectives in Managing Data and Computational Thinking. |
+| Computing Messages and Computing Systems | Three EMA objectives in Networks, Computer Systems and Computational Thinking. |
+
+Urdu oral evidence uses a teacher as the unseen speaker and a teacher-observed scoring rubric. A digital response does not establish pronunciation or speech delivery. Both interim papers in each changed subject gained distinct items. Whole-course paper alignment remains open while the relevant unmapped rows are outstanding.
+
+[Grade IV Urdu table](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=37) · [Social Studies source](https://www.mofept.gov.pk/SiteImage/Misc/files/SNC%20Social%20Studies%204-5.pdf) · [Taif account](https://sunnah.com/bukhari:3231) · [Cambridge public Computing strands](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/computing/)
+
+The Everyday Reading and Media unit and Communication and Safety unit cover all 18 Life Skills rows on printed p. 36. An inventory check confirmed the complete set of 85 numbered Urdu references across nine strands. Adult-led listening, speaking and safety scenarios use observation only. Learners do not have to disclose personal experiences. Each Urdu cumulative paper now has 12 prompts and 38 marks. Independent moderation and native review remain separate. [Urdu Life Skills framework, PDF page 43](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=43)

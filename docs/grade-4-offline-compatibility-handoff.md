@@ -43,3 +43,7 @@ The offline resource audit now includes 51 units. The latest Urdu unit adds eigh
 ## 22 December integration refresh
 
 The offline audit now covers 53 imported units. The accepted-course export remains limited to Mathematics, English and Science and refreshes source-matched narration receipts. The writing studio adds eight Urdu PDFs, and First Revelation adds sixteen English and Pashto PDFs in the disposable classroom. Its three scripts remain held for Urdu voice review. The [census activity](grade-4-pakistan-census-practice.md) uses public aggregate numbers without shipping boundary data.
+
+The 60-unit offline resource check covers the new Urdu, Computing, Pakistan Studies and Islamiyat resources. The schematic is an original fictional grid and does not package official map tiles or boundaries. Stream B's accepted-course export remains scoped to Mathematics, English and Science. The other review assets remain in the local classroom until their product scope is closed.
+
+The final 62-unit offline audit includes the two Urdu Life Skills units. The accepted-course export adds Urdu and internal EMA Computing alongside Mathematics, English and Science. Each course carries its curriculum-alignment status. These five courses are the private engineering integration set. Public distribution requires separate clearance. Urdu provides authored and practice metadata without generated course audio. Computing exposes six EMA objective labels and the two independently verified Cambridge references. All narration entries stay subject to their distribution flags.

@@ -3461,6 +3461,366 @@
           "ps": "د یوه فکر، ټاکنو او د اسمبلۍ پرېکړې درې کارډونه جوړ کړئ."
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 10,
+      "slug": "reading-a-schematic-map",
+      "state": "published",
+      "label": {
+        "en": "Read and Compare Maps",
+        "ps": "نقشې لوستل او پرتله کول"
+      },
+      "description": {
+        "en": "Use orientation, symbols and scale on a local map.",
+        "ps": "په سیمه ییزه نقشه کې لوری، نښې او پیمانه وکاروئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies (2020), Grade IV, Geography, maps and directions, printed p. 21",
+          "label": {
+            "en": "Use orientation, symbols and scale on a local map.",
+            "ps": "په سیمه ییزه نقشه کې لوری، نښې او پیمانه وکاروئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies (2020), Grade IV, Geography, types and essentials of maps, printed p. 21",
+          "label": {
+            "en": "Compare the information shown by two kinds of map.",
+            "ps": "د دوو ډوله نقشو معلومات پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "map-keys",
+          "label": {
+            "en": "Read the map key",
+            "ps": "د نقشې د نښو مانا ولولئ"
+          },
+          "body": {
+            "en": "This is an imaginary neighbourhood map. North is at the top. The square is the school, the circle is the clinic and the triangle is the park. The map border shows where the drawing stops. It is not a government boundary. Name the map, find the north arrow and use the key before giving a direction.",
+            "ps": "دا د یو خیالي کلي نقشه ده. شمال بره دی. څلورګوټی ښوونځی، ګردۍ روغتون او درېګوټی پارک دی. د نقشې چوکاټ د انځور پای ښيي. دا حکومتي پوله نه ده. نوم، شمال او د نښو ماناوې وګورئ."
+          }
+        },
+        {
+          "id": "grid-measure",
+          "label": {
+            "en": "Follow and measure a route",
+            "ps": "لاره تعقیب او اندازه کړئ"
+          },
+          "body": {
+            "en": "One grid square represents 100 metres along a marked route. The school is two grid steps west of the clinic. The park is two grid steps south of the clinic. Walk along the grid from school to park through the clinic. The route is 400 metres. A direct line and a route are different measurements.",
+            "ps": "د نقشې یوه خانه په ټاکلې لار کې سل متره ده. ښوونځی له روغتونه دوه خانې لوېدیځ ته دی. پارک دوه خانې سوېل ته دی. له ښوونځي د روغتون له لارې پارک ته لاړ شئ. لاره څلور سوه متره ده. نېغه کرښه او د تګ لاره بېلې اندازې دي."
+          }
+        },
+        {
+          "id": "choose-a-view",
+          "label": {
+            "en": "Choose a map for a job",
+            "ps": "کار ته سمه نقشه وټاکئ"
+          },
+          "body": {
+            "en": "A road map is useful for reaching a clinic. A physical map shows features such as mountains, rivers and plains. A population map uses its legend to show where people live in greater or smaller numbers or density. Compare a public PBS Census 2023 view with the imaginary grid. Say what each view can answer. For offline practice draw a second copy with a title, a key, a north arrow and a scale.",
+            "ps": "د سړک نقشه روغتون ته د تګ لپاره ګټوره ده. طبیعي نقشه غرونه، سیندونه او هوارې ځمکې ښيي. د نفوس نقشه په نښو ښيي چې خلک چېرته ډېر یا لږ دي. د پاکستان د سرشمېرنې نقشه له دې خیالي نقشې سره پرتله کړئ. ووایئ چې هره نقشه کومه پوښتنه ځوابوي. خپله نقشه له نوم، نښو، شمال او پیمانې سره رسم کړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Read and Compare Maps",
+          "ps": "نقشې لوستل او پرتله کول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 160\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"144\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M89 18h210v126H89zM131 18v126m42-126v126m42-126v126m42-126v126M89 60h210m-210 42h210\" fill=\"none\" stroke=\"#658d84\" stroke-width=\"1\"/><path d=\"M89 18h84v84\" fill=\"none\" stroke=\"#915e35\" stroke-width=\"4\"/><rect x=\"83\" y=\"12\" width=\"12\" height=\"12\" fill=\"#355941\"/><circle cx=\"173\" cy=\"18\" r=\"7\" fill=\"#355941\"/><path d=\"m173 92 9 17h-18zM48 30l-8 13h16z\" fill=\"#355941\"/><path d=\"M48 38v36\" stroke=\"#355941\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw an imaginary school map with a title and border.",
+          "ps": "د خیالي ښوونځي له نوم او چوکاټ سره نقشه رسم کړئ."
+        },
+        {
+          "en": "Add a north arrow and label east, south and west.",
+          "ps": "شمال وښیئ او ختیځ، سوېل او لوېدیځ ولیکئ."
+        },
+        {
+          "en": "Invent symbols for a bridge, garden and library and make a key.",
+          "ps": "پل، باغ او کتابتون ته نښې جوړې کړئ او ماناوې ولیکئ."
+        },
+        {
+          "en": "Use a scale of 50 metres per step and measure a three-step path.",
+          "ps": "د هرې خانې پنځوس متره پیمانه وکاروئ او درې خانې اندازه کړئ."
+        },
+        {
+          "en": "Draw two grid routes between the same places and compare distances.",
+          "ps": "د دوو ځایونو ترمنځ دوې لارې رسم او واټن یې پرتله کړئ."
+        },
+        {
+          "en": "List two clues you would find on a physical map.",
+          "ps": "دوې نښې ولیکئ چې په طبیعي نقشه کې یې موندلی شئ."
+        },
+        {
+          "en": "Explain which map you would use to reach a library and why.",
+          "ps": "ووایئ چې کتابتون ته د رسېدو لپاره کومه نقشه کاروئ او ولې."
+        }
+      ],
+      "activities": [
+        {
+          "id": "reading-a-schematic-map-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Read and Compare Maps",
+            "ps": "نقشې لوستل او پرتله کول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which marker represents the clinic on the lesson map?",
+                "ps": "د درس په نقشه کې روغتون کومه نښه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Circle",
+                    "ps": "ګردۍ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Triangle",
+                    "ps": "درېګوټی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Square",
+                    "ps": "څلورګوټی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which way is the clinic from the school?",
+                "ps": "روغتون له ښوونځي کوم لوري ته دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "West",
+                    "ps": "لوېدیځ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "South",
+                    "ps": "سوېل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "East",
+                    "ps": "ختیځ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How far are two route steps on this grid?",
+                "ps": "په دې نقشه کې د لارې دوه خانې څو متره دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "20 metres",
+                    "ps": "شل متره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "200 metres",
+                    "ps": "دوه سوه متره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "400 metres",
+                    "ps": "څلور سوه متره"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which feature tells a reader what a triangle means?",
+                "ps": "څه شی د درېګوټي مانا ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Legend",
+                    "ps": "د نښو ماناوې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Border",
+                    "ps": "چوکاټ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "North arrow",
+                    "ps": "د شمال نښه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which map shows rivers and landforms?",
+                "ps": "کومه نقشه سیندونه او د ځمکې بڼې ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "School timetable",
+                    "ps": "د ښوونځي مهال وېش"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Road directions only",
+                    "ps": "یوازې د لارې لارښوونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Physical map",
+                    "ps": "طبیعي نقشه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What does the frame of the imaginary map show?",
+                "ps": "د خیالي نقشې چوکاټ څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The river course",
+                    "ps": "د سیند لاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The edge of the drawing",
+                    "ps": "د انځور پای"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A national border",
+                    "ps": "د هېواد پوله"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which item helps check what a dark colour measures on a census map?",
+                "ps": "په سرشمېرنه کې د تیاره رنګ مانا له کوم ځایه ګورو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The indicator and legend",
+                    "ps": "د شمېر ډول او د رنګونو ماناوې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The map frame alone",
+                    "ps": "یوازې چوکاټ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The browser size",
+                    "ps": "د پردې اندازه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
