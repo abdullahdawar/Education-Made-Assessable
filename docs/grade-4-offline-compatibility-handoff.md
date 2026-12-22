@@ -39,3 +39,7 @@ The offline audit verified 50 unit inventories, including the Urdu sentence work
 ## Urdu reading lab
 
 The offline resource audit now includes 51 units. The latest Urdu unit adds eight local PDFs and an original SVG. The accepted Stream B inventory remains scoped to the same three courses. The online PBS viewing exercise may be linked as an optional educator resource. Its map imagery and classified layers are outside the offline package.
+
+## 22 December integration refresh
+
+The offline audit now covers 53 imported units. The accepted-course export remains limited to Mathematics, English and Science and refreshes source-matched narration receipts. The writing studio adds eight Urdu PDFs, and First Revelation adds sixteen English and Pashto PDFs in the disposable classroom. Its three scripts remain held for Urdu voice review. The [census activity](grade-4-pakistan-census-practice.md) uses public aggregate numbers without shipping boundary data.

@@ -114,7 +114,7 @@ The seventh unit, `urdu-reading-lab`, maps Reading SLOs 1, 4, 5, 7 and 9 on prin
 | Listening | 2, 3, 5, 7, 8 |
 | Speaking | 1, 5–10 |
 | Reading | All nine mapped. Observe fluency, poetry delivery and independent digital reading. |
-| Writing | 3, 10, 11, 13, 14 |
+| Writing | All fourteen mapped. Collect authentic writing samples and apply teacher marking. |
 | Speech | 1–3 |
 | Creative writing | 1–5 |
 | Language cognition | All fourteen mapped. |
@@ -122,3 +122,11 @@ The seventh unit, `urdu-reading-lab`, maps Reading SLOs 1, 4, 5, 7 and 9 on prin
 | Life skills | 1–18 |
 
 See [source decisions](grade-4-acceptance-categories.md) for edition rationale and the 2026 crosswalk requirement.
+
+## Urdu writing continuation, 22 December
+
+The eighth unit, `urdu-writing-studio`, maps the remaining Writing rows 3, 10, 11, 13 and 14. It covers idiom use, story structure, letter writing, poetry-to-prose and summarizing a poem's meaning. The two interim papers now sample this work. Separate creative-writing, speaking, listening, speech, appreciation and life-skills rows remain open. [SNC 2020 Grade IV writing, PDF page 39](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=39)
+
+## Islamiyat first revelation, 22 December
+
+The fifth Islamiyat unit maps all five First Revelation rows, printed p. 34. Its three lessons cover Hira, Khadijah's reassurance and the importance of learning. The first two use Aishah's account as recorded in Sahih al-Bukhari 3. The third explains the educational connection to Al-Alaq 96:1–5. This adds practice and one distinct item to each interim paper. The remaining Seerah domains, worship, assigned Quran passages and specialist review remain open. [SNC Grade IV, PDF page 41](https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/Islamyat_Book_8th_Sep.pdf#page=41) · [Sahih al-Bukhari 3](https://sunnah.com/bukhari:3) · [Al-Alaq 96:1–5](https://quran.com/al-alaq/1-5)

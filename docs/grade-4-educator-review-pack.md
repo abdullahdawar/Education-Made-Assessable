@@ -33,3 +33,7 @@ For Pakistan Studies, review the two newly authored units against the official 1
 ## Reading and configurable religious observation
 
 In [Urdu](http://127.0.0.1:5398/courses/25), use the reading lab after the sentence workshop. Observe a one-minute reading, then listen to the learner explain an original poem and justify a conclusion from the illustrated register. Mark the observation separately from the automated activity. For Islamiyat, use the [Nazra teacher record](grade-4-nazra-educator-record.md) with the locally assigned passage and a qualified assessor. Use the PBS linked map activity in the [source decisions](grade-4-acceptance-categories.md) for Pakistan Studies.
+
+The [Urdu course](http://127.0.0.1:5398/courses/25) now includes the writing studio. Have an educator compare original letters, stories, and poetry paraphrases against the intended purpose. Use the [offline census activity](grade-4-pakistan-census-practice.md) to check Pakistan Studies learners' distinction between totals and density.
+
+For First Revelation, ask the educator to check the lesson's summary of Khadijah's support against Sahih al-Bukhari 3, and its explanation of learning against Al-Alaq 96:1–5. Check Peshawari Pashto phrasing and honorifics. Use the qualified observation workflow separately for assigned recitation.

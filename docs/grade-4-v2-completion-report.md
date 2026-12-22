@@ -1,19 +1,19 @@
 # Grade 4 accelerated acceptance report
 
-21 December 2026, Pakistan time. The [accelerated local classroom](http://127.0.0.1:5398/grades/4) contains the recovered and expanded curriculum. The existing Grade 4 classroom remains on its established review profile.
+22 December 2026, Pakistan time. The [accelerated local classroom](http://127.0.0.1:5398/grades/4) contains the recovered and expanded curriculum. The existing Grade 4 classroom remains on its established review profile.
 
 | Subject | Imported units | Mapped references | Topics | Private unit forms | Imported cumulative or review exams |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Mathematics | 10 | 46 | 31 | 30 | 2 |
 | English | 9 | 106 | 27 | 27 | 2 |
 | Science | 10 | 63 | 30 | 30 | 2 |
-| Urdu | 7 | 38 | 21 | 21 | 2 interim |
-| Islamiyat | 4 | 17 | 10 | 12 | 2 review |
+| Urdu | 8 | 43 | 24 | 24 | 2 interim |
+| Islamiyat | 5 | 22 | 13 | 15 | 2 review |
 | Pakistan Studies | 9 | 45 | 30 | 27 | 2 review |
 | Computer Science | 2 | 2 | 6 | 6 | 2 review |
-| **Total** | **51** | **317** | **155** | **153** | **14** |
+| **Total** | **53** | **327** | **161** | **159** | **14** |
 
-The bundle contains 51 original illustrations, 51 interactive activities, 357 rounds, 86 notes PDFs and 602 homework PDFs. The [machine-readable inventory](grade-4-content-inventory.json) records lesson sources and assessment totals. Provincial row locators show the scope mapped to imported content and do not imply full curriculum coverage. Urdu and Pakistan Studies review papers sample the existing units.
+The bundle contains 53 original illustrations, 53 interactive activities, 371 rounds, 89 notes PDFs and 623 homework PDFs. The [machine-readable inventory](grade-4-content-inventory.json) records lesson sources and assessment totals. Provincial row locators show the scope mapped to imported content and do not imply full curriculum coverage. Urdu and Pakistan Studies review papers sample the existing units.
 
 **Three of seven courses reached technical acceptance in the disposable classroom.** Mathematics, English and Science passed their progression, cumulative paper and three-viewport activity checks. The [QA record](grade-4-v2-full-quality-assurance.md) records completed and pending checks. Digital acceptance remains separate from classroom observation, subject specialist feedback, pronunciation review and rights clearance.
 

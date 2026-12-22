@@ -1,6 +1,6 @@
 {
   "grade": 4,
-  "checkpointDate": "2026-12-21",
+  "checkpointDate": "2026-12-22",
   "registeredSubjects": 7,
   "technicallyAcceptedCourses": 3,
   "scope": "isolated accelerated QA import",
@@ -49,26 +49,26 @@
       "heldNarrationSources": {}
     },
     "islamiyat": {
-      "publishedUnits": 4,
+      "publishedUnits": 5,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 17,
-      "topics": 10,
-      "illustrations": 4,
-      "activities": 4,
-      "gameRounds": 28,
-      "notesPdfs": 8,
-      "homeworkPdfs": 56,
-      "privateUnitAssessmentForms": 12,
+      "curriculumObjectivesMapped": 22,
+      "topics": 13,
+      "illustrations": 5,
+      "activities": 5,
+      "gameRounds": 35,
+      "notesPdfs": 10,
+      "homeworkPdfs": 70,
+      "privateUnitAssessmentForms": 15,
       "examinations": 2,
       "narrationScripts": {
-        "english": 10,
-        "peshawariPashto": 10
+        "english": 13,
+        "peshawariPashto": 13
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "english": 10,
-        "peshawariPashto": 10
+        "english": 13,
+        "peshawariPashto": 13
       }
     },
     "mathematics": {
@@ -138,24 +138,24 @@
       "heldNarrationSources": {}
     },
     "urdu": {
-      "publishedUnits": 7,
+      "publishedUnits": 8,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 38,
-      "topics": 21,
-      "illustrations": 7,
-      "activities": 7,
-      "gameRounds": 49,
-      "notesPdfs": 7,
-      "homeworkPdfs": 49,
-      "privateUnitAssessmentForms": 21,
+      "curriculumObjectivesMapped": 43,
+      "topics": 24,
+      "illustrations": 8,
+      "activities": 8,
+      "gameRounds": 56,
+      "notesPdfs": 8,
+      "homeworkPdfs": 56,
+      "privateUnitAssessmentForms": 24,
       "examinations": 2,
       "narrationScripts": {
-        "urdu": 21
+        "urdu": 24
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "urdu": 21
+        "urdu": 24
       }
     }
   }

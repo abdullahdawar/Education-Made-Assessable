@@ -1382,6 +1382,338 @@
         },
         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><circle cx=\"72\" cy=\"54\" r=\"31\" fill=\"#becee8\"/><circle cx=\"287\" cy=\"54\" r=\"31\" fill=\"#87c7b4\"/><path d=\"M104 54h150m-18-12 18 12-18 12\" fill=\"none\" stroke=\"#305d58\" stroke-width=\"5\"/><rect x=\"153\" y=\"76\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#d3ad72\"/></svg>"
       }
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 5,
+      "slug": "the-first-revelation",
+      "state": "published",
+      "label": {
+        "en": "The First Revelation",
+        "ps": "لومړۍ وحې"
+      },
+      "description": {
+        "en": "Describe where the first revelation took place.",
+        "ps": "ووایئ چې لومړۍ وحې چېرته وشوه."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, First Revelation bullet 1, printed p. 34",
+          "label": {
+            "en": "Describe where the first revelation took place.",
+            "ps": "ووایئ چې لومړۍ وحې چېرته وشوه."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, First Revelation bullet 2, printed p. 34",
+          "label": {
+            "en": "Explain how Khadijah supported the Prophet Muhammad ﷺ.",
+            "ps": "ووایئ چې حضرت خدیجې رضي الله عنها له رسول الله ﷺ سره څنګه مرسته وکړه."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, First Revelation bullet 3, printed p. 34",
+          "label": {
+            "en": "Identify the good conduct mentioned in Khadijah’s reassurance.",
+            "ps": "هغه ښه کارونه وپېژنئ چې حضرت خدیجې رضي الله عنها یاد کړل."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, First Revelation bullet 4, printed p. 34",
+          "label": {
+            "en": "Apply one of the examples of good character to daily life.",
+            "ps": "د ښه خوی یوه بېلګه په ورځني ژوند کې عملي کړئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Seerah, First Revelation bullet 5, printed p. 34",
+          "label": {
+            "en": "Explain the importance of learning in the opening verses of Surah Al-Alaq.",
+            "ps": "د سورة العلق په لومړیو آیتونو کې د زده کړې اهمیت بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "at-hira",
+          "label": {
+            "en": "At the cave of Hira",
+            "ps": "د حرا په غار کې"
+          },
+          "body": {
+            "en": "The first revelation came to the Prophet Muhammad ﷺ in the cave of Hira. He had gone there to worship. An angel brought the message. The Prophet returned home shaken and told Khadijah what had happened. Put three events in order: worship in the cave, receiving the message, returning home. Hira is the place in this account. Khadijah helped him after he returned.\n\nSource: Aishah’s account in Sahih al-Bukhari, Book of Revelation, Hadith 3.",
+            "ps": "رسول الله ﷺ ته لومړۍ وحې د حرا په غار کې راغله. هغه هلته د عبادت لپاره تللی و. یوې فرښتې ورته پیغام راوړ. رسول الله ﷺ په اندېښنه کور ته راغی او حضرت خدیجې رضي الله عنها ته یې د پېښې حال ووایه. دا درې کارونه په خپل وار ووایئ: په غار کې عبادت، د پیغام راتلل او کور ته ستنېدل. د پېښې ځای حرا و. حضرت خدیجې رضي الله عنها په کور کې ورسره مرسته وکړه.\n\nسرچینه: د حضرت عایشې رضي الله عنها روایت، صحیح البخاري، د وحې کتاب، حدیث ۳."
+          }
+        },
+        {
+          "id": "khadijahs-support",
+          "label": {
+            "en": "Khadijah’s support",
+            "ps": "د حضرت خدیجې رضي الله عنها مرسته"
+          },
+          "body": {
+            "en": "Khadijah listened and reassured him. She reminded him of his care for relatives, people in need and guests. She also went with him to Waraqah so they could tell him what had happened. Introduce a visitor to a teacher, offer help to someone carrying a heavy bag, or make room for a guest. Explain which action shows one of the good qualities in the account. Reassurance can include listening and offering practical help.\n\nSource: Sahih al-Bukhari, Book of Revelation, Hadith 3. This is a classroom summary.",
+            "ps": "حضرت خدیجې رضي الله عنها د هغه خبره واورېده او ډاډ یې ورکړ. هغې د خپلوانو خیال ساتل، له اړمنو سره مرسته او د مېلمنو پالنه ور یاده کړه. هغه یې ورقه ته هم بوتلو چې د پېښې حال ورته ووایي. د یو مېلمه او ښوونکي پېژندګلوي وکړئ، له دروند بکس وړونکي کس سره مرسته وکړئ، یا مېلمه ته ځای ورکړئ. ووایئ چې ستاسو کار له کوم ښه خوی سره سمون لري. د چا خبرې اورېدل او ورسره مرسته کول د ډاډ ورکولو دوې لارې دي.\n\nسرچینه: صحیح البخاري، د وحې کتاب، حدیث ۳. دا د درس لنډ بیان دی."
+          }
+        },
+        {
+          "id": "learning-and-the-pen",
+          "label": {
+            "en": "Learning and the pen",
+            "ps": "زده کړه او قلم"
+          },
+          "body": {
+            "en": "The opening verses of Surah Al-Alaq connect reading with remembering the Lord, and mention teaching by the pen and learning what people did not know. A pen can help someone write a fact down, share it with a friend and check it later. Think of something you learned this week. Write one useful sentence about it and show how you would check it. These are explanations of the lesson. A qualified teacher can guide reading from the Qur’an during the separately assigned recitation time.\n\nSource: Qur’an, Surah Al-Alaq 96:1–5.",
+            "ps": "د سورة العلق په لومړیو آیتونو کې لوستل د رب له یاد سره تړلي دي. د قلم په وسیله ښوول او د ناپېژندلو خبرو زده کول هم پکې یاد شوي دي. په قلم خبره لیکلی شئ، ملګري ته یې ښودلی شئ او بیا یې کتلای شئ. فکر وکړئ چې دا اوونۍ مو څه زده کړل. په اړه یې یوه ګټوره جمله ولیکئ او ووایئ چې څنګه به یې وګورئ. دا د درس تشریح ده. د قرآن تلاوت په بېل ټاکلي وخت کې له وړ ښوونکي سره وکړئ.\n\nسرچینه: قرآن، سورة العلق، ۹۶: ۱–۵."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "choices-the-first-revelation",
+          "type": "multiple-choice",
+          "title": {
+            "en": "The First Revelation",
+            "ps": "لومړۍ وحې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where did the first revelation take place?",
+                "ps": "لومړۍ وحې چېرته راغله؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "At the cave of Hira",
+                    "ps": "د حرا په غار کې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "In a market",
+                    "ps": "په بازار کې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What happened after the Prophet returned home?",
+                "ps": "کور ته له ستنېدو وروسته څه وشول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "He went straight to a market",
+                    "ps": "هغه نېغ بازار ته لاړ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Khadijah listened and gave reassurance",
+                    "ps": "حضرت خدیجې رضي الله عنها واورېدل او ډاډ یې ورکړ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which action shows care for other people?",
+                "ps": "کوم کار له نورو سره مینه او خیال ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Helping a guest find a seat",
+                    "ps": "مېلمه ته د ځای په موندلو کې مرسته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Walking away when a guest asks for help",
+                    "ps": "چې مېلمه مرسته غواړي، ترې تلل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which skill is linked to the pen in the lesson?",
+                "ps": "په درس کې قلم له کوم کار سره تړلی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Finding a road by guessing",
+                    "ps": "په اټکل لاره موندل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Writing down what you learn",
+                    "ps": "زده کړې خبره لیکل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which happened before telling Khadijah?",
+                "ps": "حضرت خدیجې رضي الله عنها ته له ویلو مخکې څه شوي وو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Receiving the first message",
+                    "ps": "د لومړي پیغام راتلل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Talking with Waraqah",
+                    "ps": "له ورقه سره خبرې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which source tells the account of the cave?",
+                "ps": "د غار د پېښې حال په کومه سرچینه کې دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A classroom weather chart",
+                    "ps": "د هوا د ټولګي جدول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The Book of Revelation in Sahih al-Bukhari",
+                    "ps": "په صحیح البخاري کې د وحې کتاب"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which is a useful way to share new knowledge?",
+                "ps": "د نوې زده کړې خبرې له نورو سره څنګه شریکوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Write a clear note and explain it",
+                    "ps": "روښانه یادښت ولیکئ او تشریح یې کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide your notes and guess",
+                    "ps": "یادښت پټ کړئ او اټکل وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the people affected and the result of your choice.",
+                "ps": "وګورئ چې کار په چا اغېز کوي او پایله یې څه ده."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw three boxes and put the events of the first revelation in order.",
+          "ps": "درې خانې رسم کړئ او د لومړۍ وحې د پېښې کارونه په خپل وار پکې ولیکئ."
+        },
+        {
+          "en": "Describe two ways Khadijah gave support.",
+          "ps": "د حضرت خدیجې رضي الله عنها د مرستې دوې لارې ووایئ."
+        },
+        {
+          "en": "Write a sentence about why listening can help someone who is worried.",
+          "ps": "یوه جمله ولیکئ چې د اندېښمن کس خبرې اورېدل څنګه ورسره مرسته کوي."
+        },
+        {
+          "en": "Describe one welcome you could offer to a visitor.",
+          "ps": "ووایئ چې یو مېلمه څنګه هرکلی کولی شئ."
+        },
+        {
+          "en": "Write one useful thing you learned this week and name a way to check it.",
+          "ps": "یوه ګټوره خبره ولیکئ چې دا اوونۍ مو زده کړه او د کره کولو لاره یې ووایئ."
+        },
+        {
+          "en": "Draw a pen, a note and a reader. Explain how they help people share an idea.",
+          "ps": "قلم، یادښت او لوستونکی رسم کړئ. ووایئ چې دا د خبرې په شریکولو کې څنګه مرسته کوي."
+        },
+        {
+          "en": "Name the source you would consult for the story and the one you would consult for the opening verses.",
+          "ps": "د کیسې سرچینه او د لومړیو آیتونو سرچینه جلا جلا ولیکئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "An empty cave, a doorway and a pen represent the three topics.",
+          "ps": "تش غار، دروازه او قلم درې موضوعګانې ښيي."
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 105\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"90\" rx=\"8\" fill=\"#f5edd8\"/><path d=\"M19 76l43-49 42 49zm28 0 15-20 15 20z\" fill=\"#8d7151\" fill-rule=\"evenodd\"/><path d=\"M151 79V37h58v42m-47 0V50h36v29\" stroke=\"#496658\" fill=\"none\" stroke-width=\"5\"/><path d=\"m263 72 48-40 9 10-48 40-14 4z\" fill=\"#2d6965\"/><path d=\"M105 58h27m85 0h28\" stroke=\"#ac965e\" stroke-width=\"4\" stroke-dasharray=\"4 6\"/></svg>"
+      }
     }
   ]
 }

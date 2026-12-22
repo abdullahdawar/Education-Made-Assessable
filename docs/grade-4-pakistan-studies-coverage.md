@@ -26,3 +26,5 @@ Source references for the trade examples and planned streets in the Indus lesson
 ## Atlas-independent classroom exercise
 
 Use the official PBS 2023 Census view to select two provincial areas. Pupils read the legend and identify what the chosen indicator measures before comparing the colours. Ask them to cross-check their conclusion in the published aggregate table and explain why population totals and density answer different questions. This teacher-led exercise uses the official view without embedding imagery. The offline lesson can use an original aggregate chart. Political boundary data and an offline reproduction still need an authorized source. [PBS map portal](https://psi.pbos.gov.pk/) · [PBS 2023 aggregate table](https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_national.pdf)
+
+The [offline census activity](grade-4-pakistan-census-practice.md) gives pupils the public 2023 counts and rounded densities for the four provinces, with English and Pashto prompts. It supplements the nine currently authored units and their two review papers.

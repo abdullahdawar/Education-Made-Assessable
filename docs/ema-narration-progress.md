@@ -87,3 +87,9 @@ Technical validation and local playback do not establish native-listening or rel
 ## Autonomous checkpoint update
 
 Grade 4 English reached 248 generated, validated and registered tracks out of 248 eligible Bella and Adam jobs. Pashto reached 45 generated, validated and registered tracks out of the 82 admitted jobs. The original CLI worker remains active. The Urdu reading lab raised the Grade 4 script total to 262 and the Urdu voice-hold count to 21. No new native-listening, religious or distribution approval was recorded.
+
+## 22 December recovery
+
+The live Grade 4 worker and manifests survived the interruption. The disposable database confirmed 248 English and 74 Pashto tracks registered, matching the generated technical-pass manifests. Eight of 82 admitted Grade 4 Pashto jobs remained. English had no eligible backlog, and the writing studio added three Urdu scripts to the experimental-voice hold (24 Urdu sources held). Grade 2 and Grade 3 retries remain behind the active queue, subject to exact admission checks. No new approvals were recorded.
+
+The final classroom bundle has 271 exact-source script entries after adding First Revelation. Its six new English and Pashto sources are held for religious wording review. The previously admitted Pashto queue is unchanged.

@@ -50,3 +50,9 @@ Frontend tests (31), lint, production build, Go tests, vet and a fresh disposabl
 ## Autonomous Urdu reading checkpoint
 
 The disposable import and strict integrity check passed for 51 units, 262 scripts, 357 interactive rounds, 153 forms, 14 papers and 1,975 unique localized prompts. The inventory verifies 688 PDFs and 51 offline units. The Urdu suite verified six progression transitions, both review papers, private teacher-observed scoring, Urdu-only PDFs and 49 rounds at each of 390, 768 and 1440 px. A targeted notes reprint preserves the poetry exercise on one page. Shared classroom and progression code were untouched in this pass.
+
+## 22 December recovery verification
+
+The strict private-bundle check and disposable import passed for 53 units, 271 narration sources, 371 rounds, 159 private unit forms, 14 papers and 2,032 distinct localized prompts. All 53 offline unit inventories passed, including 712 PDFs. Only 24 new PDFs were rendered. Visual review sampled the Urdu and Islamiyat notes and the Urdu worksheet.
+
+The Urdu and Islamiyat browser suites passed at 390, 768 and 1440 px, exercising 91 rounds per viewport and eleven progression transitions across the two courses. Both sets of interim exams passed the suites' assessment checks. Frontend tests (31), lint, TypeScript production build, Go tests, vet and the disposable MySQL regression passed. The three private Grade 1 drafts passed the Go definition validator in memory with no classroom import. Grades 1–3 live profiles were unavailable. Earlier acceptance evidence remains the reference for unchanged published Grade 4 courses.

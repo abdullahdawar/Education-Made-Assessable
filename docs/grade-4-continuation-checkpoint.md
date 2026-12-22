@@ -67,3 +67,9 @@ Keep the acceptance count at three. Use the [coverage matrix](grade-4-curriculum
 ## Autonomous authoring continuation
 
 The latest Urdu reading lab closes five previously unmapped Reading rows and records observed reading separately from digital practice. Keep the [category-by-category acceptance record](grade-4-acceptance-categories.md) current. Continue with the remaining numbered Urdu rows in the matrix, use the PBS linked map path for map-reading practice and retain the [no-default configurable Nazra record](grade-4-nazra-educator-record.md). The eligible Grade 4 narration worker still uses its frozen intake, and the three new Urdu sources remain on the experimental-voice hold.
+
+## 22 December recovery
+
+The previous pushed reading checkpoint was intact and the QA import contained the new reading unit. The Urdu writing studio now brings the imported total to 52 units. Resume the exact remaining Urdu rows in the matrix. Use the [offline census activity](grade-4-pakistan-census-practice.md) and the existing configurable Nazra record without relaxing map or recitation approval gates. The [Grade 1 remediation handoff](grade-1-counting-remediation-handoff.md) records protected drafts and the conditions for a restricted Stream C mapping. H1 remains held.
+
+The First Revelation unit brings the final 22 December import to 53 units. Its English and Pashto lesson summaries cite the source texts. Six new script sources remain on religious hold. Continue with the remaining verified Seerah domains separately from qualified Nazra and wording review.
