@@ -1,0 +1,353 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "computer-science",
+      "position": 1,
+      "slug": "choices-in-programs",
+      "state": "published",
+      "label": {
+        "en": "Choices in Programs",
+        "ps": "په پروګرام کې ټاکنې"
+      },
+      "description": {
+        "en": "Trace an if/else rule using a stated input and output.",
+        "ps": "د معلومې داخلې او پایلې له مخې که او که نه شرط تعقیب کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Computing · Selection",
+          "label": {
+            "en": "Trace an if/else rule using a stated input and output.",
+            "ps": "د معلومې داخلې او پایلې له مخې که او که نه شرط تعقیب کړئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 Computing · Tests",
+          "label": {
+            "en": "Choose inputs that check both branches and the boundary of a rule.",
+            "ps": "د شرط دواړو لارو او منځنۍ اندازې ته ازموینې وټاکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "if-and-else",
+          "label": {
+            "en": "Follow a branching rule",
+            "ps": "شرطي لار تعقیب کړئ"
+          },
+          "body": {
+            "en": "Imagine a school sign displays OPEN if a counter is below 20, otherwise it displays WAIT. The counter is input. The decision chooses one branch. The message is output. At 18 the sign shows OPEN. At exactly 20 it shows WAIT because 20 is not below 20. Draw a decision diamond and label its two exit paths.",
+            "ps": "فکر وکړئ د ښوونځي نښه وايي که شمېر له ۲۰ کم وي، خلاص؛ که نه، انتظار. شمېر داخله ده. شرط یوه لار ټاکي. پیغام پایله ده. په ۱۸ خلاص ښيي. په پوره ۲۰ انتظار ښيي، ځکه ۲۰ له ۲۰ کم نه دی. د شرط بڼه رسم او دواړو لارو ته نوم ورکړئ."
+          }
+        },
+        {
+          "id": "test-the-boundary",
+          "label": {
+            "en": "Test both paths",
+            "ps": "دواړه لارې وازمویئ"
+          },
+          "body": {
+            "en": "Use a second program: if a book return is more than three days late, display ASK; otherwise display OK. Try 2, 3 and 4. The first two pass to OK and the last passes to ASK. If 3 gives ASK, compare ‘more than’ with ‘at least’. Write expected and observed outputs side by side. Change only the condition after you know where the problem is.",
+            "ps": "بل پروګرام: که کتاب تر دریو ورځو ډېر ناوخته وي، پوښتنه؛ که نه، سم. ۲، ۳ او ۴ وازمویئ. لومړي دوه سم وښيي او وروستی پوښتنه ښيي. که ۳ پوښتنه ښيي، له ډېر او لږ تر لږه سره پرتله کړئ. تمه او لیدلې پایله څنګ په څنګ ولیکئ. چې ستونزه وپېژنئ یوازې شرط بدل کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "choices-in-programs-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Choices in Programs",
+            "ps": "په پروګرام کې ټاکنې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What type of value is the counter?",
+                "ps": "شمېر په پروګرام کې څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Input",
+                    "ps": "داخله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Output only",
+                    "ps": "یوازې پایله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A loop",
+                    "ps": "تکرار"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "It is read before the decision.",
+                "ps": "له پرېکړې مخکې لوستل کېږي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does the sign show at 18?",
+                "ps": "په ۱۸ نښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "WAIT",
+                    "ps": "انتظار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Both messages",
+                    "ps": "دواړه پیغامونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "OPEN",
+                    "ps": "خلاص"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Decide if 18 is below 20.",
+                "ps": "وګورئ ۱۸ له ۲۰ کم دی که نه."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does the sign show at exactly 20?",
+                "ps": "په پوره ۲۰ نښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Nothing always",
+                    "ps": "هېڅکله هېڅ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "WAIT",
+                    "ps": "انتظار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "OPEN",
+                    "ps": "خلاص"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Exactly 20 is not below 20.",
+                "ps": "پوره ۲۰ له ۲۰ کم نه دی."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which branch does 4 days late take?",
+                "ps": "څلور ورځې ناوخته کوم ځواب اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "ASK",
+                    "ps": "پوښتنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "OK",
+                    "ps": "سم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Both",
+                    "ps": "دواړه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Four is more than three.",
+                "ps": "څلور له دریو ډېرې دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What does 3 days late return in the intended rule?",
+                "ps": "په ټاکلي شرط کې د دریو ورځو ځواب څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "ASK",
+                    "ps": "پوښتنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No value",
+                    "ps": "هېڅ ارزښت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "OK",
+                    "ps": "سم"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "The rule says more than three.",
+                "ps": "شرط وايي له دریو ډېر."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which test inputs help find a boundary bug?",
+                "ps": "د حد د غلطۍ لپاره کومې داخلې ښه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "10, 20 and 30",
+                    "ps": "۱۰، ۲۰ او ۳۰"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2, 3 and 4",
+                    "ps": "۲، ۳ او ۴"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "3, 3 and 3",
+                    "ps": "۳، ۳ او ۳"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Include below, exactly, and above the limit.",
+                "ps": "کم، برابر او له حده زیات وازمویئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is a good first debugging step after an unexpected output?",
+                "ps": "له ناڅاپي پایلې وروسته د سمولو لومړی کار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Compare expected and observed outputs.",
+                    "ps": "تمه او لیدلې پایله پرتله کړئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Change all inputs and rules.",
+                    "ps": "ټولې داخلې او اصول بدل کړئ."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Remove the else path.",
+                    "ps": "دویمه لار لرې کړئ."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Identify which point failed before changing rules.",
+                "ps": "تر بدلون مخکې د خرابۍ ځای ومومئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Choices in Programs",
+          "ps": "په پروګرام کې ټاکنې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M180 20l43 34-43 34-43-34zm-40 34H60v45m163-45h77v45m-263 0h46m195 0h46\" fill=\"none\" stroke=\"#486d60\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"53\" r=\"8\" fill=\"#a47b44\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write an if/else rule for a reading-room sign.",
+          "ps": "د لوست خونې د نښې لپاره که او که نه شرط ولیکئ."
+        },
+        {
+          "en": "Circle the inputs and underline the outputs in your rule.",
+          "ps": "په خپل شرط کې داخلې او پایلې بېلې په نښه کړئ."
+        },
+        {
+          "en": "Draw a decision diagram with two arrows.",
+          "ps": "دوه غشي لرونکی شرطي انځور رسم کړئ."
+        },
+        {
+          "en": "Trace a count of 19 and 21 through the lesson sign.",
+          "ps": "په نښه کې د ۱۹ او ۲۱ لارې تعقیب کړئ."
+        },
+        {
+          "en": "Write a boundary test at 3 days late.",
+          "ps": "په درې ورځو ناوخته د حد ازموینه ولیکئ."
+        },
+        {
+          "en": "Compare ‘more than five’ with ‘at least five’.",
+          "ps": "له پنځو ډېر او لږ تر لږه پنځه پرتله کړئ."
+        },
+        {
+          "en": "Find one intentional bug in a partner’s paper rule and explain a test.",
+          "ps": "د ملګري په کاغذي شرط کې غلطي ومومئ او ازموینه ووایئ."
+        }
+      ]
+    }
+  ]
+}

@@ -311,6 +311,303 @@
           "en": "Read a short unfamiliar paragraph and write a claim, a clue and an explanation."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 2,
+      "slug": "balanced-arguments",
+      "state": "published",
+      "label": {
+        "en": "Balanced Arguments"
+      },
+      "description": {
+        "en": "Distinguish a claim, evidence and an alternative view."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Argument structure",
+          "label": {
+            "en": "Distinguish a claim, evidence and an alternative view."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 English · Balanced paragraph",
+          "label": {
+            "en": "Write a justified recommendation using a concession and precise evidence."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "claims-and-reasons",
+          "label": {
+            "en": "Test a claim"
+          },
+          "body": {
+            "en": "The school garden committee can add shade or another planting bed. The shade group recorded seven hot lunchtimes in a ten-day diary. The planting group found that two classes are waiting for a plot. The diary supports a claim about heat. The waiting list supports demand for space. Neither tells the entire story. Ask what each source can establish before deciding."
+          }
+        },
+        {
+          "id": "concession-and-verdict",
+          "label": {
+            "en": "Acknowledge another view"
+          },
+          "body": {
+            "en": "Try: Although two classes need space, the shade diary makes a covered area a stronger immediate choice. The word although introduces the competing reason. Then explain the limit: the diary covers only ten days. Try the opposite recommendation with a fair concession and suggest one piece of evidence that could change it."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "balanced-arguments-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Balanced Arguments"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which claim does the heat diary support?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "There were several hot lunchtimes."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Two classes had no classroom."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A planting bed cost more."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for what the diary counted."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does the waiting list show?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It rained twice."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Shade is free."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Two classes need a plot."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "A waiting list records unmet requests."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which begins a concession?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "I will ignore the list because …"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Although more plots would help, …"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Everyone must agree that …"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Acknowledge a useful point from the other side."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a limitation of the diary?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It covers only ten days."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It names every pupil."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It proves future temperatures."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about how long it was kept."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which is a relevant new source for comparing costs?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A class spelling list."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The names of two flowers."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Quotes for both projects."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find something that answers the cost question."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which sentence links evidence to a recommendation?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The garden needs something."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Because seven of ten lunches were hot, shade could help pupils soon."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Shade is my favourite so it always wins."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Give a reason tied to a specific detail."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should a balanced conclusion include?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A choice, a reason and a fair competing point."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only the winning title."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every unrelated fact."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A well-supported choice can acknowledge a drawback."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Balanced Arguments"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M44 36h105v57H44zm167 0h105v57H211zM149 64h62\" fill=\"none\" stroke=\"#456c62\" stroke-width=\"4\"/><path d=\"M56 50h79m-79 14h65m-65 14h70m87-28h76m-76 14h67m-67 14h73\" stroke=\"#a47b44\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Highlight one claim and one piece of evidence in the lesson."
+        },
+        {
+          "en": "List two limits to the garden diary or the waiting list."
+        },
+        {
+          "en": "Write one concession in favour of a larger planting area."
+        },
+        {
+          "en": "Rewrite an absolute claim so it fits evidence from ten days."
+        },
+        {
+          "en": "Ask one question about the cost and one about who benefits."
+        },
+        {
+          "en": "Write a balanced paragraph recommending shade."
+        },
+        {
+          "en": "Write the opposite recommendation while using the evidence honestly."
+        }
+      ]
     }
   ]
 }

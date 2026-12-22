@@ -366,6 +366,355 @@
           "ps": "د ۰٫۳ او ۰٫۰۸ د پرتله کولو غلطي سمه کړئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "mathematics",
+      "position": 2,
+      "slug": "decimal-scale-machines",
+      "state": "published",
+      "label": {
+        "en": "Decimal Scale Machines",
+        "ps": "د اعشاري شمیرو بدلول"
+      },
+      "description": {
+        "en": "Scale whole numbers by 10, 100 and 1000 using place value.",
+        "ps": "پوره شمېرې د ځای د ارزښت له مخې په لس، سل او زر ضرب یا تقسیم کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Np.02",
+          "label": {
+            "en": "Scale whole numbers by 10, 100 and 1000 using place value.",
+            "ps": "پوره شمېرې د ځای د ارزښت له مخې په لس، سل او زر ضرب یا تقسیم کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Np.03",
+          "label": {
+            "en": "Scale decimals by 10 and 100 using place value.",
+            "ps": "اعشاري شمېرې د ځای د ارزښت له مخې په لس او سل ضرب یا تقسیم کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "whole-number-shifts",
+          "label": {
+            "en": "Scale whole numbers",
+            "ps": "پوره شمېرې بدلې کړئ"
+          },
+          "body": {
+            "en": "Use a place-value chart. In 36 × 100 the three tens become three thousands, and the six ones become six hundreds. The chart shows 3600. Dividing 3600 by 100 returns 36. For 7000 ÷ 1000, seven thousands become seven ones. Write zero where an empty place needs a holder.",
+            "ps": "د ځای د ارزښت جدول وکاروئ. په ۳۶ × ۱۰۰ کې درې لسګونه درې زرګونه او شپږ یوګونه شپږ سلګونه کېږي. حاصل ۳۶۰۰ دی. ۳۶۰۰ چې په سل تقسیم کړو، ۳۶ راځي. په ۷۰۰۰ ÷ ۱۰۰۰ کې اووه زرګونه اووه یوګونه کېږي. په تش لازم ځای کې صفر ولیکئ."
+          }
+        },
+        {
+          "id": "decimal-scaling",
+          "label": {
+            "en": "Keep the point fixed",
+            "ps": "اعشاري نښه پر ځای پرېږدئ"
+          },
+          "body": {
+            "en": "Multiplying 4.27 by 10 changes four ones into four tens, two tenths into two ones and seven hundredths into seven tenths. The result is 42.7. In the chart the decimal point stays at the boundary between ones and tenths. Dividing 53 by 100 gives 0.53. Describe each digit’s new place and use the inverse operation to check.",
+            "ps": "۴٫۲۷ چې په لس ضرب کړو، څلور یوګونه څلور لسګونه، دوه لسمې دوه یوګونه او اووه سلمې اووه لسمې کېږي. حاصل ۴۲٫۷ دی. په جدول کې اعشاري نښه د یوګونو او لسمو ترمنځ په خپل ځای پاتې کېږي. ۵۳ چې په سل تقسیم کړو، ۰٫۵۳ راځي. د هر عدد نوی ځای ووایئ او په سرچپه عمل یې وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "decimal-scale-machines-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Decimal Scale Machines",
+            "ps": "د اعشاري شمیرو بدلول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is 28 × 100?",
+                "ps": "۲۸ × ۱۰۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "2800",
+                    "ps": "۲۸۰۰"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "280",
+                    "ps": "۲۸۰"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "28000",
+                    "ps": "۲۸۰۰۰"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Move each value two positions higher.",
+                "ps": "هر ارزښت دوه خانې پورته کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is 9000 ÷ 1000?",
+                "ps": "۹۰۰۰ ÷ ۱۰۰۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "90",
+                    "ps": "۹۰"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "900",
+                    "ps": "۹۰۰"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Nine thousands become nine ones.",
+                "ps": "نهه زرګونه نهه یوګونه کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is 6.34 × 10?",
+                "ps": "۶٫۳۴ × ۱۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "0.634",
+                    "ps": "۰٫۶۳۴"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "63.4",
+                    "ps": "۶۳٫۴"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "6.340",
+                    "ps": "۶٫۳۴۰"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Each value becomes ten times as large.",
+                "ps": "د هرې خانې ارزښت لس چنده کېږي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What is 2.03 × 100?",
+                "ps": "۲٫۰۳ × ۱۰۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "203",
+                    "ps": "۲۰۳"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "23",
+                    "ps": "۲۳"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "20.3",
+                    "ps": "۲۰٫۳"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep the zero tens place after scaling.",
+                "ps": "تر ضرب وروسته د لسګونو صفر وساتئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which is 48 ÷ 100?",
+                "ps": "۴۸ ÷ ۱۰۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4.8",
+                    "ps": "۴٫۸"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "4800",
+                    "ps": "۴۸۰۰"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.48",
+                    "ps": "۰٫۴۸"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Every digit goes two places lower.",
+                "ps": "هر عدد دوه خانې ښکته ځي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which reverses multiplication by 10?",
+                "ps": "د لس په ضرب سرچپه عمل کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Add 10",
+                    "ps": "لس جمع"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Divide by 10",
+                    "ps": "په لس تقسیم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Multiply by 10",
+                    "ps": "په لس ضرب"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "An inverse returns the starting value.",
+                "ps": "سرچپه عمل لومړۍ شمېره بېرته راولي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is 74.2 ÷ 10?",
+                "ps": "۷۴٫۲ ÷ ۱۰ څو کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "7.42",
+                    "ps": "۷٫۴۲"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "742",
+                    "ps": "۷۴۲"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.742",
+                    "ps": "۰٫۷۴۲"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Read the new values on a chart.",
+                "ps": "نوي ارزښتونه په جدول کې ولولئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Decimal Scale Machines",
+          "ps": "د اعشاري شمیرو بدلول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M35 40h286v50H35zm57 0v50m57-50v50m57-50v50m57-50v50\" fill=\"none\" stroke=\"#456c62\" stroke-width=\"3\"/><path d=\"M273 25h-111m0 0 12-9m-12 9 12 9M96 105h110m0 0-12-9m12 9-12 9\" stroke=\"#a47b44\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Scale 42 by 10, 100 and 1000 and show a place for each nonzero digit.",
+          "ps": "۴۲ په لس، سل او زر ضرب او هر عدد په خانه کې وښیئ."
+        },
+        {
+          "en": "Return 68000 to 68 using one operation.",
+          "ps": "۶۸۰۰۰ په یوه عمل ۶۸ ته راوګرځوئ."
+        },
+        {
+          "en": "Compare 3.07 × 10 with 3.07 × 100.",
+          "ps": "۳٫۰۷ × ۱۰ او ۳٫۰۷ × ۱۰۰ پرتله کړئ."
+        },
+        {
+          "en": "Represent 2.6 × 10 on a place-value chart.",
+          "ps": "۲٫۶ × ۱۰ په جدول کې وښیئ."
+        },
+        {
+          "en": "Explain the zero in 8 ÷ 100.",
+          "ps": "په ۸ ÷ ۱۰۰ کې د صفر ځای ووایئ."
+        },
+        {
+          "en": "Find a decimal whose product with 100 is 735.",
+          "ps": "هغه اعشاري شمېره ومومئ چې په سل ضرب یې ۷۳۵ کېږي."
+        },
+        {
+          "en": "Correct the claim that 0.9 × 100 equals 0.900.",
+          "ps": "دا غلطي سمه کړئ چې ۰٫۹ × ۱۰۰ له ۰٫۹۰۰ سره برابره ده."
+        }
+      ]
     }
   ]
 }

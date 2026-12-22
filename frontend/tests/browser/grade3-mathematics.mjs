@@ -9,7 +9,7 @@ const grade = Number(process.env.EMA_BROWSER_GRADE || 3)
 assert.ok([3, 4, 5, 6].includes(grade))
 const origin = process.env.EMA_BROWSER_URL || 'http://127.0.0.1:5197'
 const subjectSlug = process.argv[2] || 'mathematics'
-assert.ok(['mathematics', 'science', 'islamiyat', 'pakistan-studies'].includes(subjectSlug))
+assert.ok(['mathematics', 'science', 'islamiyat', 'pakistan-studies', 'computer-science'].includes(subjectSlug))
 const {units: authored} = JSON.parse(await readFile(new URL(`../../../curriculum/grade-${grade}-v2/${subjectSlug}.json`, import.meta.url)))
 const browser = await chromium.launch({executablePath: process.env.EMA_CHROME_PATH})
 try {

@@ -1,0 +1,353 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 1,
+      "slug": "local-services-and-evidence",
+      "state": "published",
+      "label": {
+        "en": "Local Services and Evidence",
+        "ps": "سیمه ییز خدمتونه او دلیل"
+      },
+      "description": {
+        "en": "Explain a local public service and identify who uses it.",
+        "ps": "سیمه ییز عام خدمت او د هغه کاروونکي وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Pakistan Studies · Local government",
+          "label": {
+            "en": "Explain a local public service and identify who uses it.",
+            "ps": "سیمه ییز عام خدمت او د هغه کاروونکي وپېژنئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 Pakistan Studies · Civic evidence",
+          "label": {
+            "en": "Use a record, a location sketch and a fair proposal to address a local concern.",
+            "ps": "په یوه سیمه ییزه ستونزه کې ثبت، انځور او عادلانه وړاندیز وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "shared-services",
+          "label": {
+            "en": "Follow a public service",
+            "ps": "عام خدمت وڅېړئ"
+          },
+          "body": {
+            "en": "A local area can have shared services such as waste collection, streets and parks. The organisation responsible can vary by area. A family reports that a drain near a public footpath is blocked. Write down the place, the day and the effect on walkers. A public report should describe the issue without publishing private names or home details.",
+            "ps": "سیمه کې د خځلو وړل، کوڅې او پارکونه ګډ خدمتونه دي. ذمه واري له سیمې سره بدلېږي. کورنۍ وايي د عامې لارې ویاله بنده ده. ځای، ورځ او پر پلیو خلکو اغېز ولیکئ. په عام خبر کې د خلکو شخصي نوم او د کور پته مه لیکئ."
+          }
+        },
+        {
+          "id": "inclusive-proposal",
+          "label": {
+            "en": "Make a fair proposal",
+            "ps": "عادلانه وړاندیز جوړ کړئ"
+          },
+          "body": {
+            "en": "A class made an imaginary street sketch with a market, school and bridge. Three checks show that the footpath beside the market is blocked on two days. They suggest clearing it first because many people use it, then checking the path again next week. Compare the table to the sketch and ask which other users, including people with limited mobility, should be heard.",
+            "ps": "ټولګي د بازار، ښوونځي او پل یو خیالي انځور جوړ کړ. په درې کتنو کې د بازار لاره دوې ورځې بنده وه. دوی وايي لومړی دا لاره پاکه کړئ ځکه ډېر خلک پرې ځي، بیا یې بله اوونۍ وګورئ. جدول له انځور سره پرتله کړئ او د هغو خلکو نظر هم واورئ چې تګ ورته سخت وي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "local-services-and-evidence-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Local Services and Evidence",
+            "ps": "سیمه ییز خدمتونه او دلیل"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which is a local public service?",
+                "ps": "سیمه ییز عام خدمت کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Waste collection",
+                    "ps": "د خځلو وړل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A private diary",
+                    "ps": "شخصي کتابچه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A personal game score",
+                    "ps": "د چا د لوبې نمره"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of something shared by residents.",
+                "ps": "د ګډ کار فکر وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What evidence belongs in a blocked-path report?",
+                "ps": "د بندې لارې په خبر کې کوم دلیل پکار دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A pupil’s password",
+                    "ps": "د ماشوم پاسورډ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A private address list",
+                    "ps": "د کورونو شخصي پتې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Where and when it was blocked",
+                    "ps": "لاره چېرته او څه وخت بنده وه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Describe the place and time safely.",
+                "ps": "ځای او وخت په خوندي ډول بیان کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which item would a simple location sketch show?",
+                "ps": "د ځای په ساده انځور کې څه ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "All government spending",
+                    "ps": "د حکومت ټول لګښت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The path beside a market",
+                    "ps": "د بازار څنګ ته لاره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every family name",
+                    "ps": "د هرې کورنۍ نوم"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use a public landmark.",
+                "ps": "عامه نښه وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What does the three-day record support?",
+                "ps": "د درې ورځو ثبت څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The path was blocked on two observed days.",
+                    "ps": "لاره په دوو کتل شویو ورځو بنده وه."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It is blocked every day of the year.",
+                    "ps": "لاره د کال هره ورځ بنده ده."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A different road never blocks.",
+                    "ps": "بله لاره هېڅکله نه بندېږي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep the claim within the evidence.",
+                "ps": "خبره تر دلیل پورې محدوده وساتئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Who should be heard before changing an important path?",
+                "ps": "د مهمې لارې له بدلون مخکې د چا نظر واورو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the person drawing it",
+                    "ps": "یوازې انځور جوړوونکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only people who never visit",
+                    "ps": "یوازې هغه خلک چې نه ورځي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "People who use it, including people with limited mobility",
+                    "ps": "د لارې کاروونکي، او هغه کسان چې تګ ورته سخت وي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Ask who will be affected.",
+                "ps": "وپوښتئ چې پر چا اغېز کوي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which question would test the improvement?",
+                "ps": "کومه پوښتنه سمون ازمويي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Can we stop writing evidence?",
+                    "ps": "دلیل لیکل بس کړو؟"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Is the path clear on the next checks?",
+                    "ps": "په راتلونکو کتنو کې لاره خلاصه ده؟"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Who drew the largest map?",
+                    "ps": "چا غټه نقشه رسم کړه؟"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for an observation after the change.",
+                "ps": "له بدلون وروسته یوه کتنه وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What type of boundary does the imaginary sketch establish?",
+                "ps": "خیالي انځور کومه پوله ثابتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No official boundary",
+                    "ps": "هېڅ رسمي پوله نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A national border",
+                    "ps": "د هېواد پوله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every district border",
+                    "ps": "د هرې ضلعې پوله"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "An invented sketch teaches skills only.",
+                "ps": "خیالي انځور یوازې تمرین دی."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Local Services and Evidence",
+          "ps": "سیمه ییز خدمتونه او دلیل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M25 65h310m-171-37v75\" stroke=\"#719b91\" stroke-width=\"12\"/><path d=\"M61 36h46v21H61zm175 44h64v21h-64zm5-38h38v15h-38z\" stroke=\"#486d60\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Name two local public services and one user of each.",
+          "ps": "دوه عام خدمتونه او د دواړو یو یو کاروونکی ووایئ."
+        },
+        {
+          "en": "Draw a safe imaginary route with two public landmarks.",
+          "ps": "د دوو عامو نښو سره خیالي لاره رسم کړئ."
+        },
+        {
+          "en": "Make a table to record a shared-space problem on three visits.",
+          "ps": "په درې کتنو کې د ګډ ځای د ستونزې جدول جوړ کړئ."
+        },
+        {
+          "en": "Write an issue report without personal details.",
+          "ps": "بې له شخصي معلوماتو د ستونزې خبر ولیکئ."
+        },
+        {
+          "en": "Propose one improvement for a blocked pathway.",
+          "ps": "د بندې لارې د سمون یو وړاندیز وکړئ."
+        },
+        {
+          "en": "List two groups to consult before changing a space.",
+          "ps": "د ګډ ځای تر بدلون مخکې دوې ډلې وښیئ چې نظر ترې اخلئ."
+        },
+        {
+          "en": "Explain how a follow-up check can verify the change.",
+          "ps": "ووایئ وروسته کتنه سمون څنګه ثابتوي."
+        }
+      ]
+    }
+  ]
+}

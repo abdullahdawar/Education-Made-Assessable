@@ -359,6 +359,355 @@
           "ps": "تبخیر او تکاثف د حالتونو تر منځ په غشو پرتله کړئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "position": 2,
+      "slug": "dissolving-and-recovery",
+      "state": "published",
+      "label": {
+        "en": "Dissolving and Recovery",
+        "ps": "حل کېدل او بېرته بېلول"
+      },
+      "description": {
+        "en": "Investigate how to separate a solute and a solvent after dissolving.",
+        "ps": "وڅېړئ چې حل شوی توکی او حل کوونکی مایع څنګه سره بېلېږي."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cc.02",
+          "label": {
+            "en": "Investigate how to separate a solute and a solvent after dissolving.",
+            "ps": "وڅېړئ چې حل شوی توکی او حل کوونکی مایع څنګه سره بېلېږي."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cc.03",
+          "label": {
+            "en": "Investigate dissolving and relate it to mixing.",
+            "ps": "حل کېدل وڅېړئ او له ګډولو سره یې وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "compare-mixtures",
+          "label": {
+            "en": "Compare mixing and dissolving",
+            "ps": "ګډول او حل کېدل پرتله کړئ"
+          },
+          "body": {
+            "en": "Stir the same small amount of salt into one clear cup of water and sand into another. The salt is the solute and water is the solvent. Dissolved salt spreads through the water and cannot be seen as separate grains. Sand remains visible and may settle. It is mixed with the water without forming a solution. Keep cup size, water volume and stirring time equal.",
+            "ps": "په دوو صفا ګیلاسونو کې برابرې اوبه واچوئ. په یوه کې لږه مالګه او په بل کې هماغومره شګه ګډه کړئ. مالګه حل کېدونکی توکی او اوبه یې حل کوونکی مایع دی. حل شوې مالګه په اوبو کې خپره شي او دانې یې جلا نه ښکاري. شګه ښکاري او تل ته کېناستی شي. د ګیلاس کچه، اوبه او د ګډولو وخت برابر وساتئ."
+          }
+        },
+        {
+          "id": "recover-the-solute",
+          "label": {
+            "en": "Recover the solute",
+            "ps": "حل شوی توکی بېرته جلا کړئ"
+          },
+          "body": {
+            "en": "Put a spoonful of salt solution in a shallow labelled dish. Leave it in a safe place to evaporate without heating. Salt remains when water evaporates. To recover some water as well, a teacher can demonstrate condensation separately with a cool surface. Filter paper traps sand, but dissolved salt passes through with water. Record what each method keeps and what passes or leaves.",
+            "ps": "یوه کاشوغه مالګینې اوبه په ټیټ نښه شوي لوښي کې واچوئ. له تودولو پرته یې په خوندي ځای کې تبخیر ته پرېږدئ. چې اوبه تبخیر شي، مالګه پاتې شي. د اوبو د بېرته اخیستلو لپاره ښوونکی پر سړې سطحې تکاثف ښودلی شي. کاغذي چاڼ شګه نیسي، خو حل شوې مالګه له اوبو سره ترې تېرېږي. د هرې لارې پاتې او تللي توکي ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "dissolving-and-recovery-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Dissolving and Recovery",
+            "ps": "حل کېدل او بېرته بېلول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the solvent in the salt solution?",
+                "ps": "په مالګینو اوبو کې حل کوونکی مایع څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Salt",
+                    "ps": "مالګه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sand",
+                    "ps": "شګه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Which liquid carries the dissolved substance?",
+                "ps": "کوم مایع حل شوی توکی وړي؟"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What shows that sand did not dissolve?",
+                "ps": "څه ښيي چې شګه حل نه شوه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The water is in a cup.",
+                    "ps": "اوبه په ګیلاس کې دي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "There is a label.",
+                    "ps": "نښه پرې ده."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Grains remain visible.",
+                    "ps": "دانې لا ښکاري."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for separate grains.",
+                "ps": "جلا دانې وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What should be kept equal in the two-cup investigation?",
+                "ps": "د دوو ګیلاسونو په ازموینه کې څه برابر ساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Observation result",
+                    "ps": "د لیدنې پایله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Water volume",
+                    "ps": "د اوبو اندازه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Type of solid",
+                    "ps": "د کلک توکي ډول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Change the material you are comparing.",
+                "ps": "یوازې د پرتله کېدونکي توکي ډول بدل کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which method can recover salt from a solution?",
+                "ps": "کومه لاره مالګه له محلول نه بېلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Evaporate the water",
+                    "ps": "اوبه تبخیر کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Filter out salt grains immediately",
+                    "ps": "مالګه سملاسي چاڼ کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Add more sand",
+                    "ps": "بله شګه ورزیاته کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about what remains when water leaves.",
+                "ps": "چې اوبه لاړې شي څه پاتې کېږي؟"
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What gets caught by filter paper?",
+                "ps": "په کاغذي چاڼ کې څه بندېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Dissolved salt",
+                    "ps": "حل شوې مالګه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All the water",
+                    "ps": "ټولې اوبه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sand grains",
+                    "ps": "د شګې دانې"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "A filter can trap visible solid grains.",
+                "ps": "چاڼ ښکاره دانې نیولی شي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Where can water vapour turn into liquid again?",
+                "ps": "بخار چېرته بېرته اوبه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only at the starting line on a chart",
+                    "ps": "یوازې د جدول په پیل کې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "At a cool surface",
+                    "ps": "پر سړه سطحه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Inside a dry grain of salt",
+                    "ps": "د مالګې په وچه دانه کې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about condensation.",
+                "ps": "تکاثف یاد کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What shows dissolving can be reversible?",
+                "ps": "څه ښيي چې حل شوی توکی بېرته اخیستل کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Salt remains after evaporation.",
+                    "ps": "له تبخیر وروسته مالګه پاتې شي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The cup has a label.",
+                    "ps": "ګیلاس نښه لري."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The solution was stirred.",
+                    "ps": "محلول ګډ شوی دی."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for evidence of the original solid again.",
+                "ps": "اصلي توکی بیا وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Dissolving and Recovery",
+          "ps": "حل کېدل او بېرته بېلول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M38 39h80l-10 59H48zm107 0h80l-10 59h-60zm108 22h70l-9 29h-53z\" fill=\"none\" stroke=\"#456b60\" stroke-width=\"4\"/><path d=\"M49 75h57m53 0h51m55 6h48\" stroke=\"#6f9b8d\" stroke-width=\"4\"/><g fill=\"#ab8650\"><circle cx=\"171\" cy=\"91\" r=\"3\"/><circle cx=\"186\" cy=\"90\" r=\"3\"/><circle cx=\"200\" cy=\"93\" r=\"3\"/></g><path d=\"M270 48q7-12 15 0m8 0q7-12 15 0\" stroke=\"#678e82\" stroke-width=\"3\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw the salt and sand cups before and after stirring.",
+          "ps": "د مالګې او شګې ګیلاسونه له ګډولو مخکې او وروسته رسم کړئ."
+        },
+        {
+          "en": "Label solvent and solute in a salt solution.",
+          "ps": "په محلول کې حل شوی او حل کوونکی توکی وښیئ."
+        },
+        {
+          "en": "Write one change and two controls for a fair dissolving comparison.",
+          "ps": "په برابره ازموینه کې یو بدلون او دوه ثابت شیان ولیکئ."
+        },
+        {
+          "en": "Predict what a filter will keep from a sand mixture.",
+          "ps": "اټکل وکړئ چې چاڼ له شګو څه نیسي."
+        },
+        {
+          "en": "Plan a safe room-temperature way to recover salt.",
+          "ps": "په عادي تودوخه کې د مالګې د بېرته اخیستلو خوندي پلان جوړ کړئ."
+        },
+        {
+          "en": "Draw the movement of water to a cool surface in a teacher demonstration.",
+          "ps": "د ښوونکي په ازموینه کې پر سړې سطحې د اوبو لاره رسم کړئ."
+        },
+        {
+          "en": "Explain why clear water is not proof that it contains no dissolved material.",
+          "ps": "ووایئ صفا اوبه ولې نه ثابتوي چې حل شوی توکی پکې نشته."
+        }
+      ]
     }
   ]
 }

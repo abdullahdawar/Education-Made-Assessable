@@ -1,4 +1,4 @@
-"""Verify offline Grade 4 practice resources and emit a content inventory without assessments."""
+"""Verify offline practice resources and emit a content inventory without assessments."""
 import argparse
 import hashlib
 import json
@@ -40,14 +40,14 @@ def resource(root, row):
                 language=row.get("language"), sha256=sha(data), bytes=len(data))
 
 
-def inventory(root):
+def inventory(root, grade=4):
     units = json.loads((root / "import.json").read_text(encoding="utf-8"))["units"]
     if not units:
-        raise ValueError("Grade 4 review bundle is empty")
+        raise ValueError("Review bundle is empty")
     entries = []
     for unit in units:
-        if unit["grade"] != 4:
-            raise ValueError("Only Grade 4 review bundles are supported")
+        if unit["grade"] != grade:
+            raise ValueError("Unit grade does not match the review bundle")
         resources = [resource(root, row) for row in unit["resources"]]
         lessons = [dict(id=row["id"], sources={lang: sha(body.encode()) for lang, body in row["body"].items()})
                    for row in unit["lessons"]]
@@ -60,15 +60,16 @@ def inventory(root):
         version = sha(json.dumps(public, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode())
         entries.append(dict(course=unit["subject"], unit=unit["slug"], contentVersion=version, lessons=lessons,
                             activities=activities, resources=resources))
-    return dict(schemaVersion=1, grade=4, units=entries)
+    return dict(schemaVersion=1, grade=grade, units=entries)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--grade", type=int, choices=range(1, 7), default=4)
     args = parser.parse_args()
-    result = inventory(args.bundle.resolve())
+    result = inventory(args.bundle.resolve(), args.grade)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(result['units'])} offline practice inventories verified")
 

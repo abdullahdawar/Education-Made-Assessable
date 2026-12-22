@@ -20,3 +20,26 @@ The 3-unit import contains 9 lessons, 3 diagrams, 21 interactive rounds, 5 notes
 | Computing | Use the five Cambridge strands and clearly labelled EMA goals while verifying public Stage 5 examples. Start with event-driven bounded programs. |
 
 References: [Mathematics Stage 5 framework excerpt](https://aiisgambia.org/assets/curriculum/Year5maths.pdf#page=2), [Science Stage 5 framework](https://anancambridge.com/cam/Primary/0097%20Primary%20Science%20Curriculum%20Framework%202020_tcm142-592534%20%286%29.pdf#page=32), [Cambridge English programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/english/), [Federal Social Studies Grade IV–V](https://www.mofept.gov.pk/SiteImage/Misc/files/SNC%20Social%20Studies%204-5.pdf), [Punjab curriculum listing](https://pectaa.edu.pk/curriculum-compliance/) and [Cambridge Computing programme](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/computing/).
+
+## Seven-course classroom checkpoint
+
+| Course | Implemented units | Lessons | Rounds | Notes PDFs | Homework PDFs | Private forms |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| [Mathematics](http://127.0.0.1:5499/courses/29) | Tenths and Hundredths, Decimal Scale Machines | 5 | 14 | 4 | 28 | 6 |
+| [English](http://127.0.0.1:5499/courses/27) | Evidence and Inference, Balanced Arguments | 5 | 14 | 2 | 14 | 6 |
+| [Science](http://127.0.0.1:5499/courses/31) | Water Particles and Changes, Dissolving and Recovery | 5 | 14 | 4 | 28 | 6 |
+| [Urdu](http://127.0.0.1:5499/courses/32) | Reports and Firsthand Evidence | 2 | 7 | 1 | 7 | 3 |
+| [Pakistan Studies](http://127.0.0.1:5499/courses/30) | Local Services and Evidence | 2 | 7 | 2 | 14 | 3 |
+| [Islamiyat](http://127.0.0.1:5499/courses/28) | Welcoming in Madinah | 2 | 7 | 2 | 14 | 3 |
+| [Computer Science](http://127.0.0.1:5499/courses/26) | Choices in Programs | 2 | 7 | 2 | 14 | 3 |
+| **Total** | **10 units** | **23** | **70** | **17** | **119** | **30** |
+
+There are ten original illustrations and 39 source-hashed narration candidates. Mathematics adds 5Np.02 and 5Np.03. Science adds 5Cc.02 and 5Cc.03. The other new units use explicitly labelled EMA objectives. Islamiyat paraphrases its historical example and supporting verse. [Sahih al-Bukhari 2048](https://sunnah.com/bukhari:2048) · [Al-Hashr 59:9](https://quran.com/59/9)
+
+The disposable import passed for all ten units. All seven browser suites passed at 390, 768 and 1440 px. Mathematics, English and Science each verified progression between two units. Public endpoints withheld answer definitions, and Urdu and Pashto rendered RTL in applicable suites. Frontend tests (31), lint, build, Go tests, Go vet and the offline audit passed. The initial Computing harness rejected the subject slug before opening a browser. The shared harness now accepts it and the rerun passed at every width.
+
+The [Stream B inventory](grade-5-stream-b-inventory.json) contains stable identifiers, objectives, content hashes, resource hashes, activity configurations and narration admission status. Official assessment payloads and grading definitions remain in the private import. Regenerate the private bundle from the existing Grade 5 authored sources and local private forms with `curriculum/tools/build-grade-2-review.py --grade 5 --preserve-generated`. Run the offline audit with `--grade 5`.
+
+English has 19 eligible sources for Bella and Adam. The private Pashto admission accepted 14 sources, including five with source-bound spoken forms for numbers in Mathematics. Two English and two Pashto Islamiyat candidates remain under religious wording review. Two Urdu candidates retain the experimental voice hold. Native listening and distribution approval remain pending.
+
+Next add the third Mathematics, English and Science units, then second units for the other four courses. Continue the formal objective crosswalk before defining cumulative scope.

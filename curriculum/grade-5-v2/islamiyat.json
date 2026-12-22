@@ -1,0 +1,353 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "islamiyat",
+      "position": 1,
+      "slug": "welcoming-in-madinah",
+      "state": "published",
+      "label": {
+        "en": "Welcoming in Madinah",
+        "ps": "په مدینه کې هرکلی"
+      },
+      "description": {
+        "en": "Describe the bond between a migrant and a host from a cited Seerah report.",
+        "ps": "د هجرت کوونکي او کوربه تړاو له باوري کیسې بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Islamiyat · Brotherhood in Madinah",
+          "label": {
+            "en": "Describe the bond between a migrant and a host from a cited Seerah report.",
+            "ps": "د هجرت کوونکي او کوربه تړاو له باوري کیسې بیان کړئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 Islamiyat · Generosity and agency",
+          "label": {
+            "en": "Explain a respectful act of support that preserves another person’s choice.",
+            "ps": "په درناوي داسې مرسته وښیئ چې د بل کس انتخاب پکې پاتې وي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "a-historical-example",
+          "label": {
+            "en": "A welcome in Madinah",
+            "ps": "په مدینه کې هرکلی"
+          },
+          "body": {
+            "en": "After migration, the Prophet ﷺ established a bond between Abdur Rahman ibn Awf and Sa’d ibn al-Rabi’, as recorded in Sahih al-Bukhari 2048. Sa’d offered material support. Abdur Rahman chose to ask for directions to the market. Explain the difference between making an offer and deciding for another person. This is a classroom summary of the report.",
+            "ps": "له هجرت وروسته رسول الله ﷺ د عبدالرحمن بن عوف او سعد بن ربیع رضي الله عنهما ترمنځ د ورورولۍ تړاو جوړ کړ. صحیح البخاري ۲۰۴۸ دا پېښه بیانوي. سعد د وس مرستې وړاندیز وکړ. عبدالرحمن د بازار لار وپوښتله. د مرستې د وړاندیز او د بل لپاره د پرېکړې توپیر ووایئ. دا د روایت د درس لنډ بیان دی."
+          }
+        },
+        {
+          "id": "welcome-with-care",
+          "label": {
+            "en": "Offer useful help",
+            "ps": "ګټوره مرسته وړاندې کړئ"
+          },
+          "body": {
+            "en": "Al-Hashr 59:9 describes the generosity of people who welcomed migrants. Imagine a learner joins class. Offer to explain the timetable, ask which help they want and give them space to decide. Share one practical resource with permission. Tell how you will check later if the help was useful, without sharing someone’s personal story.",
+            "ps": "الحشر ۵۹:۹ د هغو خلکو سخاوت یادوي چې د هجرت کوونکو هرکلی یې وکړ. فکر وکړئ نوی ماشوم ټولګي ته راشي. د مهال وېش د بیان وړاندیز وکړئ، پوښتنه وکړئ څه مرسته غواړي او پرېکړه ورته پرېږدئ. یو توکی په اجازه ورسره شریک کړئ. بیا ترې وپوښتئ مرسته ګټوره وه که نه، د هغه شخصي کیسه مه خپروئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "welcoming-in-madinah-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Welcoming in Madinah",
+            "ps": "په مدینه کې هرکلی"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where did the studied bond take place?",
+                "ps": "یاد تړاو چېرته جوړ شو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Madinah",
+                    "ps": "مدینه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Taif",
+                    "ps": "طایف"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Abyssinia",
+                    "ps": "حبشه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the title and cited account.",
+                "ps": "نوم او روایت وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What did Sa’d offer in the summary?",
+                "ps": "سعد رضي الله عنه څه وړاندې کړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A weather chart",
+                    "ps": "د هوا جدول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A new census",
+                    "ps": "نوې سرشمېرنه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Material support",
+                    "ps": "د وس مرسته"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for the action of the host.",
+                "ps": "د کوربه کار وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did Abdur Rahman choose to ask for?",
+                "ps": "عبدالرحمن رضي الله عنه د څه پوښتنه وکړه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A river map",
+                    "ps": "د سیند نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Directions to the market",
+                    "ps": "د بازار لار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A school medal",
+                    "ps": "د ښوونځي نښان"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for his own choice.",
+                "ps": "د هغه خپل انتخاب وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which verse is cited for the generosity of the hosts?",
+                "ps": "د کوربنو د سخاوت لپاره کوم آیت یاد دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Al-Hashr 59:9",
+                    "ps": "الحشر ۵۹:۹"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Al-Alaq 96:1",
+                    "ps": "العلق ۹۶:۱"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Al-Qadr 97:1",
+                    "ps": "القدر ۹۷:۱"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the reference in the second lesson.",
+                "ps": "په دویم درس کې سرچینه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which option respects a new pupil’s choice?",
+                "ps": "کوم کار د نوي ماشوم انتخاب ته درناوی کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Take their bag without asking",
+                    "ps": "بې پوښتنې بکس اخیستل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tell everyone their personal story",
+                    "ps": "ټولو ته یې شخصي کیسه ویل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ask before helping",
+                    "ps": "له مرستې مخکې پوښتنه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Consider what the learner wants.",
+                "ps": "د ماشوم خپله غوښتنه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How can you check help later?",
+                "ps": "وروسته مرسته څنګه ګورئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Decide it worked without asking",
+                    "ps": "بې پوښتنې سمون فرض کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ask privately whether it was useful",
+                    "ps": "جلا پوښتنه وکړئ چې ګټوره وه که نه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Post the story publicly",
+                    "ps": "کیسه عامه کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use a respectful follow-up.",
+                "ps": "په ادب بیا پوښتنه وکړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which is a classroom example rather than a historical detail?",
+                "ps": "کومه د ټولګي بېلګه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Offering a timetable to a new pupil",
+                    "ps": "نوي ماشوم ته مهال وېش ورکول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The bond in Madinah",
+                    "ps": "په مدینه کې تړاو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Asking directions to the market",
+                    "ps": "د بازار لار پوښتل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Separate a new example from the report.",
+                "ps": "نوې بېلګه له روایت سره جلا کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Welcoming in Madinah",
+          "ps": "په مدینه کې هرکلی"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M44 97V44l40-20 40 20v53zm192 0V44l40-20 40 20v53zM125 72h109\" stroke=\"#557364\" stroke-width=\"4\" fill=\"none\"/><path d=\"M145 59q34-29 67 0m-67 26q34 29 67 0\" stroke=\"#ad8550\" stroke-width=\"3\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Name the two men in the studied report.",
+          "ps": "په روایت کې دوه یاد کسان وښیئ."
+        },
+        {
+          "en": "Write one way a host offered help.",
+          "ps": "د کوربه د مرستې یوه لاره ولیکئ."
+        },
+        {
+          "en": "Describe one choice made by the person who received the offer.",
+          "ps": "د مرستې اخیستونکي یو انتخاب بیان کړئ."
+        },
+        {
+          "en": "Explain generosity using a classroom example.",
+          "ps": "سخاوت د ټولګي په بېلګه ووایئ."
+        },
+        {
+          "en": "Plan how to welcome a learner who wants some quiet time.",
+          "ps": "د ارام غوښتونکي ماشوم د هرکلي پلان جوړ کړئ."
+        },
+        {
+          "en": "Write one question to check whether your help was useful.",
+          "ps": "د مرستې د ګټې د کتلو پوښتنه ولیکئ."
+        },
+        {
+          "en": "Give one detail from the report and one modern example separately.",
+          "ps": "یوه د روایت خبره او یوه اوسنۍ بېلګه جلا ولیکئ."
+        }
+      ]
+    }
+  ]
+}
