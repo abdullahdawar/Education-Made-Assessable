@@ -80,3 +80,5 @@ The 72-unit disposable import passed. The strict private-bundle check covered 37
 The final Islamiyat browser suite completed all 14 progression transitions and 105 rounds at each of 390, 768 and 1440 px. It exercised both cumulative papers, verified that neither unlocks units, checked assessment confidentiality and pending teacher marks, and checked protected English and Pashto PDFs. Repeat and abandoned attempts did not unlock progression. Frontend tests (31), lint, production build, Go tests and Go vet passed.
 
 All seven courses qualify for internal technical acceptance in the adopted scope. The verified source record documents the exact Hadith attributions, historical references and external review gates. [Islamiyat source verification](grade-4-islamiyat-source-verification.md)
+
+Private narration playback also passed on Mathematics at 390 and 1440 px for Bella, Adam and OmniVoice. The experimental route verified source and media hashes. Locked narration remained protected.
