@@ -79,3 +79,11 @@ The closure batch adds seven units across Urdu, Pakistan Studies, Islamiyat and 
 The final closure import contains 62 units, 434 rounds and 816 PDFs. Urdu includes all 85 numbered rows and Computing has a complete four-unit internal EMA scope across five strands. Both qualify for the Stream B private integration manifest after technical verification. Pakistan Studies and Islamiyat verification covers the implemented course scope, with remaining curriculum work tracked in the [acceptance report](grade-4-v2-completion-report.md).
 
 The final-two-course pass closes Pakistan Studies for internal acceptance with eleven units and two 33-mark papers. Islamiyat has twelve tested units and two 36-mark papers with remaining verification work itemised in the matrix. Grade 4 is not frozen. Grade 5 opening work is isolated in its own worktree, with no dependency on the remaining Islamiyat acceptance changes. Preserve all holds.
+
+## Final internal closure
+
+Grade 4 has seven internally accepted courses in the disposable classroom at [port 5398](http://127.0.0.1:5398/grades/4), with 72 units, 218 lessons, 504 rounds, 976 PDFs, 216 private unit forms and 14 cumulative papers. The final Islamiyat additions are the five exact appendix Hadith, early converts and Umar, and Uthman, cleanliness and water. The two 45-mark papers cover all fifteen units. The exact Arabic sources, edition and differing collection labels are in the [source verification](grade-4-islamiyat-source-verification.md).
+
+The [release gate status](grade-4-acceptance-categories.md), [final report](grade-4-v2-completion-report.md) and [Stream B handoff](grade-4-stream-b-inventory.json) are the closure references. Preserve the disposable import and protected local definitions. Record educator, native-language, religious and rights approvals separately. Continue Grade 5 in its own worktree.
+
+The Grade 4 handoff captured 272 source-matched Bella/Adam tracks and 91 experimental Pashto tracks registered in the isolated classroom. The active Pashto queue contained 93 admitted jobs and had recorded no failures at the handoff. Pending native listening and distribution clearance remain explicit. All 86 Islamiyat English/Pashto sources retain religious wording review and all three Arabic blocks retain qualified recitation holds.

@@ -72,3 +72,11 @@ The final import validated 69 units, 352 exact lesson-language narration sources
 All 31 frontend tests, lint, TypeScript and production build passed. The Go suite, vet and a dedicated disposable MySQL test passed. The separate Grades 1–3 public-data regression again confirmed 63, 60 and 65 units respectively, PDF delivery, Pashto RTL and denial of access to the next locked lesson. Official lower-grade assessments and held Grade 1 counting resources were excluded. The separate profile was stopped after verification.
 
 Six courses qualify for internal acceptance. Islamiyat retains the verified remaining curriculum gaps documented in the matrix. The Grade 4 classroom remains open for isolated review.
+
+## Final Islamiyat acceptance
+
+The 72-unit disposable import passed. The strict private-bundle check covered 373 language sources, 504 activity rounds, 216 private unit forms, 14 cumulative exams and 2,669 distinct localised prompts. The offline audit verified 976 PDFs and 72 original illustrations. The appendix notes were visually checked for Arabic blocks and RTL text.
+
+The final Islamiyat browser suite completed all 14 progression transitions and 105 rounds at each of 390, 768 and 1440 px. It exercised both cumulative papers, verified that neither unlocks units, checked assessment confidentiality and pending teacher marks, and checked protected English and Pashto PDFs. Repeat and abandoned attempts did not unlock progression. Frontend tests (31), lint, production build, Go tests and Go vet passed.
+
+All seven courses qualify for internal technical acceptance in the adopted scope. The verified source record documents the exact Hadith attributions, historical references and external review gates. [Islamiyat source verification](grade-4-islamiyat-source-verification.md)

@@ -1,6 +1,6 @@
 # Grade 4 Islamiyat cumulative-paper coverage
 
-Each 36-mark paper samples the twelve implemented units through distinct prompts. The examination assesses explanation and application. Assigned recitation, articulation, pausing and worship demonstrations use the qualified teacher workflow. Sourced outcomes still outside the authored scope are recorded in the curriculum matrix. The prompts and marking definitions remain private.
+Each 45-mark paper samples all fifteen implemented units through distinct prompts. The examination assesses explanation and application. Assigned recitation, articulation, pausing and worship demonstrations use the qualified teacher workflow. The exact source and attribution checks are recorded in the [source verification](grade-4-islamiyat-source-verification.md). The prompts and marking definitions remain private.
 
 | Unit | Paper 1 item | Paper 2 item |
 | --- | --- | --- |
@@ -16,3 +16,6 @@ Each 36-mark paper samples the twelve implemented units through distinct prompts
 | Early Invitation and Shelter | `scope-early-invitation-and-shelter` | `scope-early-invitation-and-shelter` |
 | Respectful Gatherings and Citizenship | `scope-respectful-gatherings-and-citizenship` | `scope-respectful-gatherings-and-citizenship` |
 | Observed Reading and Worship | `scope-observed-reading-and-worship` | `scope-observed-reading-and-worship` |
+| Five Appendix Hadith | `five-appendix-hadith-extension` | `five-appendix-hadith-extension` |
+| Early Muslims, Protection and Umar | `early-muslims-and-umar-extension` | `early-muslims-and-umar-extension` |
+| Uthman, Cleanliness and Water | `uthman-cleanliness-and-water-extension` | `uthman-cleanliness-and-water-extension` |

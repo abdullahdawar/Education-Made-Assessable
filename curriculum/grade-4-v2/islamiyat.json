@@ -4262,6 +4262,1103 @@
           ]
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 13,
+      "slug": "five-appendix-hadith",
+      "state": "published",
+      "label": {
+        "en": "Five Appendix Hadith",
+        "ps": "د ضمیمې پنځه حدیثونه"
+      },
+      "description": {
+        "en": "Recognise the five prescribed Grade IV reports and explain their core teachings.",
+        "ps": "د څلورم ټولګي پنځه ټاکلي حدیثونه وپېژنئ او ماناوې یې ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Hadith, printed p. 31 and Appendix printed p. 59",
+          "label": {
+            "en": "Recognise the five prescribed Grade IV reports and explain their core teachings.",
+            "ps": "د څلورم ټولګي پنځه ټاکلي حدیثونه وپېژنئ او ماناوې یې ووایئ."
+          }
+        },
+        {
+          "reference": "SNC Islamiyat (2020), Grade IV, Hadith, application outcome, printed p. 31",
+          "label": {
+            "en": "Apply the teachings to honest dealing, speech, family relationships, character and neighbour safety.",
+            "ps": "د رښتینولۍ، خبرو، خپلوانو، ښه خوی او د ګاونډي د خیال ښوونې عملي کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "honesty-and-speech",
+          "label": {
+            "en": "Honesty and careful speech",
+            "ps": "رښتیا او په پام خبرې"
+          },
+          "body": {
+            "en": "Appendix rows 1 and 2 warn against deception and carrying malicious tales. Exact wording sources: Tirmidhi 1315 and Bukhari 6056. Muslim 101–102 contain related wording of the anti-cheating teaching. In the market account the concealed wet food should be shown to the buyer. In school, correct hidden mistakes and avoid repeating stories to cause a quarrel. Telling a trusted adult about harm is appropriate and is different from spreading a rumour. Choose one action and explain the difference.",
+            "ps": "د ضمیمې لومړی او دویم حدیث له دوکې او چغلۍ منع کوي. د الفاظو سرچینې ترمذي ۱۳۱۵ او بخاري ۶۰۵۶ دي. په مسلم ۱۰۱–۱۰۲ کې هم د دوکې په اړه نږدې الفاظ شته. د بازار په پېښه کې پټ لوند خوراک باید اخیستونکي ته ښکاره شي. په ښوونځي کې پټه غلطي سمه کړئ او د جنجال لپاره خبرې مه خپروئ. که څوک زیان دررسوي، باوري مشر خبرول سم دي او له چغلۍ سره فرق لري.",
+            "ar": "مَنْ غَشَّ فَلَيْسَ مِنَّا\nلَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ"
+          }
+        },
+        {
+          "id": "kinship-and-character",
+          "label": {
+            "en": "Kinship and character",
+            "ps": "خپلوي او ښه خوی"
+          },
+          "body": {
+            "en": "Appendix rows 3 and 4 concern keeping family ties and practising good character. Exact wording sources: Bukhari 5984 and 3759–3760. You can call a relative with an adult’s help, listen patiently or apologise for hurtful words. Good character is shown in action, for example by returning borrowed things and accepting a correction without insulting someone. A teacher can help choose a safe and appropriate way to keep contact.",
+            "ps": "د ضمیمې درېیم او څلورم حدیث خپلوي ساتل او ښه خوی یادوي. د الفاظو سرچینې بخاري ۵۹۸۴ او ۳۷۵۹–۳۷۶۰ دي. له مشر سره خپلوانو ته زنګ ووهئ، په صبر واورئ یا د بدې خبرې بښنه وغواړئ. ښه خوی په کار کې ښکاري، لکه پور شوی شی بېرته ورکول او په ادب سمون منل. ښوونکی د خوندي اړیکې لاره ښودلی شي.",
+            "ar": "لَا يَدْخُلُ الْجَنَّةَ قَاطِعٌ\nإِنَّ مِنْ أَحَبِّكُمْ إِلَيَّ أَحْسَنَكُمْ أَخْلَاقًا"
+          }
+        },
+        {
+          "id": "neighbour-safety",
+          "label": {
+            "en": "A neighbour’s safety",
+            "ps": "د ګاونډي خوندیتوب"
+          },
+          "body": {
+            "en": "Appendix row 5 gives a serious warning against harming neighbours. Exact wording source: Muslim 46. Keep a shared entrance clear and avoid making avoidable noise at a time when neighbours need rest. When a problem is unsafe, ask a trusted adult to help. These lessons explain conduct. They do not ask students to judge another person’s faith. A qualified teacher checks spoken practice separately.",
+            "ps": "د ضمیمې پنځم حدیث ګاونډي ته پر زیان سخت خبرداری ورکوي. د الفاظو سرچینه مسلم ۴۶ ده. ګډه دروازه خلاصه وساتئ او د ګاونډي د ارام پر وخت بې ضرورته شور مه کوئ. که ستونزه خوندي نه وي، له باوري مشر نه مرسته وغواړئ. په دې درس کې خپل چلند زده کوو. د بل چا د ایمان پرېکړه نه کوو. وړ ښوونکی زباني تمرین جلا ګوري.",
+            "ar": "لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ"
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Five Appendix Hadith",
+          "ps": "د ضمیمې پنځه حدیثونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M32 29h49v67H32zm61 0h49v67H93zm61 0h49v67h-49zm61 0h49v67h-49zm61 0h49v67h-49z\" fill=\"none\" stroke=\"#557464\" stroke-width=\"3\"/><path d=\"M41 44h30m31 0h30m31 0h30m31 0h30m31 0h30\" stroke=\"#a48352\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Describe one way to disclose a defect honestly.",
+          "ps": "د خرابۍ په رښتیا ښودلو یوه لاره ووایئ."
+        },
+        {
+          "en": "Distinguish malicious tale-carrying from a safety report.",
+          "ps": "چغلي له خوندي خبر ورکولو جلا کړئ."
+        },
+        {
+          "en": "Write a safe plan to check on a family member.",
+          "ps": "د خپلوانو د پوښتلو خوندي پلان ولیکئ."
+        },
+        {
+          "en": "Give two examples of good character after a disagreement.",
+          "ps": "له اختلاف وروسته د ښه خوی دوې بېلګې ووایئ."
+        },
+        {
+          "en": "Sketch a safe shared entrance.",
+          "ps": "د ګډې خوندي دروازې انځور رسم کړئ."
+        },
+        {
+          "en": "Make five topic cards in the order of the appendix.",
+          "ps": "د ضمیمې په ترتیب پنځه کارډونه جوړ کړئ."
+        },
+        {
+          "en": "Explain one teaching to a qualified teacher using your own words.",
+          "ps": "یوه ښوونه په خپلو ټکو وړ ښوونکي ته ووایئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "five-appendix-hadith-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Five Appendix Hadith",
+            "ps": "د ضمیمې پنځه حدیثونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which action fits the first appendix teaching?",
+                "ps": "د ضمیمې له لومړي درس سره کوم کار سم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Show the purchaser a hidden defect",
+                    "ps": "اخیستونکي ته پټه خرابي وښیئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide the damaged part",
+                    "ps": "خرابه برخه پټه کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Change the price tag secretly",
+                    "ps": "بیه په پټه بدله کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "When is it right to tell a trusted adult?",
+                "ps": "باوري مشر ته کله ویل سم دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To start a rumour",
+                    "ps": "د اوازې جوړولو لپاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To get a friend in trouble for fun",
+                    "ps": "د ساعتېرۍ لپاره ملګری په ستونزه کې اچول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "When someone may be harmed",
+                    "ps": "چې چا ته د زیان خطر وي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is an example of keeping family ties safely?",
+                "ps": "د خپلوي د خوندي ساتلو بېلګه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ignore every relative",
+                    "ps": "ټول خپلوان پرېښودل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Check on a relative with adult support",
+                    "ps": "د مشر په مرسته د خپلوانو پوښتنه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Demand private information",
+                    "ps": "شخصي معلومات غوښتل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which response shows good character when corrected?",
+                "ps": "په سمون کې کوم ځواب ښه خوی ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Listen and correct the mistake",
+                    "ps": "واورئ او غلطي سمه کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mock the person",
+                    "ps": "پر کس ملنډې ووهئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hide the problem",
+                    "ps": "ستونزه پټه کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which action helps keep a neighbour safe?",
+                "ps": "د ګاونډي د خوندي ساتلو کوم کار دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Leave a box on the stairs",
+                    "ps": "پر زینو بکس پرېږدئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Block the entrance for fun",
+                    "ps": "د لوبې لپاره لاره بنده کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Keep the shared doorway clear",
+                    "ps": "ګډه دروازه تشه وساتئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which source supplies the exact anti-cheating wording used here?",
+                "ps": "دلته د دوکې د حدیث کره الفاظ له کومه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Bukhari 5984",
+                    "ps": "بخاري ۵۹۸۴"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tirmidhi 1315",
+                    "ps": "ترمذي ۱۳۱۵"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Muslim 46",
+                    "ps": "مسلم ۴۶"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Who checks pronunciation in the spoken activity?",
+                "ps": "په زباني تمرین کې تلفظ څوک ګوري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A qualified teacher",
+                    "ps": "وړ ښوونکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The practice score",
+                    "ps": "د تمرین نمره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A guessed translation",
+                    "ps": "اټکلي ژباړه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 14,
+      "slug": "early-muslims-and-umar",
+      "state": "published",
+      "label": {
+        "en": "Early Muslims, Protection and Umar",
+        "ps": "لومړي مسلمانان، ساتنه او حضرت عمر"
+      },
+      "description": {
+        "en": "Identify Khadijah, Ali, Zayd and Abu Bakr as early Muslims.",
+        "ps": "حضرت خدیجه، علي، زید او ابوبکر د لومړیو مسلمانانو په توګه وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV pp. 34–35 — early Muslims",
+          "label": {
+            "en": "Identify Khadijah, Ali, Zayd and Abu Bakr as early Muslims.",
+            "ps": "حضرت خدیجه، علي، زید او ابوبکر د لومړیو مسلمانانو په توګه وپېژنئ."
+          }
+        },
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV p. 35 — Seerah",
+          "label": {
+            "en": "Explain Abu Talib’s protection and the effects of the boycott.",
+            "ps": "د ابو طالب ساتنه او د بایکاټ اغېزې بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV p. 38 — Umar",
+          "label": {
+            "en": "Describe Umar’s acceptance of Islam and his later leadership.",
+            "ps": "د حضرت عمر مسلمانېدل او ورپسې مشري بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "early-believers",
+          "label": {
+            "en": "People who accepted Islam early",
+            "ps": "هغه کسان چې په لومړیو کې مسلمانان شول"
+          },
+          "body": {
+            "en": "Khadijah, Ali ibn Abi Talib, Zayd ibn Harithah and Abu Bakr are remembered among the earliest Muslims. Khadijah reassured the Prophet after the first revelation. Early Muslims included people from different households and of different ages. Make four name cards and use them to explain who belonged to this early community. Historical accounts give different orders for some of the early believers.",
+            "ps": "حضرت خدیجه، علي بن ابي طالب، زید بن حارثه او ابوبکر په لومړیو مسلمانانو کې وو. له لومړۍ وحی وروسته حضرت خدیجې رسول الله ته ډاډ ورکړ. لومړي مسلمانان د بېلو کورنیو او عمرونو وو. د څلورو کسانو د نومونو کارډونه جوړ کړئ. په تاریخي روایتونو کې د ځینو کسانو د مسلمانېدو ترتیب بېل راغلی دی."
+          }
+        },
+        {
+          "id": "protection-and-boycott",
+          "label": {
+            "en": "Protection during opposition",
+            "ps": "د مخالفت په وخت کې ساتنه"
+          },
+          "body": {
+            "en": "Abu Talib was the Prophet’s uncle and gave him protection in Makkah. During the boycott, opponents cut off trade and social ties with the Prophet’s clan. This put pressure on families. Protection and acceptance of Islam describe different actions. On a timeline put the boycott before Abu Talib’s death, and write one effect of the boycott on a household.",
+            "ps": "ابو طالب د رسول الله تره و او په مکه کې یې د هغه ساتنه کوله. د بایکاټ په وخت کې مخالفانو د رسول الله له ټبر سره راکړه ورکړه او تګ راتګ بند کړ. کورنۍ له ستونزو سره مخ شوې. ساتنه او د اسلام منل بېل کارونه دي. په مهال وېش کې بایکاټ د ابو طالب له مړینې مخکې ولیکئ، او پر یوې کورنۍ یې یوه اغېزه وښیئ."
+          }
+        },
+        {
+          "id": "umar-and-fairness",
+          "label": {
+            "en": "Umar’s conversion and leadership",
+            "ps": "د حضرت عمر مسلمانېدل او مشري"
+          },
+          "body": {
+            "en": "Umar ibn al-Khattab accepted Islam in Makkah. Accounts describe a hostile crowd gathering near his home. Later he served as the second caliph, a leader of the Muslim community. Al-Faruq is the title by which he is traditionally remembered. It refers to distinguishing right from wrong. As a leader he listened to advice before making a decision about travelling toward an area with an outbreak. Compare a moment of accepting Islam with a later responsibility of leadership.",
+            "ps": "حضرت عمر بن خطاب په مکه کې مسلمان شو. روایتونه وايي چې مخالف خلک یې کور ته نږدې راټول شول. وروسته هغه دویم خلیفه، یعنې د مسلمانانو مشر شو. هغه د فاروق په لقب یادېږي. فاروق د حق او ناحق د بېلولو مانا لري. هغه د یوې ناروغۍ سیمې ته د سفر په اړه له پرېکړې مخکې مشوره واورېده. د هغه مسلمانېدل او د مشرۍ یو کار سره پرتله کړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Early Muslims, Protection and Umar",
+          "ps": "لومړي مسلمانان، ساتنه او حضرت عمر"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M40 63H320\" fill=\"none\" stroke=\"#365d50\" stroke-width=\"5\"/><circle cx=\"73\" cy=\"63\" r=\"13\" fill=\"#758e78\"/><circle cx=\"180\" cy=\"63\" r=\"13\" fill=\"#b18d48\"/><circle cx=\"287\" cy=\"63\" r=\"13\" fill=\"#758e78\"/><path d=\"M60 36h26m81 0h26m81 0h26\" stroke=\"#365d50\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make four name cards for early Muslims.",
+          "ps": "د لومړیو مسلمانانو د نومونو څلور کارډونه جوړ کړئ."
+        },
+        {
+          "en": "Write one way Khadijah supported the Prophet.",
+          "ps": "ولیکئ چې حضرت خدیجې څنګه د رسول الله ملاتړ وکړ."
+        },
+        {
+          "en": "Draw a two-event timeline for the boycott and Abu Talib’s death.",
+          "ps": "بایکاټ او د ابو طالب مړینه په مهال وېش کې وښیئ."
+        },
+        {
+          "en": "Describe an effect of cutting off trade on a family.",
+          "ps": "پر یوې کورنۍ د راکړې ورکړې د بندېدو یوه اغېزه ووایئ."
+        },
+        {
+          "en": "Explain the difference between protection and agreement using a classroom example.",
+          "ps": "ساتنه او موافقه د ټولګي په بېلګه کې سره جلا کړئ."
+        },
+        {
+          "en": "Make two cards for Umar’s conversion and later leadership.",
+          "ps": "د حضرت عمر د مسلمانېدو او وروسته مشرۍ دوه کارډونه جوړ کړئ."
+        },
+        {
+          "en": "Describe a decision where a class leader should seek advice.",
+          "ps": "یوه پرېکړه بیان کړئ چې د ټولګي مشر پکې مشوره واخلي."
+        }
+      ],
+      "activities": [
+        {
+          "id": "early-muslims-and-umar-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Early Muslims, Protection and Umar",
+            "ps": "لومړي مسلمانان، ساتنه او حضرت عمر"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who reassured the Prophet after the first revelation?",
+                "ps": "له لومړۍ وحی وروسته چا رسول الله ته ډاډ ورکړ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Khadijah",
+                    "ps": "حضرت خدیجې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Umar",
+                    "ps": "حضرت عمر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Abu Talib",
+                    "ps": "ابو طالب"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which pair belongs among the early Muslims in this lesson?",
+                "ps": "کوم دوه کسان په لومړیو مسلمانانو کې وو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Musa and Ibrahim",
+                    "ps": "حضرت موسی او ابراهیم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Abu Talib and the Negus",
+                    "ps": "ابو طالب او نجاشي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ali and Zayd",
+                    "ps": "حضرت علي او زید"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did Abu Talib do in Makkah?",
+                "ps": "ابو طالب په مکه کې څه وکړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Led the migration to Abyssinia",
+                    "ps": "حبشې ته د هجرت مشر شو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Protected his nephew",
+                    "ps": "خپل وراره یې وساته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Served as the second caliph",
+                    "ps": "دویم خلیفه شو"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What happened to trade during the boycott?",
+                "ps": "د بایکاټ په وخت کې له راکړې ورکړې سره څه وشول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Opponents cut it off",
+                    "ps": "مخالفانو بنده کړه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All goods became free",
+                    "ps": "ټول شیان وړیا شول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Trade grew every day",
+                    "ps": "راکړه ورکړه هره ورځ زیاته شوه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Where did Umar accept Islam?",
+                "ps": "حضرت عمر چېرته مسلمان شو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Madinah",
+                    "ps": "مدینه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Abyssinia",
+                    "ps": "حبشه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Makkah",
+                    "ps": "مکه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What does the title Al-Faruq refer to?",
+                "ps": "د فاروق لقب څه مانا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Keeping a market",
+                    "ps": "بازار ساتل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Distinguishing right from wrong",
+                    "ps": "حق او ناحق بېلول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Building a road",
+                    "ps": "لار جوړول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which action shows consultation?",
+                "ps": "کوم کار مشوره ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Listening to advice before deciding",
+                    "ps": "له پرېکړې مخکې مشوره اورېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ignoring everyone’s advice",
+                    "ps": "د ټولو مشوره له پامه غورځول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Announcing a choice before asking",
+                    "ps": "تر پوښتنې مخکې پرېکړه اعلانول"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "subject": "islamiyat",
+      "position": 15,
+      "slug": "uthman-cleanliness-and-water",
+      "state": "published",
+      "label": {
+        "en": "Uthman, Cleanliness and Water",
+        "ps": "حضرت عثمان، پاکوالی او اوبه"
+      },
+      "description": {
+        "en": "Describe Uthman’s title, worship and service.",
+        "ps": "د حضرت عثمان لقب، عبادت او خدمت بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV p. 39 — Uthman",
+          "label": {
+            "en": "Describe Uthman’s title, worship and service.",
+            "ps": "د حضرت عثمان لقب، عبادت او خدمت بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV p. 39 — cleanliness",
+          "label": {
+            "en": "Explain practical ways to keep shared places clean.",
+            "ps": "د ګډو ځایونو د پاک ساتلو لارې بیان کړئ."
+          }
+        },
+        {
+          "reference": "SNC 2020 Islamiyat Grade IV p. 39 — water",
+          "label": {
+            "en": "Explain why water is important and how to use it carefully.",
+            "ps": "د اوبو ګټه او په پام سره کارول بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "uthman-and-service",
+          "label": {
+            "en": "Uthman’s worship and public service",
+            "ps": "د حضرت عثمان عبادت او د خلکو خدمت"
+          },
+          "body": {
+            "en": "Uthman ibn Affan was the third caliph. He was known as Dhu al-Nurayn, meaning the one with two lights. Traditional biographies connect the title with his marriages, at different times, to two daughters of the Prophet, Ruqayyah and Umm Kulthum. Uthman taught others about ablution by demonstrating it. He helped make the well of Rumah available and, as caliph, arranged for copies of the Quran to be prepared for different regions. Make a chart showing what people gained from the two public services.",
+            "ps": "حضرت عثمان بن عفان درېیم خلیفه و. د ذوالنورین په لقب یادېده، یعنې د دوو رڼاوو خاوند. په سیرت کې دا لقب د رسول الله له دوو لوڼو، حضرت رقیې او ام کلثوم، سره په بېلو وختونو کې د هغه له واده سره تړل کېږي. حضرت عثمان خلکو ته اودس په عمل کې وښود. د رومه څاه یې د خلکو لپاره برابره کړه. د خلافت پر وخت یې بېلو سیمو ته د قرآن د نسخو جوړول تنظیم کړل. په جدول کې ولیکئ چې خلکو له دغو دوو خدمتونو څه ګټه واخیسته."
+          }
+        },
+        {
+          "id": "clean-together",
+          "label": {
+            "en": "Clean spaces are a shared responsibility",
+            "ps": "ګډ ځایونه په ګډه پاک ساتو"
+          },
+          "body": {
+            "en": "Islam teaches care for cleanliness. Keep your hands, belongings and shared places clean. A clear path helps other people walk safely. Tell an adult about broken glass and keep others away from it while help comes. Make a classroom plan showing which jobs pupils can do safely and which require an adult.",
+            "ps": "اسلام موږ ته د پاکوالي لار ښيي. خپل لاسونه، شیان او ګډ ځایونه پاک وساتئ. پاکه او خلاصه لاره له نورو سره په خوندي تګ کې مرسته کوي. که ماته ښیښه ووینئ، مشر ته خبر ورکړئ او نور ترې لرې وساتئ. د ټولګي لپاره د خوندي کارونو او د مشر د مرستې جدول جوړ کړئ."
+          }
+        },
+        {
+          "id": "use-water-with-care",
+          "label": {
+            "en": "Use water with care",
+            "ps": "اوبه په پام سره وکاروئ"
+          },
+          "body": {
+            "en": "People, animals and plants need water. We also use it for washing. Reports describe the Prophet using a small measured amount for ablution. Use enough water to wash properly and close the tap when finished. If a school tap keeps dripping, report it to an adult. Discuss how to save water during a shortage while keeping drinking and handwashing water available.",
+            "ps": "خلک، څاروي او بوټي اوبو ته اړتیا لري. په اوبو ځان او شیان هم وینځو. په روایت کې راغلي چې رسول الله د اودس لپاره لږې، اندازه شوې اوبه کارولې. د سمې وینځنې لپاره پوره اوبه وکاروئ او بیا نل بند کړئ. که د ښوونځي نل څاڅکي کوي، مشر ته ووایئ. خبرې وکړئ چې د اوبو د کمي پر وخت د څښلو او لاس وینځلو اوبه څنګه وساتو."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Uthman, Cleanliness and Water",
+          "ps": "حضرت عثمان، پاکوالی او اوبه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M48 52h70v40H48zm0 0 35-26 35 26m65 37V36l37 8 37-8v53l-37 8zm37-45v53\" fill=\"none\" stroke=\"#365d50\" stroke-width=\"5\"/><path d=\"M310 43q-24 30 0 38 24-8 0-38z\" fill=\"#47788f\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a card for Uthman’s title and its meaning.",
+          "ps": "د حضرت عثمان د لقب او مانا کارډ جوړ کړئ."
+        },
+        {
+          "en": "Show how a community benefits from an accessible well.",
+          "ps": "وښیئ چې خلاصه څاه خلکو ته څه ګټه لري."
+        },
+        {
+          "en": "Explain why Quran copies were prepared for different regions.",
+          "ps": "ووایئ چې د قرآن نسخې ولې بېلو سیمو ته جوړې شوې."
+        },
+        {
+          "en": "Make a chart of safe and unsafe clean-up jobs.",
+          "ps": "د پاکولو خوندي او نا خوندي کارونه په جدول کې ولیکئ."
+        },
+        {
+          "en": "Describe a safe response to litter blocking a school path.",
+          "ps": "د ښوونځي په لاره کې د کثافاتو لپاره خوندي کار بیان کړئ."
+        },
+        {
+          "en": "List three uses of water and one way to save it.",
+          "ps": "د اوبو درې ګټې او د سپما یوه لاره ولیکئ."
+        },
+        {
+          "en": "Write a notice asking pupils to report a leaking tap.",
+          "ps": "زده کوونکو ته د څاڅکي کوونکي نل د خبر ورکولو لنډه لیکنه وکړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "uthman-cleanliness-and-water-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Uthman, Cleanliness and Water",
+            "ps": "حضرت عثمان، پاکوالی او اوبه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who was the third caliph?",
+                "ps": "درېیم خلیفه څوک و؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Uthman",
+                    "ps": "حضرت عثمان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Umar",
+                    "ps": "حضرت عمر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Zayd",
+                    "ps": "حضرت زید"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What did Uthman help make available to people?",
+                "ps": "حضرت عثمان خلکو ته کوم شی برابر کړ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The cave of Hira",
+                    "ps": "د حرا غار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The Mount of Safa",
+                    "ps": "د صفا غونډۍ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The well of Rumah",
+                    "ps": "د رومه څاه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did Uthman arrange to send to different regions?",
+                "ps": "حضرت عثمان بېلو سیمو ته د څه لېږل تنظیم کړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Maps of each well",
+                    "ps": "د هرې څاه نقشې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Copies of the Quran",
+                    "ps": "د قرآن نسخې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "New coins for every market",
+                    "ps": "د هر بازار نوې سکې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "A path has broken glass. Which action is safest?",
+                "ps": "په لاره کې ماته ښیښه ده. کوم کار خوندي دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Warn others and tell an adult",
+                    "ps": "نور خبر کړئ او مشر ته ووایئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pick it up by hand",
+                    "ps": "په لاس یې پورته کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Kick it away",
+                    "ps": "په پښه یې وغورځوئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "When should you close the tap after washing?",
+                "ps": "له وینځلو وروسته نل کله بند کړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "When the room is empty",
+                    "ps": "چې کوټه تشه شي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "At the end of the day",
+                    "ps": "د ورځې په پای کې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "When finished",
+                    "ps": "چې کار خلاص شي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which uses water carefully while keeping clean?",
+                "ps": "کوم کار پاکوالی او د اوبو سپما دواړه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Leave the tap on",
+                    "ps": "نل خلاص پرېږدئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Use enough to wash and stop when done",
+                    "ps": "د وینځلو لپاره پوره اوبه وکاروئ، بیا نل بند کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Skip handwashing",
+                    "ps": "لاسونه مه وینځئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A tap still drips when closed. What can a pupil do?",
+                "ps": "بند نل څاڅکي کوي. زده کوونکی څه کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Tell the adult responsible",
+                    "ps": "مسؤول مشر ته ووایئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Dismantle it alone",
+                    "ps": "یوازې یې پرانیزئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ignore it",
+                    "ps": "پام مه ورته کوئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

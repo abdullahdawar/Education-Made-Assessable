@@ -41,3 +41,7 @@ For First Revelation, ask the educator to check the lesson's summary of Khadijah
 For the Urdu oral units, read prompts aloud without displaying the text, observe a debate and a two-minute speech, and collect creative writing and appreciation evidence separately. For Pakistan Studies, ask learners to compare a grid route, a physical map purpose and a PBS population legend. For Islamiyat, verify the sourced Taif wording and application examples with a qualified reviewer. For Computing, have pupils practically test a paper network and compare two anonymous tally methods, in addition to solving the programming challenges.
 
 Check the regional density examples against the cited PBS baseline and compare the original chart with the official selected map. For the Islamiyat extension review the observed reading and prayers in [the teacher record](grade-4-nazra-educator-record.md), then validate the wording and source treatment for beliefs, the early Seerah and worship summaries.
+
+## Islamiyat final moderation
+
+Review the five exact appendix excerpts against the [source verification record](grade-4-islamiyat-source-verification.md). Check the speaker's articulation, the distinction between gossip and reporting harm, the attributions for the anti-cheating and character examples, and the explanation of Abu Talib's protection and Umar's title. Check the Uthman, cleanliness and water applications in each supported language. Use qualified teacher observation for Nazra, recitation and worship. Keep recorded media under the existing review and distribution holds.
