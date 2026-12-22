@@ -1,0 +1,371 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "mathematics",
+      "position": 1,
+      "slug": "tenths-and-hundredths",
+      "state": "published",
+      "label": {
+        "en": "Tenths and Hundredths",
+        "ps": "لسمې او سلمې برخې"
+      },
+      "description": {
+        "en": "Explain the value of digits in tenths and hundredths.",
+        "ps": "د لسمې او سلمې خانې ارزښت بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Np.01",
+          "label": {
+            "en": "Explain the value of digits in tenths and hundredths.",
+            "ps": "د لسمې او سلمې خانې ارزښت بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Np.04",
+          "label": {
+            "en": "Compose, decompose and regroup decimal quantities.",
+            "ps": "اعشاري شمېرې جوړې، ماتې او په ډلو کې واچوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Np.05",
+          "label": {
+            "en": "Round tenths to the nearest whole number.",
+            "ps": "د یوې اعشاري خانې شمېره نږدې پوره شمېرې ته ورسوی."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "hundred-grid",
+          "label": {
+            "en": "Build a decimal",
+            "ps": "اعشاري شمېره جوړه کړئ"
+          },
+          "body": {
+            "en": "Split a whole into ten equal strips, then split each strip into ten squares. A strip is one tenth and a square is one hundredth. In 2.36, the 3 stands for three tenths and the 6 stands for six hundredths. Draw 0.43 on your own grid. Show why 0.4 and 0.04 are different.",
+            "ps": "یو پوره شی په لسو برابر پټو ووېشئ. هره پټه په لسو خانو ووېشئ. پټه لسمه او خانه سلمه برخه ده. په ۲٫۳۶ کې ۳ درې لسمې او ۶ شپږ سلمې برخې دي. په خپل جدول کې ۰٫۴۳ رسم کړئ او د ۰٫۴ او ۰٫۰۴ فرق وښیئ."
+          }
+        },
+        {
+          "id": "regroup-decimals",
+          "label": {
+            "en": "Trade equal parts",
+            "ps": "برابرې برخې بدلې کړئ"
+          },
+          "body": {
+            "en": "Ten hundredths can be regrouped as one tenth. So 34 hundredths equals three tenths and four hundredths. Write 1.28 as one whole and 28 hundredths, then as one whole, two tenths and eight hundredths. A zero can hold a position: 1.08 has zero tenths and eight hundredths.",
+            "ps": "لس سلمې برخې یوه لسمه برخه جوړوي. نو ۳۴ سلمې برخې درې لسمې او څلور سلمې دي. ۱٫۲۸ لومړی یو پوره او ۲۸ سلمې ولیکئ، بیا یو پوره، دوه لسمې او اته سلمې. په ۱٫۰۸ کې لسمې صفر او سلمې اته دي."
+          }
+        },
+        {
+          "id": "round-on-a-line",
+          "label": {
+            "en": "Round on a number line",
+            "ps": "پر عددي کرښه نږدې شمېره وګورئ"
+          },
+          "body": {
+            "en": "Mark 6 and 7 on a number line. 6.3 is three tenths from 6 and seven tenths from 7, so it rounds to 6. At 6.5, the distances tie. In this unit, round that halfway value up to 7. Draw the same comparison for 8.7. A rounded measurement is an estimate.",
+            "ps": "په عددي کرښه ۶ او ۷ وښیئ. ۶٫۳ له ۶ نه درې لسمې او له ۷ نه اووه لسمې لرې ده، نو ۶ ته نږدې ده. ۶٫۵ په منځ کې ده. په دې درس کې منځنۍ شمېره بره ۷ ته رسوو. همدا کار د ۸٫۷ لپاره وکړئ. نږدې شمېره اټکل دی."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "tenths-and-hundredths-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Tenths and Hundredths",
+            "ps": "لسمې او سلمې برخې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which digit in 3.47 is in the tenths column?",
+                "ps": "په ۳٫۴۷ کې په لسمه خانه کې کوم عدد دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "7",
+                    "ps": "۷"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "3",
+                    "ps": "۳"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look at the first position to the right of the point.",
+                "ps": "له نښې ښي خوا لومړۍ خانه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is 26 hundredths written as a decimal?",
+                "ps": "۲۶ سلمې په اعشاري بڼه څه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "2.6",
+                    "ps": "۲٫۶"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "0.62",
+                    "ps": "۰٫۶۲"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.26",
+                    "ps": "۰٫۲۶"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Trade 20 hundredths for two tenths.",
+                "ps": "شل سلمې له دوو لسمو سره بدلې کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which equals 1.05?",
+                "ps": "له ۱٫۰۵ سره څه برابر دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Five wholes and one hundredth",
+                    "ps": "پنځه پوره او یوه سلمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One whole and five hundredths",
+                    "ps": "یو پوره او پنځه سلمې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One whole and five tenths",
+                    "ps": "یو پوره او پنځه لسمې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "The zero holds the tenths place.",
+                "ps": "صفر د لسمې خانه ساتي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "How many hundredths equal six tenths?",
+                "ps": "شپږ لسمې څو سلمې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "60",
+                    "ps": "۶۰"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "600",
+                    "ps": "۶۰۰"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Each tenth is ten hundredths.",
+                "ps": "هره لسمه لس سلمې برخې ده."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which whole number is nearest to 4.8?",
+                "ps": "۴٫۸ کومې پوره شمېرې ته نږدې ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "۴"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "6",
+                    "ps": "۶"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "5",
+                    "ps": "۵"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Compare the two distances.",
+                "ps": "دواړه واټنونه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Round 9.5 with the halfway rule from the lesson.",
+                "ps": "۹٫۵ د درس د منځني اصول له مخې نږدې کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "8",
+                    "ps": "۸"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "10",
+                    "ps": "۱۰"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9",
+                    "ps": "۹"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "At halfway move to the greater whole number.",
+                "ps": "په منځ کې لوړې پوره شمېرې ته لاړ شئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which quantity is larger?",
+                "ps": "کومه اندازه غټه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "0.7",
+                    "ps": "۰٫۷"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "0.07",
+                    "ps": "۰٫۰۷"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "They are equal",
+                    "ps": "برابر دي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Draw both on a hundred grid.",
+                "ps": "دواړه په سلخانه جدول کې رسم کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Tenths and Hundredths",
+          "ps": "لسمې او سلمې برخې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M25 26h80v80H25zM33 26v80m8-80v80m8-80v80m8-80v80m8-80v80m8-80v80m8-80v80m8-80v80m8-80v80M25 34h80m-80 8h80m-80 8h80m-80 8h80m-80 8h80m-80 8h80m-80 8h80m-80 8h80m-80 8h80\" stroke=\"#456c62\" fill=\"none\"/><path d=\"M25 26h24v80H25zM49 26h8v24h-8z\" fill=\"#4f8a7777\"/><path d=\"M139 70h186m-186-10v20m93-20v20m93-20v20\" stroke=\"#476665\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Shade 0.32 of a hundred grid and label the tenths and hundredths.",
+          "ps": "د سلخانه جدول ۰٫۳۲ رنګ کړئ او لسمې او سلمې ولیکئ."
+        },
+        {
+          "en": "Explain the two nonzero digits in 5.09.",
+          "ps": "په ۵٫۰۹ کې دوه له صفره بېل عددونه بیان کړئ."
+        },
+        {
+          "en": "Show 61 hundredths as strips and small squares.",
+          "ps": "۶۱ سلمې په پټو او وړو خانو وښیئ."
+        },
+        {
+          "en": "Write two different decompositions of 3.42.",
+          "ps": "۳٫۴۲ په دوو بېلو لارو ماته کړئ."
+        },
+        {
+          "en": "Place 2.4 and 2.6 on a line and round each.",
+          "ps": "۲٫۴ او ۲٫۶ پر کرښه وښیئ او نږدې یې کړئ."
+        },
+        {
+          "en": "Explain the nearest whole for a measured length of 12.5 cm.",
+          "ps": "۱۲٫۵ سانتي مټره نږدې پوره شمېرې ته ورسوی او دلیل ووایئ."
+        },
+        {
+          "en": "Correct a pupil who says 0.3 is less than 0.08.",
+          "ps": "د ۰٫۳ او ۰٫۰۸ د پرتله کولو غلطي سمه کړئ."
+        }
+      ]
+    }
+  ]
+}

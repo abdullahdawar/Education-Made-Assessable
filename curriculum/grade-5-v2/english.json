@@ -1,0 +1,316 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 1,
+      "slug": "evidence-and-inference",
+      "state": "published",
+      "label": {
+        "en": "Evidence and Inference"
+      },
+      "description": {
+        "en": "Distinguish explicit details from supported inferences."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Reading evidence",
+          "label": {
+            "en": "Distinguish explicit details from supported inferences."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 English · Choosing a quotation",
+          "label": {
+            "en": "Select precise evidence and explain how it supports a claim."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 English · Comparing accounts",
+          "label": {
+            "en": "Compare how an account and a notice communicate relevant information."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "facts-and-inference",
+          "label": {
+            "en": "Spot facts and clues"
+          },
+          "body": {
+            "en": "When the caretaker unlocked the gate, Amina moved her drawing away from the drip. She slid a dry folder under it and checked the sky. The passage says she moved the drawing. It does not directly say she wants to keep it dry. A reader can infer this from the drip and the dry folder. Describe a competing explanation and check which has stronger evidence."
+          }
+        },
+        {
+          "id": "explain-a-quote",
+          "label": {
+            "en": "Connect evidence to meaning"
+          },
+          "body": {
+            "en": "The clue “slid a dry folder under it” helps because the folder protects the drawing. A quotation on its own does not show why you chose it. Use the pattern claim, brief quotation, explanation. The place or colour of an unrelated object is weak evidence about Amina’s purpose. Write your own explanation from one phrase in the passage."
+          }
+        },
+        {
+          "id": "compare-two-texts",
+          "label": {
+            "en": "Cross-check two accounts"
+          },
+          "body": {
+            "en": "Notice: The art show moves to the hall when rain begins. Report: By noon, the outdoor display boards were wet, and families followed arrows to the hall. The notice gives a condition. The report gives evidence that the move happened on the day. Tell which source you would use to plan and which you would use to check what occurred."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "evidence-and-inference-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence and Inference"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which detail is stated directly in the opening passage?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Amina moved her drawing."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Amina dislikes the rain."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Amina won the art show."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check which action the narrator actually describes."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What can you infer about the folder?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It was used as an umbrella by the caretaker."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It was the prize."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It may help keep the drawing dry."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the drip and the word dry."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which clue best supports an inference about protecting the page?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It was noon in the report."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "She slid a dry folder under it."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The caretaker unlocked the gate."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for a detail linked to the page itself."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What completes a strong evidence answer?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Explain how the quotation supports the claim."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Repeat the whole passage."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Choose two long quotations without comment."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "The reader needs a link between clue and claim."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which text would best help a family plan before rain?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The retrospective report."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The drawing."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The notice."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Choose the text that gives a condition ahead of time."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which detail in the report shows relocation happened?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Amina checked the sky."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Families followed arrows to the hall."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The notice says the show moves if it rains."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Choose evidence from what happened that day."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which response keeps an inference appropriately tentative?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The clues suggest Amina was protecting the page."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Amina always worries about every drawing."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The text proves her exact thoughts."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use language that fits the limits of the evidence."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Evidence and Inference"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M43 31h105v69H43zm168 0h105v69H211zM148 60h63M148 76h63\" fill=\"none\" stroke=\"#547566\" stroke-width=\"4\"/><path d=\"M57 44h72m-72 13h56m-56 13h70m95-26h74m-74 13h51m-51 13h72\" stroke=\"#b09458\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "List two explicit details and one reasonable inference from the opening text."
+        },
+        {
+          "en": "Quote three to six words and explain their relevance to Amina’s decision."
+        },
+        {
+          "en": "Write a competing inference and say why it is weaker."
+        },
+        {
+          "en": "Write a weather-dependent notice for a different school event."
+        },
+        {
+          "en": "Write a short report of what actually happened at that event."
+        },
+        {
+          "en": "Compare the purpose and tense of your own notice and report."
+        },
+        {
+          "en": "Read a short unfamiliar paragraph and write a claim, a clue and an explanation."
+        }
+      ]
+    }
+  ]
+}

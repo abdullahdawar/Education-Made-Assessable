@@ -1,0 +1,364 @@
+{
+  "units": [
+    {
+      "grade": 5,
+      "subject": "science",
+      "position": 1,
+      "slug": "water-particles-and-changes",
+      "state": "published",
+      "label": {
+        "en": "Water Particles and Changes",
+        "ps": "د اوبو ذرې او بدلونونه"
+      },
+      "description": {
+        "en": "Use a particle model for solids, liquids and gases.",
+        "ps": "جامد، مایع او ګاز د ذرو په ماډل بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cm.01",
+          "label": {
+            "en": "Use a particle model for solids, liquids and gases.",
+            "ps": "جامد، مایع او ګاز د ذرو په ماډل بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cc.01",
+          "label": {
+            "en": "Explain evaporation and condensation with a particle model and temperature.",
+            "ps": "تبخیر او تکاثف د ذرو او تودوخې له مخې بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "water-model",
+          "label": {
+            "en": "Model three states",
+            "ps": "درې حالتونه وښیئ"
+          },
+          "body": {
+            "en": "Imagine particles as tiny dots. In ice they stay in fixed positions and vibrate. In liquid water they remain close and can move past one another. In water vapour they spread through the available space. The dots are a model. Real water particles are far too small to see individually.",
+            "ps": "ذرې واړه ټکي وګڼئ. په یخ کې په خپل ځای خوځېږي. په اوبو کې نږدې دي او یو بل ته تېرېږي. په بخار کې په تش ځای کې خپرېږي. ټکي نمونه ده. د اوبو اصلي ذرې په سترګو نه ښکاري."
+          }
+        },
+        {
+          "id": "drying-investigation",
+          "label": {
+            "en": "Compare drying cloths",
+            "ps": "د ټوکر وچېدل پرتله کړئ"
+          },
+          "body": {
+            "en": "Place equal drops of water on matching pieces of cloth. Put one in warmer air and one in cooler air. Keep the cloth size and airflow as similar as possible. Check the wet patches at the same intervals. Water evaporates when some surface particles escape into the air as invisible vapour, even below boiling.",
+            "ps": "پر دوو یو شان ټوکرونو برابرې څاڅکې واچوئ. یو په توده او بل په سړه هوا کې کېږدئ. د ټوکر کچه او د هوا بهیر یو شان وساتئ. په برابر وخت کې لمدې برخې وګورئ. چې د سطحې ذرې د نه لیدونکي بخار په توګه هوا ته ځي، اوبه تبخیرېږي، که لا ایشېدلې هم نه وي."
+          }
+        },
+        {
+          "id": "cold-cup-evidence",
+          "label": {
+            "en": "Explain the droplets",
+            "ps": "د څاڅکو لامل ووایئ"
+          },
+          "body": {
+            "en": "Set a cool cup and a room-temperature cup next to each other. Droplets may form on the outside of the cool cup. Test this with a dry cup of ice and compare its outside with the other cup. Vapour in nearby air cools and changes to liquid at the surface. The outside drops are not evidence that water has leaked through the cup.",
+            "ps": "یو یخ ګیلاس او یو عادي ګیلاس څنګ په څنګ کېږدئ. د یخ ګیلاس پر بیرون څاڅکي جوړېدای شي. په وچ یخ لرونکي ګیلاس یې وازمویئ او بیرون یې له بل سره پرتله کړئ. د ګیلاس خوا کې بخار سوړېږي او پر سطحه اوبه کېږي. بېروني څاڅکي دا نه ثابتوي چې اوبه له ګیلاسه تېرې شوې دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "water-particles-and-changes-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Water Particles and Changes",
+            "ps": "د اوبو ذرې او بدلونونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "How are particles arranged in ice?",
+                "ps": "په یخ کې ذرې څنګه وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Close and vibrating in place",
+                    "ps": "نږدې او پر خپل ځای خوځېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Far apart and filling all space",
+                    "ps": "لرې او هر ځای ډکوي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Motionless and absent",
+                    "ps": "بې خوځښته او نشته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about a solid keeping its shape.",
+                "ps": "یخ خپله بڼه ساتي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which particles are spread farthest apart?",
+                "ps": "د اوبو ذرې په کوم حالت کې ډېرې لرې وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ice",
+                    "ps": "یخ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Liquid water",
+                    "ps": "مایع اوبه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Water vapour",
+                    "ps": "د اوبو بخار"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think of the gas spreading through air.",
+                "ps": "ګاز په هوا کې خپرېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What should stay the same in the drying test?",
+                "ps": "د وچېدو په ازموینه کې څه یو شان ساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The final wet patch size",
+                    "ps": "د پای لمدې برخې کچه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The starting amount of water",
+                    "ps": "د پیل اوبو اندازه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The air temperature",
+                    "ps": "د هوا تودوخه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Change only the condition being investigated.",
+                "ps": "یوازې د ازموینې حالت بدل کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can happen to liquid water below boiling?",
+                "ps": "اوبه له ایشېدو مخکې څه کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Evaporate from the surface",
+                    "ps": "له سطحې تبخیرېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Stop all particles moving",
+                    "ps": "ټولې ذرې یې درېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Lose every particle at once",
+                    "ps": "ټولې ذرې یو دم ځي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A wet cloth dries without boiling.",
+                "ps": "لوند ټوکر له ایشېدو پرته وچېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Where do outside drops on a cold cup come from?",
+                "ps": "د یخ ګیلاس د بیرون څاڅکي له کومه راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The cup turning into water",
+                    "ps": "ګیلاس پخپله اوبه کېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ice passing through the wall",
+                    "ps": "یخ له دېواله تېرېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Water vapour in nearby air",
+                    "ps": "د نږدې هوا بخار"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Consider the air touching the cup.",
+                "ps": "د ګیلاس شاوخوا هوا وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What process produces liquid when vapour cools?",
+                "ps": "بخار چې سوړ شي او اوبه شي کوم بدلون دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "ویلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Condensation",
+                    "ps": "تکاثف"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Freezing",
+                    "ps": "کنګل کېدل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "The starting state is a gas.",
+                "ps": "لومړی حالت ګاز دی."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which observation helps compare drying fairly?",
+                "ps": "د وچېدو د برابرې پرتله لپاره کومه لیدنه ښه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check wet patch sizes at the same times",
+                    "ps": "په برابر وخت کې لمدې برخې کتل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Check only the warmer cloth",
+                    "ps": "یوازې تود ټوکر کتل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Use unrelated clothes and times",
+                    "ps": "بېل ټوکرونه او وختونه کارول"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Hold the observation schedule constant.",
+                "ps": "د کتلو وخت برابر وساتئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Water Particles and Changes",
+          "ps": "د اوبو ذرې او بدلونونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><g fill=\"#46846f\"><circle cx=\"46\" cy=\"48\" r=\"6\"/><circle cx=\"65\" cy=\"48\" r=\"6\"/><circle cx=\"46\" cy=\"67\" r=\"6\"/><circle cx=\"65\" cy=\"67\" r=\"6\"/><circle cx=\"147\" cy=\"60\" r=\"6\"/><circle cx=\"167\" cy=\"51\" r=\"6\"/><circle cx=\"158\" cy=\"76\" r=\"6\"/><circle cx=\"181\" cy=\"71\" r=\"6\"/><circle cx=\"240\" cy=\"34\" r=\"6\"/><circle cx=\"310\" cy=\"56\" r=\"6\"/><circle cx=\"265\" cy=\"86\" r=\"6\"/><circle cx=\"329\" cy=\"95\" r=\"6\"/></g><path d=\"M117 29v68m103-68v68\" stroke=\"#9c8457\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw close particles in ice and label their motion.",
+          "ps": "په یخ کې نږدې ذرې رسم او خوځښت یې ولیکئ."
+        },
+        {
+          "en": "Draw particle models for liquid water and vapour.",
+          "ps": "د اوبو او بخار ماډلونه رسم کړئ."
+        },
+        {
+          "en": "Write a prediction for two matching wet cloths at different temperatures.",
+          "ps": "د دوو برابرو لمدو ټوکرونو د بېلې تودوخې اټکل ولیکئ."
+        },
+        {
+          "en": "Make a three-time recording table for drying.",
+          "ps": "د وچېدو د درې وختونو جدول جوړ کړئ."
+        },
+        {
+          "en": "Explain why a drying patch shrinks without bubbling.",
+          "ps": "ووایئ لمده برخه له پوکڼو پرته ولې وړېږي."
+        },
+        {
+          "en": "Use the cold-cup test to explain where the outside drops came from.",
+          "ps": "د یخ ګیلاس له ازموینې د بیروني څاڅکو لامل ووایئ."
+        },
+        {
+          "en": "Compare evaporation and condensation using arrows between the states.",
+          "ps": "تبخیر او تکاثف د حالتونو تر منځ په غشو پرتله کړئ."
+        }
+      ]
+    }
+  ]
+}
