@@ -608,6 +608,303 @@
           "en": "Write the opposite recommendation while using the evidence honestly."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 3,
+      "slug": "scripts-and-stage-directions",
+      "state": "published",
+      "label": {
+        "en": "From Story to Scene"
+      },
+      "description": {
+        "en": "Explain how dramatic conventions build character and setting."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Ri.08",
+          "label": {
+            "en": "Explain how dramatic conventions build character and setting."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wc.05",
+          "label": {
+            "en": "Write a playscript with notes and stage directions."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-a-scene",
+          "label": {
+            "en": "Read what the audience can see"
+          },
+          "body": {
+            "en": "Original scene. SETTING: A school greenhouse after a storm. NIDA: The seed trays are upside down. [She kneels and picks up a label.] OMAR: The roots are still damp. [He fetches a tray.] NIDA: Then we have time. The label action shows that Nida looks for clues. Would a reader of prose need a different clue? Compare the direction with this sentence: Nida looked for a clue beside the bench."
+          }
+        },
+        {
+          "id": "write-a-scene",
+          "label": {
+            "en": "Write for actors"
+          },
+          "body": {
+            "en": "Use a short setting note, speaker names and directions for visible or audible actions. Direction: [Omar lowers his voice.] That gives a performer something to do. Direction: [Omar thinks about planting last year.] An audience cannot see a thought. Replace it with a line or observable action. With a partner rehearse two readings, then independently write the next four lines and note one improvement after a read-through."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "scripts-and-stage-directions-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "From Story to Scene"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which line sets the location?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A school greenhouse after a storm."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The roots are still damp."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Then we have time."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look before the first speaker."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which action shows Nida searches for clues?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Singing into a cup."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Opening an umbrella."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Picking up a label."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for something Nida touches."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which direction can actors perform?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "[Knows every secret.]"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "[Taps twice on the door.]"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "[Has an idea about next week.]"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Choose a visible or audible action."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which marks distinguish a speaker?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "NIDA:"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "[Nida.]"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Setting: greenhouse."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Name the person before their line."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How might film show the label clearly?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A shot of an empty sky."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A list of costume colours."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A close-up of the label."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about what the audience can see."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which direction changes how a line sounds?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "[On a bench.]"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "[Whispers.]"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "[At noon.]"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Listen for a cue about voice."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which edit makes an invisible thought clear?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Omar says, We planted these last year."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Omar quietly remembers something."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Omar appears in the middle of the story."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Give the actor words the audience can hear."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "From Story to Scene"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M47 94V33h266v61M60 41l48 50m192-50-48 50M135 97h91\" stroke=\"#365d50\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"182\" cy=\"72\" r=\"14\" fill=\"#b5884b\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Underline two playable directions in the greenhouse scene."
+        },
+        {
+          "en": "Turn a sentence about a noisy bicycle into dialogue and sound."
+        },
+        {
+          "en": "Write two different tones for the same line and explain the changes."
+        },
+        {
+          "en": "Sketch a camera view that makes a small prop important."
+        },
+        {
+          "en": "Adapt a four-line conversation into a playscript."
+        },
+        {
+          "en": "Write a new greenhouse setting note at dawn."
+        },
+        {
+          "en": "Rehearse your scene and record one revision."
+        }
+      ]
     }
   ]
 }

@@ -49,3 +49,23 @@ The Stream B entries also record each published private form's slot and imported
 All 19 eligible English sources now have both Bella and Adam registered (38 tracks), and all 14 admitted Pashto sources have OmniVoice registered for experimental review. The Pashto failure ledger is empty. Source hashes and delivery metadata are recorded in the handoff. The four Islamiyat and two Urdu holds remain in effect.
 
 Use `bash scripts/grade5-review.sh start` to restore the existing disposable classroom with loopback-only private narration enabled. The original Grade 5 process had the review flag off, so the browser initially returned no tracks despite successful imports. After restarting only the disposable profile with the review flag enabled, Bella and Adam playback passed in Computing and OmniVoice playback passed in Mathematics at 390 and 1440 px. Both manifests passed offline validation. The Pashto browser check also verified private media headers, exact lesson and audio hashes and a locked next-unit narration endpoint.
+
+## Autonomous mandate implementation checkpoint
+
+| Course | Units | New unit | Reference |
+| --- | ---: | --- | --- |
+| Mathematics | 3 | Fair Shares and Fractions | Cambridge 0096 5Nf.01 |
+| English | 3 | From Story to Scene | Cambridge 0058 5Ri.08 and 5Wc.05 |
+| Science | 3 | A Journey through Digestion | Cambridge 0097 5Bs.04 and 5TWSc.08 |
+| Urdu | 2 | مکالمہ اور لہجہ | EMA Grade V dialogue and read-aloud |
+| Pakistan Studies | 2 | Water and Settlements | EMA Grade V settlement, transport and flood evidence |
+| Islamiyat | 2 | Patience and Gentle Speech | EMA Grade V character and Seerah reflection |
+| Computer Science | 2 | Check and Summarise Data | EMA Grade 5 data validation and boundary testing |
+
+The classroom has 17 units, 37 lessons, 17 original illustrations, 17 activities, 119 rounds, 29 notes PDFs, 203 homework PDFs and 51 private unit forms. The private QA audit found 493 distinct localized prompts. The full 17-unit disposable import and offline audit passed. All seven updated subject suites passed at 390, 768 and 1440 px, including ten progression transitions across the grade. The four non-Cambridge unit additions are labelled as internal objectives.
+
+The Islamiyat unit uses a paraphrase of Anas's account. The settlement diagram is fictional and contains no official map boundaries. [Bukhari 6038](https://sunnah.com/bukhari:6038) · [Mathematics framework](https://cmapspublic2.ihmc.us/rid%3D1X1FVKBN9-26QY3DL-426X/Cambridge%20Primary%20Mathematics%20Curriculum%20Framework%200096_tcm142-592530.pdf#page=27) · [English framework](https://resources.pastpapersacademy.com/resources/curriculum/cambridge/0058-English-Curriculum-Framework.pdf#page=55) · [Science framework](https://studylib.net/doc/25677596/science-curriculum-framework0097-tcm142-592534)
+
+The 63 narration candidates include 29 eligible English sources and 22 admitted Pashto sources. At the export snapshot, 38 English and 14 Pashto tracks were registered. Launch agents `org.ema.grade5.english-mandate` and `org.ema.grade5.pashto-review` are continuing the remaining 20 English and eight Pashto tracks using the existing manifests and caches. Eight Islamiyat language sources and four Urdu sources remain held. Refresh the [Stream B inventory](grade-5-stream-b-inventory.json) with `curriculum/tools/export-grade5-stream-b.py` after updating the private SQL metadata and offline inventory.
+
+Grade 5 has zero course-level acceptances and zero cumulative papers at this checkpoint. Finish the remaining curriculum coverage, then write and privately validate both cumulative exams for each course. The full grade regression and Grade 6 readiness handoff are still outstanding.

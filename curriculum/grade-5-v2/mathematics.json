@@ -715,6 +715,348 @@
           "ps": "دا غلطي سمه کړئ چې ۰٫۹ × ۱۰۰ له ۰٫۹۰۰ سره برابره ده."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "mathematics",
+      "position": 3,
+      "slug": "fraction-sharing",
+      "state": "published",
+      "label": {
+        "en": "Fair Shares and Fractions",
+        "ps": "برابرې برخې او کسرونه"
+      },
+      "description": {
+        "en": "Represent fractions as division.",
+        "ps": "کسر د تقسیم په بڼه وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 5 · 5Nf.01",
+          "label": {
+            "en": "Represent fractions as division.",
+            "ps": "کسر د تقسیم په بڼه وښیئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "sharing-three",
+          "label": {
+            "en": "Three loaves, four children",
+            "ps": "درې ډوډۍ، څلور ماشومان"
+          },
+          "body": {
+            "en": "Cut each of three identical loaves into four equal pieces. Give one piece from each loaf to every child. Each child gets three quarters of one loaf. The numerator counts the loaves and the denominator counts the children. Try two loaves shared among five children. Explain why the pieces must be equal.",
+            "ps": "درې یو شان ډوډۍ هره یوه په څلورو برابرو برخو ووېشئ. هر ماشوم ته د هرې ډوډۍ یوه برخه ورکړئ. هر ماشوم ته د یوې ډوډۍ درې څلورمې برخې رسېږي. پاسنۍ شمېره د ډوډیو شمېر او لاندې شمېره د ماشومانو شمېر ښيي. دوه ډوډۍ په پنځو ماشومانو ووېشئ."
+          }
+        },
+        {
+          "id": "tenths-as-sharing",
+          "label": {
+            "en": "Tenths and hundredths",
+            "ps": "لسمې او سلمې"
+          },
+          "body": {
+            "en": "Sharing one litre equally among ten cups gives one tenth of a litre per cup. Sharing seven litres among ten identical cups gives seven tenths per cup. Draw a bar showing one litre and shade seven of its ten equal parts. A hundredth comes from dividing the whole into one hundred equal parts, not from making ten bigger pieces.",
+            "ps": "یو لیټر په لسو ګیلاسونو کې برابر ووېشئ. هر ګیلاس ته د لیټر یوه لسمه برخه رسېږي. اووه لیټره په لسو ګیلاسونو کې اووه لسمې برخې ورکوي. د یو لیټر شکل جوړ کړئ او له لسو برابرو برخو اووه رنګ کړئ. سلمه برخه له سلو برابرو برخو یوه ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "fraction-sharing-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Fair Shares and Fractions",
+            "ps": "برابرې برخې او کسرونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Three bars are shared by four pupils. Each share?",
+                "ps": "درې تختې پر څلورو ماشومانو. هر یوه ته څو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Three quarters",
+                    "ps": "درې څلورمې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Four thirds",
+                    "ps": "څلور درېیمې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One quarter",
+                    "ps": "یوه څلورمه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Split each bar into four.",
+                "ps": "هره تخته څلور برخې کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which share is two loaves among five?",
+                "ps": "دوه ډوډۍ په پنځو کې څنګه وېشو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Five halves",
+                    "ps": "پنځه نیمې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One fifth",
+                    "ps": "یوه پنځمه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Two fifths",
+                    "ps": "دوه پنځمې"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Count all the pieces each person receives.",
+                "ps": "د هر کس برخې وشمېرئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What makes pieces fair?",
+                "ps": "برخې څنګه برابرې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Different sizes",
+                    "ps": "بېل جسامتونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Equal size",
+                    "ps": "برابر جسامت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Same colour",
+                    "ps": "یو شان رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare amounts.",
+                "ps": "مقدارونه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "One litre in ten equal cups?",
+                "ps": "یو لیټر په لسو ګیلاسونو کې؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One tenth each",
+                    "ps": "یوه لسمه هر یوه ته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ten litres each",
+                    "ps": "لس لیټره هر یوه ته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One hundredth each",
+                    "ps": "یوه سلمه هر یوه ته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Divide one whole by ten.",
+                "ps": "یو پوره په لسو تقسیم کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Seven litres in ten equal cups?",
+                "ps": "اووه لیټره په لسو ګیلاسونو کې؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ten sevenths each",
+                    "ps": "لس اوومې هر یوه ته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Seven each",
+                    "ps": "اووه هر یوه ته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Seven tenths each",
+                    "ps": "اووه لسمې هر یوه ته"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Divide each litre the same way.",
+                "ps": "هر لیټر په همدې شان ووېشئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which is one hundredth?",
+                "ps": "یوه سلمه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One of ten equal parts",
+                    "ps": "له لسو برابرو برخو یوه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One of one hundred equal parts",
+                    "ps": "له سلو برابرو برخو یوه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ten whole bars",
+                    "ps": "لس پوره تختې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "The denominator is one hundred.",
+                "ps": "لاندې شمېره سل ده."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does four count in three quarters?",
+                "ps": "په درې څلورمو کې څلور څه شمېري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Equal parts in one whole",
+                    "ps": "په یو پوره کې برابرې برخې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Wholes shared",
+                    "ps": "ټول پوره شیان"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pieces taken",
+                    "ps": "اخیستې برخې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look below the fraction line.",
+                "ps": "د خط لاندې وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Fair Shares and Fractions",
+          "ps": "برابرې برخې او کسرونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M35 45h280v40H35z M105 45v40m70-40v40m70-40v40\" fill=\"#bdddc8\" stroke=\"#2c6755\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw two bars shared among three children.",
+          "ps": "دوه تختې په درې ماشومانو ووېشئ."
+        },
+        {
+          "en": "Explain how to share three litres among five cups.",
+          "ps": "درې لیټره په پنځو ګیلاسونو کې ووېشئ."
+        },
+        {
+          "en": "Draw one tenth and one hundredth on separate equal squares.",
+          "ps": "یوه لسمه او یوه سلمه په دوو برابرو مربعو کې رسم کړئ."
+        },
+        {
+          "en": "Make an unfair partition and correct it.",
+          "ps": "نابرابرې برخې جوړې او بیا یې سمې کړئ."
+        },
+        {
+          "en": "Explain the numerator in a sharing story.",
+          "ps": "په یوه کیسه کې پاسنۍ شمېره تشریح کړئ."
+        },
+        {
+          "en": "Write two stories for four fifths.",
+          "ps": "د څلور پنځمو لپاره دوې کیسې ولیکئ."
+        },
+        {
+          "en": "Check a friend's drawing of three quarters.",
+          "ps": "د ملګري د درې څلورمو شکل وګورئ."
+        }
+      ]
     }
   ]
 }

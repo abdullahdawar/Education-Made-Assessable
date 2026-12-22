@@ -348,6 +348,348 @@
           "ps": "ووایئ وروسته کتنه سمون څنګه ثابتوي."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 2,
+      "slug": "water-and-settlements",
+      "state": "published",
+      "label": {
+        "en": "Water and Settlements",
+        "ps": "اوبه او ابادۍ"
+      },
+      "description": {
+        "en": "Explain how water, transport and flood risk can influence settlement.",
+        "ps": "ووایئ چې اوبه، لارې او سېلاب پر ابادۍ څنګه اغېز کوي."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V Social Studies · geography",
+          "label": {
+            "en": "Explain how water, transport and flood risk can influence settlement.",
+            "ps": "ووایئ چې اوبه، لارې او سېلاب پر ابادۍ څنګه اغېز کوي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "compare-sites",
+          "label": {
+            "en": "Compare two sites",
+            "ps": "دوه ځایونه پرتله کړئ"
+          },
+          "body": {
+            "en": "The Indus and its tributaries supply water in parts of Pakistan. Near a river, people may be able to farm and find routes for moving goods. An inhabited low bank can also be exposed to flooding. In this fictional map compare a high site near a road with a low site beside the water. Give a benefit and a drawback for each. Real flood decisions need dated local evidence.",
+            "ps": "اباسین او ورسره سیندونه د پاکستان ځینو سیمو ته اوبه ورکوي. سیند ته نږدې کر او د سامان تګ راتګ کېدای شي. ټیټه غاړه د سېلاب له خطر سره مخ کېدای شي. په خیالي نقشه کې سړک ته نږدې لوړ ځای او د اوبو تر څنګ ټیټ ځای پرتله کړئ. د هر یوه ګټه او تاوان ووایئ. د سېلاب پرېکړه د سیمې تازه معلومات غواړي."
+          }
+        },
+        {
+          "id": "read-a-map",
+          "label": {
+            "en": "Use a map and a record",
+            "ps": "نقشه او ثبت وکاروئ"
+          },
+          "body": {
+            "en": "The blue line is a river and the brown line is a road. Find the two sites from the legend, then compare access. A closer site on this drawing need not have safer water or a shorter route. Suggest a public bridge inspection record and a dated flood map as evidence. Write one recommendation and name a condition under which you would revise it.",
+            "ps": "آبي کرښه سیند او نصواري کرښه سړک دی. د نښو له مخې دوه ځایونه ومومئ او لارې پرتله کړئ. په شکل کې نږدې ځای تل خوندي اوبه یا لنډه لاره نه لري. د پل د کتلو ثبت او د نېټې لرونکې سېلاب نقشه وغواړئ. یوه سپارښتنه او د بدلولو شرط ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "water-and-settlements-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Water and Settlements",
+            "ps": "اوبه او ابادۍ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does the blue line show?",
+                "ps": "آبي کرښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "River",
+                    "ps": "سیند"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Road",
+                    "ps": "سړک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Bridge",
+                    "ps": "پل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the legend.",
+                "ps": "نښې وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does the brown line show?",
+                "ps": "نصواري کرښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "River",
+                    "ps": "سیند"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Bank",
+                    "ps": "غاړه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Road",
+                    "ps": "سړک"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Match the line colour.",
+                "ps": "رنګ پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which site is more exposed if water rises over the bank?",
+                "ps": "که اوبه بره شي کوم ځای ډېر په خطر کې دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Both are necessarily identical",
+                    "ps": "دواړه حتماً یو شان دي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Low bank site",
+                    "ps": "د ټیټې غاړې ځای"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Higher site",
+                    "ps": "لوړ ځای"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look at relative height.",
+                "ps": "لوړوالی وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a possible benefit of a river nearby?",
+                "ps": "نږدې سیند څه ګټه لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Water for farming",
+                    "ps": "د کر اوبه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No flood risk",
+                    "ps": "د سېلاب خطر نشته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every road is shorter",
+                    "ps": "هره لار لنډه ده"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about crops.",
+                "ps": "کر ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which evidence could show past inundation?",
+                "ps": "کوم سند پخوانی سېلاب ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A shop sign",
+                    "ps": "د دوکان نښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A road colour by itself",
+                    "ps": "یوازې د سړک رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A dated flood map",
+                    "ps": "د نېټې سېلاب نقشه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for past water coverage.",
+                "ps": "پخوانۍ اوبه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What may change a settlement recommendation?",
+                "ps": "څه شی سپارښتنه بدلولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A longer title",
+                    "ps": "اوږد نوم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "New evidence about a crossing",
+                    "ps": "د تېرېدو نوې معلومات"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A prettier map colour",
+                    "ps": "ښکلی رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about access and safety.",
+                "ps": "لار او خوندیتوب وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which claim is supported by the fictional diagram?",
+                "ps": "خیالي شکل کومه خبره ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A road is drawn near the high site",
+                    "ps": "لوړ ځای ته نږدې سړک رسم دی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Its water is safe to drink",
+                    "ps": "اوبه یې د څښلو لپاره خوندي دي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It is an official map",
+                    "ps": "دا رسمي نقشه ده"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Limit the claim to what the drawing shows.",
+                "ps": "یوازې د نقشې څرګنده خبره ووایئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Water and Settlements",
+          "ps": "اوبه او ابادۍ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M30 100 Q160 22 330 78\" stroke=\"#276c9a\" stroke-width=\"12\" fill=\"none\"/><path d=\"M36 35h292\" stroke=\"#815735\" stroke-width=\"5\"/><circle cx=\"113\" cy=\"41\" r=\"9\" fill=\"#2f684f\"/><circle cx=\"267\" cy=\"77\" r=\"9\" fill=\"#8a4839\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Add a legend to a sketch of a fictional valley.",
+          "ps": "د خیالي درې نقشې ته نښې ولیکئ."
+        },
+        {
+          "en": "Draw a route that avoids a fictional flooded road.",
+          "ps": "له خیالي سېلابه بېله لاره رسم کړئ."
+        },
+        {
+          "en": "Give a benefit and a risk of living beside a river.",
+          "ps": "سیند ته نږدې د اوسېدو ګټه او خطر ووایئ."
+        },
+        {
+          "en": "List two records a town could use when planning access.",
+          "ps": "د لارې د پلان دوه سندونه ولیکئ."
+        },
+        {
+          "en": "Compare the two sites using a table.",
+          "ps": "دوه ځایونه په جدول کې پرتله کړئ."
+        },
+        {
+          "en": "Mark a location that needs more evidence.",
+          "ps": "هغه ځای وښیئ چې نور معلومات غواړي."
+        },
+        {
+          "en": "Write a site recommendation and a reason to revise it.",
+          "ps": "د ځای سپارښتنه او د بدلولو دلیل ولیکئ."
+        }
+      ]
     }
   ]
 }

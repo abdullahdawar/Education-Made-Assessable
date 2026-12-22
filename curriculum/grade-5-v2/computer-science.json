@@ -348,6 +348,355 @@
           "ps": "د ملګري په کاغذي شرط کې غلطي ومومئ او ازموینه ووایئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "computer-science",
+      "position": 2,
+      "slug": "check-and-summarise-data",
+      "state": "published",
+      "label": {
+        "en": "Check and Summarise Data",
+        "ps": "معلومات کتل او لنډول"
+      },
+      "description": {
+        "en": "Design a small anonymous table and check suspect entries.",
+        "ps": "بې نومه جدول جوړ کړئ او شکمن معلومات وګورئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Computing · Managing data",
+          "label": {
+            "en": "Design a small anonymous table and check suspect entries.",
+            "ps": "بې نومه جدول جوړ کړئ او شکمن معلومات وګورئ."
+          }
+        },
+        {
+          "reference": "EMA Grade 5 Computing · Computational thinking",
+          "label": {
+            "en": "Predict the effect of a validation rule and test boundary values.",
+            "ps": "د کتنې قاعده وازمویئ او سرحدي شمېرې وګورئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "plan-fields",
+          "label": {
+            "en": "Plan a reliable table",
+            "ps": "سم جدول جوړ کړئ"
+          },
+          "body": {
+            "en": "A class records anonymous book loans for one day. Each row contains a book category and its number of loans. Use the same categories in all classes and record whole counts. A blank means someone did not report; zero means the class checked and found no loans. For a class with twelve pupils and a one-book limit, a count of thirteen needs checking against the original sheet. Never change a suspect value by guessing.",
+            "ps": "ټولګی د یوې ورځې د کتابونو بې نومه شمېر لیکي. هره کرښه د کتاب ډول او شمېر لري. په ټولو ټولګیو کې یو شان ډولونه او پوره شمېرې وکاروئ. تش ځای یعنې ځواب نشته. صفر یعنې شمېر کتل شوی او هېڅ کتاب نه دی اخیستل شوی. که دولس ماشومان وي او هر یو یو کتاب اخیستلی شي، دیارلس له اصلي پاڼې سره وګورئ. اټکل مه کوئ."
+          }
+        },
+        {
+          "id": "test-a-rule",
+          "label": {
+            "en": "Test a rule and explain a total",
+            "ps": "قاعده وازمویئ او ټول شمېر بیان کړئ"
+          },
+          "body": {
+            "en": "Accept a whole count from zero to twelve inclusive. Test zero, twelve, thirteen, a blank and a negative count before using the rule. If story books record six loans and information books record four, there are ten reported loans. A missing poetry count prevents you from claiming that ten is the complete total. Make your own table with one missing value and write a conclusion that shows the limit.",
+            "ps": "له صفر نه تر دولسو پورې پوره شمېر ومنئ. صفر، دولس، دیارلس، تش ځای او منفي شمېر وازمویئ. که د کیسو شپږ او د معلوماتو څلور کتابونه وي، لس ثبت شوي کتابونه دي. که د شعرونو شمېر ورک وي، لس د ټولو کتابونو شمېر نه شو بللی. خپل جدول جوړ کړئ او له تش ځای سره سم پایله ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "check-and-summarise-data-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check and Summarise Data",
+            "ps": "معلومات کتل او لنډول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does a blank loan count mean?",
+                "ps": "تش شمېر څه مانا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Not reported",
+                    "ps": "ځواب نشته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nobody borrowed",
+                    "ps": "چا نه دی اخیستی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All pupils borrowed",
+                    "ps": "ټولو اخیستی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Was a count actually recorded?",
+                "ps": "شمېر لیکل شوی دی؟"
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does a recorded zero mean?",
+                "ps": "لیکلی صفر څه مانا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Missing report",
+                    "ps": "ځواب نشته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Thirteen loans",
+                    "ps": "دیارلس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Checked and none borrowed",
+                    "ps": "وکتل شول او هېڅ نه وو"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Separate absence of data from data about absence.",
+                "ps": "تش ځای او صفر بېل کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which whole count is just outside the range?",
+                "ps": "کوم پوره شمېر له حده بهر دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Zero",
+                    "ps": "صفر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Thirteen",
+                    "ps": "دیارلس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Twelve",
+                    "ps": "دولس"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the highest allowed count.",
+                "ps": "لوړ حد وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is the best way to resolve a suspect entry?",
+                "ps": "شکمن شمېر څنګه سموو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check the original record",
+                    "ps": "اصلي پاڼه وګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Guess the nearest value",
+                    "ps": "نږدې شمېر اټکل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Replace it with zero",
+                    "ps": "صفر یې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Go back to the evidence.",
+                "ps": "ثبت ته بېرته وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Six stories and four information books were recorded. What is the subtotal?",
+                "ps": "شپږ کیسې او څلور معلوماتي کتابونه ثبت دي. مجموعه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Two",
+                    "ps": "دوه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Twelve",
+                    "ps": "دولس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ten",
+                    "ps": "لس"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Add the recorded categories.",
+                "ps": "ثبت شوي ډولونه جمع کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What belongs in the anonymous table?",
+                "ps": "بې نومه جدول کې څه لیکو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Date of birth",
+                    "ps": "د زېږېدو نېټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Book category and count",
+                    "ps": "د کتاب ډول او شمېر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Names and addresses",
+                    "ps": "نومونه او پتې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use only fields needed to answer the question.",
+                "ps": "یوازې ضروري برخې وکاروئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "The poetry row is missing. Which result is fair?",
+                "ps": "د شعرونو کرښه ورکه ده. کومه پایله سمه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ten reported so far",
+                    "ps": "تر اوسه لس ثبت دي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ten for every category",
+                    "ps": "په ټولو ډولونو کې لس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The poetry count is zero",
+                    "ps": "د شعرونو شمېر صفر دی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "State the limit of the sample.",
+                "ps": "د معلوماتو حد ووایئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Check and Summarise Data",
+          "ps": "معلومات کتل او لنډول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M55 30h245v76H55z M55 55h245m-245 25h245m-125-50v76\" fill=\"none\" stroke=\"#346b62\" stroke-width=\"4\"/><path d=\"m205 68 6 6 12-11m-17 25 15 10m0-10-15 10\" stroke=\"#946031\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a two-column anonymous tally for pencil colours.",
+          "ps": "د پنسل رنګونو بې نومه جدول جوړ کړئ."
+        },
+        {
+          "en": "Explain a difference between zero and blank.",
+          "ps": "د صفر او تش ځای فرق ولیکئ."
+        },
+        {
+          "en": "Test the lower boundary with three inputs.",
+          "ps": "لاندې حد په درې بېلګو وازمویئ."
+        },
+        {
+          "en": "Test the upper boundary with three inputs.",
+          "ps": "لوړ حد په درې بېلګو وازمویئ."
+        },
+        {
+          "en": "Record a suspect count and write how to check it.",
+          "ps": "شکمن شمېر او د کتلو لاره ولیکئ."
+        },
+        {
+          "en": "Write a conclusion from a table with one missing category.",
+          "ps": "له یوه تش ډول سره پایله ولیکئ."
+        },
+        {
+          "en": "Compare two tables that use different category names.",
+          "ps": "د بېلو نومونو دوه جدولونه پرتله کړئ."
+        }
+      ]
     }
   ]
 }

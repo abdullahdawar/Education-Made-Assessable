@@ -1,4 +1,4 @@
-"""Check a private Grade 4 review build against public source without printing items."""
+"""Check a private grade review build against public source without printing items."""
 import argparse
 from collections import Counter
 import hashlib
@@ -24,8 +24,8 @@ def unique(rows, key):
     return dict(zip(values, rows))
 
 
-def check(bundle, strict):
-    sources = Path(__file__).resolve().parents[1] / "grade-4-v2"
+def check(bundle, strict, grade=4):
+    sources = Path(__file__).resolve().parents[1] / f"grade-{grade}-v2"
     unit_key = lambda u: (u["subject"], u["slug"])
     authored = unique((u for p in sources.glob("*.json") for u in read(p)["units"]), unit_key)
     units = unique(read(bundle / "import.json")["units"], unit_key)
@@ -98,5 +98,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle", type=Path)
     parser.add_argument("--require-all-papers", action="store_true")
+    parser.add_argument("--grade", type=int, choices=range(2, 7), default=4)
     args = parser.parse_args()
-    check(args.bundle, args.require_all_papers)
+    check(args.bundle, args.require_all_papers, args.grade)

@@ -348,6 +348,355 @@
           "ps": "یوه د روایت خبره او یوه اوسنۍ بېلګه جلا ولیکئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "islamiyat",
+      "position": 2,
+      "slug": "patience-and-gentle-speech",
+      "state": "published",
+      "label": {
+        "en": "Patience and Gentle Speech",
+        "ps": "صبر او نرمې خبرې"
+      },
+      "description": {
+        "en": "Use respectful language when someone makes a mistake.",
+        "ps": "د چا د غلطۍ پر وخت په ادب خبرې وکړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V Islamiyat · character",
+          "label": {
+            "en": "Use respectful language when someone makes a mistake.",
+            "ps": "د چا د غلطۍ پر وخت په ادب خبرې وکړئ."
+          }
+        },
+        {
+          "reference": "EMA Grade V Islamiyat · Seerah reflection",
+          "label": {
+            "en": "Connect Anas’s reported experience with an example of patience.",
+            "ps": "د حضرت انس روایت د صبر له بېلګې سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "report-of-anas",
+          "label": {
+            "en": "Learn from Anas’s report",
+            "ps": "د حضرت انس له روایت څخه زده کړه"
+          },
+          "body": {
+            "en": "Anas ibn Malik described the patience with which the Prophet treated him during his years of service. He remembered being spared impatient words and blame. This lesson paraphrases Sahih al-Bukhari 6038. Explain how an example differs from a command. In class, list two questions that would help someone correct a mistake without making fun of them.",
+            "ps": "حضرت انس بن مالک بیان کړي چې د خدمت په کلونو کې رسول الله ورسره په صبر چلند کاوه. د بې صبرۍ خبره او ملامتي یې ترې نه وه اورېدلې. دا د صحیح بخاري د روایت تشریح ده. په ټولګي کې داسې دوې پوښتنې ولیکئ چې د چا په غلطۍ خندا ونه کړي او په سمولو کې ورسره مرسته وکړي."
+          }
+        },
+        {
+          "id": "respond-with-care",
+          "label": {
+            "en": "Correct a mistake kindly",
+            "ps": "غلطۍ په نرمۍ سمې کړئ"
+          },
+          "body": {
+            "en": "A friend spills the water used for a classroom plant. Try: Let us bring a cloth and refill the cup. It names a next step without calling the person careless. If something could hurt someone, ask an adult for help. Kindness allows a clear safe boundary. Rewrite a harsh response to a broken pencil and compare both versions with a partner.",
+            "ps": "له ملګري د بوټي اوبه تویې شوې. ووایئ چې راځه ټوکر راوړو او ګیلاس بیا ډک کړو. دا بل کار ښيي او ملګري ته بد نوم نه ورکوي. که د زیان خطر وي، له مشر نه مرسته وغواړئ. نرمې خبرې یو خوندي حد هم ښودلی شي. د مات پنسل په اړه تنده خبره په نرمه بدله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "patience-and-gentle-speech-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Patience and Gentle Speech",
+            "ps": "صبر او نرمې خبرې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who reported the example of patience?",
+                "ps": "د صبر بېلګه چا بیان کړه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Anas ibn Malik",
+                    "ps": "حضرت انس بن مالک"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The class monitor",
+                    "ps": "د ټولګي مشر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The gardener",
+                    "ps": "باغوان"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Read the first lesson.",
+                "ps": "لومړی درس وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which quality does it illustrate?",
+                "ps": "کوم صفت ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Boasting",
+                    "ps": "ځان ستاینه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mocking",
+                    "ps": "ملنډې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Patience",
+                    "ps": "صبر"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Consider the response to an error.",
+                "ps": "غلطۍ ته ځواب وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which response offers a next step?",
+                "ps": "کوم ځواب راتلونکی کار ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone should laugh",
+                    "ps": "ټول دې وخاندي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Let us fetch a cloth",
+                    "ps": "راځه ټوکر راوړو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "You ruin everything",
+                    "ps": "ته هر څه خرابوې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Choose a helpful action.",
+                "ps": "د مرستې کار وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should you do about a dangerous spill?",
+                "ps": "که تویې اوبه خطر لري څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Warn others and tell an adult",
+                    "ps": "نور خبر کړئ او مشر ته ووایئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ignore it",
+                    "ps": "پام مه ورته کوئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Laugh at the person",
+                    "ps": "پر کس وخاندئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep people safe first.",
+                "ps": "لومړی خلک خوندي کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which reply describes the problem clearly?",
+                "ps": "کوم ځواب ستونزه روښانوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "You are always clumsy",
+                    "ps": "ته تل بې پامه یې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nobody cares",
+                    "ps": "د هېچا پام نشته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The floor is wet and slippery",
+                    "ps": "ځمکه لنده او ښویېدونکې ده"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Describe the floor, not the person.",
+                "ps": "د کس پر ځای ځمکه بیان کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is the source used in the lesson?",
+                "ps": "په درس کې کومه سرچینه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A class survey",
+                    "ps": "د ټولګي پوښتنلیک"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A report in Sahih al-Bukhari",
+                    "ps": "په صحیح بخاري کې روایت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A school map",
+                    "ps": "د ښوونځي نقشه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look beside the paraphrase.",
+                "ps": "د تشریح ترڅنګ وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which pair can go together?",
+                "ps": "کوم دوه کارونه یو ځای کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Kind words and a firm safety rule",
+                    "ps": "نرمې خبرې او د خوندیتوب ټینګه قاعده"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mockery and respect",
+                    "ps": "ملنډې او ادب"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Silence and reporting at the same time",
+                    "ps": "چپتیا او یو وخت خبر ورکول"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about warning a friend kindly.",
+                "ps": "ملګری په نرمۍ خبر کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Patience and Gentle Speech",
+          "ps": "صبر او نرمې خبرې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M48 37h130v42h-30l-22 17V79H48zm162 15h102v40h-51l-15 17V92h-36z\" fill=\"none\" stroke=\"#356353\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write two respectful ways to ask what happened.",
+          "ps": "د پېښې د پوښتلو دوې نرمې لارې ولیکئ."
+        },
+        {
+          "en": "Describe a helpful response to a dropped book.",
+          "ps": "د لوېدلي کتاب لپاره د مرستې ځواب ولیکئ."
+        },
+        {
+          "en": "Make a two-column chart of harsh and kind statements.",
+          "ps": "تندې او نرمې خبرې په دوو ستنو کې ولیکئ."
+        },
+        {
+          "en": "Explain one lesson from Anas’s report.",
+          "ps": "د حضرت انس له روایته یو درس بیان کړئ."
+        },
+        {
+          "en": "Write a safety warning without blaming anyone.",
+          "ps": "له ملامتۍ پرته د خوندیتوب خبره ولیکئ."
+        },
+        {
+          "en": "Role-play a disagreement about classroom supplies.",
+          "ps": "د ټولګي د سامان په اړه بېل نظرونه په خبرو وښیئ."
+        },
+        {
+          "en": "Write a reflection about changing your tone.",
+          "ps": "د خپلې لهجې د بدلولو په اړه ولیکئ."
+        }
+      ]
     }
   ]
 }

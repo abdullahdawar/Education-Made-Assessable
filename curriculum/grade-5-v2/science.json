@@ -708,6 +708,355 @@
           "ps": "ووایئ صفا اوبه ولې نه ثابتوي چې حل شوی توکی پکې نشته."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "position": 3,
+      "slug": "digestive-journey",
+      "state": "published",
+      "label": {
+        "en": "A Journey through Digestion",
+        "ps": "د خوړو د هضم سفر"
+      },
+      "description": {
+        "en": "Describe digestive organs and recognise similarities in many vertebrates.",
+        "ps": "د هضم غړي او په ډېرو ملا لرونکو ژوو کې ورته والی بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bs.04",
+          "label": {
+            "en": "Describe digestive organs and recognise similarities in many vertebrates.",
+            "ps": "د هضم غړي او په ډېرو ملا لرونکو ژوو کې ورته والی بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.08",
+          "label": {
+            "en": "Record observations in appropriate diagrams and tables.",
+            "ps": "کتنې په مناسبو شکلونو او جدولونو کې ولیکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "follow-food",
+          "label": {
+            "en": "Follow the path of food",
+            "ps": "د خوړو لاره تعقیب کړئ"
+          },
+          "body": {
+            "en": "Teeth break food into smaller pieces in the mouth, and saliva starts breaking down some food. Muscles in the oesophagus move it to the stomach. The stomach mixes food with digestive juices. Most nutrients pass into the blood from the small intestine. The large intestine absorbs more water. Remaining waste leaves through the anus. Use arrows to show food movement and a separate arrow to show nutrients entering the blood. The longest part is the small intestine despite its name: small refers to its width.",
+            "ps": "غاښونه په خوله کې خواړه واړه کوي، لاړې د ځینو خوړو ماتول پیلوي. د مرۍ عضلې خواړه معدې ته وړي. معده خواړه له هضمي اوبو سره ګډوي. ډېری غذایي مواد له وړې کولمې وینې ته ځي. غټه کولمه نورې اوبه اخلي. پاتې کثافات له مقعده وځي. د خوړو او غذایي موادو لپاره بېلې غشي رسم کړئ. وړه کولمه نرۍ ده خو اوږده ده."
+          }
+        },
+        {
+          "id": "models-and-evidence",
+          "label": {
+            "en": "Model movement and check its limits",
+            "ps": "د خوځېدو نمونه او د هغې حدود"
+          },
+          "body": {
+            "en": "Make a paper food ball and slide it through a wide paper tube. Label the tube oesophagus. In your model table record what happens when you tilt the tube and when you press gently behind the ball. Tilting shows movement but real muscles push food even when we are not standing. Compare a human and a dog digestive diagram from teacher-provided references. Record two shared organs and one visible difference in shape or proportion. Many vertebrates share the broad plan, but their systems are not identical.",
+            "ps": "د کاغذ وړوکی توپ د خوراک په شان په پلن کاغذي نل کې تېر کړئ. نل ته مری ولیکئ. په جدول کې ولیکئ چې نل کوږ کړئ یا له توپه شا ته لږ زور ورکړئ څه کېږي. په بدن کې د مرۍ عضلې خواړه وړي، که ولاړ هم نه یو. د استاد له ورکړل شوو شکلونو د انسان او سپي هضم پرتله کړئ. دوه ګډ غړي او د شکل یا اندازې یو فرق ولیکئ. ډېر ملا لرونکي ژوي ورته غړي لري خو یو شان نه دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "digestive-journey-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "A Journey through Digestion",
+            "ps": "د خوړو د هضم سفر"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where is food chewed?",
+                "ps": "خواړه چېرته ژوول کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mouth",
+                    "ps": "خوله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Stomach",
+                    "ps": "معده"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Large intestine",
+                    "ps": "غټه کولمه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of teeth.",
+                "ps": "غاښونه در په یاد کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What moves food down the oesophagus?",
+                "ps": "خواړه په مرۍ کې څه وړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Light from the mouth",
+                    "ps": "د خولې رڼا"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The heart alone",
+                    "ps": "یوازې زړه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Muscle movement",
+                    "ps": "د عضلو خوځېدل"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "The tube can squeeze behind food.",
+                "ps": "مری د خوړو له شا تنګېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which organ mixes food with juices?",
+                "ps": "کوم غړی خواړه له هضمي اوبو سره ګډوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Skin",
+                    "ps": "پوستکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Stomach",
+                    "ps": "معده"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Teeth",
+                    "ps": "غاښونه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look after the oesophagus.",
+                "ps": "له مرۍ وروسته وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Where do most nutrients enter the blood?",
+                "ps": "ډېری غذایي مواد له کومه وینې ته ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Small intestine",
+                    "ps": "وړه کولمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mouth",
+                    "ps": "خوله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Anus",
+                    "ps": "مقعد"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Distinguish mixing from absorption.",
+                "ps": "ګډول او جذب بېل دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which organ absorbs more water from what remains?",
+                "ps": "کوم غړی له پاتې موادو نورې اوبه اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Oesophagus",
+                    "ps": "مری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mouth",
+                    "ps": "خوله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Large intestine",
+                    "ps": "غټه کولمه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about the later stages.",
+                "ps": "وروستیو پړاوونو ته وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What does tilting a paper tube fail to show?",
+                "ps": "کاغذي نل کږول څه نه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The tube's shape",
+                    "ps": "د نل شکل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Real muscle action",
+                    "ps": "د اصلي عضلو کار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "That a ball can move",
+                    "ps": "د توپ خوځېدل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "A model has limits.",
+                "ps": "نمونه محدودیت لري."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why compare two vertebrate diagrams?",
+                "ps": "د دوو ملا لرونکو ژوو شکلونه ولې پرتله کوو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To find similarities and differences",
+                    "ps": "ورته والی او فرق ومومو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To prove all animals are identical",
+                    "ps": "ثابته کړو چې ټول یو شان دي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To count teeth only",
+                    "ps": "یوازې غاښونه وشمېرو"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look beyond one animal.",
+                "ps": "له یوه ژوي زیات وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "A Journey through Digestion",
+          "ps": "د خوړو د هضم سفر"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M92 27h47q28 0 28 25v12q20-21 45-10 24 10 11 31l-14 13h-46q-13 0-13 12\" fill=\"none\" stroke=\"#346b62\" stroke-width=\"9\"/><path d=\"M164 102h43l-10 8m10-8-10-8\" stroke=\"#9a562f\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Use arrows to show food movement from mouth to anus.",
+          "ps": "د خولې نه تر مقعده د خوړو لاره په غشو وښیئ."
+        },
+        {
+          "en": "Explain why the small intestine is named small.",
+          "ps": "د وړې کولمې نوم ولې وړې دی؟"
+        },
+        {
+          "en": "Draw two different arrows for food and absorbed nutrients.",
+          "ps": "د خوړو او جذب شوو موادو لپاره بېل غشي رسم کړئ."
+        },
+        {
+          "en": "Make a table for two paper-tube trials.",
+          "ps": "د دوو کاغذي نل ازموینو جدول جوړ کړئ."
+        },
+        {
+          "en": "Compare one labelled organ from two teacher-provided pictures.",
+          "ps": "د استاد په دوو شکلونو کې یو غړی پرتله کړئ."
+        },
+        {
+          "en": "Correct the claim that all nutrients enter the blood in the stomach.",
+          "ps": "دا خبره سمه کړئ چې ټول غذایي مواد په معده کې وینې ته ځي."
+        },
+        {
+          "en": "Explain how a safer paper model can represent a real organ.",
+          "ps": "وښیئ چې خوندي کاغذي نمونه رښتینی غړی څنګه ښيي."
+        }
+      ]
     }
   ]
 }
