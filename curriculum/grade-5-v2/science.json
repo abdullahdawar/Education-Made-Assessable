@@ -1057,6 +1057,2722 @@
           "ps": "وښیئ چې خوندي کاغذي نمونه رښتینی غړی څنګه ښيي."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "flowers-and-seeds",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Flowers, fruits and seeds",
+        "ps": "ګلونه، مېوې او تخمونه"
+      },
+      "description": {
+        "en": "Flowers, fruits and seeds",
+        "ps": "ګلونه، مېوې او تخمونه"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bs.01",
+          "label": {
+            "en": "Recognise flowering and non-flowering plants.",
+            "ps": "ګل لرونکي او بې ګله بوټي وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bs.02",
+          "label": {
+            "en": "Label the parts of a flower.",
+            "ps": "د ګل برخې ونوموئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bs.03",
+          "label": {
+            "en": "Explain functions of selected flower parts.",
+            "ps": "د ګل د برخو کارونه تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bp.02",
+          "label": {
+            "en": "Sequence a flowering plant life cycle.",
+            "ps": "د ګل لرونکي بوټي د ژوند پړاوونه ترتیب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bp.03",
+          "label": {
+            "en": "Connect pollination, seed production and dispersal.",
+            "ps": "ګرده لېږد، تخم جوړېدل او خپرېدل سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bp.04",
+          "label": {
+            "en": "Describe germination and the conditions seeds generally need.",
+            "ps": "ټوکېدل او اړین شرایط تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Be.02",
+          "label": {
+            "en": "Relate flower and seed features to reproduction.",
+            "ps": "د ګل او تخم ځانګړنې له تکثر سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSm.02",
+          "label": {
+            "en": "Use a labelled diagram to explain a process.",
+            "ps": "په نښه شوي رسم بهیر بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSp.04",
+          "label": {
+            "en": "Identify independent, dependent and control variables.",
+            "ps": "بدلېدونکی، اندازه کېدونکی او ثابت عامل وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "flower-model",
+          "label": {
+            "en": "What a flower does",
+            "ps": "د ګل کار"
+          },
+          "body": {
+            "en": "A fern has no flowers. In a flowering plant, sepals protect the bud. Petals may attract insects. The filament supports the anther, which makes pollen. Together they form a stamen. The carpel contains the stigma, style and ovary. The stigma receives pollen, and an ovary contains ovules that can develop into seeds after fertilisation. Trace the path of pollen from an anther to a stigma. The pollen transfer is pollination.",
+            "ps": "سرخس ګل نه لري. د ګل لرونکي بوټي کاسپاڼې غوټۍ ساتي. ګلپاڼې حشرات راجلبولای شي. نری تار ګرده‌دان نیسي چې ګرده جوړوي. دواړه نرینه غړی جوړوي. ښځینه غړی د ګردې اخیستونکی سر، نل او تخمدان لري. تخمدان تخمکونه لري چې تر القاح وروسته تخمونه جوړولای شي. له ګرده‌دان څخه تر اخیستونکي سر پورې د ګردې لاره رسم کړئ. دا لېږد ګرده افشاني ده."
+          }
+        },
+        {
+          "id": "seed-cycle",
+          "label": {
+            "en": "Dispersal and germination",
+            "ps": "خپرېدل او ټوکېدل"
+          },
+          "body": {
+            "en": "A cycle can run seed, germination, growth, flowering, pollination, fruits and new seeds, then dispersal. An ovary can develop into fruit. A dandelion has a feathery structure that travels in wind. A burr hooks onto fur. Compare equal numbers of the same seeds on damp and dry paper at the same room temperature. Count sprouted seeds over several days. Use a teacher-approved seed, no tasting, and discard mouldy materials with an adult. Water and a suitable temperature are generally needed. Identify what changes, what is counted and what is kept the same.",
+            "ps": "پړاوونه تخم، ټوکېدل، وده، ګل، ګرده افشاني، مېوه او نوي تخمونه او خپرېدل دي. تخمدان مېوه جوړولای شي. سپک بڼک‌لرونکي تخمونه په باد ځي. چنګک لرونکی تخم له وېښتانو سره نښلي. د یوه ډول مساوي تخمونه پر لوند او وچ کاغذ په یوه تودوخه کې پرتله کړئ. څو ورځې ټوکېدلي تخمونه وشمېرئ. د استاد ټاکلي تخمونه مه څکئ. کپک وهلي مواد له مشر سره لرې کړئ. اوبه او مناسبه تودوخه عموماً ضروري دي. بدل، اندازه او ثابت عاملونه وټاکئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Compare labelled drawings of a fern and pea plant.",
+          "ps": "د سرخس او مټر نښه شوي انځورونه پرتله کړئ."
+        },
+        {
+          "en": "Sketch one stamen and label both parts.",
+          "ps": "یو نرینه غړی رسم او دواړه برخې ونوموئ."
+        },
+        {
+          "en": "Mark the receiving surface and draw a pollen arrow to it.",
+          "ps": "اخیستونکی سر وښیئ او د ګردې غشی ورواړوئ."
+        },
+        {
+          "en": "Draw a before-and-after plant diagram showing the fruit-forming part.",
+          "ps": "مخکې او وروسته رسم کې د مېوې جوړوونکې برخه وښیئ."
+        },
+        {
+          "en": "Compare a burr and a feathery seed in two columns.",
+          "ps": "چنګک او بڼک لرونکي تخمونه په دوو ستنو کې پرتله کړئ."
+        },
+        {
+          "en": "Plan a fair damp-paper comparison and state one constant.",
+          "ps": "د لوند کاغذ عادلانه ازموینه او یو ثابت عامل ولیکئ."
+        },
+        {
+          "en": "Make a labelled life-cycle wheel with arrows and six stages.",
+          "ps": "د شپږو پړاوونو او غشو ژوند کړۍ رسم کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which plant produces no flowers?",
+                "ps": "کوم بوټی ګل نه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Fern",
+                    "ps": "سرخس"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Pea",
+                    "ps": "مټر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Rose",
+                    "ps": "ګلاب"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What supports the anther?",
+                "ps": "ګرده‌دان څه نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Sepal",
+                    "ps": "کاسپاڼه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Fruit",
+                    "ps": "مېوه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Filament",
+                    "ps": "نری تار"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What receives pollen?",
+                "ps": "ګرده کوم ځای اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Seed coat",
+                    "ps": "د تخم پوستکی"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Stigma",
+                    "ps": "د ګردې اخیستونکی سر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Root",
+                    "ps": "ریښه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can develop into fruit?",
+                "ps": "څه مېوه جوړولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Ovary",
+                    "ps": "تخمدان"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Petal",
+                    "ps": "ګلپاڼه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Filament",
+                    "ps": "نری تار"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What moves feathery seeds?",
+                "ps": "سپک بڼک‌لرونکي تخمونه څه وړي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "A magnet",
+                    "ps": "مقناطیس"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "A closed box",
+                    "ps": "تړلی بکس"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Wind",
+                    "ps": "باد"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which factor differs in the paper test?",
+                "ps": "د کاغذ په ازموینه کې کوم عامل بدل دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Room temperature",
+                    "ps": "د کوټې تودوخه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Seed kind",
+                    "ps": "د تخم ډول"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which event begins growth from a seed?",
+                "ps": "له تخمه وده کوم پړاو پیلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Germination",
+                    "ps": "ټوکېدل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Seed dispersal",
+                    "ps": "د تخم خپرېدل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Pollination",
+                    "ps": "ګرده افشاني"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Flowers, fruits and seeds",
+          "ps": "ګلونه، مېوې او تخمونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M178 57v56m-40-45Q147 41 178 57q30-16 40 11\" fill=\"none\" stroke=\"#417e52\" stroke-width=\"5\"/><circle cx=\"178\" cy=\"43\" r=\"21\" fill=\"#e1a044\"/><path d=\"M163 46Q158 14 138 35M190 46Q198 14 217 34\" fill=\"none\" stroke=\"#875969\" stroke-width=\"8\"/><path d=\"M85 45h47m-9-7 9 7-9 7m107 0h44m-8-7 8 7-8 7\" fill=\"none\" stroke=\"#387685\" stroke-width=\"3\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "adaptations-and-diet",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Habitats, adaptations and balanced diets",
+        "ps": "استوګنځي، سازګاري او متوازن خواړه"
+      },
+      "description": {
+        "en": "Habitats, adaptations and balanced diets",
+        "ps": "استوګنځي، سازګاري او متوازن خواړه"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Bp.01",
+          "label": {
+            "en": "Explain adequate, balanced diets.",
+            "ps": "کافي او متوازن خواړه تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Be.01",
+          "label": {
+            "en": "Relate features to hot, cold, wet or dry habitats.",
+            "ps": "ځانګړنې له ګرمو، سړو، لندو او وچو سیمو سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Be.03",
+          "label": {
+            "en": "Explain how adaptations help predators and prey survive.",
+            "ps": "د ښکار کوونکو او ښکار شویو ژوو سازګاري بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.01",
+          "label": {
+            "en": "Classify organisms using observed features.",
+            "ps": "ژوندي موجودات د لیدلو وړ نښو له مخې ډلبندي کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.02",
+          "label": {
+            "en": "Complete a key using observable differences.",
+            "ps": "د لیدلو وړ توپیرونو له مخې د پېژندنې کیلي بشپړه کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "habitat-features",
+          "label": {
+            "en": "Match a feature to its job",
+            "ps": "ځانګړنه له خپل کار سره وتړئ"
+          },
+          "body": {
+            "en": "A cactus stores water and has a waxy outer surface that helps limit water loss in dry places. Thick fur traps air and reduces heat loss in cold places. Floating water-lily leaves have broad surfaces exposed to light. A jackrabbit's large ears can help lose excess heat in a hot environment. Explain the job of each feature. Classify pictures with a two-way key: first ask whether the visible leaf floats, then whether the plant has a thick fleshy stem.",
+            "ps": "کاکتوس اوبه ساتي او مومي پوښ یې په وچو ځایونو کې د اوبو ضایع کموي. غلیظ وېښتان هوا نیسي او د بدن تودوخه ساتي. د اوبو د ګل پلنې پاڼې پر اوبو رڼا اخلي. د صحرايي سوی لوی غوږونه د اضافي تودوخې په ایستلو کې مرسته کوي. د هرې نښې کار ووایئ. انځورونه لومړی د لامبو وهونکې پاڼې او بیا د پنډ ډډ له مخې ووېشئ."
+          }
+        },
+        {
+          "id": "predator-prey-diet",
+          "label": {
+            "en": "Find or avoid being found",
+            "ps": "پیدا کول یا ځان پټول"
+          },
+          "body": {
+            "en": "An owl's sharp vision and hearing help locate prey. A prey animal's camouflage can reduce detection. An adequate diet gives enough food, while a balanced diet gives an appropriate mix of nutrients. For example, a meal of lentils, rice, vegetables and water offers variety. Animals have different dietary needs. Compare a diet from two species using teacher-approved sources and record which evidence supports your claim.",
+            "ps": "د کونګ تېزه لیدنه او اورېدنه د ښکار په موندلو کې مرسته کوي. د ښکار پټ رنګ یې موندل ستونزمنوي. کافي خواړه اړتیا پوره کوي او متوازن خواړه د غذایي موادو مناسب ډولونه لري. دال، وریجې، سابه او اوبه یو رنګارنګ خوراک دی. د ژوو خوراکي اړتیاوې توپیر لري. د استاد د سرچینو په مرسته د دوو ژوو خوراک پرتله او دلیل ثبت کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw and label a feature of a desert plant.",
+          "ps": "د وچې سیمې د بوټي نښه رسم کړئ."
+        },
+        {
+          "en": "Compare cold and hot animal features in a table.",
+          "ps": "د سړې او ګرمې سیمې د ژوو نښې په جدول کې پرتله کړئ."
+        },
+        {
+          "en": "Make two sketches showing obvious and concealed prey.",
+          "ps": "ښکاره او پټ ښکار په دوو انځورونو کې رسم کړئ."
+        },
+        {
+          "en": "Label two parts an owl uses when hunting.",
+          "ps": "د کونګ د ښکار دوه برخې ونوموئ."
+        },
+        {
+          "en": "Design a varied meal with familiar foods.",
+          "ps": "له اشنا خوړو یو متنوع خوراک جوړ کړئ."
+        },
+        {
+          "en": "Make a key with two observable questions.",
+          "ps": "په دوو لیدلو وړ پوښتنو کیلي جوړه کړئ."
+        },
+        {
+          "en": "Draw a floating leaf and mark its lit side.",
+          "ps": "پر اوبو پاڼه رسم او رڼا لرونکی اړخ وښیئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What reduces water loss on cactus stems?",
+                "ps": "د کاکتوس په ډډ کې څه د اوبو ضایع کموي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Waxy surface",
+                    "ps": "مومي پوښ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Wet feathers",
+                    "ps": "لندې بڼکې"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Wide ears",
+                    "ps": "پلن غوږونه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What traps air next to a cold animal?",
+                "ps": "د سړې سیمې د ژوي بدن ته نږدې څه هوا نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Thin stone",
+                    "ps": "نرۍ ډبره"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Open skin",
+                    "ps": "لوڅ پوستکی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Thick fur",
+                    "ps": "غلیظ وېښتان"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What helps some prey blend with the surroundings?",
+                "ps": "ځینې ښکار له چاپېره سیمې سره څه ورته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "A bell",
+                    "ps": "زنګ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Camouflage",
+                    "ps": "پټ رنګ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Bright torch",
+                    "ps": "روښانه څراغ"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What helps an owl find prey in dim light?",
+                "ps": "په لږه رڼا کې کونګ له څه ګټه اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Sharp senses",
+                    "ps": "تېز حواس"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Cotton legs",
+                    "ps": "پنبه‌يي پښې"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "A long root",
+                    "ps": "اوږده ریښه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is a good sign of balance in a meal?",
+                "ps": "د متوازن خوراک نښه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Only sugar",
+                    "ps": "یوازې بوره"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Only one food every day",
+                    "ps": "هره ورځ یو خوراک"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Suitable variety",
+                    "ps": "مناسب ډولونه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is a valid question in a picture key?",
+                "ps": "د انځور په کیلي کې کومه پوښتنه سمه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Is it my favourite?",
+                    "ps": "زما خوښ دی؟"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Does the leaf float?",
+                    "ps": "ایا پاڼه پر اوبو ده؟"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Does the plant think?",
+                    "ps": "بوټی فکر کوي؟"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What can help a water lily receive light?",
+                "ps": "د اوبو ګل رڼا څنګه ترلاسه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Broad floating leaf",
+                    "ps": "پلنه لامبو وهونکې پاڼه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Deep buried leaf",
+                    "ps": "تر خاورو لاندې پاڼه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Opaque lid",
+                    "ps": "توره سرپوښ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Habitats, adaptations and balanced diets",
+          "ps": "استوګنځي، سازګاري او متوازن خواړه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M64 103V25m0 48q-24 1-25-28m25 43q24 0 25-26\" stroke=\"#4b9262\" stroke-width=\"12\" fill=\"none\"/><path d=\"M133 99q20-42 53-10l27 13z\" fill=\"#97c690\"/><path d=\"M247 81q42-61 87 0Z\" fill=\"#96785e\"/><circle cx=\"279\" cy=\"62\" r=\"9\" fill=\"#efe3c8\"/><circle cx=\"308\" cy=\"62\" r=\"9\" fill=\"#efe3c8\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "forces-in-balance",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Forces in balance and motion",
+        "ps": "د قوې توازن او حرکت"
+      },
+      "description": {
+        "en": "Forces in balance and motion",
+        "ps": "د قوې توازن او حرکت"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pf.01",
+          "label": {
+            "en": "Identify gravity, normal force, applied force, friction, drag and upthrust.",
+            "ps": "جاذبه، عمودي قوه، لګېدلې قوه، رګښته، مقاومت او پورته ټېل وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pf.02",
+          "label": {
+            "en": "Recognise multiple forces on stationary objects.",
+            "ps": "پر ولاړ شي څو قوې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pf.03",
+          "label": {
+            "en": "Use arrows to show named force directions.",
+            "ps": "د قوې لوري په غشو وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.03",
+          "label": {
+            "en": "Choose and use measurement equipment.",
+            "ps": "د اندازې مناسب وسایل وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.04",
+          "label": {
+            "en": "Decide when measurements need repeating.",
+            "ps": "د اندازو د تکرار وخت وټاکئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.05",
+          "label": {
+            "en": "Measure with appropriate precision.",
+            "ps": "په مناسب دقت اندازه واخلئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "arrows",
+          "label": {
+            "en": "Draw forces on a still object",
+            "ps": "پر ولاړ شي قوې رسم کړئ"
+          },
+          "body": {
+            "en": "A book on a level table has gravity down and a normal force up. These forces balance when the book stays still. Arrows start at the object and point in the direction of each force. A push is applied force. Friction acts against sliding between touching surfaces. Air resistance and water resistance act against motion through air or water. Upthrust is an upward force from a fluid. Draw gravity and upthrust on a floating ball, then add water resistance for a ball moving forward.",
+            "ps": "پر هوار مېز کتاب ته جاذبه ښکته او د مېز عمودي قوه پورته ده. کتاب چې ولاړ وي قوې برابرې دي. غشي له شي څخه د قوې لور ته رسم کړئ. ټېل لګېدلې قوه ده. رګښته د تماس په سطحه د ښویېدو خلاف کار کوي. د هوا او اوبو مقاومت د حرکت مخالف دی. مایع یا ګاز پورته ټېل ورکوي. پر لامبو وهونکي توپ ښکته جاذبه او پورته ټېل رسم کړئ او د روان توپ لپاره د اوبو مقاومت ور زیات کړئ."
+          }
+        },
+        {
+          "id": "compare-friction",
+          "label": {
+            "en": "Measure travel distance",
+            "ps": "د تګ واټن اندازه کړئ"
+          },
+          "body": {
+            "en": "Release the same toy car from the same point on a low ramp. Compare travel on smooth card and plain cloth on the floor. Mark the start, read a metre ruler at eye level and record in centimetres. Keep the ramp, car and release point fixed. If readings differ, repeat on each surface. Three distances of 42, 43 and 22 centimetres merit checking the last trial before judging a pattern. Clear the floor so no one trips.",
+            "ps": "هماغه موټر له هماغه ځایه پر ټیټه ځوړنده تخته خوشې کړئ. پر نرم کارت او ساده ټوکر واټن پرتله کړئ. پیل نښه کړئ، متر د سترګو په کچه ولولئ او په سانتي متر ثبت کړئ. تخته، موټر او پیل ثابت وساتئ. که اندازې بېلې وي پر هره سطحه یې تکرار کړئ. ۴۲، ۴۳ او ۲۲ سانتي متره وي نو تر پایلې مخکې وروستی ځل وګورئ. ځمکه تشه کړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw the lower arrow on a book diagram.",
+          "ps": "د کتاب ښکته غشی رسم کړئ."
+        },
+        {
+          "en": "Draw the paired arrows for a still book.",
+          "ps": "د ولاړ کتاب دواړه غشي رسم کړئ."
+        },
+        {
+          "en": "Predict how a shoe moves on two dry surfaces.",
+          "ps": "پر دوو وچو سطحو د بوټ حرکت اټکل کړئ."
+        },
+        {
+          "en": "Compare the drag on a flat hand and a sideways hand in water, using a drawing.",
+          "ps": "په انځور کې د هوار او اړخ ته لاس د اوبو مقاومت پرتله کړئ."
+        },
+        {
+          "en": "Sketch a floating toy and label its two vertical forces.",
+          "ps": "لامبو وهونکی لوبتکی او دواړه عمودي قوې رسم کړئ."
+        },
+        {
+          "en": "Lay out a ruler from a marked start and sketch the reading.",
+          "ps": "له نښه شوي پیل څخه خطکش کېږدئ او لوستل یې رسم کړئ."
+        },
+        {
+          "en": "Write a decision for results 32, 33 and 13 cm.",
+          "ps": "د ۳۲، ۳۳ او ۱۳ سانتي متره پایلو لپاره پرېکړه ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which force pulls a book downward?",
+                "ps": "کتاب ښکته کومه قوه راکاږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Gravity",
+                    "ps": "جاذبه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Friction",
+                    "ps": "رګښته"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Upthrust",
+                    "ps": "پورته ټېل"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What pushes a book up from the table?",
+                "ps": "مېز کتاب په کومه قوه پورته ټېل وهي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Water resistance",
+                    "ps": "د اوبو مقاومت"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Air drag",
+                    "ps": "د هوا مقاومت"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Normal force",
+                    "ps": "عمودي قوه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which force opposes rubbing surfaces?",
+                "ps": "د سولو مخالفه قوه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Upthrust",
+                    "ps": "پورته ټېل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Friction",
+                    "ps": "رګښته"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Gravity",
+                    "ps": "جاذبه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What slows a moving swimmer?",
+                "ps": "لامبو وهونکی څه ورو کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Water resistance",
+                    "ps": "د اوبو مقاومت"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Table support",
+                    "ps": "د مېز ملاتړ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Air resistance only",
+                    "ps": "یوازې د هوا مقاومت"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which force acts upward on a floating toy?",
+                "ps": "پر لامبو وهونکي لوبتکي کومه قوه پورته ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Gravity",
+                    "ps": "جاذبه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Friction",
+                    "ps": "رګښته"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Upthrust",
+                    "ps": "پورته ټېل"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can measure the length of a toy run?",
+                "ps": "د لوبتکي واټن په څه اندازه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Clock only",
+                    "ps": "یوازې ساعت"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Metre ruler",
+                    "ps": "متري خطکش"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Thermometer",
+                    "ps": "ترمامیتر"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should you do after a very unusual run?",
+                "ps": "له ډېرې نااشنا پایلې وروسته څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Repeat and check",
+                    "ps": "تکرار او بیا کتنه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Hide the result",
+                    "ps": "پایله پټه کړئ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Change all the variables",
+                    "ps": "ټول متغیرونه بدل کړئ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Forces in balance and motion",
+          "ps": "د قوې توازن او حرکت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><rect x=\"70\" y=\"61\" width=\"81\" height=\"34\" fill=\"#c38b55\"/><path d=\"M25 95h300M111 56V23m-8 12 8-12 8 12M111 100v20m-8-8 8 8 8-8M182 67h98m-10-7 10 7-10 7\" stroke=\"#376b5d\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "sound-and-magnets",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Sound and magnetic effects",
+        "ps": "غږ او مقناطیسي اغېزې"
+      },
+      "description": {
+        "en": "Sound and magnetic effects",
+        "ps": "غږ او مقناطیسي اغېزې"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Ps.01",
+          "label": {
+            "en": "Investigate sounds from vibrating objects.",
+            "ps": "د رپېدونکو شیانو غږ وڅېړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Ps.02",
+          "label": {
+            "en": "Distinguish pitch from volume.",
+            "ps": "د غږ لوړوالی له زور سره بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Ps.03",
+          "label": {
+            "en": "Test ways to change pitch or volume.",
+            "ps": "د غږ د لوړوالي او زور د بدلون لارې وازمویئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pe.01",
+          "label": {
+            "en": "Distinguish magnets from magnetic materials.",
+            "ps": "مقناطیس له مقناطیسي توکي بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pe.02",
+          "label": {
+            "en": "Show that magnetic forces can act across a gap.",
+            "ps": "وښیئ چې مقناطیسي قوه په واټن کې کار کوي."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Pe.03",
+          "label": {
+            "en": "Compare the strengths of magnets.",
+            "ps": "د مقناطیسونو قوت پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.06",
+          "label": {
+            "en": "Work safely in practical comparisons.",
+            "ps": "په عملي پرتلو کې خوندي کار وکړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "vibrating-rulers",
+          "label": {
+            "en": "Pitch and volume",
+            "ps": "د غږ لوړوالی او زور"
+          },
+          "body": {
+            "en": "Hold part of a plastic ruler flat on a table and gently pluck the overhang under teacher supervision. The moving ruler vibrates and produces sound. A shorter overhang tends to vibrate faster, giving higher pitch. A stronger pluck at the same length usually gives louder sound. Change only length to investigate pitch and only pluck size to compare volume. Keep ears away and sounds quiet.",
+            "ps": "د استاد په څارنه د پلاستیکي خطکش یوه برخه پر مېز ونیسئ او بهر وتلې برخه په نرمۍ وخوځوئ. رپېدونکی خطکش غږ جوړوي. لنډه بهر برخه ډېری وخت تېزه رپېږي او لوړ غږ جوړوي. په هماغه اوږدوالي قوي خوځول عموماً ډېر زورور غږ جوړوي. د لوړوالي لپاره یوازې اوږدوالی او د زور لپاره یوازې د خوځولو اندازه بدله کړئ. غوږونه لرې او غږ کم وساتئ."
+          }
+        },
+        {
+          "id": "magnetic-distance",
+          "label": {
+            "en": "A force across a gap",
+            "ps": "له تشې هاخوا قوه"
+          },
+          "body": {
+            "en": "A magnet can attract iron or steel objects. A magnetic steel sample is attracted but is not necessarily a magnet itself. Two magnets can attract or repel. Bring each large enclosed classroom magnet near the same steel object and measure the gap at which it first moves. Match orientation and repeat. Keep magnets away from electronic devices and follow teacher instructions. A longer distance in this test is evidence of a stronger effect under these conditions.",
+            "ps": "مقناطیس اوسپنه یا فولاد راکاږلای شي. مقناطیسي فولاد راکاږل کېږي خو په خپله لازماً مقناطیس نه دی. دوه مقناطیسونه یو بل راکاږلای یا ټېل وهلای شي. هر لوی پوښل شوی مقناطیس هماغه فولادي شي ته نږدې او د لومړي خوځښت واټن اندازه کړئ. لوری برابر او ازموینه تکرار کړئ. له برېښنايي وسایلو لرې او د استاد له لارښوونو سره کار وکړئ. اوږد واټن په دې شرایطو کې د قوي اغېز شواهد دي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Draw the ruler in two positions during vibration.",
+          "ps": "رپېدونکی خطکش په دوو حالتونو رسم کړئ."
+        },
+        {
+          "en": "Predict the pitch of three overhang lengths.",
+          "ps": "د درې اوږدوالو غږ اټکل کړئ."
+        },
+        {
+          "en": "Describe a high quiet sound and a low loud sound.",
+          "ps": "لوړ ورو او ټیټ زورور غږ بیان کړئ."
+        },
+        {
+          "en": "Predict attraction of steel, card and wood.",
+          "ps": "د فولادو، کارت او لرګي راکاږل اټکل کړئ."
+        },
+        {
+          "en": "Draw the gap at the first movement.",
+          "ps": "د لومړي خوځښت تش واټن رسم کړئ."
+        },
+        {
+          "en": "Plan a three-trial magnet comparison.",
+          "ps": "د درې ځل مقناطیس پرتله پلان کړئ."
+        },
+        {
+          "en": "Sketch two arrows for magnets pushing apart.",
+          "ps": "د مقابل ټېل لپاره دوه غشي رسم کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the source of the ruler sound?",
+                "ps": "د خطکش غږ له څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Vibration",
+                    "ps": "رپېدل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Colour",
+                    "ps": "رنګ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Mass alone",
+                    "ps": "یوازې کتله"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What usually raises pitch in the ruler test?",
+                "ps": "د خطکش غږ کوم بدلون لوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Longer overhang",
+                    "ps": "اوږده بهر برخه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Softer pluck only",
+                    "ps": "یوازې نرم خوځول"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Shorter overhang",
+                    "ps": "لنډه بهر برخه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What word describes how loud a sound is?",
+                "ps": "د غږ زور په کوم نوم یادیږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Direction",
+                    "ps": "لوری"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Volume",
+                    "ps": "د غږ زور"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Pitch only",
+                    "ps": "یوازې توندوالی"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which material is attracted by a classroom magnet?",
+                "ps": "د ټولګي مقناطیس کوم توکی راکاږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Steel",
+                    "ps": "فولاد"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Paper",
+                    "ps": "کاغذ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Wood",
+                    "ps": "لرګی"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What shows a gap can be crossed by magnetic force?",
+                "ps": "په تشه کې مقناطیسي قوه په څه ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Steel moves only after a push",
+                    "ps": "فولاد یوازې تر ټېل وروسته خوځي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Steel changes colour",
+                    "ps": "فولاد رنګ بدلوي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Steel moves before contact",
+                    "ps": "فولاد له تماس مخکې خوځي"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should be kept fixed when comparing magnets?",
+                "ps": "د مقناطیسونو په پرتله کې څه باید ثابت وي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "The expected answer",
+                    "ps": "تمه شوی ځواب"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "The steel sample",
+                    "ps": "فولادي نمونه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Which magnet is tested",
+                    "ps": "کوم مقناطیس ازمویل کېږي"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is observed when two magnets push apart?",
+                "ps": "د دوو مقناطیسونو د یو بل لرې کولو نوم څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Repulsion",
+                    "ps": "مخالف ټېل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Dissolving",
+                    "ps": "حل کېدل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Absorption",
+                    "ps": "جذبېدل"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Sound and magnetic effects",
+          "ps": "غږ او مقناطیسي اغېزې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M25 65h126m-33 0q8-34 22 0t26 0\" stroke=\"#367689\" stroke-width=\"5\" fill=\"none\"/><path d=\"M226 91V58a22 22 0 0 1 44 0v33m-10 0V58a12 12 0 0 0-24 0v33\" fill=\"#bd6254\" stroke=\"#bd6254\" stroke-width=\"5\"/><rect x=\"299\" y=\"73\" width=\"31\" height=\"15\" fill=\"#737d8a\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "air-water-and-environment",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Air, water and the environment",
+        "ps": "هوا، اوبه او چاپېریال"
+      },
+      "description": {
+        "en": "Air, water and the environment",
+        "ps": "هوا، اوبه او چاپېریال"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cm.02",
+          "label": {
+            "en": "Name and distinguish five example gases at room temperature.",
+            "ps": "د کوټې په تودوخه کې پنځه بېلګه ګازونه ونوموئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cp.01",
+          "label": {
+            "en": "Describe differences in solute and solvent behaviour.",
+            "ps": "د حل کېدونکو موادو او حلوونکو توپیرونه بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5Cp.02",
+          "label": {
+            "en": "Explain selected properties of water.",
+            "ps": "د اوبو ټاکلې ځانګړنې تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESp.01",
+          "label": {
+            "en": "Describe the atmosphere as a mixture of gases.",
+            "ps": "د ځمکې هوا د ګازونو ګډوله وبولئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESp.02",
+          "label": {
+            "en": "Explain how dissolved substances occur in Earth’s water.",
+            "ps": "د ځمکې په اوبو کې حل شوي مواد تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESp.03",
+          "label": {
+            "en": "Identify human-caused pollution and its harm.",
+            "ps": "د انسان له امله ککړتیا او زیان یې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESc.01",
+          "label": {
+            "en": "Explain evaporation, condensation and precipitation in the water cycle.",
+            "ps": "د اوبو په بهیر کې تبخیر، تکاثف او ورښت تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5SIC.03",
+          "label": {
+            "en": "Use evidence in environmental discussions.",
+            "ps": "د چاپېریال په خبرو کې شواهد وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5SIC.05",
+          "label": {
+            "en": "Compare environmental benefits and costs of technology.",
+            "ps": "د ټکنالوژۍ چاپېریالي ګټې او زیانونه پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "gas-water-properties",
+          "label": {
+            "en": "Invisible materials",
+            "ps": "نه لیدل کېدونکي مواد"
+          },
+          "body": {
+            "en": "The atmosphere is a mixture. Nitrogen makes up most of dry air, oxygen is next, carbon dioxide occurs in small amounts, and water vapour varies. Hydrogen can also be gaseous at room temperature, but is not abundant in ordinary air. At standard air pressure pure water freezes near 0 degrees Celsius and boils near 100. Ice occupies more space than the original liquid water. Water dissolves table salt but not all solids. A solid may dissolve in one liquid and not another. Clear river water can still contain dissolved substances and is not necessarily safe to drink.",
+            "ps": "فضا ګډوله ده. په وچه هوا کې نایتروجن ډېر، بیا اکسیجن او کاربن ډای اکسایډ لږ وي. د اوبو بخار بدلېږي. هایدروجن هم د کوټې په تودوخه کې ګاز دی، خو په عامه هوا کې ډېر نه دی. په عادي فشار کې پاکې اوبه شاوخوا صفر درجې کنګل او سل درجې ایشي. کنګل تر مایع اوبو زیات ځای نیسي. اوبه مالګه حل کوي خو ټول ټینګ مواد نه. جامد په یوه مایع کې حل او په بله کې ښايي حل نه شي. صافې سیند اوبه هم حل شوي مواد لرلای شي او د څښلو لپاره لازماً خوندي نه دي."
+          }
+        },
+        {
+          "id": "cycle-and-pollution",
+          "label": {
+            "en": "Follow water and evidence",
+            "ps": "اوبه او شواهد تعقیب کړئ"
+          },
+          "body": {
+            "en": "Sunlight warms water and some evaporates. Water vapour can cool and condense into droplets. Droplets in clouds can grow and fall as precipitation, such as rain. Roads can carry human-introduced pollutants to streams. A filter can catch litter, but an ordinary screen does not remove dissolved salt. Use a local drain example to compare benefits and costs of fitting and maintaining litter screens. Make a claim about where rubbish goes and provide observational evidence. Avoid touching water or waste.",
+            "ps": "لمر اوبه تودوي او یوه برخه یې بخار کېږي. بخار سوړېدای او په څاڅکو بدلېدای شي. په ورېځ کې څاڅکي لویېږي او د باران په ډول ورېږي. له سړکونو د انسان ککړتیا ویالو ته ځي. جال کثافات نیسي خو عام جال حل شوې مالګه نه بېلوي. د سیمې ویاله وکاروئ او د جال لګولو او ساتلو ګټې او بیه پرتله کړئ. د کثافاتو پر لارې ادعا او د کتنې شواهد ورکړئ. اوبو او کثافاتو ته لاس مه وروړئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Sketch a simple composition diagram for dry air.",
+          "ps": "د وچې هوا یو ساده ترکیبي انځور جوړ کړئ."
+        },
+        {
+          "en": "Draw a safe model of water and ice volume.",
+          "ps": "د اوبو او کنګل د حجم خوندي نمونه رسم کړئ."
+        },
+        {
+          "en": "Compare a clear salt solution and tap water in a drawing.",
+          "ps": "صافي مالګینې او د نل اوبه په انځور کې پرتله کړئ."
+        },
+        {
+          "en": "Label cooling and droplets on a cloud diagram.",
+          "ps": "پر ورېځ کې سوړېدل او څاڅکي ونوموئ."
+        },
+        {
+          "en": "Trace three stages around a water-cycle model.",
+          "ps": "د اوبو درې پړاوونه په نمونه کې وښیئ."
+        },
+        {
+          "en": "List one benefit and one limitation of a litter screen.",
+          "ps": "د کثافاتو د جال یوه ګټه او یو محدودیت ولیکئ."
+        },
+        {
+          "en": "Plan a safe litter observation route with an adult.",
+          "ps": "له مشر سره د کثافاتو د کتنې خوندي لاره پلان کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which gas makes up most dry air?",
+                "ps": "د وچې هوا لویه برخه کوم ګاز دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Nitrogen",
+                    "ps": "نایتروجن"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Carbon dioxide",
+                    "ps": "کاربن ډای اکسایډ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Hydrogen",
+                    "ps": "هایدروجن"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What changes when liquid water freezes?",
+                "ps": "اوبه چې کنګل شي څه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "It always vanishes",
+                    "ps": "تل ورکېږي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "It loses all mass",
+                    "ps": "ټوله کتله له لاسه ورکوي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "It expands",
+                    "ps": "حجم یې زیاتېږي"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Why can clear water contain salt?",
+                "ps": "صافې اوبه ولې مالګه لرلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Salt becomes light",
+                    "ps": "مالګه رڼا کېږي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Salt dissolves",
+                    "ps": "مالګه حل کېږي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Salt is glass",
+                    "ps": "مالګه ښیښه ده"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which process changes vapour into droplets?",
+                "ps": "بخار په کومه پروسه څاڅکي کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Condensation",
+                    "ps": "تکاثف"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Evaporation",
+                    "ps": "تبخیر"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Melting",
+                    "ps": "ویلې کېدل"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What term includes rain leaving clouds?",
+                "ps": "له ورېځو د باران راتلو نوم څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Dissolving",
+                    "ps": "حل کېدل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Boiling",
+                    "ps": "ایشېدل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Precipitation",
+                    "ps": "ورښت"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can an ordinary litter screen remove?",
+                "ps": "عام جال څه لرې کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "All germs",
+                    "ps": "ټول میکروبونه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Solid litter",
+                    "ps": "جامد کثافات"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "All dissolved salt",
+                    "ps": "ټوله حل شوې مالګه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is an appropriate way to document roadside pollution?",
+                "ps": "د سړک د ککړتیا ثبتولو مناسبه لاره کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Observe and record from a safe spot",
+                    "ps": "له خوندي ځایه وګورئ او ثبت کړئ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Taste the water",
+                    "ps": "اوبه وڅکئ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Stand in traffic",
+                    "ps": "په ترافیک کې ودرېږئ"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Air, water and the environment",
+          "ps": "هوا، اوبه او چاپېریال"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M40 95q25-13 55 0t55 0t55 0t55 0t55 0\" stroke=\"#347f9d\" stroke-width=\"6\" fill=\"none\"/><path d=\"M99 85V44m-8 10 8-10 8 10M247 42v41m-8-10 8 10 8-10\" stroke=\"#3c7167\" stroke-width=\"4\" fill=\"none\"/><path d=\"M166 47q-22-18 3-24 7-19 23-11 14-14 27 10 20 14-7 25z\" fill=\"#a5b7c5\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "earth-orbits-and-seasons",
+      "position": 9,
+      "state": "published",
+      "label": {
+        "en": "Earth’s orbit, seasons and satellites",
+        "ps": "د ځمکې مدار، موسمونه او سپوږمکۍ"
+      },
+      "description": {
+        "en": "Earth’s orbit, seasons and satellites",
+        "ps": "د ځمکې مدار، موسمونه او سپوږمکۍ"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESs.01",
+          "label": {
+            "en": "Describe the shape, direction and duration of Earth’s orbit.",
+            "ps": "د ځمکې د مدار شکل، لوری او موده بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESs.02",
+          "label": {
+            "en": "Explain seasons using Earth’s tilt.",
+            "ps": "موسمونه د ځمکې د محور په کوږوالي تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5ESs.03",
+          "label": {
+            "en": "Distinguish satellites and natural moons.",
+            "ps": "سپوږمکۍ او طبیعي سپوږمۍ بېلې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSm.01",
+          "label": {
+            "en": "Identify the useful features and limitations of a model.",
+            "ps": "د نمونې ګټورې برخې او محدودیتونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5SIC.01",
+          "label": {
+            "en": "Use historical observations to explain changes in scientific accounts.",
+            "ps": "په تاریخي کتنو د علمي بیان بدلون تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "orbit-motion",
+          "label": {
+            "en": "One year around the Sun",
+            "ps": "یو کال د لمر چاپېره"
+          },
+          "body": {
+            "en": "Earth's path around the Sun is a slight ellipse, nearly circular. Seen from above Earth's north pole it moves anticlockwise, taking about 365 and one quarter days for one orbit. Rotation is a spin on an axis and takes about one day. The Moon orbits Earth and is its natural satellite. People also build satellites that orbit Earth. Telescopic observations such as moons orbiting Jupiter provided evidence that challenged the idea that everything orbits Earth.",
+            "ps": "د لمر چاپېره د ځمکې لاره لږه بيضوي او نږدې ګرد ده. له شمالي قطبه چې ورته وګورو د ساعت د ستنې خلاف ځي. بشپړ مدار شاوخوا ۳۶۵ او څلورمه ورځ نیسي. پر محور ګرځېدل شاوخوا یوه ورځ نیسي. سپوږمۍ د ځمکې په مدار کې ده او طبیعي سپوږمکۍ ده. انسانان هم سپوږمکۍ جوړوي. د دوربین کتنو لکه د مشتري سپوږمیو وښودله چې ټول اجرام د ځمکې چاپېره نه ګرځي."
+          }
+        },
+        {
+          "id": "tilt",
+          "label": {
+            "en": "Why two hemispheres differ",
+            "ps": "د دوو نیمو کرو توپیر"
+          },
+          "body": {
+            "en": "Earth's tilted axis points in nearly the same direction throughout its orbit. When the Northern Hemisphere tilts towards the Sun, it receives more direct sunlight and longer days and has summer. The south then has winter. Six months later their roles reverse. Use a lamp and ball with teacher supervision. Keep the model axis pointing the same way as the ball moves around the lamp. This model shows sunlight angles, but the drawn orbit can exaggerate shape and distances.",
+            "ps": "د ځمکې کوږ محور په ټول مدار کې نږدې هماغه لور ته وي. شمالي نیمه کره چې لمر ته کږه وي مستقیمه رڼا او اوږده ورځ لري او دوبی وي. په جنوب کې ژمی وي. شپږ میاشتې وروسته برعکس کېږي. د استاد تر څار لاندې څراغ او توپ وکاروئ. محور په هماغه لور وساتئ. نمونه د رڼا زاویه ښيي، خو رسم د مدار کوږوالی او واټن مبالغه کولای شي."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Sketch an orbit with a modest oval shape.",
+          "ps": "لږ بيضوي مدار رسم کړئ."
+        },
+        {
+          "en": "Place two labels for one day and one year on separate drawings.",
+          "ps": "پر جلا رسمونو یوه ورځ او یو کال ولیکئ."
+        },
+        {
+          "en": "Mark Earth’s orbital direction on a north-pole view.",
+          "ps": "د شمالي قطب په لید کې د مدار لوری وښیئ."
+        },
+        {
+          "en": "Draw a tilted north hemisphere in summer.",
+          "ps": "په دوبي کې شمالي نیمه کره رسم کړئ."
+        },
+        {
+          "en": "Compare a named natural and a human-made satellite.",
+          "ps": "طبیعي او انساني سپوږمکۍ پرتله کړئ."
+        },
+        {
+          "en": "Make an orbit diagram with parallel axes in four places.",
+          "ps": "په څلورو ځایونو کې برابر محورونه رسم کړئ."
+        },
+        {
+          "en": "List one telescope observation and the idea it challenged.",
+          "ps": "یوه دوربیني کتنه او ننګول شوی نظر ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the approximate shape of Earth’s orbit?",
+                "ps": "د ځمکې مدار څه ډول دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Slight ellipse",
+                    "ps": "لږ بيضوي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Square",
+                    "ps": "څلورګوټی"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Straight line",
+                    "ps": "نېغه کرښه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "How long is one Earth orbit?",
+                "ps": "د ځمکې یو مدار څومره وخت نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "One day",
+                    "ps": "یوه ورځ"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "One week",
+                    "ps": "یوه اوونۍ"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "About one year",
+                    "ps": "شاوخوا یو کال"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which direction is Earth’s orbit seen from above the north pole?",
+                "ps": "له شمالي قطبه د ځمکې مدار کوم لور ته دی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Alternating daily",
+                    "ps": "هره ورځ بدلېږي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Anticlockwise",
+                    "ps": "د ساعت د ستنې خلاف"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Clockwise",
+                    "ps": "د ساعت په لور"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Why can the north have summer?",
+                "ps": "په شمال کې ولې دوبی کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Tilt towards the Sun",
+                    "ps": "لمر ته کوږوالی"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Earth stops rotating",
+                    "ps": "ځمکه درېږي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Moon hides Sun daily",
+                    "ps": "سپوږمۍ هره ورځ لمر پټوي"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is Earth’s Moon?",
+                "ps": "د ځمکې سپوږمۍ څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Human-made telescope",
+                    "ps": "مصنوعي دوربین"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "A star",
+                    "ps": "ستوری"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Natural satellite",
+                    "ps": "طبیعي سپوږمکۍ"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What stays nearly fixed in the seasons model?",
+                "ps": "د موسمونو په نمونه کې څه نږدې ثابت وي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Light on both hemispheres",
+                    "ps": "پر دواړو نیمو کرو رڼا"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Axis direction",
+                    "ps": "د محور لوری"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Time of year",
+                    "ps": "د کال وخت"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which observation helped challenge an Earth-centred account?",
+                "ps": "کومې کتنې د ځمکې د مرکز نظر ننګولی؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Moons orbit Jupiter",
+                    "ps": "سپوږمۍ د مشتري چاپېره ګرځي"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Clouds cross the sky",
+                    "ps": "ورېځې ځي"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Sunlight warms soil",
+                    "ps": "لمر خاوره تودوي"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Earth’s orbit, seasons and satellites",
+          "ps": "د ځمکې مدار، موسمونه او سپوږمکۍ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><ellipse cx=\"180\" cy=\"65\" rx=\"106\" ry=\"49\" fill=\"none\" stroke=\"#3d7766\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"65\" r=\"25\" fill=\"#e6a549\"/><circle cx=\"75\" cy=\"65\" r=\"18\" fill=\"#6ca9bc\"/><circle cx=\"285\" cy=\"65\" r=\"18\" fill=\"#6ca9bc\"/><path d=\"m64 87 22-45m188 45 22-45\" stroke=\"#344c59\" stroke-width=\"4\"/></svg>"
+      }
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "slug": "science-evidence-and-enquiries",
+      "position": 10,
+      "state": "published",
+      "label": {
+        "en": "Choosing enquiries and using evidence",
+        "ps": "د څېړنو ټاکل او د شواهدو کارول"
+      },
+      "description": {
+        "en": "Choosing enquiries and using evidence",
+        "ps": "د څېړنو ټاکل او د شواهدو کارول"
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSp.01",
+          "label": {
+            "en": "Select enquiries for scientific questions.",
+            "ps": "علمي پوښتنو ته مناسبې څېړنې وټاکئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSp.02",
+          "label": {
+            "en": "Distinguish five scientific enquiry types.",
+            "ps": "د علمي څېړنې پنځه ډولونه بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSp.03",
+          "label": {
+            "en": "Ground a prediction in science.",
+            "ps": "اټکل پر علمي دلیل وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSp.05",
+          "label": {
+            "en": "Identify and reduce practical risks.",
+            "ps": "عملي خطرونه وپېژنئ او کم یې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSc.07",
+          "label": {
+            "en": "Choose evidence from multiple secondary sources.",
+            "ps": "له څو ثانوي سرچینو شواهد وټاکئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSa.01",
+          "label": {
+            "en": "Evaluate a prediction using results.",
+            "ps": "اټکل په پایلو وازمویئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSa.02",
+          "label": {
+            "en": "Describe patterns and anomalous results.",
+            "ps": "بڼې او نااشنا پایلې بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSa.03",
+          "label": {
+            "en": "Use science to explain evidence-based conclusions.",
+            "ps": "علمي پایله له شواهدو سره تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSa.04",
+          "label": {
+            "en": "Defend a change to improve an enquiry.",
+            "ps": "د څېړنې د سمون لپاره د بدلون دلیل ورکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5TWSa.05",
+          "label": {
+            "en": "Choose and interpret tables and three graph forms.",
+            "ps": "جدول او د درې ډوله ګرافونو کارول او لوستل زده کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5SIC.02",
+          "label": {
+            "en": "Explain local science use.",
+            "ps": "سیمه‌ییز علمي کار تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 5 · 5SIC.04",
+          "label": {
+            "en": "Describe local work involving science.",
+            "ps": "په سیمه کې علمي کارونه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "choose-enquiry",
+          "label": {
+            "en": "Match question and method",
+            "ps": "پوښتنه او طریقه سره وتړئ"
+          },
+          "body": {
+            "en": "Observe over time to check seed growth on several dates. Identify and classify features using a key. Find patterns across existing temperatures and counts without changing conditions. Make a fair test by changing one factor and keeping others similar. Research using secondary sources when the question cannot be tested in class. Compare what two dated sources say about local water use. Ask how a local gardener or water technician uses measurements, and distinguish that report from your own observations.",
+            "ps": "په بېلابېلو نېټو د تخم وده د وخت په اوږدو کې وګورئ. په کیلي ځانګړنې وپېژنئ او ډلبندي کړئ. په ثبت شویو تودوخې او شمېرو کې بڼه پرته له مداخلې ومومئ. په عادلانه ازموینه کې یو عامل بدل او نور ثابت وساتئ. د هغو پوښتنو لپاره ثانوي سرچینې ولټوئ چې په ټولګي کې نه ازمویل کېږي. د سیمې د اوبو په اړه دوه نېټه لرونکې سرچینې پرتله کړئ. وپوښتئ چې بڼوال یا د اوبو تخنیکر اندازه څنګه کاروي او هغه خبر له خپلې کتنې بېل کړئ."
+          }
+        },
+        {
+          "id": "interpret-evidence",
+          "label": {
+            "en": "Explain variation",
+            "ps": "د توپیر دلیل"
+          },
+          "body": {
+            "en": "Suppose seedling heights on four days are 2, 4, 7 and 6 cm. A prediction of steadily increasing height fits most of the data but not the last reading. Inspect the measurement, record the unexpected value and repeat when possible, rather than erase it. Use a line graph to show changes over time, bars for different categories and a dot plot to show repeated individual measurements. Start a written conclusion by referring to the result, then give a science explanation and a way to improve the enquiry. Explain one risk and how you could reduce it before handling materials.",
+            "ps": "فرض کړئ د بوټي لوړوالی په څلورو ورځو کې ۲، ۴، ۷ او ۶ سانتي متره دی. د پرله پسې ودې اټکل له ډېرو پایلو سره برابر دی خو له وروستۍ سره نه. اندازه وګورئ، نااشنا پایله ثبت او که ممکن وي تکرار کړئ. د وخت لپاره کرښه‌ییز ګراف، د ډلو لپاره ستنې او د انفرادي تکراري اندازو لپاره نقطه‌ییز ګراف وکاروئ. پایله په شواهدو پیل کړئ او بیا علمي دلیل او د سمون لاره ورکړئ. له موادو کارولو مخکې یو خطر او د کمولو طریقه ووایئ."
+          }
+        }
+      ],
+      "homework": [
+        {
+          "en": "Design a dated seedling table with a unit.",
+          "ps": "د بوټي نېټه لرونکی جدول او واحد جوړ کړئ."
+        },
+        {
+          "en": "Build a yes-or-no rock key with two visible features.",
+          "ps": "د دوو ښکاره نښو د ډبرې کیلي جوړه کړئ."
+        },
+        {
+          "en": "Sketch a pattern search for rainfall and garden puddles.",
+          "ps": "د باران او ډنډونو د بڼې لټون رسم کړئ."
+        },
+        {
+          "en": "Plan a one-variable comparison using paper towels.",
+          "ps": "د کاغذي دستمال د یو متغیر پرتله پلان کړئ."
+        },
+        {
+          "en": "Compare the dates and publishers of two teacher-selected sources.",
+          "ps": "د استاد د دوو سرچینو نېټې او خپرندویان پرتله کړئ."
+        },
+        {
+          "en": "Turn four dated heights into a line graph with labelled axes.",
+          "ps": "څلور نېټه لرونکي لوړوالی په نښه شوي کرښه‌ییز ګراف کې رسم کړئ."
+        },
+        {
+          "en": "Write a three-sentence conclusion for 2, 4, 7 and 6 cm.",
+          "ps": "د ۲، ۴، ۷ او ۶ سانتي مترو درې جملې پایله ولیکئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "science-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Check your model",
+            "ps": "خپله نمونه وګورئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which method fits recording a seedling for a week?",
+                "ps": "د یوې اوونۍ بوټي ثبتولو لاره کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Observation over time",
+                    "ps": "د وخت په اوږدو کې کتنه"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Erasing data",
+                    "ps": "معلومات پاکول"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "One unrecorded look",
+                    "ps": "یوه بې ثبتې کتنه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which method fits putting rocks in groups?",
+                "ps": "د ډبرو د ډلبندۍ لاره کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Reading an unrelated book",
+                    "ps": "بل کتاب لوستل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Changing their colour",
+                    "ps": "رنګ بدلول"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Identification and classification",
+                    "ps": "پېژندنه او ډلبندي"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How can you compare rain and existing river measurements without intervention?",
+                "ps": "باران او ثبت شوې سیند اندازې بې مداخلې څنګه پرتله کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "Removing rainfall readings",
+                    "ps": "د باران اندازې لرې کول"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Pattern seeking",
+                    "ps": "د بڼې لټون"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "A fair test of rainfall",
+                    "ps": "د باران عادلانه ازموینه"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should a fair test change on purpose?",
+                "ps": "عادلانه ازموینه څه قصداً بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "One independent factor",
+                    "ps": "یو خپلواک عامل"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Every factor",
+                    "ps": "ټول عاملونه"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "No factor or measurement",
+                    "ps": "هېڅ عامل یا اندازه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which method can answer a question about last decade’s rainfall?",
+                "ps": "د تېرو لسو کلونو د باران پوښتنې ته کومه لاره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "One classroom pour",
+                    "ps": "په ټولګي کې یو ځل اوبه اچول"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "One guess",
+                    "ps": "یو اټکل"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "Secondary research",
+                    "ps": "ثانوي څېړنه"
+                  }
+                }
+              ],
+              "answer": "option-3",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which graph shows a trend across dates?",
+                "ps": "پر نېټو د بدلون بڼه کوم ګراف ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "A list without dates",
+                    "ps": "بې نېټې لست"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Line graph",
+                    "ps": "کرښه‌ییز ګراف"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "An unlabelled circle",
+                    "ps": "بې نومه دایره"
+                  }
+                }
+              ],
+              "answer": "option-2",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should an unusual measurement trigger?",
+                "ps": "نااشنا اندازه باید څه راوپاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "option-1",
+                  "label": {
+                    "en": "A check and repeat",
+                    "ps": "بیا کتنه او تکرار"
+                  }
+                },
+                {
+                  "id": "option-2",
+                  "label": {
+                    "en": "Automatic deletion",
+                    "ps": "سملاسي پاکول"
+                  }
+                },
+                {
+                  "id": "option-3",
+                  "label": {
+                    "en": "An invented value",
+                    "ps": "جوړه شوې اندازه"
+                  }
+                }
+              ],
+              "answer": "option-1",
+              "hint": {
+                "en": "Use the illustrated lesson to check the choices.",
+                "ps": "د انځور لرونکي درس په مرسته انتخابونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Choosing enquiries and using evidence",
+          "ps": "د څېړنو ټاکل او د شواهدو کارول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M37 28v76h279M46 94l54-16 57-21 55-3 55-31\" stroke=\"#3c7760\" fill=\"none\" stroke-width=\"4\"/><circle cx=\"212\" cy=\"54\" r=\"6\" fill=\"#a95734\"/><path d=\"M96 28h43m-43 13h27m121 55h46\" stroke=\"#6591b0\" stroke-width=\"3\"/></svg>"
+      }
     }
   ]
 }

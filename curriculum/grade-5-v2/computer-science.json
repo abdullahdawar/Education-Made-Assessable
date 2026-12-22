@@ -697,6 +697,1032 @@
           "ps": "د بېلو نومونو دوه جدولونه پرتله کړئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "computer-science",
+      "position": 3,
+      "slug": "messages-across-networks",
+      "state": "published",
+      "label": {
+        "en": "Messages across Networks",
+        "ps": "په شبکه کې پیغامونه"
+      },
+      "description": {
+        "en": "Trace addressed packets and explain delays, ordering and safe sharing.",
+        "ps": "د پتې لرونکو ټوټو لاره، ځنډ او سم ترتیب وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Computing · Networks and digital communication",
+          "label": {
+            "en": "Trace addressed packets and explain delays, ordering and safe sharing.",
+            "ps": "د پتې لرونکو ټوټو لاره، ځنډ او سم ترتیب وښیئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Read the Model",
+            "ps": "نمونه ولولئ"
+          },
+          "body": {
+            "en": "A network links devices. Suppose class A sends three numbered cards to class B through two relay desks. Each card carries the destination and sequence number. Card two reaches the destination last. The receiver can still assemble the original order using the numbers. A relay forwards the card and need not know how to interpret the message.",
+            "ps": "شبکه وسایل سره نښلوي. لومړی ټولګی دویم ته درې شمېره لرونکي کارتونه د دوو منځنیو مېزونو له لارې لېږي. په هر کارت کې پته او شمېره شته. دویم کارت تر ټولو وروسته رسېږي. اخیستونکی یې په شمېرو سم ترتیبوي. منځنی مېز کارت لېږي او د پیغام مانا ورته ضروري نه ده."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Practise and Test",
+            "ps": "تمرین او ازموینه"
+          },
+          "body": {
+            "en": "Label three cards, choose one blocked route and forward them through a spare link. Record the order they arrive and the order you read them. Trace a missing number and request that piece again. For a classroom message, use only the information needed and check who can receive it.",
+            "ps": "درې کارتونه په نښه کړئ. یوه لاره بنده کړئ او کارتونه پر بله لاره ولېږئ. د رسېدو او لوستلو ترتیب ولیکئ. ورکه شمېره ومومئ او هغه برخه بیا وغواړئ. په پیغام کې یوازې اړین معلومات وکاروئ او تر لېږلو مخکې اخیستونکی وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "messages-across-networks-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Messages across Networks",
+            "ps": "په شبکه کې پیغامونه"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Which label helps a relay forward a card?",
+                "ps": "مېز کومه نښه ګوري؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Destination",
+                    "ps": "پته"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Paper size",
+                    "ps": "د کاغذ اندازه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ink colour",
+                    "ps": "د رنګ ډول"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "Which label restores reading order?",
+                "ps": "د لوست ترتیب په څه سمیږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Sender’s pencil",
+                    "ps": "د لېږونکي پنسل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Desk height",
+                    "ps": "د مېز لوړوالی"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Sequence number",
+                    "ps": "د ترتیب شمېره"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Cards one and three arrive. What is missing?",
+                "ps": "لومړی او درېیم کارت راغلل. کوم ورک دی؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Card three",
+                    "ps": "درېیم کارت"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Card two",
+                    "ps": "دویم کارت"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Card one",
+                    "ps": "لومړی کارت"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "What could happen after one link is blocked?",
+                "ps": "یوه لاره بنده شي، څه کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Use an available alternate link",
+                    "ps": "که بله لاره وي، هغه وکاروئ"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Erase all destinations",
+                    "ps": "ټولې پتې پاکې کړئ"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Ignore all packets",
+                    "ps": "ټولې ټوټې پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "Why record arrival order separately?",
+                "ps": "د رسېدو ترتیب ولې بېل لیکو؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "All cards arrive twice.",
+                    "ps": "ټول کارتونه دوه ځله راځي."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "No card has an address.",
+                    "ps": "هېڅ کارت پته نه لري."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Arrival order can differ from reading order.",
+                    "ps": "لوستل او رسېدل بېل ترتیب لرلی شي."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "What should you do with a missing part?",
+                "ps": "ورکه برخه څنګه تر لاسه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Delete all received parts",
+                    "ps": "ټولې راغلې برخې پاکې کړئ"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Request that numbered part",
+                    "ps": "هماغه شمېره بیا وغواړئ"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Invent a replacement",
+                    "ps": "پخپله برخه جوړه کړئ"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "What should appear in a class-wide message?",
+                "ps": "ټول ټولګي ته پیغام کې څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Only necessary facts",
+                    "ps": "یوازې ضروري معلومات"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Everybody’s home address",
+                    "ps": "د ټولو د کور پته"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Unrelated private notes",
+                    "ps": "بې ربطه شخصي یادښتونه"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Messages across Networks",
+          "ps": "په شبکه کې پیغامونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M60 90L180 40l120 50M60 90l120 15 120-15\" stroke=\"#268070\" stroke-width=\"5\" fill=\"none\"/><g fill=\"#d39451\"><circle cx=\"60\" cy=\"90\" r=\"13\"/><circle cx=\"180\" cy=\"40\" r=\"13\"/><circle cx=\"180\" cy=\"105\" r=\"13\"/><circle cx=\"300\" cy=\"90\" r=\"13\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw two routes between classroom devices.",
+          "ps": "د ټولګي وسایلو تر منځ دوې لارې رسم کړئ."
+        },
+        {
+          "en": "Label three cards with a destination and a number.",
+          "ps": "درې کارتونه په پته او شمېره ونوموئ."
+        },
+        {
+          "en": "Sort a sequence that arrived out of order.",
+          "ps": "ګډ راغلي کارتونه په ترتیب کړئ."
+        },
+        {
+          "en": "Find the missing card in a five-card set.",
+          "ps": "په پنځو کارتونو کې ورک کارت ومومئ."
+        },
+        {
+          "en": "Model a blocked link with string and desks.",
+          "ps": "په تار او مېزونو بنده لاره وښیئ."
+        },
+        {
+          "en": "Compare a relay with the final receiver.",
+          "ps": "منځنی او وروستی اخیستونکی پرتله کړئ."
+        },
+        {
+          "en": "Rewrite a message with only necessary facts.",
+          "ps": "پیغام یوازې له ضروري معلوماتو سره ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "computer-science",
+      "position": 4,
+      "slug": "computer-system-workflow",
+      "state": "published",
+      "label": {
+        "en": "Inside a Computer System",
+        "ps": "د کمپیوټر دننه"
+      },
+      "description": {
+        "en": "Explain input, processing, output and storage as distinct roles.",
+        "ps": "داخلول، پروسس، پایله او ساتل جلا بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Computing · Computer systems",
+          "label": {
+            "en": "Explain input, processing, output and storage as distinct roles.",
+            "ps": "داخلول، پروسس، پایله او ساتل جلا بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Read the Model",
+            "ps": "نمونه ولولئ"
+          },
+          "body": {
+            "en": "Suppose a pupil types a title, the computer checks its format and the screen displays it. The keyboard provides input, running instructions process it and the screen provides output. Storage keeps a saved copy for later. The same device can play several roles. A touch screen shows a picture and receives a tap.",
+            "ps": "زده کوونکی سرلیک لیکي، کمپیوټر یې بڼه ګوري او سکرین یې ښيي. کیبورډ معلومات ورکوي، لارښوونې پرې کار کوي او سکرین پایله ښيي. ساتنځای خوندي کاپي وروسته ته ساتي. یوه وسیله څو کارونه هم کوي. لمسېدونکی سکرین انځور ښيي او لمس اخلي."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Practise and Test",
+            "ps": "تمرین او ازموینه"
+          },
+          "body": {
+            "en": "Build a paper model of a counter. Enter three ticks, follow the instruction to count and write the total in the display box. Save the total on a separate card. Clear the display and see whether you can recover the saved value. Explain how a saved copy differs from a value shown on screen.",
+            "ps": "د شمېرلو کاغذي نمونه جوړه کړئ. درې نښې ورکړئ، د شمېرلو لارښوونه تعقیب کړئ او ټول شمېر په سکرین ولیکئ. ټول شمېر په جلا کارت کې خوندي کړئ. سکرین پاک کړئ او خوندي شمېر بېرته راواخلئ. خوندي کاپي او پر سکرین شمېره پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "computer-system-workflow-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Inside a Computer System",
+            "ps": "د کمپیوټر دننه"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "What role does a keyboard play while typing?",
+                "ps": "د لیکلو پر وخت کیبورډ څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Input",
+                    "ps": "داخلول"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Permanent storage",
+                    "ps": "تلپاتې ساتل"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Printing",
+                    "ps": "چاپول"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "What role is a screen playing when it shows a count?",
+                "ps": "سکرین شمېره ښيي. کوم کار کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Input only",
+                    "ps": "یوازې داخلول"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Saving only",
+                    "ps": "یوازې ساتل"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Output",
+                    "ps": "پایله ښيي"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "What does the processor do in a counting task?",
+                "ps": "پروسس کوونکی په شمېرلو کې څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Copies the user's voice",
+                    "ps": "د کاروونکي غږ کاپي کوي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Follows instructions on the input",
+                    "ps": "پر ورکړل شوو معلوماتو لارښوونې پلي کوي"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Types the input",
+                    "ps": "معلومات لیکي"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "Which keeps a saved title after the display is cleared?",
+                "ps": "سکرین پاک شي، خوندي سرلیک چېرته پاتې کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Storage",
+                    "ps": "په ساتنځای کې"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The blank screen",
+                    "ps": "په تش سکرین کې"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The keyboard",
+                    "ps": "په کیبورډ کې"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "When can a touch screen act as an input?",
+                "ps": "لمسېدونکی سکرین کله معلومات اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Only when unplugged",
+                    "ps": "یوازې چې تار ترې بېل وي"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Only when showing text",
+                    "ps": "یوازې چې لیکنه ښيي"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "When a user taps it",
+                    "ps": "کله چې څوک یې لمس کړي"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Why test a saved copy after clearing?",
+                "ps": "له پاکولو وروسته خوندي کاپي ولې ګورو؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "To double the total.",
+                    "ps": "چې شمېر دوه چنده کړو."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "To confirm it can be recovered.",
+                    "ps": "چې بېرته ترلاسه شي."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "To make a different title.",
+                    "ps": "چې بل سرلیک جوړ کړو."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "Which instruction turns tick marks into a total?",
+                "ps": "نښې په ټول شمېر کومه لارښوونه بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Count the marks.",
+                    "ps": "نښې وشمېرئ."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Cover the marks.",
+                    "ps": "نښې پټې کړئ."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Colour the border only.",
+                    "ps": "یوازې څنډه رنګ کړئ."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Inside a Computer System",
+          "ps": "د کمپیوټر دننه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M45 65h65v48H45zm105 0h65v48h-65zm105 0h65v48h-65z M110 87h40m65 0h40m-77-22V34h67\" stroke=\"#268070\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"249\" cy=\"34\" r=\"9\" fill=\"#d39451\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Label input, processing and output in a classroom example.",
+          "ps": "د ټولګي په بېلګه کې درې کارونه په نښه کړئ."
+        },
+        {
+          "en": "Draw two roles of a touch screen.",
+          "ps": "د ټچ سکرین دوه کارونه رسم کړئ."
+        },
+        {
+          "en": "Record a count on a display and a saved card.",
+          "ps": "شمېره پر سکرین او کارت ولیکئ."
+        },
+        {
+          "en": "Write a test that recovers the saved number.",
+          "ps": "د خوندي شمېر د بېرته راوړلو ازموینه ولیکئ."
+        },
+        {
+          "en": "Compare a microphone and a speaker.",
+          "ps": "مایک او سپیکر پرتله کړئ."
+        },
+        {
+          "en": "Describe when a sensor provides input.",
+          "ps": "سینسر کله معلومات ورکوي؟"
+        },
+        {
+          "en": "Sketch the path of a scanned barcode.",
+          "ps": "د لوستل شوي بارکوډ لاره رسم کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "computer-science",
+      "position": 5,
+      "slug": "repeat-and-debug",
+      "state": "published",
+      "label": {
+        "en": "Repeat and Debug",
+        "ps": "تکرار او تېروتنه سمول"
+      },
+      "description": {
+        "en": "Trace loops, decompose a repeated task and test a fix.",
+        "ps": "حلقې تعقیب کړئ، تکراري کار ټوټې کړئ او سمون وازمویئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 Computing · Programming and computational thinking",
+          "label": {
+            "en": "Trace loops, decompose a repeated task and test a fix.",
+            "ps": "حلقې تعقیب کړئ، تکراري کار ټوټې کړئ او سمون وازمویئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Read the Model",
+            "ps": "نمونه ولولئ"
+          },
+          "body": {
+            "en": "A repeat instruction runs its body a specified number of times. If a counter starts at zero and adds two each time, three repeats give two, four and six. Put the instruction to show the final answer after the repeat if only the final value should appear.",
+            "ps": "تکراري لارښوونه دننه کار څو ټاکلي ځله کوي. شمېر له صفر پیل شي او هر وار دوه زیات شي، درې وارې دوه، څلور او شپږ راځي. که یوازې وروستۍ پایله ښودل غواړئ، د ښودلو لارښوونه له تکراره بهر کېږدئ."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Practise and Test",
+            "ps": "تمرین او ازموینه"
+          },
+          "body": {
+            "en": "Create a route made of move, turn, move that repeats twice. Trace every move on a grid. If the second turn is wrong, check the route against the program after each step. Change one instruction, then run the same test and a zero-repeat test. Record what changed.",
+            "ps": "دوه ځله تکرارېدونکې لاره جوړه کړئ: مخکې لاړ شئ، وګرځئ، مخکې لاړ شئ. هر حرکت پر جالۍ وښیئ. دویم تاو غلط وي، له هر ګام وروسته لاره له لارښوونو سره وګورئ. یوه لارښوونه بدله کړئ، هماغه ازموینه او د صفر وارې ازموینه وکړئ او بدلون ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "repeat-and-debug-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Repeat and Debug",
+            "ps": "تکرار او تېروتنه سمول"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Three repeats add two each time from zero. What is final?",
+                "ps": "له صفره درې ځله دوه زیات کړئ. پایله؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Six",
+                    "ps": "شپږ"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Five",
+                    "ps": "پنځه"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Four",
+                    "ps": "څلور"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "What does zero repeats mean?",
+                "ps": "صفر تکرار څه مانا لري؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The body runs once.",
+                    "ps": "کار یو ځل کېږي."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The body runs twice.",
+                    "ps": "کار دوه ځله کېږي."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The body does not run.",
+                    "ps": "دننه کار نه کېږي."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Where should Show go for one final print?",
+                "ps": "یوازې وروستۍ پایله چېرته ښیو؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Before updating",
+                    "ps": "له شمېرلو مخکې"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "After the repeat",
+                    "ps": "له تکرار وروسته"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Inside every repeat",
+                    "ps": "په هر تکرار کې"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "What is the first value after adding two to zero?",
+                "ps": "صفر ته دوه ورزیات شي. لومړی شمېر؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Two",
+                    "ps": "دوه"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Four",
+                    "ps": "څلور"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Six",
+                    "ps": "شپږ"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "How can you find a wrong turn?",
+                "ps": "غلط تاو څنګه مومئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Delete every instruction.",
+                    "ps": "ټولې لارښوونې پاکې کړئ."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Guess a new goal.",
+                    "ps": "بل هدف اټکل کړئ."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Trace each instruction on the grid.",
+                    "ps": "هره لارښوونه پر جالۍ تعقیب کړئ."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "What should follow one correction?",
+                "ps": "له یوه سمون وروسته څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Skip checking.",
+                    "ps": "کتنه پرېږدئ."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Run the same test again.",
+                    "ps": "هماغه ازموینه بیا وکړئ."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Change all unrelated commands.",
+                    "ps": "ټولې بې ربطه لارښوونې بدلې کړئ."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "Why test a boundary such as zero?",
+                "ps": "د صفر غوندې حد ولې ازمویو؟"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "It checks a special case.",
+                    "ps": "ځانګړی حالت ګوري."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "It replaces every other test.",
+                    "ps": "هره بله ازموینه بدلوي."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "It always produces two.",
+                    "ps": "تل دوه ورکوي."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Trace the model step by step.",
+                "ps": "نمونه ګام په ګام تعقیب کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Repeat and Debug",
+          "ps": "تکرار او تېروتنه سمول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M67 55h166q48 0 48 30t-48 30H68m17-12-17 12 17 12\" fill=\"none\" stroke=\"#268070\" stroke-width=\"5\"/><g fill=\"#d39451\"><circle cx=\"83\" cy=\"55\" r=\"11\"/><circle cx=\"161\" cy=\"55\" r=\"11\"/><circle cx=\"236\" cy=\"55\" r=\"11\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Trace four repeats of adding one.",
+          "ps": "څلور ځله یو زیاتول تعقیب کړئ."
+        },
+        {
+          "en": "Write a repeat that makes three marks.",
+          "ps": "درې نښې جوړوونکی تکرار ولیکئ."
+        },
+        {
+          "en": "Compare showing inside and after a repeat.",
+          "ps": "د حلقې دننه او وروسته پایله پرتله کړئ."
+        },
+        {
+          "en": "Draw arrows for a repeated two-step route.",
+          "ps": "د دوو قدمونو تکراري لارې لپاره غشي رسم کړئ."
+        },
+        {
+          "en": "Find one direction error in a route.",
+          "ps": "په لاره کې د لوري یوه تېروتنه ومومئ."
+        },
+        {
+          "en": "Write a zero-repeat test.",
+          "ps": "د صفر وارې ازموینه ولیکئ."
+        },
+        {
+          "en": "Explain a repeat program to a partner.",
+          "ps": "ملګري ته د تکرار پروګرام بیان کړئ."
+        }
+      ]
     }
   ]
 }

@@ -30,6 +30,12 @@
           "label": {
             "en": "Compare how an account and a notice communicate relevant information."
           }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Ri.15",
+          "label": {
+            "en": "Support your answers with evidence from the reading."
+          }
         }
       ],
       "lessons": [
@@ -903,6 +909,1533 @@
         },
         {
           "en": "Rehearse your scene and record one revision."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 4,
+      "slug": "word-detectives",
+      "state": "published",
+      "label": {
+        "en": "Word Detectives"
+      },
+      "description": {
+        "en": "Infer meaning, examine word families, and choose precise language."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Word Detectives",
+          "label": {
+            "en": "Infer meaning, examine word families, and choose precise language."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Rv.01",
+          "label": {
+            "en": "Work out new words using surrounding clues and familiar word parts."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wv.02",
+          "label": {
+            "en": "Choose between synonyms to express the intended shade of meaning."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-model",
+          "label": {
+            "en": "Read and model"
+          },
+          "body": {
+            "en": "When the rain ceased, droplets lingered on the rail. By noon the rail was dry. Ceased means stopped. The dry rail supports that reading. Lingered suggests the drops stayed for a while. A dictionary can confirm a suitable sense, but a word’s first definition may not fit your sentence."
+          }
+        },
+        {
+          "id": "apply-and-revise",
+          "label": {
+            "en": "Apply and revise"
+          },
+          "body": {
+            "en": "Reread these lines: The trail became uneven. Sana stepped slowly around the loose stones. Predict a meaning for uneven, point to a clue, and check a dictionary. Then contrast cautious, careful and timid in two sentences."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "word-detectives-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Word Detectives"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Which clue best explains uneven?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Loose stones"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Sana’s name"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The end of the sentence"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "Which word means stopped in the opening passage?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Lingered"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Droplets"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Ceased"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Which sentence uses a positive shade of meaning?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The careless painter spilled the paint."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The careful painter checked each line."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The timid painter hid from every visitor."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "Which word belongs with predict?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Prediction"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Predicate"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Picture"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "What does re- usually add in reread?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Before"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Under"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Again"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Which meaning fits a crane lifting bricks?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A kind of brick"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "A lifting machine"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A bird"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "Why read the sentence before choosing a definition?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Context identifies the intended sense."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Every word has one sense."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The longest definition is always right."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Use surrounding actions to infer a meaning before checking a dictionary."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Word Detectives"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"110\" rx=\"10\" fill=\"#eaf4ef\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#1f524c\"><text x=\"86\" y=\"44\" text-anchor=\"middle\">Word</text><text x=\"179\" y=\"44\" text-anchor=\"middle\">Clue</text><text x=\"280\" y=\"44\" text-anchor=\"middle\">Test</text></g><g fill=\"none\" stroke=\"#227065\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"78\" cy=\"94\" r=\"11\"/><path d=\"M123 94h56m-10-8 10 8-10 8m45-8h56m-10-8 10 8-10 8\"/><circle cx=\"294\" cy=\"94\" r=\"11\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Circle two clues that support the meaning of stumbled in a sentence you write."
+        },
+        {
+          "en": "Make a word-family tree for move, movement and removable."
+        },
+        {
+          "en": "Give two meanings of bark and use each in a sentence."
+        },
+        {
+          "en": "Rank chilly, cold and freezing and explain your order."
+        },
+        {
+          "en": "Rewrite three sentences with verbs more precise than went."
+        },
+        {
+          "en": "Create a four-entry personal spelling and meaning log."
+        },
+        {
+          "en": "Explain how a context clue differs from a dictionary definition."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 5,
+      "slug": "poems-and-images",
+      "state": "published",
+      "label": {
+        "en": "Poems and Images"
+      },
+      "description": {
+        "en": "Interpret imagery and sound and write a purposeful short poem."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Poems and Images",
+          "label": {
+            "en": "Interpret imagery and sound and write a purposeful short poem."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Rv.06",
+          "label": {
+            "en": "Identify imagery such as personification."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Rv.07",
+          "label": {
+            "en": "Explain how a figurative expression helps a reader imagine a scene."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wv.04",
+          "label": {
+            "en": "Write an image that helps a reader picture the scene."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-model",
+          "label": {
+            "en": "Read and model"
+          },
+          "body": {
+            "en": "Morning shakes the roofs awake. Tap, tap, the sparrows take the stage. At noon the empty gutter sings. The roofs cannot literally wake. Personification makes the street seem to come alive. Tap, tap echoes a sound. Read both aloud, then explain which sound or action makes your mental picture most vivid."
+          }
+        },
+        {
+          "id": "apply-and-revise",
+          "label": {
+            "en": "Apply and revise"
+          },
+          "body": {
+            "en": "Write four lines about a busy corridor and use a short line where the action pauses. Replace a vague adjective with a concrete detail. Read twice, changing one pause, and describe the difference."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "poems-and-images-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Poems and Images"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Which words echo a sound?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Tap, tap"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "At noon"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The roofs"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "What makes the gutter seem alive?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "It is empty."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "It is outside."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "It sings."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Which expression is a simile?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The chalk lay flat."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The chalk snapped like a twig."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The chalk was white."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "Which detail is sensory?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The sharp smell of orange peel"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A very nice thing"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Something happened"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "What might a short final line emphasise?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Every earlier rhyme automatically"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The name of the poet"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "A pause or change"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Which pair repeats a starting sound?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Seeds grow"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Silver seeds"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Red seeds"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "What is a useful question about an image?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "What does it help me picture?"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Is it always true literally?"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Must the whole poem rhyme?"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Read the line aloud and explain what you hear or picture."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Poems and Images"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"110\" rx=\"10\" fill=\"#eaf4ef\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#1f524c\"><text x=\"86\" y=\"44\" text-anchor=\"middle\">Sound</text><text x=\"179\" y=\"44\" text-anchor=\"middle\">Picture</text><text x=\"280\" y=\"44\" text-anchor=\"middle\">Effect</text></g><g fill=\"none\" stroke=\"#227065\" stroke-width=\"3\" stroke-linejoin=\"round\"><path d=\"m61 94 6-10 8 20 8-20 7 10h17m38 4 17-20 18 20 12-13 16 13m38-9 52-13m-52 21 52-13m-52 21 52-13\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch the place you picture from the sparrow lines."
+        },
+        {
+          "en": "Replace two vague words with precise sounds."
+        },
+        {
+          "en": "Write a simile for rain on metal."
+        },
+        {
+          "en": "Find two different ways to pause in one line."
+        },
+        {
+          "en": "Write four lines about a market without forcing rhyme."
+        },
+        {
+          "en": "Compare two titles for the same poem."
+        },
+        {
+          "en": "Revise one image after a partner reads your poem aloud."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 6,
+      "slug": "sentences-that-guide",
+      "state": "published",
+      "label": {
+        "en": "Sentences That Guide Readers"
+      },
+      "description": {
+        "en": "Edit agreement, pronoun reference and punctuation to make meaning clear."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Sentences That Guide Readers",
+          "label": {
+            "en": "Edit agreement, pronoun reference and punctuation to make meaning clear."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Rg.02",
+          "label": {
+            "en": "Identify clauses and the words that link them."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wg.01",
+          "label": {
+            "en": "Use commas to make clause boundaries clear."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wg.06",
+          "label": {
+            "en": "Choose pronouns whose referents are clear."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-model",
+          "label": {
+            "en": "Read and model"
+          },
+          "body": {
+            "en": "Mariam put the paints beside the brushes because they were wet. The pronoun they could mean either the paints or the brushes. Replace it with the intended noun. Use because to give a reason, although for a contrast, and when for time. In Although the bell rang, we finished the line, the comma marks the boundary after the opening clause."
+          }
+        },
+        {
+          "id": "apply-and-revise",
+          "label": {
+            "en": "Apply and revise"
+          },
+          "body": {
+            "en": "Revise: The tray of pencils were beside the door. Ask what the sentence is mainly about. Tray is singular, so use was. Then write an explanation with a time clause and check every pronoun has a clear referent."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "sentences-that-guide-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Sentences That Guide Readers"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "What controls agreement in The stack of notebooks is tall?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Stack"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Notebooks"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Tall"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "Which word signals contrast?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Because"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "When"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Although"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "What makes they were wet unclear?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A missing question mark"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Two possible referents"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The use of past tense"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "Which sentence has correct agreement?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The bags are ready."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The bags is ready."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The bags was ready."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "Which opening clause tells when?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Although the gate was old"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Because the gate was locked"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "When the gate opened"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Which edit clarifies She put it there?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "It was put there."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Leena placed the box on the shelf."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "She put it over there."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "Which punctuation helps after an introductory clause?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Comma"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Apostrophe"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Question mark"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Identify the main subject or the exact person or thing intended."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Sentences That Guide Readers"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"110\" rx=\"10\" fill=\"#eaf4ef\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#1f524c\"><text x=\"86\" y=\"44\" text-anchor=\"middle\">Opening clause</text><text x=\"179\" y=\"44\" text-anchor=\"middle\">,</text><text x=\"280\" y=\"44\" text-anchor=\"middle\">Main clause</text></g><g fill=\"none\" stroke=\"#227065\" stroke-width=\"3\" stroke-linejoin=\"round\"><path d=\"M30 83h135v30H30z M193 83h137v30H193z m-158 16h73m-58 8h39m68-8h85m-71 8h52\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Fix agreement in three sentences with intervening phrases."
+        },
+        {
+          "en": "Write two clauses connected by although."
+        },
+        {
+          "en": "Replace three vague pronouns in a paragraph."
+        },
+        {
+          "en": "Write a sentence beginning with when and mark the boundary."
+        },
+        {
+          "en": "Edit a class message for tense consistency."
+        },
+        {
+          "en": "Change a long sentence into two clear ones."
+        },
+        {
+          "en": "Read your edited paragraph aloud and list two improvements."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 7,
+      "slug": "stories-across-voices",
+      "state": "published",
+      "label": {
+        "en": "Stories Across Voices"
+      },
+      "description": {
+        "en": "Compare theme and viewpoint and plan, compose and revise a short narrative."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Stories Across Voices",
+          "label": {
+            "en": "Compare theme and viewpoint and plan, compose and revise a short narrative."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Ri.17",
+          "label": {
+            "en": "Explain how the choice of viewpoint controls what the reader knows."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-model",
+          "label": {
+            "en": "Read and model"
+          },
+          "body": {
+            "en": "At the canal, Laila let go of her paper boat. It vanished around a bend. She thought it was lost. Across the bridge, Bilal caught the boat and set it back in the water, hoping its owner would see it travel farther. Different viewpoints give different information. Laila sees a disappearance, while Bilal knows what happened next. A theme is a recurring idea, such as trust or letting go. A theme is not a one-word summary of a plot event."
+          }
+        },
+        {
+          "id": "apply-and-revise",
+          "label": {
+            "en": "Apply and revise"
+          },
+          "body": {
+            "en": "Plan a second scene in which Laila learns what happened. List the viewpoint, setting, conflict and turning point before writing. Add a concrete action to show feeling and keep the narrator's knowledge consistent."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "stories-across-voices-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Stories Across Voices"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Who sees the boat vanish first?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Laila"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Bilal"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A teacher"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "What does Bilal know that Laila does not?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The canal contains water."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Boats can be made of paper."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "He caught the boat."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Which could be a theme?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "A bridge stands above water."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Trust can grow when we learn what others did."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "A boat turns a bend."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "What does a turning point do?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Changes the direction of events"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Lists every place name"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Always ends the story"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "Which action could show nervousness?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "She was an interesting person."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "She arrived in a place."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "She turned the paper over and over."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Which narrator choice preserves one viewpoint?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Change the narrator in every sentence."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Show only what Laila sees and thinks."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Tell every hidden thought at once."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "Which detail helps establish setting?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The rail above the canal was slick."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Bilal hoped she would know."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "She felt unsure."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Ask whose eyes and experience shape the information."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Stories Across Voices"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"110\" rx=\"10\" fill=\"#eaf4ef\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#1f524c\"><text x=\"86\" y=\"44\" text-anchor=\"middle\">Laila</text><text x=\"179\" y=\"44\" text-anchor=\"middle\">Boat</text><text x=\"280\" y=\"44\" text-anchor=\"middle\">Bilal</text></g><g fill=\"none\" stroke=\"#227065\" stroke-width=\"3\" stroke-linejoin=\"round\"><path d=\"M30 103q51-18 110 0t189 0m-173-18h43l-11 10h-20z m-1-3V66l13 16z\"/><circle cx=\"61\" cy=\"86\" r=\"8\"/><circle cx=\"304\" cy=\"86\" r=\"8\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Retell the bend from Bilal’s point of view."
+        },
+        {
+          "en": "Sketch a beginning, turning point and ending."
+        },
+        {
+          "en": "Compare a theme with a plot summary."
+        },
+        {
+          "en": "Give Laila a concrete action that shows relief."
+        },
+        {
+          "en": "Write a parallel encounter at a school gate."
+        },
+        {
+          "en": "Identify two details that establish setting."
+        },
+        {
+          "en": "Revise a draft so its narrator knows only what they could reasonably know."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "english",
+      "position": 8,
+      "slug": "reports-and-briefings",
+      "state": "published",
+      "label": {
+        "en": "Reports and Briefings"
+      },
+      "description": {
+        "en": "Organise a factual report from notes and present it to an audience."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 5 English · Reports and Briefings",
+          "label": {
+            "en": "Organise a factual report from notes and present it to an audience."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5Wp.02",
+          "label": {
+            "en": "Use notes and lists to prepare a factual report."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5SLm.02",
+          "label": {
+            "en": "Organise a briefing so a listener can follow its main points."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 5 · 5SLs.01",
+          "label": {
+            "en": "Listen to a briefing and respond with a relevant question."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-model",
+          "label": {
+            "en": "Read and model"
+          },
+          "body": {
+            "en": "Garden team notes: Monday, eight seedlings, two with wilted leaves. Tuesday, eight seedlings, one with wilted leaves. Tuesday began cooler. The watering schedule was not recorded. A report names its topic, groups related evidence and separates observation from explanation. Two fewer? Compare the two counts: the difference is one. The cooler start might matter, but the notes do not establish what caused the change."
+          }
+        },
+        {
+          "id": "apply-and-revise",
+          "label": {
+            "en": "Apply and revise"
+          },
+          "body": {
+            "en": "Turn the observations into a two-heading report and prepare a one-minute briefing. Read it to a partner. The listener should restate one key finding and ask a question that distinguishes what was observed from what remains uncertain."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "reports-and-briefings-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Reports and Briefings"
+          },
+          "rounds": [
+            {
+              "id": "r1",
+              "prompt": {
+                "en": "Which is an observation?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "One seedling had wilted leaves Tuesday."
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Cool weather cured the plants."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "The team watered exactly twice."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r2",
+              "prompt": {
+                "en": "Which heading best fits both daily counts?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Favourite flowers"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Garden rules"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Seedling observations"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r3",
+              "prompt": {
+                "en": "Which data are missing?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Plant count on Monday"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Watering schedule"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Tuesday count"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r4",
+              "prompt": {
+                "en": "What should a speaker put first?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "The main finding"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "An unrelated joke"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "All private notes read without context"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r5",
+              "prompt": {
+                "en": "Which sentence expresses uncertainty?"
+              },
+              "choices": [
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "The change proves temperature was the only cause."
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "No one can ask questions."
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Cooler conditions may have contributed."
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r6",
+              "prompt": {
+                "en": "Which question would help clarify evidence?"
+              },
+              "choices": [
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Do you like the title colour?"
+                  }
+                },
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "Was watering kept the same?"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Are all gardens always identical?"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            },
+            {
+              "id": "r7",
+              "prompt": {
+                "en": "How many fewer seedlings were wilted on Tuesday?"
+              },
+              "choices": [
+                {
+                  "id": "c0",
+                  "label": {
+                    "en": "One"
+                  }
+                },
+                {
+                  "id": "c1",
+                  "label": {
+                    "en": "Two"
+                  }
+                },
+                {
+                  "id": "c2",
+                  "label": {
+                    "en": "Eight"
+                  }
+                }
+              ],
+              "answer": "c0",
+              "hint": {
+                "en": "Compare what the notes actually record with what the report claims."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Reports and Briefings"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"110\" rx=\"10\" fill=\"#eaf4ef\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#1f524c\"><text x=\"86\" y=\"44\" text-anchor=\"middle\">Notes</text><text x=\"179\" y=\"44\" text-anchor=\"middle\">Report</text><text x=\"280\" y=\"44\" text-anchor=\"middle\">Briefing</text></g><g fill=\"none\" stroke=\"#227065\" stroke-width=\"3\" stroke-linejoin=\"round\"><path d=\"M42 67h58v43H42zm12 9h32m-32 9h32m-32 9h24m55-6h31m-6-5 6 5-6 5m20-28h53v45h-53z m12 13h30m-30 8h22m17 1h32m-6-5 6 5-6 5m18-20h43v24h-19l-10 9v-9h-14z\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Tabulate the seedling observations by day."
+        },
+        {
+          "en": "Write two headings for a classroom materials report."
+        },
+        {
+          "en": "Convert a note into a complete factual sentence."
+        },
+        {
+          "en": "Underline and revise a claim that goes beyond its evidence."
+        },
+        {
+          "en": "Summarise a report in three bullets."
+        },
+        {
+          "en": "Deliver a one-minute briefing and request one follow-up question."
+        },
+        {
+          "en": "Revise a report to make its unknowns explicit."
         }
       ]
     }
