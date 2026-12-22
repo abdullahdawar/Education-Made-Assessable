@@ -64,3 +64,11 @@ The strict private-bundle check and disposable import verified 62 units, 310 sou
 The full browser closure used 390, 768 and 1440 px. Computing's first run encountered the assessment endpoint's rate limit. The suite now honours its retry header, and the rerun passed. It covers the two bounded programming units and both supplementary activity units. Grade 4 requires 55 ordinary progression transitions across the seven current courses. Shared frontend tests (31), lint, TypeScript, production build, Go tests, vet and disposable MySQL integration passed.
 
 The separate lower-grade smoke profile imported 63 Grade 1, 60 Grade 2 and 65 Grade 3 public units. It verified the course index for each grade, Science notes delivery and Pashto RTL at mobile width, and denial of the next locked lesson. Official assessments and the held Grade 1 counting resources were excluded. The profile was then stopped. This verifies the read and access paths on disposable data.
+
+## Pakistan Studies and Islamiyat checkpoint
+
+The final import validated 69 units, 352 exact lesson-language narration sources, 483 rounds, 207 private unit forms, 14 papers and 2,555 unique localized prompts. The offline resource audit verified every unit and 928 PDFs. Representative charts and religious practice notes were visually checked. All seven current course browser suites passed at 390, 768 and 1440 px, including progression, gated resources, private marking and RTL. Both revised Pakistan Studies papers cover 11 units, and both revised Islamiyat papers cover its 12 implemented units.
+
+All 31 frontend tests, lint, TypeScript and production build passed. The Go suite, vet and a dedicated disposable MySQL test passed. The separate Grades 1–3 public-data regression again confirmed 63, 60 and 65 units respectively, PDF delivery, Pashto RTL and denial of access to the next locked lesson. Official lower-grade assessments and held Grade 1 counting resources were excluded. The separate profile was stopped after verification.
+
+Six courses qualify for internal acceptance. Islamiyat retains the verified remaining curriculum gaps documented in the matrix. The Grade 4 classroom remains open for isolated review.

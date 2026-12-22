@@ -29,3 +29,17 @@ Mark each row **independent**, **with prompting**, **needs practice**, or **unob
 | Recitation etiquette | Demonstrates the practices the teacher has taught and can observe. | |
 
 This observation is a specialist record. It has no automatic mark, narration job or effect on digital unit progression.
+
+## Linked Grade IV observation
+
+Use the new Observed Reading and Worship unit with this form. Keep reference selection separate from assessing observed performance.
+
+| Task | Teacher review evidence | Reference or context |
+| --- | --- | --- |
+| Nazra | Record the assigned range, an observed articulation or pause, a level and a next step. | Use the configurable assignment fields above. |
+| Hifz | Check ordered reading, pronunciation, fluency and self-correction separately. | Al-Fil, Al-Ma‘un, Al-Kafirun and Al-Masad on printed p. 31 of the [Grade IV baseline](https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/Islamyat_Book_8th_Sep.pdf#page=38). |
+| Prayer practice | Observe whether the learner can identify the posture, place the approved phrase and explain its meaning. | Teacher supplies the adopted text for bowing, rising and prostration. |
+| Meaning | Ask for an age-appropriate explanation of the verified translation of Al-Kawthar. | [Qur’an 108](https://quran.com/108) |
+| Everyday dua | Check the learner can match the adopted wording to the six contexts and explain its purpose. | [Entering and leaving a mosque](https://sunnah.com/muslim:713a) · [sleep and waking](https://sunnah.com/bukhari:6324) · [washroom entry](https://sunnah.com/bukhari:142) · [washroom exit](https://sunnah.com/tirmidhi:7) |
+
+Mark the same four observation levels defined above. A qualified assessor may mark content against the school’s authorised collection. No local recording, rubric or automatic score is required.

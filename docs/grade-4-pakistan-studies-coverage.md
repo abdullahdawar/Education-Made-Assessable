@@ -30,3 +30,7 @@ Use the official PBS 2023 Census view to select two provincial areas. Pupils rea
 The [offline census activity](grade-4-pakistan-census-practice.md) gives pupils the public 2023 counts and rounded densities for the four provinces, with English and Pashto prompts. It supplements the nine currently authored units and their two review papers.
 
 The tenth unit adds an original fictional neighbourhood SVG with a north arrow, a legend explained in the notes, a route grid scale and tasks comparing map types. It adds private form coverage for scale, map features and source choice. The fictional frame represents the edge of the drawing. Paired paper items now sample the scale and map-type outcomes. Actual boundary and physical-region interpretation still use the appropriate authorized reference.
+
+The eleventh unit, Regions, Population and Stewardship, completes the internal geography exercise path. Students compare density from the official 2023 table, distinguish physical maps from political maps and evaluate local environmental changes. The original bar diagram contains no boundary data. Students needing actual administrative boundary interpretation use the linked official map with a teacher.
+
+Both revised cumulative papers have one distinct three-mark item per authored unit. The [two-paper crosswalk](grade-4-pakistan-studies-exam-coverage.md) gives the opaque IDs. Formal adoption and independent teaching review remain separate.

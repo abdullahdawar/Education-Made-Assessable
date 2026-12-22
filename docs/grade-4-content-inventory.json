@@ -2,7 +2,7 @@
   "grade": 4,
   "checkpointDate": "2026-12-22",
   "registeredSubjects": 7,
-  "technicallyAcceptedCourses": 5,
+  "technicallyAcceptedCourses": 6,
   "scope": "isolated accelerated QA import",
   "subjects": {
     "computer-science": {
@@ -51,26 +51,26 @@
       "curriculumAlignment": "verified-stage-4-map"
     },
     "islamiyat": {
-      "publishedUnits": 6,
+      "publishedUnits": 12,
       "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 24,
-      "topics": 16,
-      "illustrations": 6,
-      "activities": 6,
-      "gameRounds": 42,
-      "notesPdfs": 12,
-      "homeworkPdfs": 84,
-      "privateUnitAssessmentForms": 18,
+      "curriculumObjectivesMapped": 40,
+      "topics": 34,
+      "illustrations": 12,
+      "activities": 12,
+      "gameRounds": 84,
+      "notesPdfs": 24,
+      "homeworkPdfs": 168,
+      "privateUnitAssessmentForms": 36,
       "examinations": 2,
       "narrationScripts": {
-        "english": 16,
-        "peshawariPashto": 16
+        "english": 34,
+        "peshawariPashto": 34
       },
       "eligibleTrackJobs": {},
       "pashtoSourcesPendingAdmission": 0,
       "heldNarrationSources": {
-        "english": 16,
-        "peshawariPashto": 16
+        "english": 34,
+        "peshawariPashto": 34
       },
       "curriculumAlignment": "partial-snc-2020-grade-iv-map"
     },
@@ -98,27 +98,27 @@
       "curriculumAlignment": "verified-stage-4-map"
     },
     "pakistan-studies": {
-      "publishedUnits": 10,
-      "technicallyAccepted": false,
-      "curriculumObjectivesMapped": 47,
-      "topics": 33,
-      "illustrations": 10,
-      "activities": 10,
-      "gameRounds": 70,
-      "notesPdfs": 20,
-      "homeworkPdfs": 140,
-      "privateUnitAssessmentForms": 30,
+      "publishedUnits": 11,
+      "technicallyAccepted": true,
+      "curriculumObjectivesMapped": 50,
+      "topics": 36,
+      "illustrations": 11,
+      "activities": 11,
+      "gameRounds": 77,
+      "notesPdfs": 22,
+      "homeworkPdfs": 154,
+      "privateUnitAssessmentForms": 33,
       "examinations": 2,
       "narrationScripts": {
-        "english": 33,
-        "peshawariPashto": 33
+        "english": 36,
+        "peshawariPashto": 36
       },
       "eligibleTrackJobs": {
-        "english": 66
+        "english": 72
       },
-      "pashtoSourcesPendingAdmission": 33,
+      "pashtoSourcesPendingAdmission": 36,
       "heldNarrationSources": {},
-      "curriculumAlignment": "partial-snc-2020-grade-iv-map"
+      "curriculumAlignment": "snc-2020-grade-iv-with-labeled-offline-map-alternatives"
     },
     "science": {
       "publishedUnits": 10,

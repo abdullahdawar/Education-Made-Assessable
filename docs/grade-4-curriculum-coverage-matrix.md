@@ -148,3 +148,19 @@ Urdu oral evidence uses a teacher as the unseen speaker and a teacher-observed s
 [Grade IV Urdu table](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=37) · [Social Studies source](https://www.mofept.gov.pk/SiteImage/Misc/files/SNC%20Social%20Studies%204-5.pdf) · [Taif account](https://sunnah.com/bukhari:3231) · [Cambridge public Computing strands](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/computing/)
 
 The Everyday Reading and Media unit and Communication and Safety unit cover all 18 Life Skills rows on printed p. 36. An inventory check confirmed the complete set of 85 numbered Urdu references across nine strands. Adult-led listening, speaking and safety scenarios use observation only. Learners do not have to disclose personal experiences. Each Urdu cumulative paper now has 12 prompts and 38 marks. Independent moderation and native review remain separate. [Urdu Life Skills framework, PDF page 43](https://unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202020%20Urdu%20class%201-5.pdf#page=43)
+
+## Final-two-course implementation checkpoint
+
+| Unit | Scope and evidence |
+| --- | --- |
+| Regions, Population and Stewardship | Grade IV Social Studies printed pp. 21–22. Compare regional density using original bars from PBS Table 1, distinguish official political and physical maps, and weigh the environmental consequences of dams, roads and tree removal. |
+| Angels and Revealed Books | Islamiyat printed p. 32. Belief, selected sources for angels and roles, earlier scriptures and Qur’anic guidance. |
+| Ramadan and Reverent Reading | Printed p. 33. Fasting, purpose, Night of Decree, i‘tikaf, patience, gratitude, supplication and teacher-guided recitation etiquette. |
+| Prophets Ibrahim and Musa | Printed p. 38. Selected Qur’anic accounts, pilgrimage, the test, childhood and departure, and conduct. |
+| Early Invitation and Shelter | Printed pp. 34–35. Safa, opposition, migration, the Negus and Ja’far, boycott and Year of Sorrow. |
+| Respectful Gatherings and Citizenship | Printed pp. 36–38. Gathering manners, inclusive citizenship, and Umar’s documented consultation. |
+| Observed Reading and Worship | Printed pp. 31–32. The named hifz surahs, school-scheduled Nazra, prayer expressions and everyday dua, with qualified observation. |
+
+Pakistan Studies paper evidence is indexed in the [two-paper crosswalk](grade-4-pakistan-studies-exam-coverage.md). The standard offline resources use clearly labelled original schematics and aggregates. [Federal baseline](https://www.mofept.gov.pk/SiteImage/Misc/files/SNC%20Social%20Studies%204-5.pdf) · [PBS official census table](https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_national.pdf) · [PBS map portal](https://psi.pbos.gov.pk/)
+
+The [Islamiyat two-paper crosswalk](grade-4-islamiyat-exam-coverage.md) covers all twelve implemented units. Remaining exact curriculum work includes the five prescribed appendix Hadith and their application, identifying the earliest converts in the adopted historical treatment, the detailed account of Abu Talib’s role during the boycott, and Umar’s conversion and title attribution in the adopted source. Qualified reading and performance evidence uses the [teacher record](grade-4-nazra-educator-record.md). [Islamiyat baseline](https://pectaa.mushtaqaisolutions.com/wp-content/uploads/2025/12/Islamyat_Book_8th_Sep.pdf#page=38) · [Umm Salamah’s account, Musnad Ahmad 1740](https://islamtics.com/hadith/musnad-ahmad/1740/) · [Bukhari 4770](https://sunnah.com/bukhari:4770) · [Bukhari 3882](https://sunnah.com/bukhari:3882)

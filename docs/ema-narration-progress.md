@@ -101,3 +101,7 @@ The current Grade 4 curriculum has 304 exact-source rows. The 133 eligible Engli
 The final 62-unit source queue contains 310 rows. The Urdu Life Skills units account for six additional Urdu sources, increasing its voice hold to 39. The pinned renderer, existing manifests and the source-hash admission semantics were preserved.
 
 The Grade 4 review database and manifests agreed on 266 generated, validated and registered English tracks and 76 Pashto tracks at snapshot time. Of the 91 admitted Pashto jobs, 15 remained, including the nine new queued jobs. Earlier-grade manifests and registration evidence remain as in the prior reconciliation.
+
+## Pakistan Studies and Islamiyat checkpoint
+
+The Grade 4 bundle has 352 exact-source scripts. Its 136 admitted English sources imply 272 Bella and Adam jobs, including six jobs from the new Pakistan Studies unit. At the reconciliation the review database held 266 validated English and 84 validated Pashto registrations. The additional English queue is running. Pashto preflight admitted 93 rows and held 50, retaining all 91 existing admitted rows. Two additional Pakistan Studies rows are queued behind the existing OmniVoice worker, and one numerical-normalisation case remains held. At snapshot the total eligible Pashto backlog was nine. The six new Islamiyat units are under religious narration holds, with 34 English and 34 Pashto religious sources in the complete bundle. All 39 Urdu scripts remain held. No new human approval or public distribution occurred.

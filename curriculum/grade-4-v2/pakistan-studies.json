@@ -3821,6 +3821,373 @@
           ]
         }
       ]
+    },
+    {
+      "grade": 4,
+      "subject": "pakistan-studies",
+      "position": 11,
+      "slug": "regions-population-and-stewardship",
+      "state": "published",
+      "label": {
+        "en": "Regions, Population and Stewardship",
+        "ps": "سیمې، نفوس او د چاپېریال خیال"
+      },
+      "description": {
+        "en": "Interpret regional population evidence and distinguish it from a boundary map.",
+        "ps": "سیمه ییز نفوس ولولئ او له پولې ښودونکې نقشې یې جلا کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC Social Studies (2020), Grade IV, Geography, Population distribution, printed p. 22",
+          "label": {
+            "en": "Interpret regional population evidence and distinguish it from a boundary map.",
+            "ps": "سیمه ییز نفوس ولولئ او له پولې ښودونکې نقشې یې جلا کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies (2020), Grade IV, Geography, Human effects on environment, printed p. 21",
+          "label": {
+            "en": "Compare gains and costs of human changes to the environment.",
+            "ps": "په چاپېریال کې د انسان د بدلون ګټه او زیان پرتله کړئ."
+          }
+        },
+        {
+          "reference": "SNC Social Studies (2020), Grade IV, Geography, Major land forms of Pakistan, printed p. 21",
+          "label": {
+            "en": "Relate provinces and physical features through labelled maps or schematics.",
+            "ps": "په نښه شوې نقشه یا انځور کې صوبې او طبیعي بڼې سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "province-evidence",
+          "label": {
+            "en": "Read provincial evidence",
+            "ps": "د صوبو معلومات ولولئ"
+          },
+          "body": {
+            "en": "PBS Census 2023 Table 1 reports about 622 people per square kilometre in Punjab, 402 in Khyber Pakhtunkhwa, 395 in Sindh and 43 in Balochistan. These are rounded provincial averages. A district can differ from its province. Read the bars in the original diagram from longest to shortest. Labels in order are Punjab, Khyber Pakhtunkhwa, Sindh and Balochistan. The chart compares places without drawing borders.",
+            "ps": "د پاکستان د ۲۰۲۳ سرشمېرنې په لومړي جدول کې په یو مربع کیلومتر کې په پنجاب کې شاوخوا ۶۲۲، په خیبر پښتونخوا کې ۴۰۲، په سند کې ۳۹۵ او په بلوچستان کې ۴۳ کسان دي. دا د ټولې صوبې منځني شمېرونه دي. په یوه ضلع کې شمېر بدل کېدای شي. په انځور کې له اوږدې کرښې نه تر لنډې وګورئ: پنجاب، خیبر پښتونخوا، سند او بلوچستان. انځور شمېر پرتله کوي."
+          }
+        },
+        {
+          "id": "map-and-feature",
+          "label": {
+            "en": "Compare two map purposes",
+            "ps": "د دوو نقشو کار پرتله کړئ"
+          },
+          "body": {
+            "en": "A political map labels administrative areas and shows its chosen boundaries. A physical map shows relief and water. Use the official PBS view with a teacher for actual boundaries. For practice offline, label separate cards for northern mountain areas, Indus plains and the Arabian Sea coast. The coastal card includes examples in Sindh and Balochistan. These cards are examples of physical features rather than a provincial boundary drawing. Trace water from upland to river and onward to the coast with arrows.",
+            "ps": "سیاسي نقشه سیمې او ټاکل شوې پولې ښيي. طبیعي نقشه لوړې ژورې او اوبه ښيي. رښتینې پولې د ښوونکي سره د احصایې په رسمي نقشه کې وګورئ. د بې انټرنېټه تمرین لپاره د شمال غرونه، د اباسین هوارې او د عرب سمندر غاړه په جلا کارډونو ولیکئ. د سمندر د غاړې بېلګې په سند او بلوچستان کې شته. دا کارډونه د طبیعي بڼو بېلګې دي. په غشو وښیئ چې اوبه له لوړې نه سیند او بیا سمندر ته ځي."
+          }
+        },
+        {
+          "id": "judge-a-change",
+          "label": {
+            "en": "Weigh a local change",
+            "ps": "د سیمې بدلون په دلیل وڅېړئ"
+          },
+          "body": {
+            "en": "A dam may store water for farms but can change the flow downstream. Cutting trees for buildings can create space but also leaves less shade and can expose soil. People have different needs. Ask which households might gain and which might face a cost. Draw a simple plan for keeping trees near a school and keeping paths safe. Use one piece of local evidence and one suggestion.",
+            "ps": "بند د پټیو لپاره اوبه ساتلی شي، خو لاندې د سیند بهیر بدلولی شي. د ودانۍ لپاره د ونو پرېکول ځای جوړوي، خو سیوری کمېږي او خاوره بې پوښه پاتې کېږي. د خلکو اړتیاوې بېلې دي. وپوښتئ چې چاته ګټه رسېږي او پر چا زیان راځي. ښوونځي ته نږدې د ونو ساتلو او د خوندي لارې ساده پلان رسم کړئ. یوه سیمه ییزه نښه او یو وړاندیز ورکړئ."
+          }
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Regions, Population and Stewardship",
+          "ps": "سیمې، نفوس او د چاپېریال خیال"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"104\" rx=\"8\" fill=\"#edf5f1\"/><path d=\"M38 18v85h285\" fill=\"none\" stroke=\"#31564b\" stroke-width=\"2\"/><path d=\"M39 22h255v14H39zm0 21h165v14H39zm0 21h162v14H39zm0 21h18v14H39z\" fill=\"#457e70\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Explain the difference between a province average and a district observation.",
+          "ps": "د صوبې منځنی شمېر او د ضلع لیدنه بېل کړئ."
+        },
+        {
+          "en": "Draw four approximate density bars using the same scale.",
+          "ps": "د ګڼوالي څلور کرښې په یوه پیمانه رسم کړئ."
+        },
+        {
+          "en": "Draw arrows connecting three physical feature cards.",
+          "ps": "درې طبیعي کارډونه په غشو وتړئ."
+        },
+        {
+          "en": "Compare what a political map and a physical map tell you.",
+          "ps": "د سیاسي او طبیعي نقشې معلومات پرتله کړئ."
+        },
+        {
+          "en": "Explain one benefit and one cost of building a dam.",
+          "ps": "د بند جوړولو یوه ګټه او یو زیان ووایئ."
+        },
+        {
+          "en": "Interview a teacher about a public path and record one non-personal observation.",
+          "ps": "له ښوونکي د عامې لارې پوښتنه وکړئ او یوه بې نومه لیدنه ولیکئ."
+        },
+        {
+          "en": "Sketch how to keep a school path clear while preserving shade.",
+          "ps": "د ښوونځي پاکې لارې او سیوري ساتلو انځور رسم کړئ."
+        }
+      ],
+      "activities": [
+        {
+          "id": "regions-population-and-stewardship-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Regions, Population and Stewardship",
+            "ps": "سیمې، نفوس او د چاپېریال خیال"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does a density bar measure?",
+                "ps": "د ګڼوالي کرښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "People per square kilometre",
+                    "ps": "په مربع کیلومتر کې کسان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Number of mountains",
+                    "ps": "د غرونو شمېر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Length of a border",
+                    "ps": "د پولې اوږدوالی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which province has the shortest bar here?",
+                "ps": "دلته د کومې صوبې کرښه لنډه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Punjab",
+                    "ps": "پنجاب"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sindh",
+                    "ps": "سند"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Balochistan",
+                    "ps": "بلوچستان"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Can a district differ from its provincial average?",
+                "ps": "د ضلع شمېر له صوبې د منځني نه بېل کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only if two maps use the same colour",
+                    "ps": "یوازې که نقشې یو رنګ ولري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, local settlement varies",
+                    "ps": "هو، سیمه ییز نفوس فرق کوي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No, every district is the same",
+                    "ps": "نه، ټولې ضلعې یو شان دي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which source is best for reading an actual administrative boundary?",
+                "ps": "رښتینې حکومتي پوله په څه کې وګورو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An official political map",
+                    "ps": "رسمي سیاسي نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The density bars",
+                    "ps": "د ګڼوالي کرښې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A school timetable",
+                    "ps": "د ښوونځي مهال وېش"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which land feature card fits the coast?",
+                "ps": "کوم کارډ د سمندر غاړې ته سم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Northern mountain peak",
+                    "ps": "شمالي غر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Inland school playground",
+                    "ps": "د ښوونځي میدان"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Arabian Sea coast",
+                    "ps": "د عرب سمندر غاړه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which is a possible downstream effect of a dam?",
+                "ps": "بند لاندې خوا کې څه اغېز کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Change the direction of north",
+                    "ps": "شمال بدلوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Change the flow of the river",
+                    "ps": "د سیند بهیر بدلوي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Move a provincial boundary",
+                    "ps": "د صوبې پوله وړي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which response uses local evidence?",
+                "ps": "کوم ځواب سیمه ییز دلیل کاروي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mark the trees that shade the actual footpath",
+                    "ps": "هغه ونې وښیئ چې پر لار سیوری کوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Guess without looking",
+                    "ps": "له کتلو پرته اټکل وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Remove every tree at once",
+                    "ps": "ټولې ونې یو دم لرې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the example and explain the evidence for your choice.",
+                "ps": "بېلګه وګورئ او د خپل انتخاب دلیل ووایئ."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
