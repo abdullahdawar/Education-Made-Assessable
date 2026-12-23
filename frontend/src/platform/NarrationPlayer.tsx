@@ -72,8 +72,9 @@ function NarrationSession({ unit, language, locale, sections, sectionId, setSect
   const index = Math.max(0, sections.findIndex(item => item.id === sectionId))
   const localized = (data ?? []).filter(item => item.language === locale
     && new RegExp(`^/api/v2/units/${Number(unit)}/narration/[1-9]\\d*$`).test(item.url))
+  const isBella = (id: string) => id === 'bella' || id.startsWith('bella-')
   const choices = [...new Map(localized.map(item => [item.narrator, item.label])).entries()]
-    .sort(([a], [b]) => (a === 'bella' ? -1 : b === 'bella' ? 1 : a.localeCompare(b)))
+    .sort(([a], [b]) => Number(isBella(b)) - Number(isBella(a)) || a.localeCompare(b))
   const narrator = choices.some(([key]) => key === selected) ? selected : choices[0]?.[0]
   const findTrack = (section: NarrationSection | undefined) => localized.find(item =>
     item.section === section?.id && item.narrator === narrator)

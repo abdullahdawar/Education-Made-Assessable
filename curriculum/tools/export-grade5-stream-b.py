@@ -1,4 +1,4 @@
-"""Export tested Grade 5 content and local registration metadata without private forms."""
+"""Export tested Grade 5 or 6 content and local registration metadata without private forms."""
 import argparse
 from collections import defaultdict
 import json
@@ -17,10 +17,10 @@ def rows(path, width):
         yield row
 
 
-def export(bundle, admissions):
+def export(bundle, admissions, grade=5):
     result = read(bundle / "offline-inventory.json")
-    if result["grade"] != 5:
-        raise ValueError("Expected Grade 5 offline inventory")
+    if result["grade"] != grade:
+        raise ValueError(f"Expected Grade {grade} offline inventory")
     authored = {(u["subject"], u["slug"]): u for u in read(bundle / "import.json")["units"]}
     versions = defaultdict(list)
     for subject, unit, slot, version, state in rows(bundle / "stream-assessment-versions.tsv", 5):
@@ -50,7 +50,7 @@ def export(bundle, admissions):
             raise ValueError(f"Missing examination versions for {slug}")
         if {v["slot"] for v in assessment_versions} != {1, 2, 3}:
             raise ValueError(f"Missing assessment versions for {slug}")
-        course = f"grade-5/{subject}"
+        course = f"grade-{grade}/{subject}"
         lessons = {lesson["id"]: lesson["sources"] for lesson in unit["lessons"]}
         unit.update(
             id=f"{course}/{slug}", courseId=course, position=source["position"],
@@ -88,8 +88,9 @@ if __name__ == "__main__":
     parser.add_argument("bundle", type=Path)
     parser.add_argument("--admissions", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--grade", type=int, choices=(5, 6), default=5)
     args = parser.parse_args()
-    inventory = export(args.bundle, args.admissions)
+    inventory = export(args.bundle, args.admissions, args.grade)
     args.output.write_text(
         json.dumps(inventory, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"
     )

@@ -1,0 +1,3675 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 1,
+      "slug": "indus-evidence",
+      "state": "published",
+      "label": {
+        "en": "Indus Cities and Evidence",
+        "ps": "د اباسین ښارونه او شواهد"
+      },
+      "description": {
+        "en": "Compare claims about Indus settlements with archaeological evidence.",
+        "ps": "د اباسین د مېنو دعوې له تاریخي شواهدو سره پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · indus-evidence",
+          "label": {
+            "en": "Compare claims about Indus settlements with archaeological evidence.",
+            "ps": "د اباسین د مېنو دعوې له تاریخي شواهدو سره پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Mohenjo-daro preserves brick architecture and drains. Archaeologists can compare drain slope and connections to discuss water management. These remains do not, by themselves, tell us who made every rule. Distinguish observations, interpretations and unknowns.",
+            "ps": "موهنجو دړو کې د خښتو ودانۍ او ویالې شته. لرغونپوهان د اوبو د سمبالښت لپاره د ویالو کږوالی او تړاو ګوري. دغه پاتې شوني د هرې قاعدې جوړوونکی نه ښيي. لیدنه، تشریح او نامعلوم شیان بېل کړئ."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Sketch a hypothetical street with one drain and compare it with a site photograph. Identify one feature you see and one inference. A model is an explanation aid, not evidence that every street had that design.",
+            "ps": "له یوې ویالې سره خیالي کوڅه رسم کړئ او له تاریخي انځور سره یې پرتله کړئ. یوه لیدل شوې ځانګړنه او یوه اټکل ولیکئ. نمونه د تشریح مرسته ده، د هرې کوڅې ثبوت نه دی."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "indus-evidence-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Indus Cities and Evidence",
+            "ps": "د اباسین ښارونه او شواهد"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which can be directly observed?",
+                "ps": "کوم شی لیدلی شو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A brick channel",
+                    "ps": "د خښتو ویاله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Every person’s job",
+                    "ps": "د ټولو دنده"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every law",
+                    "ps": "ټولې قاعدې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What could slope help explain?",
+                "ps": "کږوالی څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Language",
+                    "ps": "ژبه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Population exactly",
+                    "ps": "دقیق نفوس"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Water movement",
+                    "ps": "د اوبو حرکت"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is a sketch of an imagined street?",
+                "ps": "د خیالي کوڅې رسم څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A census",
+                    "ps": "سرشمېرنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A model",
+                    "ps": "نمونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An excavation",
+                    "ps": "کیندنه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which claim needs more evidence?",
+                "ps": "کومه دعوه نور ثبوت غواړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Every street had a drain",
+                    "ps": "هرې کوڅې ویاله درلوده"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "This image shows bricks",
+                    "ps": "دا انځور خښتې ښيي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "This drawing has a label",
+                    "ps": "رسم نښه لري"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Why compare different sites?",
+                "ps": "ولې ځایونه پرتله کړو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To assume they match",
+                    "ps": "ټول برابر ګڼل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To ignore their dates",
+                    "ps": "نېټې پرېښودل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To find similarities and variation",
+                    "ps": "ورته والی او توپیر"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which finding helps study craft?",
+                "ps": "د کسب لپاره کوم موندل ګټور دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An invented number",
+                    "ps": "خیالي شمېره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tools and unfinished beads",
+                    "ps": "وسیلې او نیمګړې دانې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A modern postcard",
+                    "ps": "نوی پوسټکارډ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which is a careful conclusion?",
+                "ps": "کومه پایله دقیقه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Some excavated channels suggest planned drainage",
+                    "ps": "ځینې کیندل شوې ویالې د اوبو پلان ښيي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All ancient cities were identical",
+                    "ps": "ټول زاړه ښارونه یو شان وو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "We know every rule",
+                    "ps": "موږ هره قاعده پېژنو"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Indus Cities and Evidence",
+          "ps": "د اباسین ښارونه او شواهد"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M32 96h300M62 42h104v48H62zm138 0h98v48h-98z\" stroke=\"#795d39\" fill=\"none\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a labelled street and a drain.",
+          "ps": "کوڅه او ویاله په نومونو رسم کړئ."
+        },
+        {
+          "en": "Write one observation from a site image.",
+          "ps": "له انځور یوه لیدنه ولیکئ."
+        },
+        {
+          "en": "Explain why a model is not a find.",
+          "ps": "د نمونې او موندنې فرق بیان کړئ."
+        },
+        {
+          "en": "Compare how a wall and tool support different claims.",
+          "ps": "دیوال او وسیله د بېلو دعوو لپاره پرتله کړئ."
+        },
+        {
+          "en": "Write two claims on ancient craft and rank their evidence.",
+          "ps": "د زاړه کسب دوه دعوې او د شواهدو درجه ولیکئ."
+        },
+        {
+          "en": "Explain a question a drain cannot answer.",
+          "ps": "یوه پوښتنه ووایئ چې ویاله یې نه ځوابوي."
+        },
+        {
+          "en": "Read an excavation label and propose one cautious inference.",
+          "ps": "د کیندنې نښه ولولئ او محتاط اټکل وکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 2,
+      "slug": "rivers-relief-and-rain",
+      "state": "published",
+      "label": {
+        "en": "Rivers, Relief and Rain",
+        "ps": "سیندونه، لوړې ژورې او باران"
+      },
+      "description": {
+        "en": "Explain how elevation and drainage influence water flow and settlement.",
+        "ps": "تشریح کړئ چې لوړوالی او اوبه په بهیر او مېنو کې څه اغېز لري."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · rivers-relief-and-rain",
+          "label": {
+            "en": "Explain how elevation and drainage influence water flow and settlement.",
+            "ps": "تشریح کړئ چې لوړوالی او اوبه په بهیر او مېنو کې څه اغېز لري."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "A catchment is the area from which water drains to a shared outlet. On a hill model, rain falling on different slopes may reach different streams. Northern mountains and the Indus plains have different relief. River plains offer farmland but low areas may flood.",
+            "ps": "د سیند حوزه هغه سیمه ده چې اوبه یې یوې ګډې لارې ته ځي. د غونډۍ پر نمونه بېلو غاړو ته باران بېلو ویالو ته تللی شي. شمالي غرونه او د اباسین هواره ځمکه بېل لوړوالی لري. سیند ته نږدې کرنه کېدای شي خو ټیټې ځمکې د سېلاب خطر لري."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Draw contours: closer lines show steeper ground. Mark two routes from a hill settlement to higher ground, and use a dated flood extent map to see whether either route crosses a past flood area. The sketch cannot forecast a real flood.",
+            "ps": "د لوړوالي کرښې رسم کړئ: نږدې کرښې تېزه ځوړ ښيي. لوړې ځمکې ته دوه لارې په نښه کړئ او د نېټې لرونکې سېلاب نقشه وګورئ. خیالي نقشه د اصلي سېلاب وړاندوینه نه شي کولای."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "rivers-relief-and-rain-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Rivers, Relief and Rain",
+            "ps": "سیندونه، لوړې ژورې او باران"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where does water in one catchment drain?",
+                "ps": "د یوې حوزې اوبه چېرته ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To a common outlet",
+                    "ps": "یوې ګډې لارې ته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Always to a mountaintop",
+                    "ps": "تل د غره سر ته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Always underground first",
+                    "ps": "تل لومړی تر ځمکې لاندې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What do close contours indicate?",
+                "ps": "نږدې کرښې څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A longer road",
+                    "ps": "اوږده لار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "New rainfall",
+                    "ps": "نوی باران"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Steeper ground",
+                    "ps": "تېزه ځوړ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is a potential floodplain benefit?",
+                "ps": "سیند ته نږدې څه ګټه کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An exact population count",
+                    "ps": "دقیق نفوس"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Farmland",
+                    "ps": "د کر ځمکه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No possibility of flood",
+                    "ps": "د سېلاب هېڅ خطر"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which evidence shows a past flood extent?",
+                "ps": "کوم سند د پخواني سېلاب حد ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A dated flood map",
+                    "ps": "د نېټې سېلاب نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A shop receipt",
+                    "ps": "د دوکان رسید"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A blank legend",
+                    "ps": "تشه نښه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is essential on a sketch map?",
+                "ps": "پر نقشه څه ضروري دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A poem",
+                    "ps": "شعر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "An invented date",
+                    "ps": "خیالي نېټه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A legend",
+                    "ps": "د نښو تشریح"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can a drainage divide separate?",
+                "ps": "د حوزو پوله څه بېلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "All temperature records",
+                    "ps": "ټولې تودوخې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Flow into different streams",
+                    "ps": "بېلو ویالو ته بهیر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every farm boundary",
+                    "ps": "د هر پټي پوله"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why compare two routes?",
+                "ps": "دوې لارې ولې پرتله کړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To check access and exposure",
+                    "ps": "لار او خطر وګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To assume both are safe",
+                    "ps": "دواړه خوندي وګڼئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To erase map labels",
+                    "ps": "نښې پاکې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Rivers, Relief and Rain",
+          "ps": "سیندونه، لوړې ژورې او باران"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M30 100L120 29l68 55 65-46 70 62M154 55l22 29 39 16\" stroke=\"#365e72\" fill=\"none\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch two catchments with a shared divide.",
+          "ps": "د ګډې پولې دوه حوزې رسم کړئ."
+        },
+        {
+          "en": "Show a steep and a gentle slope using contours.",
+          "ps": "تېزه او ارامه ځوړ په کرښو وښیئ."
+        },
+        {
+          "en": "Name a benefit of living near a river.",
+          "ps": "سیند ته نږدې یوه ګټه ووایئ."
+        },
+        {
+          "en": "Describe a limitation of a classroom map.",
+          "ps": "د ټولګي د نقشې یو حد ووایئ."
+        },
+        {
+          "en": "Compare two routes using a dated map and explain a tradeoff.",
+          "ps": "په نېټه لرونکې نقشه دوې لارې او توپیر پرتله کړئ."
+        },
+        {
+          "en": "Explain how a catchment affects water at a crossing.",
+          "ps": "ووایئ چې حوزه پر تېرېدو څنګه اغېز کوي."
+        },
+        {
+          "en": "Propose an evidence checklist for a hypothetical settlement plan.",
+          "ps": "د یوې خیالي مېنې پلان لپاره د شواهدو لړ ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 3,
+      "slug": "local-markets-and-work",
+      "state": "published",
+      "label": {
+        "en": "Local Markets and Work",
+        "ps": "سیمه ییز بازار او کار"
+      },
+      "description": {
+        "en": "Trace costs, prices and transport through a local supply chain.",
+        "ps": "په سیمه ییز بازار کې لګښت، بیه او لېږد وڅېړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · local-markets-and-work",
+          "label": {
+            "en": "Trace costs, prices and transport through a local supply chain.",
+            "ps": "په سیمه ییز بازار کې لګښت، بیه او لېږد وڅېړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "A grower sells fruit to a trader, who pays transport and brings it to a shop. Suppose buying a crate costs 800 rupees and transport costs 200. At 1,200 rupees revenue the difference is 200 rupees before other expenses. Revenue is all money from sales; profit is what remains after costs.",
+            "ps": "کروندګر مېوه سوداګر ته ورکوي. هغه د لېږد پیسې ورکوي او دوکان ته یې وړي. که د صندوق بیه اته سوه او لېږد دوه سوه روپۍ وي، په دولس سوه خرڅ کې له نورو لګښتونو مخکې دوه سوه پاتې دي. ټول خرڅ عاید دی او له لګښت وروسته پاتې ګټه ده."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "If a road closes, compare a longer route with waiting. One raises transport cost; the other may increase spoilage. A map and dated price list support a decision. Compare values for the same quantity. Two differently sized crates cannot be compared by total price alone.",
+            "ps": "که سړک بند شي، اوږده لار له انتظار سره پرتله کړئ. اوږده لار د لېږد لګښت لوړوي او انتظار مېوه خرابولی شي. نقشه او د نېټې بیې د پرېکړې مرسته کوي. د یو شان مقدار بیه پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "local-markets-and-work-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Local Markets and Work",
+            "ps": "سیمه ییز بازار او کار"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who produces the fruit?",
+                "ps": "مېوه څوک تولیدوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Grower",
+                    "ps": "کروندګر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Customer",
+                    "ps": "پېرودونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Bus passenger",
+                    "ps": "د بس سپور"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does transport add?",
+                "ps": "لېږد څه زیاتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Guaranteed profit",
+                    "ps": "حتمي ګټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A census",
+                    "ps": "سرشمېرنه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A cost",
+                    "ps": "لګښت"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is revenue?",
+                "ps": "عاید څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A route map",
+                    "ps": "د لارې نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All money from sales",
+                    "ps": "د خرڅ ټولې پیسې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only money after costs",
+                    "ps": "له لګښت وروسته پیسې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should be subtracted to find profit?",
+                "ps": "د ګټې لپاره څه کموو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "All relevant costs",
+                    "ps": "ټول اړوند لګښتونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only dates",
+                    "ps": "یوازې نېټې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The quantity label",
+                    "ps": "د اندازې نښه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Why compare equal quantities?",
+                "ps": "ولې برابر مقدار پرتله کړو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To ignore price",
+                    "ps": "بیه پرېښودل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To prolong transport",
+                    "ps": "اوږد لېږد"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "For a fair price comparison",
+                    "ps": "د عادلانه بیې پرتله"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can waiting increase?",
+                "ps": "انتظار څه زیاتولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Road width",
+                    "ps": "د سړک پلنوالی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Spoilage",
+                    "ps": "خرابوالی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Crop area today",
+                    "ps": "د نن کر ځمکه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What can a dated price list tell us?",
+                "ps": "د نېټې بیې څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Prices at a stated time",
+                    "ps": "په ټاکلي وخت بیې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Every future price",
+                    "ps": "ټولې راتلونکې بیې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The weather tomorrow",
+                    "ps": "د سبا هوا"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Local Markets and Work",
+          "ps": "سیمه ییز بازار او کار"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M40 55h70v35H40zm105 0h70v35h-70zm105 0h70v35h-70zm-140 18h35m70 0h35\" fill=\"#d4ddd1\" stroke=\"#526549\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw an apple supply chain.",
+          "ps": "د مڼې د رسېدو پړاوونه رسم کړئ."
+        },
+        {
+          "en": "List three transport costs.",
+          "ps": "د لېږد درې لګښتونه ولیکئ."
+        },
+        {
+          "en": "Explain revenue and profit with a fresh example.",
+          "ps": "عاید او ګټه په نوې بېلګه تشریح کړئ."
+        },
+        {
+          "en": "Compare the cost per kilogram of fictional boxes.",
+          "ps": "د خیالي صندوقونو د کیلو بیه پرتله کړئ."
+        },
+        {
+          "en": "Plan a route around a fictional closed bridge.",
+          "ps": "د خیالي بند پل بله لار جوړه کړئ."
+        },
+        {
+          "en": "Calculate the change in profit if costs increase.",
+          "ps": "که لګښت زیات شي د ګټې بدلون حساب کړئ."
+        },
+        {
+          "en": "Write a market recommendation with one limitation.",
+          "ps": "د بازار وړاندیز او یو حد ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 4,
+      "slug": "civic-service-and-representation",
+      "state": "published",
+      "label": {
+        "en": "Civic Service and Representation",
+        "ps": "مدني خدمت او استازیتوب"
+      },
+      "description": {
+        "en": "Describe how a public service decision can be proposed, discussed and reviewed.",
+        "ps": "د عامه خدمت وړاندیز، بحث او بیاکتنه بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · civic-service-and-representation",
+          "label": {
+            "en": "Describe how a public service decision can be proposed, discussed and reviewed.",
+            "ps": "د عامه خدمت وړاندیز، بحث او بیاکتنه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "A school petition asks for a marked crossing. The proposal identifies the site, evidence and the responsible public office. A representative can carry the concern forward. A decision still needs staff review and a budget. One vocal group does not represent every user automatically.",
+            "ps": "ښوونځی د نښه شوې لارې غوښتنه کوي. وړاندیز ځای، شواهد او د ذمه وار دفتر نوم ښيي. استازی خبره وړاندې کولی شي خو پرېکړه بیاکتنه او بودیجه غواړي. یو لوړ غږ لرونکی ګروپ د ټولو استازی نه دی."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Compare feedback from pupils, families and nearby shopkeepers. Use counts at comparable times and protect identities. A review after changes can compare waiting time and safety observations. Separate what was requested from what was approved.",
+            "ps": "د زده کوونکو، کورنیو او دوکاندارانو نظرونه پرتله کړئ. په برابرو وختونو کې شمېر وکړئ او نومونه خوندي کړئ. له بدلون وروسته د انتظار وخت او خوندي تېرېدل وګورئ. غوښتنه له پرېکړې بېله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "civic-service-and-representation-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Civic Service and Representation",
+            "ps": "مدني خدمت او استازیتوب"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What belongs in a service proposal?",
+                "ps": "په وړاندیز کې څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The place and relevant evidence",
+                    "ps": "ځای او اړوند ثبوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Secret passwords",
+                    "ps": "پټ رمزونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An unrelated story",
+                    "ps": "بې تړاوه کیسه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Who can carry a concern forward?",
+                "ps": "څوک خبره وړاندې کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A rainfall chart",
+                    "ps": "د باران جدول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A compass",
+                    "ps": "قطب نما"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A representative",
+                    "ps": "استازی"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Does a petition prove approval?",
+                "ps": "غوښتنلیک پرېکړه ثابتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only if handwritten",
+                    "ps": "یوازې که په لاس وي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No, it records a request",
+                    "ps": "نه، دا غوښتنه ښيي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Yes, it proves spending",
+                    "ps": "هو، لګښت ثابتوي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which comparison is fair?",
+                "ps": "کومه پرتله عادلانه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Counts at comparable times",
+                    "ps": "په برابرو وختونو کې شمېر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One minute versus a whole week",
+                    "ps": "یوه دقیقه او یوه اونۍ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only the busiest days",
+                    "ps": "یوازې ډېرې ګڼه ورځې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Whose feedback should be considered?",
+                "ps": "د چا نظرونه په پام کې ونیسو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the loudest group",
+                    "ps": "یوازې لوړه ډله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nobody",
+                    "ps": "هېڅوک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Several groups affected",
+                    "ps": "بېلابېلې اغېزمنې ډلې"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What information needs protection?",
+                "ps": "کوم معلومات باید خوندي شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Public opening hours",
+                    "ps": "د عامه پرانیستلو وخت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pupils’ identities",
+                    "ps": "د زده کوونکو پېژندګلوي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Street location",
+                    "ps": "د کوڅې ځای"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What can be compared after change?",
+                "ps": "له بدلون وروسته څه پرتله کړو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Waiting times",
+                    "ps": "د انتظار وختونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Text colour only",
+                    "ps": "یوازې د لیک رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The cost of unrelated shops",
+                    "ps": "د بل دوکان لګښت"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Civic Service and Representation",
+          "ps": "مدني خدمت او استازیتوب"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M45 35h270v65H45zm30 22h84m-84 22h200m-61-22h61\" stroke=\"#40676a\" stroke-width=\"5\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draft a school crossing request.",
+          "ps": "د ښوونځي د لارې غوښتنه ولیکئ."
+        },
+        {
+          "en": "Mark possible evidence on a schematic map.",
+          "ps": "په خیالي نقشه شواهد وښیئ."
+        },
+        {
+          "en": "Explain the role of a representative.",
+          "ps": "د استازي کار تشریح کړئ."
+        },
+        {
+          "en": "List groups likely affected by a bus stop.",
+          "ps": "د بس تمځای اغېزمنې ډلې ولیکئ."
+        },
+        {
+          "en": "Compare two ways to collect feedback privately.",
+          "ps": "د محرم نظر اخیستو دوې لارې پرتله کړئ."
+        },
+        {
+          "en": "Set out a fair before-and-after comparison.",
+          "ps": "مخکې او وروسته عادلانه پرتله جوړه کړئ."
+        },
+        {
+          "en": "Explain one difference between a proposal and a decision.",
+          "ps": "د وړاندیز او پرېکړې یو فرق ووایئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 5,
+      "slug": "ancient-regional-networks",
+      "state": "published",
+      "label": {
+        "en": "Ancient Regional Networks",
+        "ps": "د پخوانیو سیمو اړیکې"
+      },
+      "description": {
+        "en": "Compare ancient regional networks using routes, inscriptions and coins.",
+        "ps": "پخوانۍ سیمه ییزې اړیکې د لارو، لیکنو او سکو په مرسته پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · ancient-regional-networks",
+          "label": {
+            "en": "Compare ancient regional networks using routes, inscriptions and coins.",
+            "ps": "پخوانۍ سیمه ییزې اړیکې د لارو، لیکنو او سکو په مرسته پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Taxila preserves evidence from several periods. Mauryan emperor Ashoka used inscriptions to communicate across distances. Later Kushan coins show imagery and writing, offering clues to contacts and authority. An inscription records a message selected by its issuer; it does not prove everyone read or followed it.",
+            "ps": "ټکسلا د بېلابېلو دورو شواهد لري. د موریه واکمن اشوکا د لرې سیمو لپاره پر ډبره لیکنې کارولې. د کوشانیانو سکې انځور او لیک لري او د اړیکو نښې ښيي. لیکنه د واکمن پیغام ښيي، د ټولو خلکو عمل نه ثابتوي."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Place the Mauryan period before the Kushan period on a simple timeline. Mark a travel route connecting two settlements, and discuss how routes might move goods and ideas. Compare one object and one dated site label. Do not use modern national borders as if they were ancient boundaries.",
+            "ps": "د موریه دوره له کوشانیانو مخکې په مهال وېش کې وښیئ. د دوو مېنو ترمنځ د سفر لار رسم کړئ. ووایئ لار سامان او خیالونه څنګه رسولی شي. یو شی او د نېټې نښه پرتله کړئ. اوسني سرحدونه پخواني مه ګڼئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "ancient-regional-networks-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Ancient Regional Networks",
+            "ps": "د پخوانیو سیمو اړیکې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What did Ashoka use for messages?",
+                "ps": "اشوکا د پیغام لپاره څه کارول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Inscriptions",
+                    "ps": "پر ډبره لیکنې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Digital screens",
+                    "ps": "عددي پردې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Printed buses",
+                    "ps": "چاپ شوي بسونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which period comes first here?",
+                "ps": "کومه دوره لومړۍ ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Kushan",
+                    "ps": "کوشان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "They began simultaneously",
+                    "ps": "یو وخت پیل شوې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Mauryan",
+                    "ps": "موریه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What can a coin show directly?",
+                "ps": "سکه څه ښودلی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Exact total trade",
+                    "ps": "ټول دقیق تجارت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Images and writing",
+                    "ps": "انځورونه او لیک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every traveller",
+                    "ps": "هر مسافر"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can a route help explain?",
+                "ps": "لار څه تشریح کولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Movement of goods and ideas",
+                    "ps": "د سامان او خیال تګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Every court decision",
+                    "ps": "هره عدالتي پرېکړه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All spoken words",
+                    "ps": "ټولې خبرې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What was selected by an inscription issuer?",
+                "ps": "لیکونکي څه ټاکلي وو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "How everyone reacted",
+                    "ps": "د ټولو غبرګون"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Each reader’s later life",
+                    "ps": "د هر لوستونکي ژوند"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "What message to display",
+                    "ps": "کوم پیغام ښکاره کړي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is a useful label field?",
+                "ps": "په نښه څه ښه معلومات دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An invented owner",
+                    "ps": "خیالي خاوند"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Date or period",
+                    "ps": "نېټه یا دوره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Modern shop price only",
+                    "ps": "یوازې نوې بیه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which source can help compare successive settlements?",
+                "ps": "د پرله پسې مېنو لپاره کوم سند ګټور دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Layers and dated finds",
+                    "ps": "طبقې او نېټه لرونکې موندنې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One postcard",
+                    "ps": "یو پوسټکارډ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A single guess",
+                    "ps": "یوازې اټکل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Ancient Regional Networks",
+          "ps": "د پخوانیو سیمو اړیکې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M41 96h277m-235-6V55m114 35V40m80 50V62\" stroke=\"#755b3c\" fill=\"none\" stroke-width=\"5\"/><circle cx=\"197\" cy=\"41\" r=\"17\" fill=\"#ceb47f\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a timeline with Mauryan and Kushan labels.",
+          "ps": "د موریه او کوشان مهال وېش رسم کړئ."
+        },
+        {
+          "en": "Sketch a two-town trade route.",
+          "ps": "د دوو ښارونو لاره رسم کړئ."
+        },
+        {
+          "en": "Describe one observation on a coin photograph.",
+          "ps": "د سکې په انځور یوه لیدنه ووایئ."
+        },
+        {
+          "en": "Distinguish an ancient site label from a modern map legend.",
+          "ps": "د زاړه ځای نښه له نوې نقشې بېله کړئ."
+        },
+        {
+          "en": "Write a careful inference from a marked coin.",
+          "ps": "له نښه شوې سکې محتاط اټکل ولیکئ."
+        },
+        {
+          "en": "Compare a ruler’s inscription with an archaeological layer.",
+          "ps": "د واکمن لیکنه له تاریخي طبقې سره پرتله کړئ."
+        },
+        {
+          "en": "Explain why a route may spread both ideas and material goods.",
+          "ps": "ووایئ چې لار خیالونه او سامان څنګه وړي."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 6,
+      "slug": "weathering-and-land-use",
+      "state": "published",
+      "label": {
+        "en": "Weathering and Land Use",
+        "ps": "د ډبرو ماتېدنه او د ځمکې کارونه"
+      },
+      "description": {
+        "en": "Distinguish weathering, erosion and deposition and relate them to land-use decisions.",
+        "ps": "د ډبرو ماتېدنه، وړل او کېناستل بېل او د ځمکې له کار سره یې وتړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · weathering-and-land-use",
+          "label": {
+            "en": "Distinguish weathering, erosion and deposition and relate them to land-use decisions.",
+            "ps": "د ډبرو ماتېدنه، وړل او کېناستل بېل او د ځمکې له کار سره یې وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Weathering breaks rock down in place. Erosion moves sediment; deposition leaves it when moving water or wind loses carrying power. On a stream bend the current and shape influence where sediment collects. Loose sandy material and solid rock react differently to rain.",
+            "ps": "هوا او اوبه ډبرې په خپل ځای ماتوي. فرسایش مواد وړي او رسوب هغه وخت پرېږدي چې د اوبو یا باد زور کم شي. د سیند په تاو کې د اوبو بهیر او بڼه ټاکي چې مواد چېرته کېني. شګه او کلکه ډبره باران ته بېل غبرګون ښيي."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Pour equal amounts of water over two tray slopes, one bare and one covered by cloth representing plants. Collect runoff and compare the amount of visible sediment. Keep slope and pouring height the same. This is a model, so use local evidence before a real land-use decision.",
+            "ps": "پر دوو برابرو ځوړو یو شان اوبه واچوئ، یوه تشه او بله په ټوکر پټه چې بوټي ښيي. تللې اوبه راټولې او ښکاره مواد پرتله کړئ. ځوړ او د اوبو لوړوالی برابر وساتئ. د اصلي ځمکې پرېکړې ته د سیمې شواهد پکار دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "weathering-and-land-use-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Weathering and Land Use",
+            "ps": "د ډبرو ماتېدنه او د ځمکې کارونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which process breaks rock in place?",
+                "ps": "کوم عمل ډبره پر ځای ماتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Weathering",
+                    "ps": "ماتېدنه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Erosion alone",
+                    "ps": "یوازې وړل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Trade",
+                    "ps": "تجارت"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which process transports sediment?",
+                "ps": "کوم عمل مواد وړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Deposition",
+                    "ps": "رسوب"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Counting",
+                    "ps": "شمېرل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Erosion",
+                    "ps": "فرسایش"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Why keep tray slopes equal?",
+                "ps": "دواړه ځوړې ولې برابرې وساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To stop collecting evidence",
+                    "ps": "ثبوت پرېږدو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To compare surface cover fairly",
+                    "ps": "پوښ په عادلانه پرتله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To change two factors together",
+                    "ps": "دوه شیان یو ځای بدل کړو"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What may happen as water slows?",
+                "ps": "اوبه چې ورو شي څه کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sediment settles",
+                    "ps": "مواد کېني"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All rocks melt",
+                    "ps": "ټولې ډبرې ویلې شي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Water becomes fire",
+                    "ps": "اوبه اور شي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What does the cloth represent?",
+                "ps": "ټوکر څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A census region",
+                    "ps": "د سرشمېرنې سیمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A clock",
+                    "ps": "ساعت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Plant cover",
+                    "ps": "د بوټو پوښ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What observation compares both trials?",
+                "ps": "کومه لیدنه دواړه ازموینې پرتله کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The date alone",
+                    "ps": "یوازې نېټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Visible sediment in runoff",
+                    "ps": "په تللو اوبو کې مواد"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The pupils’ names",
+                    "ps": "د ماشومانو نومونه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Before real land use advice, what is needed?",
+                "ps": "د ځمکې اصلي مشورې مخکې څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Local evidence",
+                    "ps": "سیمه ییز ثبوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only the tray result",
+                    "ps": "یوازې د پتنوس پایله"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A guessed number",
+                    "ps": "اټکل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Weathering and Land Use",
+          "ps": "د ډبرو ماتېدنه او د ځمکې کارونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M45 36l125 64H45zm145 0 125 64H190zm48 25 18-7m-30 0 16-8m-29 1 17-9\" stroke=\"#566e57\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch the three processes in order.",
+          "ps": "درې عملونه پر ترتیب رسم کړئ."
+        },
+        {
+          "en": "Label two variables to keep constant.",
+          "ps": "دوه ثابت شیان په نښه کړئ."
+        },
+        {
+          "en": "Predict which tray gives more visible material.",
+          "ps": "اټکل وکړئ کوم پتنوس ډېر مواد ورکوي."
+        },
+        {
+          "en": "Make a table for runoff observations.",
+          "ps": "د تللو اوبو د لیدنې جدول جوړ کړئ."
+        },
+        {
+          "en": "Explain one reason to keep ground covered.",
+          "ps": "د ځمکې د پوښ یوه وجه بیان کړئ."
+        },
+        {
+          "en": "Compare weathering with movement of material.",
+          "ps": "ماتېدنه د موادو له وړلو سره پرتله کړئ."
+        },
+        {
+          "en": "Propose local evidence for a changing river bank.",
+          "ps": "د بدلېدونکې غاړې سیمه ییز ثبوت وړاندې کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 7,
+      "slug": "rivers-cities-and-writing",
+      "state": "published",
+      "label": {
+        "en": "Rivers, Cities and Writing",
+        "ps": "سیندونه، ښارونه او لیک"
+      },
+      "description": {
+        "en": "Place early civilisations and changes in historical context.",
+        "ps": "لومړني تمدنونه او بدلونونه په تاریخي وخت کې وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "NCC Grade VI · H-06-A-01",
+          "label": {
+            "en": "Place early civilisations and changes in historical context.",
+            "ps": "لومړني تمدنونه او بدلونونه په تاریخي وخت کې وښیئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · H-06-C-01",
+          "label": {
+            "en": "Compare evidence from different periods and places.",
+            "ps": "د بېلو دورو او سیمو شواهد پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Mesopotamia lay between and around the Tigris and Euphrates. Irrigation helped sustain farming; writing on clay tablets recorded goods, labour and stories. In Egypt, the Nile floodplain supplied fertile soil and connected places. Tomb paintings and inscriptions preserve some evidence, but chiefly about people and events selected for portrayal. Compare those records with the often undeciphered signs on Indus seals. Decide what each source tells you and what remains unknown.",
+            "ps": "بین النهرین د دجلې او فرات ترمنځ او شاوخوا و. اوبه لګولو کرنه وساتله. د خټو تختو توکي، کار او کیسې ثبت کړې. په مصر کې د نیل غاړې حاصلخېزه خاوره او د تګ لارې برابرولې. د قبرونو انځورونه او لیکونه د ټاکلو خلکو او پېښو معلومات ساتي. دا نښې د اباسین له هغو مهرونو سره پرتله کړئ چې لیک یې لا نه دی لوستل شوی. ووایئ هره سرچینه څه ښيي او څه نه."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Early Chinese states used river basins including the Yellow River. Shang oracle bones carry writing and questions about matters such as farming and royal decisions. Compare the purpose of a bone inscription, a Mesopotamian goods tablet and a site plan of an Indus street. A source recorded for one purpose cannot answer every question. Plot approximate periods on a timeline and notice that civilisations overlapped. Geography offered opportunities and risks, while people made different choices about channels, fields and settlements.",
+            "ps": "د چین لومړنیو دولتونو د ژېړ سیند په ګډون سیندیزې درې کارولې. د شانګ د هډوکو لیکنې د کرنې او شاهي پرېکړو پوښتنې لري. د هډوکي لیک، د توکو خټینه تخته او د اباسین د کوڅې پلان له موخې سره پرتله کړئ. یوه سرچینه هره پوښتنه نه ځوابوي. دوري پر مهال کرښه وښیئ او ګډ وختونه وګورئ. ځمکې فرصتونه او خطرونه لرل خو خلکو بېلې پرېکړې کولې."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "rivers-cities-and-writing-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Rivers, Cities and Writing",
+            "ps": "سیندونه، ښارونه او لیک"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which rivers are associated with Mesopotamia?",
+                "ps": "له بین النهرین سره کوم سیندونه تړلي دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Tigris and Euphrates",
+                    "ps": "دجله او فرات"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nile and Yellow River",
+                    "ps": "نیل او ژېړ سیند"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Locate the two western Asian rivers.",
+                "ps": "د لوېدیځې اسیا دوه سیندونه وپېژنئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What did some clay tablets record?",
+                "ps": "ځینو خټینو تختو څه ثبتول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Modern satellite measurements",
+                    "ps": "د نن ورځې سپوږمکۍ اندازې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Goods and labour",
+                    "ps": "توکي او کار"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Consider the clerk's work.",
+                "ps": "د لیکوال کار وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What made the Nile floodplain useful for farming?",
+                "ps": "د نیل غاړه ولې د کر لپاره ګټوره وه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Fertile deposited soil",
+                    "ps": "رسوبي حاصلخېزه خاوره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Permanent dry sand alone",
+                    "ps": "یوازې تل وچ شګه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Follow water and sediments.",
+                "ps": "اوبه او رسوب وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which source is linked to Shang writing?",
+                "ps": "کومه سرچینه د شانګ لیک سره تړلې ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Indus street plan",
+                    "ps": "د اباسین د کوڅې رسم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Oracle bones",
+                    "ps": "د فال هډوکي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of inscribed animal bones.",
+                "ps": "په هډوکو لیکنې یاد کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What can a timeline reveal?",
+                "ps": "مهال کرښه څه ښودلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Overlap between civilisations",
+                    "ps": "د تمدنونو ګډ وخت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Everyone's exact opinions",
+                    "ps": "د ټولو دقیق نظرونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare start and end points.",
+                "ps": "پیل او پای پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Can one tomb picture describe all daily life?",
+                "ps": "ایا د قبر یو انځور ټول ورځنی ژوند ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Yes, it records absolutely everyone.",
+                    "ps": "هو، ټول خلک ثبتوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No, it depicts selected things.",
+                    "ps": "نه، ټاکلي شیان ښيي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Ask who selected the scene.",
+                "ps": "وپوښتئ چا دا صحنه ټاکلې وه."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which helps test a claim about agricultural work?",
+                "ps": "د کرنې د کار دعوه په څه ازمویلی شئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Compare tools, tablets and site context.",
+                    "ps": "وسیلې، تختې او د ځای حالت پرتله کړئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Choose a modern guess alone.",
+                    "ps": "یوازې اوسنی اټکل وکاروئ."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use more than one type of source.",
+                "ps": "تر یوې زیاتې سرچینې وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which rivers are associated with Mesopotamia? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له بین النهرین سره کوم سیندونه تړلي دي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What did some clay tablets record? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ځینو خټینو تختو څه ثبتول؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What made the Nile floodplain useful for farming? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د نیل غاړه ولې د کر لپاره ګټوره وه؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which source is linked to Shang writing? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه سرچینه د شانګ لیک سره تړلې ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can a timeline reveal? Write an explanation and draw or label one piece of evidence.",
+          "ps": "مهال کرښه څه ښودلای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Can one tomb picture describe all daily life? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ایا د قبر یو انځور ټول ورځنی ژوند ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which helps test a claim about agricultural work? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د کرنې د کار دعوه په څه ازمویلی شئ؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Rivers, Cities and Writing",
+          "ps": "سیندونه، ښارونه او لیک"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M25 8q140 95 290 18M20 116q155-103 320-33M125 30v42h50V30zm80 25v41h65V55z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 8,
+      "slug": "early-islamic-civilisation",
+      "state": "published",
+      "label": {
+        "en": "Early Islamic Civilisation",
+        "ps": "لومړنی اسلامي تمدن"
+      },
+      "description": {
+        "en": "Explain reasons for and effects of early changes in Arabia.",
+        "ps": "په عربستان کې د لومړنیو بدلونونو لامل او اغېز بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "NCC Grade VI · H-06-B-01",
+          "label": {
+            "en": "Explain reasons for and effects of early changes in Arabia.",
+            "ps": "په عربستان کې د لومړنیو بدلونونو لامل او اغېز بیان کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · H-06-C-01",
+          "label": {
+            "en": "Compare sources about communities and travel.",
+            "ps": "د ټولنو او سفر سرچینې پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Islam began in western Arabia in the early seventh century. Makkah was a centre of pilgrimage and trade. The Hijrah in 622 CE from Makkah to Madinah enabled an emerging community to organise itself in a new setting and marks the epoch used by the Islamic calendar. Explain the difference between a cause, such as opposition in Makkah, and a result, such as establishing institutions in Madinah. From the period after the Prophet's death, political boundaries extended beyond Arabia. Political control and people's personal beliefs did not necessarily change together.",
+            "ps": "اسلام د اوومې پېړۍ په پیل کې د عربستان لوېدیځ کې پیل شو. مکه د زیارت او سوداګرۍ مرکز و. په شپږ سوه دوه ویشتم کال له مکې مدینې ته هجرت نوې ټولنې ته په نوي ځای کې د تنظیم زمینه ورکړه. اسلامي کلیزه له دې دورې پیلېږي. په مکه کې مخالفت لامل و او په مدینه کې ادارې جوړول پایله وه. د رسول الله له وفات وروسته سیاسي واک له عربستانه وغځېد. سیاسي واک او د خلکو شخصي عقیده تل یو وخت نه بدلېږي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Trace Makkah and Madinah on a teacher-provided map and note that the classroom route sketch is schematic. Compare a dated timeline, a coin and a later historian's narrative. A material object can show an issuer or a symbol; a narrative may explain an event but carries the viewpoint of its compiler. Put the Hijrah, the emergence of institutions in Madinah and later territorial expansion in order. Describe one way a market or a place of learning could connect diverse groups.",
+            "ps": "مکه او مدینه د استاد پر نقشه وښیئ. د ټولګي رسم یوازې د لارې نمونه ده. نېټه لرونکې کرښه، سکه او د وروسته تاریخ لیکونکي بیان پرتله کړئ. مادي شی د سکې وهونکی یا نښه ښيي. بیان پېښه تشریح کوي خو د لیکوال نظر هم لري. هجرت، د مدینې ادارې او وروسته سیاسي پراختیا په ترتیب کړئ. بازار یا د زده کړې ځای بېلې ډلې څنګه نښلوي؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "early-islamic-civilisation-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Early Islamic Civilisation",
+            "ps": "لومړنی اسلامي تمدن"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which move is called the Hijrah here?",
+                "ps": "دلته کوم سفر هجرت بلل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Makkah to Madinah",
+                    "ps": "له مکې مدینې ته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Madinah to the Indus Valley",
+                    "ps": "له مدینې د اباسین درې ته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the two Arabian cities.",
+                "ps": "په عربستان کې دوه ښارونه ومومئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which event came after the move to Madinah?",
+                "ps": "له مدینې ته تګ وروسته څه وشول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Nile floodplain first formed.",
+                    "ps": "د نیل دره لومړی جوړه شوه."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Community institutions developed there.",
+                    "ps": "هلته د ټولنې ادارې جوړې شوې."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Separate relevant events from unrelated ones.",
+                "ps": "تړلې پېښې له نورو بېلې کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is a cause in the account?",
+                "ps": "په بیان کې کوم یو لامل دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Opposition in Makkah",
+                    "ps": "په مکه کې مخالفت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A later historian's book",
+                    "ps": "د وروسته تاریخ پوه کتاب"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for pressure before the move.",
+                "ps": "د تګ مخکې فشار وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can a dated coin help show?",
+                "ps": "نېټه لرونکې سکه څه ښودلای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone's personal beliefs",
+                    "ps": "د ټولو شخصي عقیدې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A symbol or issuer",
+                    "ps": "نښه یا د سکې وهونکی"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check what the object actually records.",
+                "ps": "څه چې پرې ثبت دي وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Does changing political borders prove an immediate change in beliefs?",
+                "ps": "سیاسي پولې بدلېدل د عقیدې سملاسي بدلون ثابتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, the processes can be different.",
+                    "ps": "نه، عملونه بېل کېدای شي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, every person changes on the same day.",
+                    "ps": "هو، ټول په یوه ورځ بدلېږي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Separate political change and individual choice.",
+                "ps": "سیاسي بدلون له شخصي انتخاب بېل کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is clear from a source dated after an event?",
+                "ps": "له پېښې وروسته سرچینې څه څرګندوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It must be an eyewitness record.",
+                    "ps": "خامخا د لیدونکي ثبت دی."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It may use earlier evidence but is not contemporary.",
+                    "ps": "ښايي پخوانی ثبوت ولري خو د پېښې د وخت نه ده."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare the two dates.",
+                "ps": "دواړه نېټې پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "How can a market link different groups?",
+                "ps": "بازار بېلې ډلې څنګه نښلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It creates a place to exchange goods and ideas.",
+                    "ps": "توکي او نظرونه پکې تبادله کېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It erases every language difference.",
+                    "ps": "ټول ژبني توپیرونه ختموي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about repeated contact.",
+                "ps": "تکراري اړیکې وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which move is called the Hijrah here? Write an explanation and draw or label one piece of evidence.",
+          "ps": "دلته کوم سفر هجرت بلل کېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which event came after the move to Madinah? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له مدینې ته تګ وروسته څه وشول؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which is a cause in the account? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په بیان کې کوم یو لامل دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can a dated coin help show? Write an explanation and draw or label one piece of evidence.",
+          "ps": "نېټه لرونکې سکه څه ښودلای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Does changing political borders prove an immediate change in beliefs? Write an explanation and draw or label one piece of evidence.",
+          "ps": "سیاسي پولې بدلېدل د عقیدې سملاسي بدلون ثابتوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is clear from a source dated after an event? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له پېښې وروسته سرچینې څه څرګندوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How can a market link different groups? Write an explanation and draw or label one piece of evidence.",
+          "ps": "بازار بېلې ډلې څنګه نښلوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Early Islamic Civilisation",
+          "ps": "لومړنی اسلامي تمدن"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M49 82q84-65 257-22m-21-18 21 18-28 10\"/><circle cx=\"49\" cy=\"82\" r=\"10\"/><circle cx=\"308\" cy=\"61\" r=\"12\"/><path d=\"M110 29h94v32h-94z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 9,
+      "slug": "mapping-relief-and-grid-references",
+      "state": "published",
+      "label": {
+        "en": "Mapping Relief and Grid References",
+        "ps": "نقشه، لوړوالی او د خانو ځایونه"
+      },
+      "description": {
+        "en": "Explain Earth structure and landform change.",
+        "ps": "د ځمکې جوړښت او د بڼې بدلون تشریح کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "NCC Grade VI · G-06-A-01",
+          "label": {
+            "en": "Explain Earth structure and landform change.",
+            "ps": "د ځمکې جوړښت او د بڼې بدلون تشریح کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-02",
+          "label": {
+            "en": "Use maps, six-figure references and layered evidence.",
+            "ps": "نقشه، شپږ رقمي نښې او بېل شواهد وکاروئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-03",
+          "label": {
+            "en": "Use maps, six-figure references and layered evidence.",
+            "ps": "نقشه، شپږ رقمي نښې او بېل شواهد وکاروئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-04",
+          "label": {
+            "en": "Use maps, six-figure references and layered evidence.",
+            "ps": "نقشه، شپږ رقمي نښې او بېل شواهد وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "A map's border, orientation, legend, title, scale and source tell how to read it. Closely spaced contours show a steep slope. Read six-figure grid references as three eastings then three northings. Add tenths of a square to the grid-line labels. A feature four tenths to the right of line 23 and six tenths above line 51 is at 234 516. The six digits locate within a square. They are not latitude and longitude.",
+            "ps": "د نقشې چوکاټ، لوری، نښان، سرلیک، کچه او سرچینه یې د لوستلو لار ده. نږدې لوړوالي کرښې تېزه ځوړه ښيي. شپږ رقمي نښه کې لومړی درې ختیځ رقمونه او بیا درې شمال رقمونه واخلئ. د خانې لسمې برخې د کرښې له شمېرې سره یوځای کړئ. د درې ویشت څلور لسمې ښي او له یو پنځوس شپږ لسمې بره ځای ته دوه درې څلور، پنځه یو شپږ لیکو. دا عرض او طول نه دی."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Earth formed as material accumulated about 4.5 billion years ago. It has a thin crust, mantle and core. Moving plates can build mountains; water and weather then remove or deposit material. Compare a relief map and a resource map for one area. An older map and a newer map may show river movement if their scale, season and sources are checked. Draw a fictional contour route and describe why its gentler slope may be easier to walk.",
+            "ps": "ځمکه شاوخوا څلور نیم میلیارده کاله مخکې د موادو له یوځای کېدو جوړه شوه. نری پوښ، منځنۍ طبقه او مرکز لري. خوځېدونکې تختې غرونه جوړولای شي. اوبه او هوا مواد وړي یا یې کښېنوي. د یوې سیمې لوړوالي او سرچینو نقشې پرتله کړئ. زړې او نوې نقشې د سیند بدلون ښيي که کچه، فصل او سرچینه وګورو. خیالي لار رسم او د نرمې ځوړې ګټه ووایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "mapping-relief-and-grid-references-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Mapping Relief and Grid References",
+            "ps": "نقشه، لوړوالی او د خانو ځایونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is read first in a grid reference?",
+                "ps": "په خانوي نښه کې لومړی څه لوستل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Easting",
+                    "ps": "ختیځ شمېر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Northing",
+                    "ps": "شمال شمېر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Move across before moving up.",
+                "ps": "لومړی ښي او بیا پورته."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which terrain has closely spaced contours?",
+                "ps": "نږدې کرښې کوم ځای ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Flat plain",
+                    "ps": "هواره دښته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Steep slope",
+                    "ps": "تېزه ځوړه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "More height changes in less distance.",
+                "ps": "په لږ واټن کې زیات لوړوالی."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does a legend explain?",
+                "ps": "لارښود څه تشریح کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Symbols on the map",
+                    "ps": "د نقشې نښې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The exact age of every viewer",
+                    "ps": "د هر لوستونکي عمر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Match symbol and meaning.",
+                "ps": "نښه له مانا سره وتړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What is the outer solid layer called?",
+                "ps": "د ځمکې دباندې کلک پوښ څه نومېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Core",
+                    "ps": "مرکز"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Crust",
+                    "ps": "پوښ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look furthest from the centre.",
+                "ps": "له مرکزه لرې ځای وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which comparison best supports change over time?",
+                "ps": "کومه پرتله د وخت بدلون ښه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Comparable maps with different dates",
+                    "ps": "د بېلو نېټو برابرې نقشې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Two copies of the same map",
+                    "ps": "د هماغې نقشې دوه نقلونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check dates and scale.",
+                "ps": "نېټه او کچه وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What helps relate map length to real length?",
+                "ps": "د نقشې واټن له رښتیني واټن سره څه تړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Title alone",
+                    "ps": "یوازې سرلیک"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Scale",
+                    "ps": "کچه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Locate the distance key.",
+                "ps": "د واټن نښه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which explains new high mountains over geological time?",
+                "ps": "په اوږد وخت کې نوي لوړ غرونه څنګه جوړېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Plate movement can raise rock.",
+                    "ps": "د تختو حرکت ډبره پورته کوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A map title raises ground.",
+                    "ps": "سرلیک ځمکه لوړوي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Separate a process from a representation.",
+                "ps": "عمل له رسم بېل کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "What is read first in a grid reference? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په خانوي نښه کې لومړی څه لوستل کېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which terrain has closely spaced contours? Write an explanation and draw or label one piece of evidence.",
+          "ps": "نږدې کرښې کوم ځای ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does a legend explain? Write an explanation and draw or label one piece of evidence.",
+          "ps": "لارښود څه تشریح کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is the outer solid layer called? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ځمکې دباندې کلک پوښ څه نومېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which comparison best supports change over time? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه پرتله د وخت بدلون ښه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What helps relate map length to real length? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د نقشې واټن له رښتیني واټن سره څه تړي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which explains new high mountains over geological time? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په اوږد وخت کې نوي لوړ غرونه څنګه جوړېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Mapping Relief and Grid References",
+          "ps": "نقشه، لوړوالی او د خانو ځایونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M40 15h280v90H40zm70 0v90m70-90v90m70-90v90M40 45h280M40 75h280\"/><path d=\"M125 89q-44-42 52-49t83 28q-16 32-90 24zm38-11q-22-16 28-24t34 19q-24 9-62 5z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 10,
+      "slug": "climate-forests-and-change",
+      "state": "published",
+      "label": {
+        "en": "Climate, Forests and Change",
+        "ps": "اقلیم، ځنګلونه او بدلون"
+      },
+      "description": {
+        "en": "Interpret weather, compare climate regions and trace land-use effects.",
+        "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "NCC Grade VI · G-06-A-05",
+          "label": {
+            "en": "Interpret weather, compare climate regions and trace land-use effects.",
+            "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-06",
+          "label": {
+            "en": "Interpret weather, compare climate regions and trace land-use effects.",
+            "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-07",
+          "label": {
+            "en": "Interpret weather, compare climate regions and trace land-use effects.",
+            "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-08",
+          "label": {
+            "en": "Interpret weather, compare climate regions and trace land-use effects.",
+            "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-A-09",
+          "label": {
+            "en": "Interpret weather, compare climate regions and trace land-use effects.",
+            "ps": "هوا او اقلیمي سیمې پرتله او د ځمکې د کارولو اغېز ووایئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-01",
+          "label": {
+            "en": "Connect forests and climate to economies and responsible decisions.",
+            "ps": "ځنګل او اقلیم له اقتصاد او مسؤلو پرېکړو سره وتړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-02",
+          "label": {
+            "en": "Connect forests and climate to economies and responsible decisions.",
+            "ps": "ځنګل او اقلیم له اقتصاد او مسؤلو پرېکړو سره وتړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-C-03",
+          "label": {
+            "en": "Connect forests and climate to economies and responsible decisions.",
+            "ps": "ځنګل او اقلیم له اقتصاد او مسؤلو پرېکړو سره وتړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-C-04",
+          "label": {
+            "en": "Connect forests and climate to economies and responsible decisions.",
+            "ps": "ځنګل او اقلیم له اقتصاد او مسؤلو پرېکړو سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Weather is a short-term state of air; climate describes long-term patterns. Record temperature, wind, cloud and rainfall for a week, then compare long-term reference data. Tropical regions are generally warm; dry subtropical belts include deserts; polar regions are cold. Altitude, proximity to sea and mountains modify these patterns. In Pakistan, mangroves grow in some coastal tidal environments and conifers in many cooler upland settings. Forests contribute work, wood and other products, store carbon and can limit erosion.",
+            "ps": "هوا لنډمهاله ده، اقلیم اوږدمهاله بڼې ښيي. تودوخه، باد، ورېځې او باران یوه اونۍ ثبت او اوږدمهاله معلومات پرتله کړئ. استوايي سیمې اکثر ګرمې، وچې سیمې دښتې او قطبي سیمې سړې وي. لوړوالی، سمندر او غرونه بدلون راولي. په پاکستان کې منګروو په ځینو ساحلي اوبو او ستن پاڼې ونې په ډېرو سړو غرنیو سیمو کې وي. ځنګل کار او لرګي ورکوي، کاربن ساتي او تخریب کمولای شي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Compare two hypothetical districts that receive similar rain. One keeps strips of forest above streams; the other clears them for farming and industry. Forest removal may release stored carbon, removes future uptake and can raise erosion risk. Educated workers, equipment and natural resources support different roles in either district. Choose a viable action, such as restoring native plants along streams while retaining useful fields. State what local evidence would help test your recommendation.",
+            "ps": "د ورته باران دوې خیالي سیمې پرتله کړئ. یوه د ویالو شاوخوا ځنګل ساتي او بله یې د کر او صنعت لپاره پرې کوي. پرېکول ساتل شوی کاربن خوشې کولای شي، راتلونکی جذب کموي او تخریب زیاتولای شي. زده کړه لرونکي کارکوونکي، وسایل او طبیعي سرچینې بېلې دندې لري. د ویالو څنګ ته د اصلي بوټو بېرته کرل او د کر وړ ځمکې ساتل وړاندیز کړئ. اړین سیمه ییز ثبوت هم ووایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "climate-forests-and-change-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Climate, Forests and Change",
+            "ps": "اقلیم، ځنګلونه او بدلون"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which describes weather?",
+                "ps": "کوم یو هوا بیانوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Rain this afternoon",
+                    "ps": "نن ماسپښین باران"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Thirty years' typical rainfall",
+                    "ps": "د دېرشو کلونو عادي باران"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose the short time scale.",
+                "ps": "لنډ وخت وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which helps study climate?",
+                "ps": "کوم د اقلیم په پوهېدو کې مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One hot morning alone",
+                    "ps": "یوازې یو ګرم سهار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Long records across seasons",
+                    "ps": "د فصلونو اوږد ثبت"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "A pattern takes time to observe.",
+                "ps": "نمونه د اوږده وخت په کتنه ښکاري."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where do coastal mangroves grow?",
+                "ps": "ساحلي منګروو چېرته وده کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Some tidal coastlines",
+                    "ps": "د مد او جزر ځینې ساحلونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The coldest inland ridges",
+                    "ps": "تر ټولو سړې وچې څوکې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of a coastal water environment.",
+                "ps": "ساحلي اوبو ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can forest removal reduce?",
+                "ps": "ځنګل پرېکول څه کمولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Earth's overall size",
+                    "ps": "د ځمکې ټوله کچه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Future carbon uptake",
+                    "ps": "د کاربن راتلونکی جذب"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Trees take up carbon as they grow.",
+                "ps": "ونې د ودې پر وخت کاربن جذبوي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Why keep vegetation above some streams?",
+                "ps": "د ځینو ویالو بره بوټي ولې ساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Roots can reduce soil loss.",
+                    "ps": "ریښې د خاورې ضایع کموي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Roots increase every flood.",
+                    "ps": "ریښې هر سېلاب زیاتوي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Connect roots and slopes.",
+                "ps": "ریښې او ځوړې سره وتړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which is a human resource in forestry?",
+                "ps": "په ځنګل کارۍ کې انساني سرچینه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The bedrock",
+                    "ps": "کلکه ډبره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Trained workers",
+                    "ps": "روزل شوي کارکوونکي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Separate people from materials.",
+                "ps": "خلک له موادو بېل کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What makes a restoration decision more credible?",
+                "ps": "د بوټو بېرته کرلو پرېکړه څه باوري کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Local evidence on soil and stream conditions",
+                    "ps": "د خاورې او ویالې سیمه ییز ثبوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Copying a slogan",
+                    "ps": "د شعار نقل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Gather relevant evidence.",
+                "ps": "تړلي شواهد راټول کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which describes weather? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم یو هوا بیانوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which helps study climate? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم د اقلیم په پوهېدو کې مرسته کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Where do coastal mangroves grow? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ساحلي منګروو چېرته وده کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can forest removal reduce? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ځنګل پرېکول څه کمولای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Why keep vegetation above some streams? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ځینو ویالو بره بوټي ولې ساتو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which is a human resource in forestry? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په ځنګل کارۍ کې انساني سرچینه کومه ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What makes a restoration decision more credible? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د بوټو بېرته کرلو پرېکړه څه باوري کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Climate, Forests and Change",
+          "ps": "اقلیم، ځنګلونه او بدلون"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M31 30v74h140m-126-12 28-33 25 16 26-48 30 45M218 99h98m-68 0V36m-33 46 33-62 34 62h-67zm62 17V56m-20 24 20-35 21 35h-41z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "pakistan-studies",
+      "position": 11,
+      "slug": "settlements-trade-and-population",
+      "state": "published",
+      "label": {
+        "en": "Settlements, Trade and Population",
+        "ps": "مېنې، سوداګري او نفوس"
+      },
+      "description": {
+        "en": "Use population and resource evidence to compare settlements and trade.",
+        "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "NCC Grade VI · G-06-B-04",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-05",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-06",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-07",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-08",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-09",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-B-10",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-C-01",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-C-02",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        },
+        {
+          "reference": "NCC Grade VI · G-06-C-05",
+          "label": {
+            "en": "Use population and resource evidence to compare settlements and trade.",
+            "ps": "د نفوس او سرچینو له ثبوته مېنې او سوداګري پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Compare a fictional mountain village with six thousand people over twelve square kilometres and a rail town with nine thousand over three square kilometres. Divide population by area: five hundred and three thousand people per square kilometre. A census counts people for a defined date and area. A village might share transport and wisely store scarce winter supplies; a rail town might offer jobs near factories and need drainage or open spaces. Look for differences within each settlement and avoid assuming everyone lives alike.",
+            "ps": "په خیالي غرني کلي کې شپږ زره خلک په دولسو مربع کیلومترو کې او په رېل ښار کې نهه زره په درې مربع کیلومترو کې دي. نفوس پر مساحت ووېشئ: پنځه سوه او درې زره کسان پر مربع کیلومتر. سرشمېرنه د ټاکلې نېټې او سیمې خلک شمېري. کلی ګډ ترانسپورت او د ژمي ذخیره کارولای شي. رېل ښار د فابریکو کارونه لري او د اوبو لارې یا تش ځایونه غواړي. د هرې مېنې دننه توپیرونه وګورئ او ټول خلک یو شان مه ګڼئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "A village can sell fruit to a town, which can supply processed goods and equipment. Road improvements and refrigeration can reduce food losses but cost money and energy. An export is a good or service sold to another country and may bring income, but sales revenue is not the same as profit or tax. Compare a census table, a dated transport map and an anonymised account of access to services before making a proposal. Explain whose needs might be missing from each source.",
+            "ps": "کلی ښار ته مېوه پلورلای شي؛ ښار پروسس شوي توکي او وسایل ورکولای شي. ښه سړک او یخچال زیان کموي خو پیسې او انرژي غواړي. صادرات بهرني هېواد ته پلورل شوي توکي یا خدمتونه دي چې عاید راوړي، خو د پلور عاید له ګټې یا مالیې سره برابر نه دی. د پرېکړې مخکې سرشمېرنه، نېټه لرونکې د ترانسپورت نقشه او د خدمت د لاسرسي بې نومه بیان پرتله کړئ. وګورئ د چا اړتیا پکې ورکه ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "settlements-trade-and-population-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Settlements, Trade and Population",
+            "ps": "مېنې، سوداګري او نفوس"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is calculated by dividing population by area?",
+                "ps": "نفوس پر مساحت وېشل څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Population density",
+                    "ps": "د نفوس ګڼوالی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Average age",
+                    "ps": "منځنی عمر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use people per square kilometre.",
+                "ps": "خلک پر مربع کیلومتر وکاروئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which settlement has the higher density in the example?",
+                "ps": "په بېلګه کې کومه مېنه ګڼه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mountain village",
+                    "ps": "غرنی کلی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Rail town",
+                    "ps": "رېل ښار"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare the calculated quotients.",
+                "ps": "حاصلونه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which best explains why a rail town may grow?",
+                "ps": "رېل ښار ولې وده کولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Transport and employment links",
+                    "ps": "ترانسپورت او د کار اړیکې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The word rail alone",
+                    "ps": "یوازې د رېل نوم"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for economic reasons.",
+                "ps": "اقتصادي دلیل وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "How does refrigeration help fruit trade?",
+                "ps": "یخچال د مېوې سوداګرۍ ته څه ګټه لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Always removes energy costs.",
+                    "ps": "تل د انرژۍ لګښت ختموي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Can limit spoilage before sale.",
+                    "ps": "تر خرڅلاو پخوانی خرابوالی کموي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Consider storage before sale.",
+                "ps": "تر پلور مخکې ساتنه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which is an export?",
+                "ps": "صادرات کوم دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Locally made cloth sold to another country",
+                    "ps": "ځايي ټوکر چې بل هېواد ته پلورل کېږي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Foreign cloth bought locally",
+                    "ps": "بهرنی ټوکر چې دلته اخیستل کېږي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Follow the direction of the sale.",
+                "ps": "د خرڅلاو لوری وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What strengthens a settlement comparison?",
+                "ps": "د مېنو پرتله څه پیاوړې کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Use one stereotype.",
+                    "ps": "یوازې کلیشه وکاروئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Compare maps, tables and accounts.",
+                    "ps": "نقشې، جدولونه او بیانونه پرتله کړئ."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Combine different evidence.",
+                "ps": "بېل ثبوتونه سره وتړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "How can scarce winter transport be shared better?",
+                "ps": "د ژمي کم ترانسپورت څنګه ښه شریکوو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Schedule pooled delivery and prioritise urgent needs.",
+                    "ps": "ګډ مهال وېش او بیړنۍ اړتیاوې وټاکئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Assume every home has a car.",
+                    "ps": "هر کور ته موټر فرض کړئ."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use resources fairly.",
+                "ps": "سرچینې عادلانه وکاروئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "What is calculated by dividing population by area? Write an explanation and draw or label one piece of evidence.",
+          "ps": "نفوس پر مساحت وېشل څه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which settlement has the higher density in the example? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په بېلګه کې کومه مېنه ګڼه ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which best explains why a rail town may grow? Write an explanation and draw or label one piece of evidence.",
+          "ps": "رېل ښار ولې وده کولای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How does refrigeration help fruit trade? Write an explanation and draw or label one piece of evidence.",
+          "ps": "یخچال د مېوې سوداګرۍ ته څه ګټه لري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which is an export? Write an explanation and draw or label one piece of evidence.",
+          "ps": "صادرات کوم دي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What strengthens a settlement comparison? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د مېنو پرتله څه پیاوړې کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How can scarce winter transport be shared better? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ژمي کم ترانسپورت څنګه ښه شریکوو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Settlements, Trade and Population",
+          "ps": "مېنې، سوداګري او نفوس"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M32 95h293M45 95V63h38v32m18 0V50h40v45m37 0V37h44v58m29 0V24h46v71m-265-12q110-42 292-11\" /></g></svg>"
+      }
+    }
+  ]
+}

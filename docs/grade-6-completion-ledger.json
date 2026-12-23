@@ -1,0 +1,224 @@
+{
+  "grade": 6,
+  "baseline": "2ad7356ffa004cd5aa35155011eef073c7007d1a",
+  "courses": {
+    "mathematics": {
+      "plannedScope": [
+        "Sequences and integers",
+        "Factors and operations",
+        "Decimals",
+        "Fractions",
+        "Percent and proportion",
+        "Geometry and time",
+        "Coordinates and transformations",
+        "Statistics and probability"
+      ],
+      "authoredUnits": [
+        "sequence-rules-and-signed-values",
+        "operations-factors-and-cubes",
+        "thousandths-and-decimal-operations",
+        "fraction-calculation",
+        "percentages-ratio-and-proportion",
+        "geometric-measures-and-time",
+        "coordinates-and-transformations",
+        "statistics-and-experimental-chance"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 16,
+      "objectives": 54,
+      "privateUnitForms": 24,
+      "privateExams": 2,
+      "browserPassLines": 32,
+      "formalAlignment": "selected-Cambridge-framework-map",
+      "productionRelease": "held"
+    },
+    "english": {
+      "plannedScope": [
+        "Narrative viewpoints",
+        "Poetry",
+        "Drama",
+        "Evidence and media",
+        "Explanations",
+        "Argument",
+        "Grammar and editing",
+        "Research and presentation"
+      ],
+      "authoredUnits": [
+        "stories-out-of-order",
+        "poetry-and-voice",
+        "drama-and-dialogue",
+        "evidence-and-media",
+        "explain-a-process",
+        "argument-and-listening",
+        "editing-and-word-building",
+        "research-and-present"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 24,
+      "objectives": 13,
+      "privateUnitForms": 24,
+      "privateExams": 2,
+      "browserPassLines": 31,
+      "formalAlignment": "scoped-internal-map",
+      "productionRelease": "held"
+    },
+    "science": {
+      "plannedScope": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and space",
+        "Scientific enquiry"
+      ],
+      "authoredUnits": [
+        "breathing-and-blood",
+        "food-webs-and-energy",
+        "light-at-boundaries",
+        "forces-weight-and-floating",
+        "circuits-and-conductors",
+        "material-change-evidence",
+        "rocks-soils-and-fossils",
+        "solar-system-and-moon",
+        "health-and-body-defences",
+        "puberty-and-human-development",
+        "planning-and-measuring",
+        "data-and-science-in-context"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 24,
+      "objectives": 59,
+      "privateUnitForms": 36,
+      "privateExams": 2,
+      "browserPassLines": 48,
+      "formalAlignment": "selected-Cambridge-framework-map",
+      "productionRelease": "held"
+    },
+    "urdu": {
+      "plannedScope": [
+        "Reading",
+        "Grammar and vocabulary",
+        "Writing and appreciation",
+        "Listening and speaking"
+      ],
+      "authoredUnits": [
+        "viewpoint-and-evidence",
+        "language-links",
+        "poem-and-voice",
+        "letter-and-briefing",
+        "editorial-and-sources",
+        "short-fiction-and-editing"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 12,
+      "objectives": 6,
+      "privateUnitForms": 18,
+      "privateExams": 2,
+      "browserPassLines": 24,
+      "formalAlignment": "scoped-internal-map",
+      "productionRelease": "held"
+    },
+    "pakistan-studies": {
+      "plannedScope": [
+        "History",
+        "Geography",
+        "Citizenship and economics"
+      ],
+      "authoredUnits": [
+        "indus-evidence",
+        "rivers-relief-and-rain",
+        "local-markets-and-work",
+        "civic-service-and-representation",
+        "ancient-regional-networks",
+        "weathering-and-land-use",
+        "rivers-cities-and-writing",
+        "early-islamic-civilisation",
+        "mapping-relief-and-grid-references",
+        "climate-forests-and-change",
+        "settlements-trade-and-population"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 22,
+      "objectives": 32,
+      "privateUnitForms": 33,
+      "privateExams": 2,
+      "browserPassLines": 44,
+      "formalAlignment": "scoped-internal-map",
+      "productionRelease": "held"
+    },
+    "islamiyat": {
+      "plannedScope": [
+        "Beliefs",
+        "Worship and observed practice",
+        "Seerah and history",
+        "Hadith and character"
+      ],
+      "authoredUnits": [
+        "trust-and-promises",
+        "fasting-and-community",
+        "hijrah-and-reliable-news",
+        "belief-and-nazra",
+        "consultation-and-shared-spaces",
+        "intentions-and-worship",
+        "family-kindness-and-animals",
+        "class-six-hadith-readings"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 16,
+      "objectives": 8,
+      "privateUnitForms": 24,
+      "privateExams": 2,
+      "browserPassLines": 32,
+      "formalAlignment": "scoped-internal-map",
+      "productionRelease": "held"
+    },
+    "computer-science": {
+      "plannedScope": [
+        "Algorithms and decisions",
+        "Block programming and procedures",
+        "Managing data",
+        "Networks and communication",
+        "Computer systems"
+      ],
+      "authoredUnits": [
+        "design-and-test-algorithms",
+        "blocks-and-subroutines",
+        "query-and-summarise",
+        "routes-and-shared-messages",
+        "select-and-test-systems"
+      ],
+      "requiredPrivateExams": 2,
+      "internalAcceptance": "technical-implementation-tested",
+      "lessons": 10,
+      "objectives": 5,
+      "privateUnitForms": 15,
+      "privateExams": 2,
+      "browserPassLines": 20,
+      "formalAlignment": "scoped-internal-map",
+      "productionRelease": "held"
+    }
+  },
+  "requiredUnitChecks": {
+    "rounds": 7,
+    "worksheetsPerLanguage": 7,
+    "privateForms": 3
+  },
+  "acceptanceChecks": [
+    "curriculum mapping",
+    "isolated import",
+    "private cumulative exams",
+    "browser progression",
+    "responsive and RTL",
+    "offline resource audit",
+    "narration access",
+    "Grades 1\u20136 regression"
+  ],
+  "technicalClassroom": "seven-of-seven-tested",
+  "formalGradeWideAlignment": "pending-detailed-review",
+  "runtimeNarration": "sampled-in-unified-classroom"
+}

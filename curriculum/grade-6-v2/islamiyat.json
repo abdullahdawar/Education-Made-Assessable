@@ -1,0 +1,2743 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 1,
+      "slug": "trust-and-promises",
+      "state": "published",
+      "label": {
+        "en": "Trust and Promises",
+        "ps": "امانت او ژمنې"
+      },
+      "description": {
+        "en": "Explain how trustworthy actions fulfil promises and restore trust.",
+        "ps": "ووایئ چې امانت او ژمنه څنګه باور ساتي."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · trust-and-promises",
+          "label": {
+            "en": "Explain how trustworthy actions fulfil promises and restore trust.",
+            "ps": "ووایئ چې امانت او ژمنه څنګه باور ساتي."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Quran 4:58 teaches returning trusts to those entitled to them and judging fairly. If a friend lends a ruler for the day, keep it safe and return it as agreed. A promise is a commitment. An excuse does not repair harm automatically.",
+            "ps": "د قرآن د نساء اته پنځوسم آیت امانت خپل خاوند ته ورکول او عادلانه پرېکړه ښووي. که ملګری خط کش درکړي، خوندي یې وساتئ او پر وخت یې ورکړئ. ژمنه منل شوې دنده ده. عذر پخپله زیان نه سموي."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Suppose the ruler breaks. Explain the truth promptly, offer a fair repair, and ask the owner what solution is appropriate. Keep one account of what happened. A teacher may observe delivery and cooperation independently of the written task.",
+            "ps": "که خط کش مات شي، رښتیا ژر ووایئ، د سمون لاره وړاندې کړئ او له خاوند نه پوښتنه وکړئ. د پېښې یو رښتینی بیان وساتئ. استاد سپارل او مرسته جلا ارزوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "trust-and-promises-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Trust and Promises",
+            "ps": "امانت او ژمنې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What should you do with borrowed supplies?",
+                "ps": "پور شیان څنګه ساتئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Protect and return them",
+                    "ps": "وساتئ او بېرته یې کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide them",
+                    "ps": "پټ یې کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Give them away",
+                    "ps": "بل ته یې ورکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "If something breaks, what comes first?",
+                "ps": "که مات شي لومړی څه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Blame a stranger",
+                    "ps": "بل څوک ملامت کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide the parts",
+                    "ps": "ټوټې پټې کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Explain honestly",
+                    "ps": "رښتیا ووایئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is a promise?",
+                "ps": "ژمنه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It is ten centimetres",
+                    "ps": "لس سانتي دی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "I will return it tomorrow",
+                    "ps": "سبا به یې درکړم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "I see a blue ruler",
+                    "ps": "آبي خط کش وینم"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which response is fair?",
+                "ps": "عادلانه ځواب کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask the owner about repair",
+                    "ps": "له خاوند د سمون پوښتنه وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Keep the ruler forever",
+                    "ps": "تل یې وساتئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Decide secretly",
+                    "ps": "پټه پرېکړه وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What distinguishes an excuse from repair?",
+                "ps": "عذر له سمون څه فرق لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "They always match",
+                    "ps": "تل یو شان دي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Repair needs no action",
+                    "ps": "سمون عمل نه غواړي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Repair addresses the harm",
+                    "ps": "سمون زیان جبرانوي"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which statement is an observation?",
+                "ps": "کومه خبره لیدنه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "She must be angry",
+                    "ps": "هغه ضرور غوسه ده"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The ruler has a crack",
+                    "ps": "خط کش درز لري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "He always lies",
+                    "ps": "هغه تل دروغ وایي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is suitable follow-up?",
+                "ps": "وروسته کوم کار مناسب دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check that the agreed action happened",
+                    "ps": "وګورئ منل شوی کار وشو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Forget the agreement",
+                    "ps": "ژمنه هېره کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Retell private details",
+                    "ps": "پټ معلومات خپاره کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Trust and Promises",
+          "ps": "امانت او ژمنې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M44 64h248v24H44zm22 0v13m27-13v13m27-13v13m27-13v13m27-13v13\" fill=\"#d6deca\" stroke=\"#415d43\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Record when a classroom item is due back.",
+          "ps": "د ټولګي د شي د سپارلو وخت ولیکئ."
+        },
+        {
+          "en": "Make a chart for protecting a borrowed item.",
+          "ps": "د پور شي د ساتلو جدول جوړ کړئ."
+        },
+        {
+          "en": "Distinguish a promise from a description.",
+          "ps": "ژمنه له بیان نه بېله کړئ."
+        },
+        {
+          "en": "Write ways to apologise without hiding a mistake.",
+          "ps": "له تېروتنې پټولو پرته بښنه ولیکئ."
+        },
+        {
+          "en": "Plan an honest response to a lost borrowed book.",
+          "ps": "د ورک کتاب لپاره رښتینی ځواب جوړ کړئ."
+        },
+        {
+          "en": "Compare two repair plans and explain the fairer one.",
+          "ps": "د سمون دوه لارې پرتله او عادلانه لار بیان کړئ."
+        },
+        {
+          "en": "Explain how delivery of a promise can be checked.",
+          "ps": "د ژمنې د پوره کولو کتنه تشریح کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 2,
+      "slug": "fasting-and-community",
+      "state": "published",
+      "label": {
+        "en": "Fasting and Community",
+        "ps": "روژه او ټولنه"
+      },
+      "description": {
+        "en": "Explain the purpose of fasting and respectful support during Ramadan.",
+        "ps": "د روژې موخه او په رمضان کې د مرستې لارې بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · fasting-and-community",
+          "label": {
+            "en": "Explain the purpose of fasting and respectful support during Ramadan.",
+            "ps": "د روژې موخه او په رمضان کې د مرستې لارې بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Al-Baqarah 2:183 connects fasting with mindfulness of Allah. During Ramadan eligible Muslims fast from dawn to sunset. Verses 184 and 185 recognise illness and travel. A child should learn without judging anyone whose circumstances differ.",
+            "ps": "د بقرې یو سل درې اتیا آیت روژه له تقوا سره تړي. په رمضان کې د روژې مکلف مسلمانان له سپېدو تر لمر لوېدو روژه نیسي. ورپسې آیتونه ناروغي او سفر یادوي. ماشوم دې زده کړه وکړي او د بل چا پر حال دې قضاوت نه کوي."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "A class can plan a quiet study activity, share responsibilities, and organise community help under adult supervision. A teacher explains local timetable and worship details. Describe how restraint can apply to angry speech as well as to food.",
+            "ps": "ټولګی د ارامې زده کړې او ګډ کار پلان جوړولی شي. استاد د سیمې مهال وېش او د عبادت جزئیات بیانوي. وښیئ چې ځان ساتل پر غوسه خبرو هم پلي کېږي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "fasting-and-community-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Fasting and Community",
+            "ps": "روژه او ټولنه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which verse links fasting and mindfulness?",
+                "ps": "کوم آیت روژه له تقوا سره تړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "2:183",
+                    "ps": "2:183"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "49:6",
+                    "ps": "49:6"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "4:58",
+                    "ps": "4:58"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "When does the daily fast begin?",
+                "ps": "ورځنۍ روژه کله پیلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Noon",
+                    "ps": "غرمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sunset",
+                    "ps": "لمر لوېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Dawn",
+                    "ps": "سپېده"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "When is the daily fast ended?",
+                "ps": "ورځنۍ روژه کله پای ته رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Midnight",
+                    "ps": "نیمه شپه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sunset",
+                    "ps": "لمر لوېدل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Dawn",
+                    "ps": "سپېده"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which circumstances are named in the passage?",
+                "ps": "په آیتونو کې کوم حالات راغلي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Illness and travel",
+                    "ps": "ناروغي او سفر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Favourite sports",
+                    "ps": "خوښې لوبې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "School examinations",
+                    "ps": "د ښوونځي ازموینې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How should you respond to different circumstances?",
+                "ps": "له بېلو حالاتو سره څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask publicly for details",
+                    "ps": "په خلکو کې پوښتنه وکړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Publish a list",
+                    "ps": "لړ خپور کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Respect privacy",
+                    "ps": "شخصي معلومات وساتئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is a form of restraint?",
+                "ps": "ځان ساتل کوم عمل دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Repeat a rumour",
+                    "ps": "اوازه تکرار کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pause before an angry remark",
+                    "ps": "له غوسه خبرې مخکې تم شئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Mock a classmate",
+                    "ps": "پر ټولګیوال وخاندئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which is suitable community help?",
+                "ps": "کومه مرسته مناسبه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Organise a supervised collection",
+                    "ps": "له مشر سره مرسته راټوله کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Name recipients publicly",
+                    "ps": "د اخیستونکو نومونه خپاره کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Force a donation",
+                    "ps": "په زور مرسته واخلئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Fasting and Community",
+          "ps": "روژه او ټولنه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><circle cx=\"270\" cy=\"55\" r=\"24\" fill=\"#ddb967\"/><path d=\"M30 90h300M45 89l48-32 56 32\" fill=\"none\" stroke=\"#496460\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a dawn-to-sunset timeline.",
+          "ps": "له سپېدو تر لمر لوېدو مهال وېش رسم کړئ."
+        },
+        {
+          "en": "Explain mindfulness using a school example.",
+          "ps": "تقوا د ښوونځي په بېلګه تشریح کړئ."
+        },
+        {
+          "en": "List two respectful actions in Ramadan.",
+          "ps": "د رمضان دوه درناوي کارونه ولیکئ."
+        },
+        {
+          "en": "Write a privacy-respecting reply about a missed fast.",
+          "ps": "د بل چا د پاتې روژې په اړه د محرمیت ځواب ولیکئ."
+        },
+        {
+          "en": "Design a supervised class support plan.",
+          "ps": "د مشر تر څارنې د ټولګي مرستې پلان جوړ کړئ."
+        },
+        {
+          "en": "Compare restraint of speech with delaying a meal.",
+          "ps": "د خبرو ځان ساتنه له خوراک ځنډ سره پرتله کړئ."
+        },
+        {
+          "en": "Explain why a teacher should check local practice with the family.",
+          "ps": "ووایئ استاد ولې له کورنۍ سره د سیمې طریقه ګوري."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 3,
+      "slug": "hijrah-and-reliable-news",
+      "state": "published",
+      "label": {
+        "en": "Hijrah and Reliable Accounts",
+        "ps": "هجرت او باوري خبر"
+      },
+      "description": {
+        "en": "Use sourced accounts and distinguish established events from unsupported details.",
+        "ps": "له باوري روایت څخه پېښې او بې ثبوته جزئیات بېل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · hijrah-and-reliable-news",
+          "label": {
+            "en": "Use sourced accounts and distinguish established events from unsupported details.",
+            "ps": "له باوري روایت څخه پېښې او بې ثبوته جزئیات بېل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Quran 9:40 refers to the companion in the cave. Bukhari 3905 reports preparations, the guide and the migration. Organise what the text establishes before putting details on a timeline. A later illustration is an interpretation, not an eyewitness record.",
+            "ps": "د توبې څلوېښتم آیت د غار ملګری یادوي. بخاري درې زره نهه سوه پنځه د سفر چمتووالی، لارښود او هجرت بیانوي. لومړی باوري پېښې ترتیب کړئ. وروستی رسم د سترګو لیدلی سند نه دی."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Quran 49:6 calls for checking news to avoid harming people through ignorance. Apply that principle to a school message. Confirm with an appropriate source, distinguish the claim from the evidence, and do not spread names unnecessarily.",
+            "ps": "د حجرات شپږم آیت د خبر د کره کولو ښوونه کوي چې خلکو ته په ناپوهۍ زیان ونه رسېږي. دا اصل د ښوونځي په پیغام کې وکاروئ. له مناسبې سرچینې پوښتنه وکړئ، دعوه له ثبوت بېله کړئ او نومونه مه خپروئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "hijrah-and-reliable-news-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Hijrah and Reliable Accounts",
+            "ps": "هجرت او باوري خبر"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which passage mentions the cave companion?",
+                "ps": "کوم آیت د غار ملګری یادوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "9:40",
+                    "ps": "9:40"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2:183",
+                    "ps": "2:183"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "4:58",
+                    "ps": "4:58"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which is a migration account source in the lesson?",
+                "ps": "د هجرت د روایت سرچینه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A modern sketch",
+                    "ps": "نوی رسم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "An anonymous note",
+                    "ps": "بې نومه لیک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Bukhari 3905",
+                    "ps": "بخاري ۳۹۰۵"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What should a timeline show?",
+                "ps": "مهال وېش څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A guess as fact",
+                    "ps": "اټکل د حقیقت په توګه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Order of established events",
+                    "ps": "د باوري پېښو ترتیب"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Unverified dialogue",
+                    "ps": "بې ثبوته خبرې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which source supports checking news?",
+                "ps": "کوم آیت د خبر کره کول ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "49:6",
+                    "ps": "49:6"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "9:40",
+                    "ps": "9:40"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "2:183",
+                    "ps": "2:183"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is an illustration?",
+                "ps": "انځور څه شی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An eyewitness by itself",
+                    "ps": "پخپله د سترګو شاهد"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A complete transcript",
+                    "ps": "بشپړ لیک"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An interpretation",
+                    "ps": "تشریح"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should you do with a surprise school notice?",
+                "ps": "ناڅاپي ښوونیز خبر څنګه ګورئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Make up a time",
+                    "ps": "وخت له ځانه جوړ کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Confirm with the school",
+                    "ps": "له ښوونځي یې کره کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Publish immediately",
+                    "ps": "سملاسي خپور کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why verify before sharing?",
+                "ps": "له خپرولو مخکې ولې کتنه کوئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To prevent harm",
+                    "ps": "د زیان د مخنیوي لپاره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To make rumours longer",
+                    "ps": "اوازه اوږده شي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To remove the source",
+                    "ps": "سرچینه لرې شي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Hijrah and Reliable Accounts",
+          "ps": "هجرت او باوري خبر"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M32 87q48-62 88 0m20 0q46-64 86 0m-178 1h218\" stroke=\"#5b6444\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a source card for 9:40.",
+          "ps": "د توبې څلوېښتم آیت د سرچینې پاڼه جوړه کړئ."
+        },
+        {
+          "en": "List sourced events in order.",
+          "ps": "باوري پېښې په ترتیب ولیکئ."
+        },
+        {
+          "en": "Explain why a later image is not a witness.",
+          "ps": "ووایئ ولې وروستی انځور شاهد نه دی."
+        },
+        {
+          "en": "Label claim and evidence in a notice.",
+          "ps": "په خبر کې دعوه او ثبوت جلا کړئ."
+        },
+        {
+          "en": "Describe two questions for verifying a copied message.",
+          "ps": "د کاپي شوي خبر د کتلو دوه پوښتنې ولیکئ."
+        },
+        {
+          "en": "Explain one lesson about preparation from the migration account.",
+          "ps": "له هجرت نه د چمتووالي یوه زده کړه بیان کړئ."
+        },
+        {
+          "en": "Plan a respectful response to an unverified accusation.",
+          "ps": "د بې ثبوته تور لپاره د درناوي ځواب جوړ کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 4,
+      "slug": "belief-and-nazra",
+      "state": "published",
+      "label": {
+        "en": "Belief, Reflection and Nazra",
+        "ps": "ایمان، سوچ او ناظره"
+      },
+      "description": {
+        "en": "Connect the beliefs in Al-Baqarah 2:285 with a teacher-guided Nazra routine.",
+        "ps": "د بقرې د دوه سوه پنځه اتیا آیت ایماني موضوعات د استاد له ناظرې سره وتړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · belief-and-nazra",
+          "label": {
+            "en": "Connect the beliefs in Al-Baqarah 2:285 with a teacher-guided Nazra routine.",
+            "ps": "د بقرې د دوه سوه پنځه اتیا آیت ایماني موضوعات د استاد له ناظرې سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Al-Baqarah 2:285 describes faith in Allah, the angels, the revealed books and the messengers. Build a concept map with these four headings. Quran 112 outlines the oneness and uniqueness of Allah. Paraphrase the ideas in your own words while keeping the exact Quran wording separate.",
+            "ps": "د بقرې دوه سوه پنځه اتیا آیت پر الله، فرښتو، کتابونو او رسولانو ایمان بیانوي. دا څلور سرلیکونه په رسم کې ولیکئ. د اخلاص سورت د الله یووالی ښيي. مطلب په خپلو ټکو ووایئ او د قرآن اصلي الفاظ جلا وساتئ."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "For Nazra, use the passage and edition assigned by a qualified teacher. Listen to the teacher, read a short passage aloud, pause where directed and repeat the corrected segment. A written reflection checks understanding; the teacher directly observes recitation and does not infer it from the reflection. The Grade VI guideline names Al-Zalzalah, Al-Qari’ah, At-Takathur, Al-Asr, Al-Humazah and Al-Fil for memorisation practice. It references the prayers at Quran 7:23 and 18:10. Use the teacher’s allocation and monitor each reading separately.",
+            "ps": "د ناظرې لپاره د وړ استاد ټاکلی ځای او نسخه وکاروئ. استاد ته غوږ ونیسئ، لنډ ځای په لوړ غږ ولولئ، په ټاکلي ځای تم شئ او سم شوی ځای تکرار کړئ. لیکنه مانا ګوري او استاد تلاوت جلا اوري. د شپږم ټولګي په لارښود کې الزلزله، القارعه، التکاثر، العصر، الهمزه او الفیل د حفظ لپاره یاد دي. دعاوې د اعراف په درویشتم او د کهف په لسم آیت کې دي. د استاد ټاکنه واخلئ او هر لوست جلا وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "belief-and-nazra-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Belief, Reflection and Nazra",
+            "ps": "ایمان، سوچ او ناظره"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which is one of the four headings in the concept map?",
+                "ps": "په نقشه کې یو سرلیک کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Revealed books",
+                    "ps": "نازل کتابونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "School buildings",
+                    "ps": "ښوونیزې ودانۍ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Road signs",
+                    "ps": "د سړک نښې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does Surah 112 outline?",
+                "ps": "د اخلاص سورت څه بیانوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A route map",
+                    "ps": "د لارې نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Monthly prices",
+                    "ps": "میاشتنۍ بیې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Oneness of Allah",
+                    "ps": "د الله یووالی"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Who assigns the Nazra passage?",
+                "ps": "د ناظرې ځای څوک ټاکي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A route planner",
+                    "ps": "د لارې جوړوونکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Qualified teacher",
+                    "ps": "وړ استاد"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An anonymous message",
+                    "ps": "بې نومه خبر"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What follows a correction?",
+                "ps": "له سمون وروسته څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Repeat the segment carefully",
+                    "ps": "هماغه ځای په پام تکرار کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Skip the passage forever",
+                    "ps": "تل یې پرېږدئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pretend it did not happen",
+                    "ps": "انکار وکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What does a reflection assess?",
+                "ps": "لیکلی فکر څه ارزوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Exact pronunciation by itself",
+                    "ps": "پخپله دقیق تلفظ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All attendance",
+                    "ps": "ټوله حاضري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Understanding",
+                    "ps": "پوهاوی"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What must remain distinct from your paraphrase?",
+                "ps": "له خپلې تشریح څه جلا وساتئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Your exercise date",
+                    "ps": "د تمرین نېټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Exact Quran wording",
+                    "ps": "د قرآن اصلي الفاظ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Your title",
+                    "ps": "ستاسو سرلیک"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does the teacher observe directly?",
+                "ps": "استاد څه پخپله اوري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Recitation",
+                    "ps": "تلاوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A guessed score",
+                    "ps": "اټکلي نمرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An online comment",
+                    "ps": "پرلیکه تبصره"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Belief, Reflection and Nazra",
+          "ps": "ایمان، سوچ او ناظره"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M55 35h113q12 7 12 17 0-10 12-17h112v63H192q-12 0-12 10 0-10-12-10H55zm125 18v55\" stroke=\"#566b46\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a belief concept map.",
+          "ps": "د ایمان موضوعاتي نقشه رسم کړئ."
+        },
+        {
+          "en": "Explain the distinction between text and paraphrase.",
+          "ps": "اصلي متن او تشریح بېل کړئ."
+        },
+        {
+          "en": "Write the steps of a practise routine.",
+          "ps": "د تمرین پړاوونه ولیکئ."
+        },
+        {
+          "en": "Ask your teacher where to pause in a short assignment.",
+          "ps": "له استاد د تم ځای پوښتنه وکړئ."
+        },
+        {
+          "en": "Compare a written reflection with observed recitation.",
+          "ps": "لیکل او اورېدلی تلاوت پرتله کړئ."
+        },
+        {
+          "en": "Explain one theme from 2:285 in your own words.",
+          "ps": "د آیت یوه موضوع په خپلو ټکو ووایئ."
+        },
+        {
+          "en": "Write a plan for reviewing one correction with a teacher.",
+          "ps": "له استاد سره د یوه سمون پلان ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 5,
+      "slug": "consultation-and-shared-spaces",
+      "state": "published",
+      "label": {
+        "en": "Consultation and Shared Spaces",
+        "ps": "مشوره او ګډ ځایونه"
+      },
+      "description": {
+        "en": "Apply consultation, patience and care for public places using verified sources.",
+        "ps": "د باوري سرچینو په مرسته مشوره، صبر او د ګډو ځایونو خیال عملي کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · consultation-and-shared-spaces",
+          "label": {
+            "en": "Apply consultation, patience and care for public places using verified sources.",
+            "ps": "د باوري سرچینو په مرسته مشوره، صبر او د ګډو ځایونو خیال عملي کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Ash-Shura 42:38 includes consultation among the practices of believers. In a study group, ask whose views are missing and listen before deciding. Consultation does not require adopting every suggestion; explain a decision using evidence and concern for others.",
+            "ps": "د شوری اته دېرشم آیت مشوره د مومنانو په کارونو کې راوړي. د زده کړې په ډله کې وګورئ د چا نظر نه دی اورېدل شوی. له پرېکړې مخکې واورئ، خو هر وړاندیز منل لازم نه دي. دلیل او د نورو خیال وښیئ."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Muslim 35b mentions removing harm from a path. In a shared space, report dangerous glass to an adult. Do not handle unsafe objects yourself. Slow down at a crowded gate and leave a route for others. Patience can mean pausing without ignoring a hazard.",
+            "ps": "مسلم ۳۵ ب له لارې د زیان لرې کول یادوي. که په ګډ ځای کې خطرناکه ښیښه وي، مشر خبر کړئ؛ پخپله یې مه پورته کوئ. په ګڼه دروازه ورو لاړ شئ او نورو ته لار پرېږدئ. صبر د تم کېدو مانا لرلی شي، خو خطر مه پرېږدئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "consultation-and-shared-spaces-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Consultation and Shared Spaces",
+            "ps": "مشوره او ګډ ځایونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which verse includes consultation?",
+                "ps": "کوم آیت مشوره یادوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "42:38",
+                    "ps": "۴۲:۳۸"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2:183",
+                    "ps": "۲:۱۸۳"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9:40",
+                    "ps": "۹:۴۰"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What should a group do first?",
+                "ps": "ډله لومړی څه وکړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ignore quieter people",
+                    "ps": "ارام خلک له پامه وغورځوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Vote before talking",
+                    "ps": "له خبرو مخکې رایه ورکړي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hear missing viewpoints",
+                    "ps": "نااورېدلي نظرونه واوري"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What if glass blocks a path?",
+                "ps": "که ښیښه پر لار وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Hide it in grass",
+                    "ps": "په واښه کې یې پټه کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Report to an adult",
+                    "ps": "مشر خبر کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pick it up bare-handed",
+                    "ps": "په لوڅ لاس یې واخلئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is patient conduct at a gate?",
+                "ps": "د دروازې پر وخت صبر څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Slow down and leave room",
+                    "ps": "ورو تېر شئ او ځای پرېږدئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Push first",
+                    "ps": "لومړی ټېل وهئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Block the opening",
+                    "ps": "دروازه بنده کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What does a justified decision include?",
+                "ps": "مدلله پرېکړه څه لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only loud words",
+                    "ps": "یوازې لوړ غږ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A secret rule",
+                    "ps": "پټه قاعده"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Reasons and evidence",
+                    "ps": "دلیل او ثبوت"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which reference mentions removing harm?",
+                "ps": "کومه سرچینه زیان لرې کول یادوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A road schedule",
+                    "ps": "د سړک مهال وېش"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Muslim 35b",
+                    "ps": "مسلم ۳۵ ب"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A price list",
+                    "ps": "د بیو لړ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Is consultation the same as agreement with everyone?",
+                "ps": "مشوره د ټولو منل دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, it means listening before a justified choice",
+                    "ps": "نه، له مدلل انتخاب مخکې اورېدل دي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, every view must be adopted",
+                    "ps": "هو، هر نظر منل کېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No, because no one should speak",
+                    "ps": "نه، ځکه هېڅوک خبرې ونه کړي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Consultation and Shared Spaces",
+          "ps": "مشوره او ګډ ځایونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M36 92h288M72 87V42h55v45m65 0V42h70v45\" stroke=\"#677750\" fill=\"none\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch a safe route through a shared area.",
+          "ps": "له ګډ ځای خوندي لار رسم کړئ."
+        },
+        {
+          "en": "Mark one hazard adults should handle.",
+          "ps": "یو خطر وښیئ چې مشر دې سم کړي."
+        },
+        {
+          "en": "Make a two-column chart of suggestions and reasons.",
+          "ps": "د وړاندیز او دلیل دوه ستنې جوړې کړئ."
+        },
+        {
+          "en": "Describe a time when waiting helps others.",
+          "ps": "وخت ووایئ چې انتظار نورو سره مرسته کوي."
+        },
+        {
+          "en": "Explain why a quiet person’s view matters in consultation.",
+          "ps": "په مشوره کې د ارام کس د نظر ارزښت بیان کړئ."
+        },
+        {
+          "en": "Describe a fair choice between two classroom layouts.",
+          "ps": "د ټولګي دوو بڼو ترمنځ عادلانه انتخاب ووایئ."
+        },
+        {
+          "en": "Write a respectful public-space reminder that identifies one action.",
+          "ps": "د ګډ ځای لپاره په ادب یو عمل ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 6,
+      "slug": "intentions-and-worship",
+      "state": "published",
+      "label": {
+        "en": "Intentions and Worship",
+        "ps": "نیت او عبادت"
+      },
+      "description": {
+        "en": "Explain the connection between intentions and observable choices without judging others.",
+        "ps": "د نیت او لیدل شوي عمل تړاو ووایئ خو د نورو پر نیت قضاوت مه کوئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · intentions-and-worship",
+          "label": {
+            "en": "Explain the connection between intentions and observable choices without judging others.",
+            "ps": "د نیت او لیدل شوي عمل تړاو ووایئ خو د نورو پر نیت قضاوت مه کوئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "In Bukhari 1, Umar reports a teaching connecting deeds with intentions. Two people may do the same charitable action with different private intentions. We can describe a visible action and reflect on our own intentions, but cannot know another person’s heart.",
+            "ps": "په بخاري لومړي روایت کې حضرت عمر د عمل او نیت تړاو بیانوي. دوه کسان ښايي یو شان مرسته وکړي خو نیتونه یې بېل وي. ښکاره عمل بیانولی شو او پر خپل نیت سوچ کولی شو، خو د بل زړه نه شو لوستلی.",
+            "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ"
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Prayer is worship. The teacher can guide preparation, cleanliness and respectful practice within school policy. Explain one purpose of preparing calmly. A teacher records observed practice directly, and a written activity can check understanding without guessing a learner’s sincerity.",
+            "ps": "لمونځ عبادت دی. استاد د ښوونځي له قاعدې سره سم د چمتووالي، پاکۍ او ادب لارښوونه کوي. د ارام چمتووالي یوه موخه ووایئ. استاد لیدل شوی عمل ثبتوي او په لیکنه کې پوهاوی ارزوي، د زده کوونکي نیت نه اټکلوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "intentions-and-worship-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Intentions and Worship",
+            "ps": "نیت او عبادت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who reports the cited teaching?",
+                "ps": "یاد روایت چا بیان کړی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Umar",
+                    "ps": "حضرت عمر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A modern pupil",
+                    "ps": "اوسنی زده کوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A trader",
+                    "ps": "سوداګر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is directly visible?",
+                "ps": "څه په سترګو لیدل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Another person's inner intention",
+                    "ps": "د بل پټ نیت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Every future decision",
+                    "ps": "هره راتلونکې پرېکړه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An action",
+                    "ps": "عمل"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What can you reflect on personally?",
+                "ps": "پخپله پر څه سوچ کولی شئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A rumour as fact",
+                    "ps": "اوازه د حقیقت په توګه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Your own intention",
+                    "ps": "خپل نیت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A stranger’s secret motives",
+                    "ps": "د پردي پټ هدف"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What belongs in an observed worship record?",
+                "ps": "د عبادت د کتنې په ثبت کې څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Observed actions",
+                    "ps": "لیدل شوي کارونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Assumed sincerity",
+                    "ps": "اټکلي اخلاص"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Family details",
+                    "ps": "د کور معلومات"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Who guides institutional practice?",
+                "ps": "د ښوونځي تمرین څوک ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Anonymous poster",
+                    "ps": "بې نومه لوحه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Shopkeeper",
+                    "ps": "دوکاندار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Qualified teacher",
+                    "ps": "وړ استاد"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which citation is used for intention?",
+                "ps": "د نیت لپاره کوم ماخذ دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An atlas",
+                    "ps": "اطلس"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Bukhari 1",
+                    "ps": "بخاري ۱"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A newspaper advertisement",
+                    "ps": "د اخبار اعلان"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What can a written explanation assess?",
+                "ps": "لیکلې تشریح څه ارزوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Understanding of purpose",
+                    "ps": "د موخې پوهاوی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Someone’s heart",
+                    "ps": "د چا زړه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The teacher’s private intention",
+                    "ps": "د استاد پټ نیت"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Intentions and Worship",
+          "ps": "نیت او عبادت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M42 61h115v34H42zm149 0h115v34H191m-20-17h20M81 45h45m105 0h45\" stroke=\"#48644f\" fill=\"none\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write an example of an observable helpful action.",
+          "ps": "یو لیدل شوی ګټور عمل ولیکئ."
+        },
+        {
+          "en": "Explain the difference between action and intention.",
+          "ps": "د عمل او نیت توپیر ووایئ."
+        },
+        {
+          "en": "Make a preparation checklist to discuss with the teacher.",
+          "ps": "له استاد سره د چمتووالي لړ جوړ کړئ."
+        },
+        {
+          "en": "Write a reflection without naming anyone else.",
+          "ps": "د بل چا له نوم پرته فکر ولیکئ."
+        },
+        {
+          "en": "Compare two descriptions of the same charitable action.",
+          "ps": "د یوې مرستې دوه بیانونه پرتله کړئ."
+        },
+        {
+          "en": "Explain one reason to avoid judging motives.",
+          "ps": "ووایئ چې پر پټ هدف ولې قضاوت ونه کړو."
+        },
+        {
+          "en": "Describe what a teacher can assess in observed worship.",
+          "ps": "ووایئ استاد په لیدل شوي عبادت کې څه ارزوي."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 7,
+      "slug": "family-kindness-and-animals",
+      "state": "published",
+      "label": {
+        "en": "Family, Kindness and Animals",
+        "ps": "کورنۍ، مهرباني او حیوانات"
+      },
+      "description": {
+        "en": "Distinguish sourced examples of kindness and apply them to everyday responsibilities.",
+        "ps": "د مهربانۍ باوري بېلګې جلا او په ورځني ژوند کې یې وکاروئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · family-kindness-and-animals",
+          "label": {
+            "en": "Distinguish sourced examples of kindness and apply them to everyday responsibilities.",
+            "ps": "د مهربانۍ باوري بېلګې جلا او په ورځني ژوند کې یې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Fatima was the Prophet’s daughter. Bukhari 3714 records a statement expressing his closeness to her. Anas remembered being treated with patience during years of service in Bukhari 6038. Keep separate who reports an example and who appears in it. Make a two-column chart with each source and what it establishes.",
+            "ps": "حضرت فاطمه د رسول الله لور وه. بخاري ۳۷۱۴ د هغې سره نږدېوالی بیانوي. حضرت انس په بخاري ۶۰۳۸ کې د خدمت د وخت صبر بیانوي. روایت کوونکی له هغه چا بېل کړئ چې په پېښه کې یاد دی. سرچینه او ثبوت په دوو ستنو کې ولیکئ."
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Muslim 1955a links excellence in conduct with avoiding needless suffering. For classroom application, keep animals supplied with suitable water and do not tease them. Ask an adult or an appropriate service to deal with an injured stray. Write one difference between a kind intention and a safe action.",
+            "ps": "مسلم ۱۹۵۵ الف د ښه چلند او بې ځایه تکلیف د مخنیوي لار ښيي. د ټولګي په بېلګه کې حیواناتو ته مناسبې اوبه ورکړئ او مه یې ځوروئ. د ټپي حیوان لپاره مشر یا اړوند خدمت خبر کړئ. د ښه نیت او خوندي عمل یو توپیر ولیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "family-kindness-and-animals-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Family, Kindness and Animals",
+            "ps": "کورنۍ، مهرباني او حیوانات"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who was Fatima?",
+                "ps": "حضرت فاطمه څوک وه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Prophet’s daughter",
+                    "ps": "د رسول الله لور"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A narrator called Anas",
+                    "ps": "د انس په نوم روایت کوونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An unknown traveller",
+                    "ps": "نامعلوم مسافر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which collection number is cited for Fatima?",
+                "ps": "د حضرت فاطمې لپاره کوم روایت دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Muslim 1955a",
+                    "ps": "مسلم ۱۹۵۵ الف"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Quran 42:38",
+                    "ps": "قرآن ۴۲:۳۸"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Bukhari 3714",
+                    "ps": "بخاري ۳۷۱۴"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did Anas remember?",
+                "ps": "حضرت انس څه بیان کړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A trade price",
+                    "ps": "د بازار بیه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Patient treatment",
+                    "ps": "په صبر چلند"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A road map",
+                    "ps": "د لارې نقشه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What belongs in a source chart?",
+                "ps": "په سرچینه جدول کې څه وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The report and what it establishes",
+                    "ps": "روایت او ثبوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A guessed conversation",
+                    "ps": "اټکلي خبرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An invented storyteller",
+                    "ps": "خیالي راوي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How should you respond to an injured stray?",
+                "ps": "ټپي حیوان ته څه وکړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Chase it",
+                    "ps": "پسې منډه کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tease it",
+                    "ps": "ویې ځوروئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Tell an adult or service",
+                    "ps": "مشر یا خدمت خبر کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which is practical animal care?",
+                "ps": "د حیوان عملي خیال کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Force an unsafe approach",
+                    "ps": "په خطر ورنږدې شئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Offer suitable water safely",
+                    "ps": "مناسبې اوبه په خوندي ډول ورکړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ignore conditions",
+                    "ps": "حالت پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What helps avoid a misattribution?",
+                "ps": "غلط نسبت څه مخه نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check who reports each account",
+                    "ps": "د روایت کوونکی وګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Switch names freely",
+                    "ps": "نومونه بدل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Omit every source",
+                    "ps": "ټولې سرچینې پرېږدئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Family, Kindness and Animals",
+          "ps": "کورنۍ، مهرباني او حیوانات"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M57 78h76l-13 20H72zm112-32h132v14H169m12 20h109m-109 12h71\" stroke=\"#617751\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make two source cards for the historical accounts.",
+          "ps": "د تاریخي روایتونو دوه پیداڼې جوړې کړئ."
+        },
+        {
+          "en": "Write one practical example of patience with children.",
+          "ps": "له ماشوم سره د صبر یوه عملي بېلګه ولیکئ."
+        },
+        {
+          "en": "Explain a safe action near a stray animal.",
+          "ps": "له کوڅه ډب حیوان سره خوندي کار بیان کړئ."
+        },
+        {
+          "en": "Draw a water station with safe access.",
+          "ps": "د اوبو خوندي ځای رسم کړئ."
+        },
+        {
+          "en": "Compare a narrator and a person described in an account.",
+          "ps": "راوي او په روایت کې یاد کس پرتله کړئ."
+        },
+        {
+          "en": "Describe one action that avoids animal distress.",
+          "ps": "د حیوان د تکلیف د مخنیوي یو کار ووایئ."
+        },
+        {
+          "en": "Write a classroom reminder about kind responsibilities.",
+          "ps": "د نرم چلند دندو په اړه د ټولګي یادونه ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "islamiyat",
+      "position": 8,
+      "slug": "class-six-hadith-readings",
+      "state": "published",
+      "label": {
+        "en": "Class VI Hadith Readings",
+        "ps": "د شپږم ټولګي ټاکلي حدیثونه"
+      },
+      "description": {
+        "en": "Identify the seven PCTB 2022 readings and apply their distinct teachings.",
+        "ps": "د پنجاب د ۲۰۲۲ چاپ اووه روایتونه وپېژنئ او بېلې ښوونې یې وکاروئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade VI · class-six-hadith-readings",
+          "label": {
+            "en": "Identify the seven PCTB 2022 readings and apply their distinct teachings.",
+            "ps": "د پنجاب د ۲۰۲۲ چاپ اووه روایتونه وپېژنئ او بېلې ښوونې یې وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked",
+          "label": {
+            "en": "Worked example",
+            "ps": "حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Printed page seven of the PCTB Class VI Islamiyat text gives five selections. It teaches avoiding envy, choosing whom to love, giving willingly, love for the Prophet and truthfulness. Think of the difference between wanting the same success and wanting another person to lose theirs. The excerpt on truth illustrates how repeated truthful choices support righteous conduct. Refer to the source record for collection attributions and the textbook forms.",
+            "ps": "د پنجاب د شپږم ټولګي د اسلامیاتو اووم چاپي مخ پنځه روایتونه لري. له حسد ډډه، د مینې ملګرتیا، په خلاص زړه ورکړه، له رسول الله سره مینه او رښتیا ویل ښيي. د بل په شان بریا غوښتل او د بل د بریا ختمېدل غوښتل بېل دي. پرله پسې رښتیا ویل ښه عمل ټینګوي. د الفاظو او نسبت لپاره سرچینه وګورئ.",
+            "ar": "وَلَا تَحَاسَدُوا\nالْمَرْءُ مَعَ مَنْ أَحَبَّ\nلَا تُحْصِي فَيُحْصِيَ اللَّهُ عَزَّ وَجَلَّ عَلَيْكِ\nلَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ\nإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ"
+          }
+        },
+        {
+          "id": "apply",
+          "label": {
+            "en": "Independent application",
+            "ps": "خپل تمرین"
+          },
+          "body": {
+            "en": "Printed page eight compares the five prayers to washing in a river regularly and recalls priority in good companionship for one’s mother, then father, then nearer relations. Explain the river illustration using your own words. Plan one helpful action for a caregiver that respects their request. Arabic readings are for teacher-guided reading and locally observed practice.",
+            "ps": "اتم مخ پنځه لمونځونه له پرله پسې سیندي مینځلو سره پرتله کوي او په ښه ملګرتیا کې لومړی مور، بیا پلار او بیا نږدې خپلوان یادوي. د سیند بېلګه په خپلو ټکو بیان کړئ. د پالونکي لپاره داسې مرسته جوړه کړئ چې د هغه غوښتنه په پام کې وي. عربي له استاد سره ولولئ او استاد یې جلا اوري.",
+            "ar": "مَثَلُ الصَّلَوَاتِ الْخَمْسِ كَمَثَلِ نَهَرٍ جَارٍ غَمْرٍ عَلَى بَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ\nقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ مَنْ أَحَقُّ النَّاسِ بِحُسْنِ الصُّحْبَةِ قَالَ أُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أَبُوكَ ثُمَّ أَدْنَاكَ أَدْنَاكَ"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "class-six-hadith-readings-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Class VI Hadith Readings",
+            "ps": "د شپږم ټولګي ټاکلي حدیثونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which theme warns against wishing loss on another?",
+                "ps": "کومه موضوع د بل د زیان له غوښتنې منع کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Avoiding envy",
+                    "ps": "له حسد ډډه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Measuring distance",
+                    "ps": "واټن اندازه کول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Writing dates",
+                    "ps": "نېټې لیکل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which practice does the river illustrate?",
+                "ps": "سیند د کوم عمل بېلګه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A market sale",
+                    "ps": "د بازار خرڅ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A school trip",
+                    "ps": "ښوونیز سفر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Five prayers",
+                    "ps": "پنځه لمونځونه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is linked to righteous conduct?",
+                "ps": "له نېک عمل سره کوم شی تړلی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Hiding borrowed work",
+                    "ps": "پور کار پټول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Truthfulness",
+                    "ps": "رښتیا ویل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Repeating rumours",
+                    "ps": "اوازې خپرول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Who is repeatedly named first for good companionship?",
+                "ps": "لومړی په ښه ملګرتیا کې څوک بیا بیا یاد شوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mother",
+                    "ps": "مور"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Neighbour",
+                    "ps": "ګاونډی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Class monitor",
+                    "ps": "د ټولګي مشر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which best illustrates willing giving?",
+                "ps": "کوم کار په خلاص زړه ورکړه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Demand public praise",
+                    "ps": "د خلکو ستاینه وغواړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Keep a gift hidden from its recipient",
+                    "ps": "ډالۍ له اخیستونکي پټه کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Offer a useful item without boasting",
+                    "ps": "ګټور شی بې له ویاړه ورکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should clarify the exact classroom wording?",
+                "ps": "د ټولګي دقیق الفاظ څه روښانوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A guess from memory",
+                    "ps": "په یاد اټکل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The stated textbook edition and verified source",
+                    "ps": "ټاکلی چاپ او کره ماخذ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A paraphrase alone",
+                    "ps": "یوازې تشریح"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "How should reading be assessed?",
+                "ps": "لوستل څنګه وارزوو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "By a qualified teacher",
+                    "ps": "وړ استاد یې ګوري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "By guessing from written marks",
+                    "ps": "له لیکلو نمرو اټکل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "By publishing recordings",
+                    "ps": "د ثبت خپرول"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the worked example to support your choice.",
+                "ps": "د حل شوې بېلګې په مرسته ځواب وټاکئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Class VI Hadith Readings",
+          "ps": "د شپږم ټولګي ټاکلي حدیثونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M52 34h96v66H52zm150 0h103v66H202m-140-49h72m-72 16h67m83-16h77m-77 16h70\" stroke=\"#44674f\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Distinguish envy from wanting to improve.",
+          "ps": "حسد له خپل سمون غوښتنې بېل کړئ."
+        },
+        {
+          "en": "Describe one example of willing help.",
+          "ps": "په خلاص زړه مرسته په بېلګه ووایئ."
+        },
+        {
+          "en": "Explain the image of a river in the prayer report.",
+          "ps": "په روایت کې د لمانځه د سیند بېلګه بیان کړئ."
+        },
+        {
+          "en": "Write a private reflection on good companionship.",
+          "ps": "د ښه ملګرتیا په اړه شخصي فکر ولیکئ."
+        },
+        {
+          "en": "Compare an example of telling the truth with withholding a rumour.",
+          "ps": "رښتیا ویل له اوازې پټ ساتلو سره پرتله کړئ."
+        },
+        {
+          "en": "Create a two-column reference list using the printed pages.",
+          "ps": "له چاپي مخونو د سرچینې دوه ستنې جوړې کړئ."
+        },
+        {
+          "en": "Explain why a paraphrase should remain visibly separate from an excerpt.",
+          "ps": "ووایئ چې تشریح ولې له اصلي ټکي بېله وي."
+        }
+      ]
+    }
+  ]
+}
