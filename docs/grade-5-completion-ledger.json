@@ -1,0 +1,203 @@
+{
+  "grade": 5,
+  "courseOrder": [
+    "mathematics",
+    "english",
+    "science",
+    "urdu",
+    "pakistan-studies",
+    "islamiyat",
+    "computer-science"
+  ],
+  "courses": {
+    "mathematics": {
+      "units": [
+        "tenths-and-hundredths",
+        "decimal-scale-machines",
+        "fraction-sharing",
+        "sequences-and-integers",
+        "calculation-and-factors",
+        "fraction-operations",
+        "decimal-percent-and-ratio",
+        "time-across-sixty",
+        "shape-area-and-angle",
+        "nets-and-grid-moves",
+        "evidence-and-chance"
+      ],
+      "references": 51,
+      "lessons": 23,
+      "rounds": 77,
+      "unitForms": 33,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        33,
+        33
+      ],
+      "progressionTransitions": 10,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "mathematics-browser.log",
+      "curriculumAlignment": "selected-stage-5-content-map",
+      "release": "held"
+    },
+    "english": {
+      "units": [
+        "evidence-and-inference",
+        "balanced-arguments",
+        "scripts-and-stage-directions",
+        "word-detectives",
+        "poems-and-images",
+        "sentences-that-guide",
+        "stories-across-voices",
+        "reports-and-briefings"
+      ],
+      "references": 25,
+      "lessons": 17,
+      "rounds": 56,
+      "unitForms": 24,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        25,
+        25
+      ],
+      "progressionTransitions": 7,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "english-browser.log",
+      "curriculumAlignment": "internal-scope-with-alignment-limits",
+      "release": "held"
+    },
+    "science": {
+      "units": [
+        "water-particles-and-changes",
+        "dissolving-and-recovery",
+        "digestive-journey",
+        "flowers-and-seeds",
+        "adaptations-and-diet",
+        "forces-in-balance",
+        "sound-and-magnets",
+        "air-water-and-environment",
+        "earth-orbits-and-seasons",
+        "science-evidence-and-enquiries"
+      ],
+      "references": 59,
+      "lessons": 21,
+      "rounds": 70,
+      "unitForms": 30,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        27,
+        27
+      ],
+      "progressionTransitions": 9,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "science-browser.log",
+      "curriculumAlignment": "selected-stage-5-content-map",
+      "release": "held"
+    },
+    "urdu": {
+      "units": [
+        "reports-and-firsthand-evidence",
+        "dialogue-and-voice",
+        "poetry-images",
+        "words-and-meaning",
+        "sentences-and-revision",
+        "letters-and-stories",
+        "speech-and-media-literacy"
+      ],
+      "references": 10,
+      "lessons": 14,
+      "rounds": 49,
+      "unitForms": 21,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        21,
+        21
+      ],
+      "progressionTransitions": 6,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "urdu-final-browser.log",
+      "curriculumAlignment": "internal-scope-with-alignment-limits",
+      "release": "held"
+    },
+    "pakistan-studies": {
+      "units": [
+        "local-services-and-evidence",
+        "water-and-settlements",
+        "citizenship-and-diversity",
+        "government-and-constitution",
+        "pakistan-history-and-evidence",
+        "markets-banks-and-trade",
+        "coordinates-regions-and-population",
+        "greek-roman-and-gandhara",
+        "education-representation-and-service"
+      ],
+      "references": 11,
+      "lessons": 18,
+      "rounds": 63,
+      "unitForms": 27,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        27,
+        27
+      ],
+      "progressionTransitions": 8,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "pakistan-final-browser.log",
+      "curriculumAlignment": "internal-scope-with-alignment-limits",
+      "release": "held"
+    },
+    "islamiyat": {
+      "units": [
+        "welcoming-in-madinah",
+        "patience-and-gentle-speech",
+        "messengers-and-worship",
+        "quran-study-and-nazra",
+        "service-fairness-and-safety",
+        "eid-and-community",
+        "hijrah-and-hudaybiyyah",
+        "appendix-hadith-and-practice",
+        "isra-aqabah-and-madinah",
+        "prophets-and-muslim-scholars",
+        "promises-care-and-environment"
+      ],
+      "references": 13,
+      "lessons": 22,
+      "rounds": 77,
+      "unitForms": 33,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        33,
+        33
+      ],
+      "progressionTransitions": 10,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "islamiyat-final-browser.log",
+      "curriculumAlignment": "internal-scope-with-alignment-limits",
+      "release": "held"
+    },
+    "computer-science": {
+      "units": [
+        "choices-in-programs",
+        "check-and-summarise-data",
+        "messages-across-networks",
+        "computer-system-workflow",
+        "repeat-and-debug"
+      ],
+      "references": 7,
+      "lessons": 10,
+      "rounds": 35,
+      "unitForms": 15,
+      "cumulativePapers": 2,
+      "paperMarks": [
+        15,
+        15
+      ],
+      "progressionTransitions": 4,
+      "acceptance": "accepted-internal",
+      "browserEvidence": "computing-browser.log",
+      "curriculumAlignment": "internal-scope-with-alignment-limits",
+      "release": "held"
+    }
+  },
+  "acceptance": "7/7 internal",
+  "grade6": "unopened"
+}

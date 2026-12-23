@@ -690,6 +690,2407 @@
           "ps": "د ځای سپارښتنه او د بدلولو دلیل ولیکئ."
         }
       ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 3,
+      "slug": "citizenship-and-diversity",
+      "state": "published",
+      "label": {
+        "en": "Citizenship and Diversity",
+        "ps": "تابعیت او رنګارنګي"
+      },
+      "description": {
+        "en": "Explain civic responsibilities, cultural diversity and safe communication.",
+        "ps": "مدني دندې، کلتوري رنګارنګي او خوندي اړیکې بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V · citizenship-and-diversity",
+          "label": {
+            "en": "Explain civic responsibilities, cultural diversity and safe communication.",
+            "ps": "مدني دندې، کلتوري رنګارنګي او خوندي اړیکې بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked-example",
+          "label": {
+            "en": "Text and worked example",
+            "ps": "متن او حل شوې بېلګه"
+          },
+          "body": {
+            "en": "A citizen has responsibilities as well as rights. At school, pupils can respect others’ languages, customs and beliefs while sharing rules that keep everyone safe. Digital citizens check claims before sharing and keep private details private. A poster can help neighbours learn about recycling, but its statistics need a named source and date.",
+            "ps": "تابعیت حقونه او دندې لري. ماشومان د نورو ژبو، دودونو او عقیدو ته درناوی کوي او د خوندیتوب ګډ اصول مني. انلاین وګړي خبره له خپرولو مخکې ګوري او شخصي معلومات پټ ساتي. د کثافاتو د بیا کارولو لوحه سرچینه او نېټه غواړي."
+          }
+        },
+        {
+          "id": "apply-and-review",
+          "label": {
+            "en": "Apply and review",
+            "ps": "مشق او بیاکتنه"
+          },
+          "body": {
+            "en": "A group plans an exhibition with songs, stories and food traditions. Invite families to offer their own examples, and avoid assuming every family uses the same language. If two groups want the same table, hear both and agree a fair schedule. Draft a notice that names the public meeting place and leaves out home addresses.",
+            "ps": "یوه ډله د سندرو، کیسو او خوړو ننداره جوړوي. له کورنیو بېلګې وغواړئ. مه ګڼئ چې ټولې یوه ژبه وايي. که دوه ډلې یو مېز غواړي، دواړه واورئ او عادلانه وخت وټاکئ. په اعلان کې عام ځای ولیکئ او د کور پته مه لیکئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "citizenship-and-diversity-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Citizenship and Diversity",
+            "ps": "تابعیت او رنګارنګي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What shows respect for another language?",
+                "ps": "د بلې ژبې درناوی څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ask the speaker to explain a greeting",
+                    "ps": "له ویونکي د سلام مانا وپوښتئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mock a new word",
+                    "ps": "په نوې کلمه وخاندئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ban the greeting",
+                    "ps": "سلام بند کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find a way to learn.",
+                "ps": "د زده کړې لاره وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What should stay out of a public poster?",
+                "ps": "له عامې لوحې څه وباسو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The event time",
+                    "ps": "د غونډې وخت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The venue name",
+                    "ps": "د ځای نوم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A pupil’s home address",
+                    "ps": "د ماشوم د کور پته"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Protect personal information.",
+                "ps": "شخصي معلومات وساتئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Two groups claim one table. What first?",
+                "ps": "دوې ډلې یو مېز غواړي. لومړی څه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Blame a group",
+                    "ps": "یوه ډله ملامته کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hear both groups",
+                    "ps": "دواړه واورئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Hide the table",
+                    "ps": "مېز پټ کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Decide with both views in mind.",
+                "ps": "د دواړو نظر واورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which item helps check a claim?",
+                "ps": "د خبرې کتلو لپاره څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A named source and date",
+                    "ps": "سرچینه او نېټه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A brighter colour",
+                    "ps": "روښانه رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A longer title",
+                    "ps": "اوږد سرلیک"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for evidence.",
+                "ps": "ثبوت وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How can a schedule be fair?",
+                "ps": "وخت څنګه عادلانه ټاکل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Pick one in secret",
+                    "ps": "یوه په پټه وټاکئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Give no one a turn",
+                    "ps": "هېچا ته وار مه ورکوئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Give each group a fair turn",
+                    "ps": "هرې ډلې ته عادلانه وار ورکړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about fair access.",
+                "ps": "عادلانه لاسرسی وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can families contribute?",
+                "ps": "کورنۍ څه راوړلی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only one fixed tradition",
+                    "ps": "یوازې یو ټاکلی دود"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Examples they choose to share",
+                    "ps": "هغه بېلګې چې خپله یې غواړي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A stranger’s personal details",
+                    "ps": "د نااشنا شخصي معلومات"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Let people decide what to share.",
+                "ps": "خلک خپله پرېکړه وکړي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should happen before forwarding a rumour?",
+                "ps": "د اوازې له خپرولو مخکې څه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Check before sharing",
+                    "ps": "له خپرولو مخکې یې وګورئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Forward it immediately",
+                    "ps": "سمدستي یې ولېږئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Add private addresses",
+                    "ps": "شخصي پتې ورزیاتې کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Message speed does not establish truth.",
+                "ps": "چټکتیا ثبوت نه دی."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Citizenship and Diversity",
+          "ps": "تابعیت او رنګارنګي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M42 37h113v48H90l-17 18V85H42zm165 16h112v43h-25l-19 14V96h-68z\" fill=\"none\" stroke=\"#346b62\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make a rights-and-duties chart for a club.",
+          "ps": "د ډلې د حقونو او دندو جدول جوړ کړئ."
+        },
+        {
+          "en": "Write a notice with no private details.",
+          "ps": "بې شخصي معلوماتو اعلان ولیکئ."
+        },
+        {
+          "en": "Explain how to check a poster statistic.",
+          "ps": "د لوحې د شمېر د کتلو لاره ووایئ."
+        },
+        {
+          "en": "Compare two ways to resolve a table dispute.",
+          "ps": "د مېز د شخړې دوې لارې پرتله کړئ."
+        },
+        {
+          "en": "List two ways to welcome people of different backgrounds.",
+          "ps": "د بېلو خلکو د هرکلي دوې لارې ولیکئ."
+        },
+        {
+          "en": "Draft a question about a tradition without making an assumption.",
+          "ps": "د دود په اړه بې له اټکله پوښتنه ولیکئ."
+        },
+        {
+          "en": "Plan time for three groups to share a room.",
+          "ps": "د درې ډلو لپاره د کوټې وخت وټاکئ."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 4,
+      "slug": "government-and-constitution",
+      "state": "published",
+      "label": {
+        "en": "Government and Constitution",
+        "ps": "حکومت او اساسي قانون"
+      },
+      "description": {
+        "en": "Distinguish levels, branches, constitutional rules and democratic accountability.",
+        "ps": "د حکومت کچې، برخې، اساسي قانون او حساب ورکول سره بېل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V · government-and-constitution",
+          "label": {
+            "en": "Distinguish levels, branches, constitutional rules and democratic accountability.",
+            "ps": "د حکومت کچې، برخې، اساسي قانون او حساب ورکول سره بېل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked-example",
+          "label": {
+            "en": "Text and worked example",
+            "ps": "متن او حل شوې بېلګه"
+          },
+          "body": {
+            "en": "Pakistan is a federal state. Federal responsibilities include national defence. Provincial governments deliver many services such as school education. Local councils can address local streets and waste where assigned. Legislatures make laws, executive bodies carry them out, and courts interpret and apply them in disputes. The Constitution sets out powers and fundamental rights. Political parties propose programmes and contest elections. Citizens can request reasons and check records instead of making unsupported accusations.",
+            "ps": "پاکستان وفاقي ریاست دی. ملي دفاع د وفاق کار دی. صوبايي حکومت د ښوونځیو په شان خدمتونه کوي. ځايي شورا د خپل اختیار له مخې کوڅې او کثافات سموي. مقننه قانون جوړوي، اجرائیه یې عملي کوي او عدالتونه یې په شخړو کې کاروي. اساسي قانون واکونه او بنسټیز حقونه ښيي. ګوندونه خپلې تګلارې وايي او ټاکنو ته درېږي. وګړي دلیل او ثبت غوښتلی شي."
+          }
+        },
+        {
+          "id": "apply-and-review",
+          "label": {
+            "en": "Apply and review",
+            "ps": "مشق او بیاکتنه"
+          },
+          "body": {
+            "en": "Draw a chart matching a broken street light, a provincial textbook decision and national defence to the relevant level. In a role-play, one class group proposes a classroom rule, another explains how to carry it out, and a third reads it to settle a disagreement. Explain why the same group should not make all the decisions without review.",
+            "ps": "د خراب څراغ، صوبايي کتاب او ملي دفاع لپاره کچه په جدول کې وښیئ. یوه ډله اصل جوړوي، بله یې عملي کوي او درېیمه یې له مخې شخړه حلوي. ووایئ چې بیاکتنه ولې ضروري ده."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "government-and-constitution-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Government and Constitution",
+            "ps": "حکومت او اساسي قانون"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who is responsible for national defence?",
+                "ps": "ملي دفاع د چا کار دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Federal government",
+                    "ps": "وفاقي حکومت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Class monitor",
+                    "ps": "د ټولګي مشر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Local playground committee",
+                    "ps": "د میدان ډله"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of the whole country.",
+                "ps": "ټول هېواد ته وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which level commonly oversees school education in Pakistan?",
+                "ps": "د ښوونځیو زده کړې زیاتره څوک سمبالوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Neighbourhood club",
+                    "ps": "د ګاونډ ډله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Foreign embassy",
+                    "ps": "بهرنۍ سفارت"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Province",
+                    "ps": "صوبه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look between federal and local.",
+                "ps": "منځنۍ کچه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which part makes laws?",
+                "ps": "قانون څوک جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A voter acting alone",
+                    "ps": "یو رایه ورکوونکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Legislature",
+                    "ps": "مقننه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Courts alone",
+                    "ps": "یوازې عدالتونه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Distinguish making from applying.",
+                "ps": "جوړول او عملي کول بېل کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which body interprets law in disputes?",
+                "ps": "په شخړه کې قانون څوک تشریح کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Courts",
+                    "ps": "عدالتونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Party campaigners",
+                    "ps": "د ګوند کارکوونکي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only the public",
+                    "ps": "یوازې خلک"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for the judiciary.",
+                "ps": "عدلیه وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Where are basic powers and rights set out?",
+                "ps": "بنسټیز واکونه او حقونه چېرته دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Bus timetable",
+                    "ps": "د بس وختونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Class attendance list",
+                    "ps": "حاضري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Constitution",
+                    "ps": "اساسي قانون"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for the nation’s governing framework.",
+                "ps": "د هېواد د حکومت چوکاټ وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How can voters compare parties?",
+                "ps": "رایه ورکوونکي ګوندونه څنګه پرتله کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ignore their plans",
+                    "ps": "پلانونه پرېږدي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Read their proposals and evidence",
+                    "ps": "وړاندیزونه او ثبوت وګوري"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Choose the loudest voice",
+                    "ps": "لوړ غږ وټاکي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Evaluate the programme.",
+                "ps": "تګلاره وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should citizens use to check spending?",
+                "ps": "د لګښت د کتلو لپاره څه پکار دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Records and reasons",
+                    "ps": "ثبت او دلیل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "An anonymous rumour",
+                    "ps": "بې نومه اوازه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A random poster colour",
+                    "ps": "تصادفي رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Accountability depends on evidence.",
+                "ps": "حساب ثبوت غواړي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Government and Constitution",
+          "ps": "حکومت او اساسي قانون"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M180 30v29m-119 0h238m-238 0v38m119-38v38m119-38v38\" stroke=\"#346b62\" fill=\"none\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Answer and justify with a sketch or evidence: Who is responsible for national defence?",
+          "ps": "ځواب او دلیل ولیکئ: ملي دفاع د چا کار دی؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which level commonly oversees school education in Pakistan?",
+          "ps": "ځواب او دلیل ولیکئ: د ښوونځیو زده کړې زیاتره څوک سمبالوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which part makes laws?",
+          "ps": "ځواب او دلیل ولیکئ: قانون څوک جوړوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which body interprets law in disputes?",
+          "ps": "ځواب او دلیل ولیکئ: په شخړه کې قانون څوک تشریح کوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Where are basic powers and rights set out?",
+          "ps": "ځواب او دلیل ولیکئ: بنسټیز واکونه او حقونه چېرته دي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: How can voters compare parties?",
+          "ps": "ځواب او دلیل ولیکئ: رایه ورکوونکي ګوندونه څنګه پرتله کوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: What should citizens use to check spending?",
+          "ps": "ځواب او دلیل ولیکئ: د لګښت د کتلو لپاره څه پکار دي؟"
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 5,
+      "slug": "pakistan-history-and-evidence",
+      "state": "published",
+      "label": {
+        "en": "Pakistan History and Evidence",
+        "ps": "د پاکستان تاریخ او ثبوت"
+      },
+      "description": {
+        "en": "Place major events of the Pakistan Movement in order and interpret different historical accounts.",
+        "ps": "د پاکستان د تحریک مهمې پېښې په ترتیب کړئ او روایتونه پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V · pakistan-history-and-evidence",
+          "label": {
+            "en": "Place major events of the Pakistan Movement in order and interpret different historical accounts.",
+            "ps": "د پاکستان د تحریک مهمې پېښې په ترتیب کړئ او روایتونه پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked-example",
+          "label": {
+            "en": "Text and worked example",
+            "ps": "متن او حل شوې بېلګه"
+          },
+          "body": {
+            "en": "The All-India Muslim League was founded in Dhaka in 1906. It was a political organisation and its aims changed over time. In his 1930 Allahabad address, Muhammad Iqbal discussed a political arrangement for Muslim-majority parts of north-western British India. The Muslim League passed the Lahore Resolution in 1940. Pakistan became independent in 1947. Timelines separate these events and show that independence did not happen immediately after any single speech. Muhammad Ali Jinnah led the Muslim League through the final years of the movement. Fatima Jinnah worked publicly in support of the movement. Migration and loss in 1947 affected families in different ways.",
+            "ps": "آل انډیا مسلم لیګ په کال نولس سوه شپږ کې په ډاکه کې جوړ شو. دا سیاسي ډله وه او موخې یې له وخت سره بدلې شوې. محمد اقبال د اله اباد په وینا کې د برتانوي هند د شمال لویدیځ د مسلمان اکثریت سیمو د سیاسي جوړښت خبره وکړه. مسلم لیګ د لاهور قرارداد منظور کړ. پاکستان په نولس سوه اووه څلوېښت کې خپلواک شو. یوه وینا سمدستي خپلواکي نه وه. محمد علي جناح د تحریک په وروستیو کلونو کې د مسلم لیګ مشر و. فاطمه جناح په ښکاره د تحریک ملاتړ وکړ. کډوالۍ پر کورنیو بېلې اغېزې لرلې."
+          }
+        },
+        {
+          "id": "apply-and-review",
+          "label": {
+            "en": "Apply and review",
+            "ps": "مشق او بیاکتنه"
+          },
+          "body": {
+            "en": "Build a four-event timeline. Compare an event notice with a family recollection: the notice can establish when a meeting was planned, while a recollection describes one person’s experience. Neither tells the whole story. Ask what a dated public record and two different family accounts could establish together.",
+            "ps": "د څلورو پېښو مهال وېش جوړ کړئ. د غونډې خبر د کورنۍ له یاد سره پرتله کړئ. خبر د غونډې ټاکل شوی وخت ښيي او یاد د یوه کس تجربه ښيي. یوازې یو بشپړ تاریخ نه دی. د نېټې له عام ثبت او دوو بېلو کورنیو له خبرو څه زده کولی شو؟"
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "pakistan-history-and-evidence-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Pakistan History and Evidence",
+            "ps": "د پاکستان تاریخ او ثبوت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What was founded in Dhaka in 1906?",
+                "ps": "په ډاکه کې څه جوړ شول؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "All-India Muslim League",
+                    "ps": "آل انډیا مسلم لیګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pakistan itself",
+                    "ps": "خپله پاکستان"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A new river",
+                    "ps": "نوی سیند"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Identify the political organisation.",
+                "ps": "سیاسي ډله وپېژنئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which preceded the Lahore Resolution?",
+                "ps": "له لاهور قرارداد مخکې څه وو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Independence",
+                    "ps": "خپلواکي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All events were simultaneous",
+                    "ps": "ټولې پېښې یو وخت وې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Iqbal’s Allahabad address",
+                    "ps": "د اقبال د اله اباد وینا"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Compare the sequence.",
+                "ps": "ترتیب وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where was the 1940 resolution passed?",
+                "ps": "قرارداد چېرته منظور شو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Peshawar",
+                    "ps": "پېښور"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Lahore",
+                    "ps": "لاهور"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Karachi",
+                    "ps": "کراچۍ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Notice the name.",
+                "ps": "نوم وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What did independence change?",
+                "ps": "خپلواکۍ څه بدل کړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Pakistan became an independent state",
+                    "ps": "پاکستان خپلواک ریاست شو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The Muslim League first began",
+                    "ps": "مسلم لیګ لومړی پیل شو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The Lahore meeting first opened",
+                    "ps": "د لاهور غونډه لومړی خلاصه شوه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Separate the event and its preparation.",
+                "ps": "پېښه او تیاری بېل کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Who led the League in its final movement years?",
+                "ps": "په وروستیو کلونو کې مشر څوک و؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A school inspector",
+                    "ps": "د ښوونځي څارونکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A river navigator",
+                    "ps": "ملاح"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Muhammad Ali Jinnah",
+                    "ps": "محمد علي جناح"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Recall the movement leadership.",
+                "ps": "د تحریک مشر یاد کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What can one family memory best show?",
+                "ps": "د یوې کورنۍ یاد څه ښه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Every political decision",
+                    "ps": "هره سیاسي پرېکړه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "That family’s experience",
+                    "ps": "د هغې کورنۍ تجربه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All experiences everywhere",
+                    "ps": "د ټولو هره تجربه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Consider the source’s limits.",
+                "ps": "د سرچینې حد وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which source could check the planned date of a meeting?",
+                "ps": "د غونډې ټاکلې نېټه په څه کتلی شو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A dated event notice",
+                    "ps": "د نېټې لرونکی خبر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "An unrelated map colour",
+                    "ps": "بې تړاوه د نقشې رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A modern street name alone",
+                    "ps": "یوازې اوسنی نوم"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Match the source to the question.",
+                "ps": "سرچینه له پوښتنې سره سمه کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Pakistan History and Evidence",
+          "ps": "د پاکستان تاریخ او ثبوت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M35 72h287m-247-22v44m75-44v44m75-44v44m75-44v44\" stroke=\"#346b62\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Answer and justify with a sketch or evidence: What was founded in Dhaka in 1906?",
+          "ps": "ځواب او دلیل ولیکئ: په ډاکه کې څه جوړ شول؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which preceded the Lahore Resolution?",
+          "ps": "ځواب او دلیل ولیکئ: له لاهور قرارداد مخکې څه وو؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Where was the 1940 resolution passed?",
+          "ps": "ځواب او دلیل ولیکئ: قرارداد چېرته منظور شو؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: What did independence change?",
+          "ps": "ځواب او دلیل ولیکئ: خپلواکۍ څه بدل کړل؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Who led the League in its final movement years?",
+          "ps": "ځواب او دلیل ولیکئ: په وروستیو کلونو کې مشر څوک و؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: What can one family memory best show?",
+          "ps": "ځواب او دلیل ولیکئ: د یوې کورنۍ یاد څه ښه ښيي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which source could check the planned date of a meeting?",
+          "ps": "ځواب او دلیل ولیکئ: د غونډې ټاکلې نېټه په څه کتلی شو؟"
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 6,
+      "slug": "markets-banks-and-trade",
+      "state": "published",
+      "label": {
+        "en": "Markets, Banks and Trade",
+        "ps": "بازارونه، بانکونه او تجارت"
+      },
+      "description": {
+        "en": "Explain producers, consumers, price influences, saving and trade.",
+        "ps": "تولیدوونکي، اخیستونکي، بیې، سپما او تجارت بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade V · markets-banks-and-trade",
+          "label": {
+            "en": "Explain producers, consumers, price influences, saving and trade.",
+            "ps": "تولیدوونکي، اخیستونکي، بیې، سپما او تجارت بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "worked-example",
+          "label": {
+            "en": "Text and worked example",
+            "ps": "متن او حل شوې بېلګه"
+          },
+          "body": {
+            "en": "A grower is a producer and a household that buys rice is a consumer. A bus ride is a service; a bag of rice is a good. If less rice reaches a market while demand stays steady, its price may rise. Transport costs and rules also affect prices. Banks provide regulated places to hold money and services for payments and loans. Selling goods abroad is exporting. Buying goods from abroad is importing. Communities also provide shared facilities such as a public street light, which differs from a private purchase.",
+            "ps": "کروندګر تولیدوونکی دی او وریجې اخیستونکې کورنۍ مصرفوونکې ده. د بس سفر خدمت دی او د وریجو بوجۍ توکی دی. که بازار ته کمې وریجې راشي او غوښتنه نه بدلېږي، بیه لوړېدای شي. د لارې لګښت او اصول هم اغېز لري. بانک د پیسو ساتلو، ورکړې او پور خدمت لري. بهر ته خرڅول صادرات دي. له بهر اخیستل واردات دي. عام څراغ ګډ خدمت دی."
+          }
+        },
+        {
+          "id": "apply-and-review",
+          "label": {
+            "en": "Apply and review",
+            "ps": "مشق او بیاکتنه"
+          },
+          "body": {
+            "en": "Plan a book-cover stall. List paper, tools and work needed, and estimate which costs change when more covers are made. Compare keeping earnings for future materials with spending all receipts immediately. Explain why total receipts differ from profit. Draw arrows for one example of exports and one of imports.",
+            "ps": "د کتاب پوښ دوکان پلان کړئ. کاغذ، وسایل او کار ولیکئ. وګورئ د زیاتو پوښونو لګښت څنګه بدلېږي. د نورو موادو لپاره سپما له سمدستي مصرف سره پرتله کړئ. ټولې اخیستې پیسې له ګټې سره بېلې کړئ. د صادراتو او وارداتو لپاره غشي رسم کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "markets-banks-and-trade-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Markets, Banks and Trade",
+            "ps": "بازارونه، بانکونه او تجارت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who produces the rice?",
+                "ps": "وریجې څوک تولیدوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The grower",
+                    "ps": "کروندګر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A customer buying a meal",
+                    "ps": "خوراک اخیستونکی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An empty cart",
+                    "ps": "تش ګاډی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for who makes or grows it.",
+                "ps": "تولیدوونکی وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which is a service?",
+                "ps": "خدمت کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A paper bag",
+                    "ps": "کاغذي کڅوړه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A sack of grain",
+                    "ps": "د غلې بوجۍ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A bus ride",
+                    "ps": "د بس سفر"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Can it be performed for someone?",
+                "ps": "چا ته کار ترسره کېږي؟"
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "If supply falls and demand is steady what may happen?",
+                "ps": "که عرضه کمه شي او غوښتنه بدله نه شي څه کېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Customers stop needing food",
+                    "ps": "خلک خواړه نه غواړي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Price may rise",
+                    "ps": "بیه لوړېدای شي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Price must become zero",
+                    "ps": "بیه صفر کېږي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about scarcity.",
+                "ps": "کمي ته وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which supports future materials?",
+                "ps": "د راتلونکو موادو لپاره څه مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Save part of receipts",
+                    "ps": "د پیسو یوه برخه وساتئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Spend every receipt now",
+                    "ps": "ټولې پیسې اوس ولګوئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Ignore costs",
+                    "ps": "لګښت مه شمېره"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Plan ahead.",
+                "ps": "مخکې پلان کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How do you find simple stall profit?",
+                "ps": "ساده ګټه څنګه موندل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Add costs to price only",
+                    "ps": "یوازې لګښت بیې ته جمع کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Count only unsold goods",
+                    "ps": "یوازې پاته توکي وشمېرئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Subtract costs from receipts",
+                    "ps": "له اخیستو پیسو لګښت کم کړئ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Income and costs are different amounts.",
+                "ps": "عاید او لګښت بېل دي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is exporting?",
+                "ps": "صادرات څه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Receiving a library book",
+                    "ps": "د کتابتون کتاب اخیستل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Selling goods abroad",
+                    "ps": "بهر ته توکي خرڅول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Buying only in the village",
+                    "ps": "یوازې کلي کې اخیستل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Follow the goods out.",
+                "ps": "توکي بهر ځي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is a shared public facility?",
+                "ps": "عامه اسانتیا کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A public street light",
+                    "ps": "عام څراغ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A family notebook",
+                    "ps": "د کور کتابچه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A personal cup",
+                    "ps": "شخصي پیاله"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Ask who can benefit.",
+                "ps": "ګټه یې څوک اخلي؟"
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Markets, Banks and Trade",
+          "ps": "بازارونه، بانکونه او تجارت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M40 50h280m-24-14 24 14-24 14M320 96H40m24-14-24 14 24 14\" fill=\"none\" stroke=\"#346b62\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Answer and justify with a sketch or evidence: Who produces the rice?",
+          "ps": "ځواب او دلیل ولیکئ: وریجې څوک تولیدوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which is a service?",
+          "ps": "ځواب او دلیل ولیکئ: خدمت کوم دی؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: If supply falls and demand is steady what may happen?",
+          "ps": "ځواب او دلیل ولیکئ: که عرضه کمه شي او غوښتنه بدله نه شي څه کېدای شي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: Which supports future materials?",
+          "ps": "ځواب او دلیل ولیکئ: د راتلونکو موادو لپاره څه مرسته کوي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: How do you find simple stall profit?",
+          "ps": "ځواب او دلیل ولیکئ: ساده ګټه څنګه موندل کېږي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: What is exporting?",
+          "ps": "ځواب او دلیل ولیکئ: صادرات څه دي؟"
+        },
+        {
+          "en": "Answer and justify with a sketch or evidence: What is a shared public facility?",
+          "ps": "ځواب او دلیل ولیکئ: عامه اسانتیا کومه ده؟"
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 7,
+      "slug": "coordinates-regions-and-population",
+      "state": "published",
+      "label": {
+        "en": "Coordinates, Regions and Population",
+        "ps": "جغرافیایي کوارډینېټ، سیمې او ابادي"
+      },
+      "description": {
+        "en": "Use latitude and longitude to read a location and explain a link to local time.",
+        "ps": "په عرض البلد او طول البلد ځای ومومئ او له ځایي وخت سره یې اړیکه ووایئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC 2020 Grade V Geography · latitude and longitude",
+          "label": {
+            "en": "Use latitude and longitude to read a location and explain a link to local time.",
+            "ps": "په عرض البلد او طول البلد ځای ومومئ او له ځایي وخت سره یې اړیکه ووایئ."
+          }
+        },
+        {
+          "reference": "SNC 2020 Grade V Geography · physical regions and population",
+          "label": {
+            "en": "Compare landforms and use dated population evidence.",
+            "ps": "د ځمکې بڼې پرتله کړئ او د ابادۍ د نېټې لرونکي معلومات وګورئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "coordinates",
+          "label": {
+            "en": "Read a globe grid",
+            "ps": "د کرې جالۍ لوستل"
+          },
+          "body": {
+            "en": "Latitude measures north or south of the Equator. Longitude measures east or west of the prime meridian. Read latitude first. A point at 30 degrees north, 70 degrees east is in Pakistan. Move to 75 degrees east on the same parallel. You move east and stay the same distance from the Equator. As Earth rotates, places to the east face the Sun earlier, although official clock zones are set by agreement.",
+            "ps": "عرض البلد له استوا کرښې شمال یا جنوب اندازه کوي. طول البلد له اصلي نصف النهار ختیځ یا لویدیځ اندازه کوي. لومړی عرض البلد ووایئ. دېرش درجې شمال او اویا درجې ختیځ په پاکستان کې دی. پر هماغه کرښه پنځه اویا درجې ختیځ ته لاړ شئ. ختیځ ته ځئ او له استوا هماغه واټن وي. ځمکه ګرځي نو لمر ختیځ ته مخکې ښکاري، خو رسمي وختونه په تړون ټاکل کېږي."
+          }
+        },
+        {
+          "id": "population",
+          "label": {
+            "en": "Land and population evidence",
+            "ps": "ځمکه او د ابادۍ معلومات"
+          },
+          "body": {
+            "en": "Pakistan includes northern high mountains, the Indus plain, western and southwestern plateaus, deserts and an Arabian Sea coast. Farming on parts of the plain depends on water and soil. Services and jobs also affect settlement. The 2023 census recorded 241.49 million people for the four provinces and Islamabad. This is a dated count. For example, 100 people in two square kilometres gives a density of 50 per square kilometre. Density helps compare areas of different sizes.",
+            "ps": "په پاکستان کې د شمال لوړ غرونه، د اباسین هواره ځمکه، لویدیځې لوړې سیمې، دښتې او د عرب سمندر غاړه دي. په هواره ځمکه کې کر اوبو او خاورې ته اړتیا لري. کار او خدمتونه هم پر ابادۍ اغېز لري. د دوه زره درویشتم کال سرشمېرنه د څلورو صوبو او اسلام اباد شاوخوا دوه سوه یو څلوېښت نیم میلیونه خلک ښيي. دا د هماغه کال شمېر دی. سل خلک پر دوه مربع کیلومتره پنځوس کسان پر هر مربع کیلومتر کېږي. په دې ډول بېلابېلې سیمې پرتله کولی شو."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "coordinates-regions-and-population-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Coordinates, Regions and Population",
+            "ps": "جغرافیایي کوارډینېټ، سیمې او ابادي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does latitude measure?",
+                "ps": "عرض البلد څه اندازه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "North or south of the Equator",
+                    "ps": "له استوا شمال یا جنوب"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "East or west of the prime meridian",
+                    "ps": "له اصلي کرښې ختیځ یا لویدیځ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Population size",
+                    "ps": "د خلکو شمېر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "The Equator separates north from south.",
+                "ps": "استوا شمال او جنوب بېلوي."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which coordinate changes if you stay at thirty degrees north and travel east?",
+                "ps": "پر دېرش درجې شمال ختیځ ته ځو. کومه درجه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Latitude",
+                    "ps": "عرض البلد"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Altitude",
+                    "ps": "لوړوالی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Longitude",
+                    "ps": "طول البلد"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "The north-south value stays fixed.",
+                "ps": "شمالي درجه هماغسې ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which region includes a broad alluvial plain?",
+                "ps": "پراخه هواره ځمکه کوم ځای ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Open Arabian Sea",
+                    "ps": "خلاص عرب سمندر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Indus valley",
+                    "ps": "د اباسین دره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Northern high mountains",
+                    "ps": "د شمال لوړ غرونه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of river deposits.",
+                "ps": "د سیند راوړې خاوره وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which region meets the Arabian Sea?",
+                "ps": "کومه سیمه عرب سمندر ته رسېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Coast",
+                    "ps": "ساحل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "High mountain valley",
+                    "ps": "لوړه غرنۍ دره"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Interior plateau",
+                    "ps": "کور دننه لوړه سیمه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A coast borders water.",
+                "ps": "ساحل له سمندر سره وي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What can a census tell us?",
+                "ps": "سرشمېرنه څه راښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Precisely how many people will live there next year",
+                    "ps": "راتلونکي کال کې دقیق شمېر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The height of every mountain",
+                    "ps": "د هر غره لوړوالی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "How many people were counted on a given date",
+                    "ps": "په ټاکلي وخت کې څو کسان وشمېرل شول"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the year on a data table.",
+                "ps": "د جدول کال وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Two districts have the same population. Which has greater density?",
+                "ps": "د دوو ضلعو خلک برابر دي. د کومې ګڼه ډېره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Both always have equal density",
+                    "ps": "دواړه تل برابره ګڼه لري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The one with less area",
+                    "ps": "هغه چې مساحت یې لږ دی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The one with more area",
+                    "ps": "هغه چې مساحت یې ډېر دی"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare people per unit of land.",
+                "ps": "خلک پر یوه ټاکلې ځمکه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why might two similar valleys have different populations?",
+                "ps": "د ورته درو خلک ولې بېل شمېر لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Jobs and transport may differ.",
+                    "ps": "کار او لارې یې بېلېدای شي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The river fixes population exactly.",
+                    "ps": "سیند دقیق شمېر ټاکي."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A latitude sets every census total.",
+                    "ps": "عرض البلد ټول شمېر ټاکي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Consider services as well as the land.",
+                "ps": "له ځمکې سره خدمتونه هم وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Coordinates, Regions and Population",
+          "ps": "جغرافیایي کوارډینېټ، سیمې او ابادي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M42 33h276v70H42zm70 0v70m70-70v70m70-70v70M42 68h276\" fill=\"none\" stroke=\"#286851\" stroke-width=\"3\"/><circle cx=\"182\" cy=\"68\" r=\"9\" fill=\"#b48141\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Label the Equator and prime meridian on a sketch.",
+          "ps": "استوا او اصلي نصف النهار په شکل کې وښیئ."
+        },
+        {
+          "en": "Plot a point north of the Equator and east of the prime meridian.",
+          "ps": "له استوا شمال او له اصلي کرښې ختیځ ته ټکی کېږدئ."
+        },
+        {
+          "en": "Explain why longitude and clock time are linked.",
+          "ps": "د طول البلد او وخت اړیکه ووایئ."
+        },
+        {
+          "en": "Compare a plateau and a plain using two features.",
+          "ps": "لوړه ځمکه او هواره ځمکه په دوو ځانګړنو پرتله کړئ."
+        },
+        {
+          "en": "Make a table of two ways people use land and water.",
+          "ps": "د ځمکې او اوبو د کارولو دوې لارې په جدول کې ولیکئ."
+        },
+        {
+          "en": "Compute density for a fictional town with sixty people in three square kilometres.",
+          "ps": "په درې مربع کیلومتره کې د شپېتو خیالي کسانو ګڼه وباسئ."
+        },
+        {
+          "en": "Write a caption for a census figure with its year and area.",
+          "ps": "شمېر ته کال او سیمه ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 8,
+      "slug": "greek-roman-and-gandhara",
+      "state": "published",
+      "label": {
+        "en": "Greek, Roman and Gandhara Civilisations",
+        "ps": "یوناني، رومي او ګندهارا تمدنونه"
+      },
+      "description": {
+        "en": "Compare features and evidence from Greek, Roman and Gandhara civilisations.",
+        "ps": "د یونان، روم او ګندهارا نښې او ځانګړنې پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC 2020 Grade V History · ancient civilisations",
+          "label": {
+            "en": "Compare features and evidence from Greek, Roman and Gandhara civilisations.",
+            "ps": "د یونان، روم او ګندهارا نښې او ځانګړنې پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "greece-rome",
+          "label": {
+            "en": "Public places in ancient Greece and Rome",
+            "ps": "په لرغوني یونان او روم کې عام ځایونه"
+          },
+          "body": {
+            "en": "Greek civilisation included independent city-states. Athens had an assembly in which some male citizens could take part. Women, enslaved people and resident foreigners were excluded. Roman engineers linked towns with roads and used aqueducts to carry water. A public space or a road can show how a community was organised, but a ruin does not tell all its stories.",
+            "ps": "یونان خپلواک ښارونه لرل. په اتن کې ځینو نارینه وګړو په جرګه کې ګډون کاوه. ښځو، غلامانو او پردیو اوسېدونکو ګډون نه شو کولی. رومي انجنیرانو ښارونه په سړکونو وتړل او اوبه یې په جوړو لارو وړلې. عام ځای یا سړک د خلکو د نظم نښه ښيي، خو کنډواله هره خبره نه شي ښودلی."
+          }
+        },
+        {
+          "id": "gandhara",
+          "label": {
+            "en": "Investigate Gandhara evidence",
+            "ps": "د ګندهارا نښې وڅېړئ"
+          },
+          "body": {
+            "en": "Gandhara developed around areas including the Peshawar valley and Taxila. At Taxila there are remains of successive settlements and Buddhist monasteries. Art from Gandhara can show Buddhist subjects using some styles associated with the Mediterranean world. This is evidence of cultural contact over time. Compare a monastery, a Roman road and a Greek public meeting place by purpose rather than by counting which one is larger.",
+            "ps": "ګندهارا د پېښور درې او ټکسلا په ګډون سیمو کې وده وکړه. په ټکسلا کې د بېلابېلو وختونو د ابادیو او بدي عبادتځایونو پاتې شوني دي. د ګندهارا هنر بدایي موضوع له ځینو مدیترانه یي بڼو سره ښودلی شي. دا د کلتوري اړیکو نښه ده. عبادتځای، رومي سړک او یوناني جرګه د کار له مخې پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "greek-roman-and-gandhara-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Greek, Roman and Gandhara Civilisations",
+            "ps": "یوناني، رومي او ګندهارا تمدنونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What was Athens in the ancient Greek world?",
+                "ps": "اتن په لرغوني یونان کې څه و؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A city-state",
+                    "ps": "ښاري دولت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A Roman aqueduct",
+                    "ps": "رومي د اوبو لار"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A Gandhara monastery",
+                    "ps": "د ګندهارا عبادتځای"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of a city with its own government.",
+                "ps": "د خپل حکومت ښار په یاد کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Who was allowed to participate in the Athenian assembly?",
+                "ps": "د اتن په جرګه کې چا ګډون کاوه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "All residents equally",
+                    "ps": "ټولو اوسېدونکو یو شان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only visitors",
+                    "ps": "یوازې مېلمنو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Some male citizens",
+                    "ps": "ځینو نارینه وګړو"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check who was excluded.",
+                "ps": "وګورئ څوک ترې بهر وو."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What did an aqueduct carry?",
+                "ps": "د اوبو جوړه لار څه وړل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Books only",
+                    "ps": "یوازې کتابونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Water",
+                    "ps": "اوبه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Votes",
+                    "ps": "رایې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of a town’s water supply.",
+                "ps": "د ښار د اوبو اړتیا وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What can a Roman road help explain?",
+                "ps": "رومي سړک څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Movement between towns",
+                    "ps": "د ښارونو تر منځ تګ راتګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The exact population of every town",
+                    "ps": "د هر ښار دقیق شمېر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All religious beliefs",
+                    "ps": "ټول مذهبي باورونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about travel.",
+                "ps": "د تګ راتګ فکر وکړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which place has settlement and monastery remains linked to Gandhara?",
+                "ps": "کوم ځای د ګندهارا د ابادۍ او عبادتځای نښې لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Athens",
+                    "ps": "اتن"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Rome",
+                    "ps": "روم"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Taxila",
+                    "ps": "ټکسلا"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the site described in Pakistan.",
+                "ps": "په پاکستان کې یاد شوی ځای وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What may mixed artistic styles suggest?",
+                "ps": "ګډ هنري ډولونه څه ښودلی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Every object has the same date",
+                    "ps": "ټول شیان یوه نېټه لري"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Contact between communities",
+                    "ps": "د خلکو تر منځ اړیکې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No people travelled",
+                    "ps": "هېچا سفر نه کاوه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about ideas moving between people.",
+                "ps": "د خلکو تر منځ د خیالونو تګ راتګ وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why compare sites by purpose?",
+                "ps": "ځایونه د کار له مخې ولې پرتله کوو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Different remains reveal different activities.",
+                    "ps": "بېلې نښې بېل کارونه ښيي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All buildings had one purpose.",
+                    "ps": "ټولو ودانیو یو کار درلود."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Size gives every answer.",
+                    "ps": "اندازه هر ځواب راکوي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Ask what each place was used for.",
+                "ps": "وپوښتئ چې هر ځای د څه لپاره و."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Greek, Roman and Gandhara Civilisations",
+          "ps": "یوناني، رومي او ګندهارا تمدنونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M42 105V62l43-26 43 26v43m-72-42h56m-48 0v42m22-42v42m20-42v42M146 105v-28h66v28m-62-28q15-35 30-35t30 35M238 104h77m-70-12h63m-58-8q4-41 26-41t26 41\" fill=\"none\" stroke=\"#88644d\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a city-state and mark an assembly place.",
+          "ps": "یو ښاري دولت رسم او جرګه پکې وښیئ."
+        },
+        {
+          "en": "Explain who was excluded from the Athenian assembly.",
+          "ps": "ووایئ چې د اتن جرګې کې چا ګډون نه شو کولی."
+        },
+        {
+          "en": "Sketch a road link between two Roman towns.",
+          "ps": "د دوو رومي ښارونو ترمنځ لاره رسم کړئ."
+        },
+        {
+          "en": "Draw how a raised water channel crosses a low area.",
+          "ps": "وښیئ چې لوړه د اوبو لار له ټیټې ځمکې څنګه تېرېږي."
+        },
+        {
+          "en": "Write two Taxila site features in a table.",
+          "ps": "د ټکسلا دوې نښې په جدول کې ولیکئ."
+        },
+        {
+          "en": "Compare two objects that reflect different cultural styles.",
+          "ps": "د بېلو کلتوري بڼو دوه شیان پرتله کړئ."
+        },
+        {
+          "en": "Name one uncertainty that a ruin alone cannot answer.",
+          "ps": "یوه پوښتنه ولیکئ چې کنډواله یې یوازې ځواب نه شي ورکولی."
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "subject": "pakistan-studies",
+      "position": 9,
+      "slug": "education-representation-and-service",
+      "state": "published",
+      "label": {
+        "en": "Historical Figures and Public Service",
+        "ps": "تاریخي شخصیتونه او د خلکو خدمت"
+      },
+      "description": {
+        "en": "Compare the documented work of Jinnah, Sir Syed, Begum Raana and Begum Jahan Ara.",
+        "ps": "د جناح، سر سید، بېګم رعنا او بېګم جهان آرا ثبت شوي کارونه پرتله کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "SNC 2020 Grade V History · historical personalities",
+          "label": {
+            "en": "Compare the documented work of Jinnah, Sir Syed, Begum Raana and Begum Jahan Ara.",
+            "ps": "د جناح، سر سید، بېګم رعنا او بېګم جهان آرا ثبت شوي کارونه پرتله کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "education-assembly",
+          "label": {
+            "en": "Education and government",
+            "ps": "زده کړه او حکومت"
+          },
+          "body": {
+            "en": "Sir Syed Ahmad Khan promoted education and helped establish an institution at Aligarh that grew into Aligarh Muslim University. He died long before Pakistan became independent. Muhammad Ali Jinnah led the Pakistan movement and was elected to preside over the first Constituent Assembly. Compare the long-term work of building an institution with the task of leading an assembly.",
+            "ps": "سر سید احمد خان زده کړې ته وده ورکوله او په علیګړ کې یې د داسې ادارې په جوړولو کې مرسته وکړه چې وروسته پوهنتون شو. هغه د پاکستان له جوړېدو ډېر مخکې وفات شوی و. محمد علي جناح د پاکستان د تحریک مشري وکړه او د لومړۍ دستور جوړوونکې جرګې مشر وټاکل شو. د ادارې جوړول او د جرګې مشري پرتله کړئ."
+          }
+        },
+        {
+          "id": "organise-and-represent",
+          "label": {
+            "en": "Organising help and widening representation",
+            "ps": "مرسته برابرول او استازولي زیاتول"
+          },
+          "body": {
+            "en": "Begum Raana Liaquat Ali Khan helped women and families displaced at Partition and helped establish the All Pakistan Women’s Association. Begum Jahan Ara Shahnawaz worked for women’s participation in political life and served in Pakistan’s Constituent Assembly. Make four evidence cards showing an action and its effect. Then check which records can verify each claim.",
+            "ps": "بېګم رعنا لیاقت علي خان د وېش پر وخت بې ځایه شوو ښځو او کورنیو سره مرسته وکړه او د پاکستان د ښځو ټولنې په جوړولو کې یې برخه واخیسته. بېګم جهان آرا شاهنواز په سیاست کې د ښځو د ګډون لپاره کار کاوه او د پاکستان د دستور جوړوونکې جرګې غړې وه. څلور کارتونه جوړ کړئ او پر هر یوه کار او اغېزه ولیکئ. بیا وګورئ کوم سند دا خبره ثابتوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "education-representation-and-service-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Historical Figures and Public Service",
+            "ps": "تاریخي شخصیتونه او د خلکو خدمت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who promoted education at Aligarh?",
+                "ps": "په علیګړ کې چا زده کړو ته وده ورکړه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sir Syed Ahmad Khan",
+                    "ps": "سر سید احمد خان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Muhammad Ali Jinnah",
+                    "ps": "محمد علي جناح"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Begum Raana",
+                    "ps": "بېګم رعنا"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Recall the education institution.",
+                "ps": "د زده کړو اداره په یاد کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Who presided over the first Constituent Assembly?",
+                "ps": "د لومړۍ دستور جوړوونکې جرګې مشري چا وکړه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sir Syed Ahmad Khan",
+                    "ps": "سر سید احمد خان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Begum Raana",
+                    "ps": "بېګم رعنا"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Muhammad Ali Jinnah",
+                    "ps": "محمد علي جناح"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Consider the Assembly record.",
+                "ps": "د جرګې سند وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Who helped establish APWA?",
+                "ps": "د ښځو ټولنې په جوړولو کې چا مرسته وکړه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Muhammad Ali Jinnah",
+                    "ps": "محمد علي جناح"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Begum Raana Liaquat Ali Khan",
+                    "ps": "بېګم رعنا لیاقت علي خان"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sir Syed Ahmad Khan",
+                    "ps": "سر سید احمد خان"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Recall the work of organising aid.",
+                "ps": "د مرستې برابرول په یاد کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Who served in the Constituent Assembly and advocated women’s participation?",
+                "ps": "چا په جرګه کې د ښځو د ګډون لپاره کار وکړ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Begum Jahan Ara Shahnawaz",
+                    "ps": "بېګم جهان آرا شاهنواز"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sir Syed Ahmad Khan",
+                    "ps": "سر سید احمد خان"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A Roman engineer",
+                    "ps": "رومي انجنیر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for the legislator who campaigned for representation.",
+                "ps": "د ښځو د استازولۍ غړې په یاد کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which source can verify an election in the Assembly?",
+                "ps": "په جرګه کې ټاکنه په کوم سند کتل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A weather map",
+                    "ps": "د موسم نقشه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A gift-shop price tag",
+                    "ps": "د دوکان بیه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Minutes of the meeting",
+                    "ps": "د غونډې رسمي یادښت"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the record of the actual event.",
+                "ps": "د اصلي غونډې ثبت وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which statement correctly orders two contributions?",
+                "ps": "کومه خبره د دوو کارونو سم ترتیب ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Assembly came first.",
+                    "ps": "جرګه لومړی جوړه شوه."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The Aligarh work came before Pakistan’s Constituent Assembly.",
+                    "ps": "د علیګړ کار د پاکستان له جرګې مخکې و."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Both began on the same day.",
+                    "ps": "دواړه په یوه ورځ پیل شول."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look at the order of events.",
+                "ps": "د پېښو ترتیب وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which compares two forms of service accurately?",
+                "ps": "کومه خبره دوه خدمتونه سم پرتله کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Refugee aid meets immediate needs while education builds longer-term skills.",
+                    "ps": "د کډوالو مرسته ژر اړتیا پوره کوي او زده کړه د اوږدې مودې وړتیا زیاتوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The two kinds of work are identical.",
+                    "ps": "دواړه کارونه یو شان دي."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only one kind helps people.",
+                    "ps": "یوازې یو ډول مرسته کوي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Distinguish immediate help from long-term work.",
+                "ps": "ژر مرسته او اوږد کار سره بېل کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Historical Figures and Public Service",
+          "ps": "تاریخي شخصیتونه او د خلکو خدمت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M56 65h247m-207 0v31m61-31V39m57 26v31m58-31V39\" stroke=\"#286851\" stroke-width=\"4\" fill=\"none\"/><g fill=\"#b58144\"><circle cx=\"96\" cy=\"100\" r=\"10\"/><circle cx=\"157\" cy=\"37\" r=\"10\"/><circle cx=\"214\" cy=\"100\" r=\"10\"/><circle cx=\"272\" cy=\"37\" r=\"10\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make one claim-and-evidence card about Aligarh.",
+          "ps": "د علیګړ په اړه د خبرې او سند کارت جوړ کړئ."
+        },
+        {
+          "en": "Identify the job of the first Assembly’s president.",
+          "ps": "د لومړۍ جرګې د مشر کار ولیکئ."
+        },
+        {
+          "en": "Explain one reason displaced families needed organised help.",
+          "ps": "ووایئ چې بې ځایه شوو کورنیو ولې مرستې ته اړتیا لرله."
+        },
+        {
+          "en": "Draw who might be helped by wider political participation.",
+          "ps": "وښیئ چې د سیاسي ګډون له زیاتېدو چا ته ګټه رسېږي."
+        },
+        {
+          "en": "Put three events from the unit in order.",
+          "ps": "د درس درې پېښې په ترتیب کړئ."
+        },
+        {
+          "en": "Compare two people’s work in two sentences.",
+          "ps": "د دوو کسانو کار په دوو جملو پرتله کړئ."
+        },
+        {
+          "en": "Choose a record that might verify a historical claim.",
+          "ps": "د یوې تاریخي خبرې د کتلو لپاره سند وټاکئ."
+        }
+      ]
     }
   ]
 }

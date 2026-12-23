@@ -24,8 +24,7 @@ def export(bundle, admissions):
     authored = {(u["subject"], u["slug"]): u for u in read(bundle / "import.json")["units"]}
     versions = defaultdict(list)
     for subject, unit, slot, version, state in rows(bundle / "stream-assessment-versions.tsv", 5):
-        if int(slot) in (1, 2, 3):
-            versions[subject, unit].append(dict(slot=int(slot), version=int(version), state=state))
+        versions[subject, unit].append(dict(slot=int(slot), version=int(version), state=state))
     tracks = defaultdict(list)
     for subject, unit, lesson, voice, lang, source, audio, duration, status in rows(
         bundle / "stream-tracks.tsv", 9
@@ -44,7 +43,11 @@ def export(bundle, admissions):
     for unit in result["units"]:
         subject, slug = unit["course"], unit["unit"]
         source = authored.pop((subject, slug))
-        assessment_versions = versions[subject, slug]
+        assessment_versions = [v for v in versions[subject, slug] if v["slot"] in (1, 2, 3)]
+        examination_versions = [v for v in versions[subject, slug] if v["slot"] in (4, 5)]
+        expected_exams = {e["slot"] for e in source.get("examinations", [])}
+        if {v["slot"] for v in examination_versions} != expected_exams:
+            raise ValueError(f"Missing examination versions for {slug}")
         if {v["slot"] for v in assessment_versions} != {1, 2, 3}:
             raise ValueError(f"Missing assessment versions for {slug}")
         course = f"grade-5/{subject}"
@@ -58,7 +61,7 @@ def export(bundle, admissions):
                 educator="pending", nativeLanguage="pending", distribution="pending",
                 religious="pending" if subject == "islamiyat" else "not-applicable",
             ),
-            assessmentVersions=assessment_versions, narration=[],
+            assessmentVersions=assessment_versions, examinationVersions=examination_versions, narration=[],
         )
         for job in queue[subject, slug]:
             lesson, lang, source_hash = job["topic"], job["language"], job["sourceHash"]

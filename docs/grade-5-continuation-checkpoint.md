@@ -69,3 +69,7 @@ The Islamiyat unit uses a paraphrase of Anas's account. The settlement diagram i
 The 63 narration candidates include 29 eligible English sources and 22 admitted Pashto sources. At the export snapshot, 38 English and 14 Pashto tracks were registered. Launch agents `org.ema.grade5.english-mandate` and `org.ema.grade5.pashto-review` are continuing the remaining 20 English and eight Pashto tracks using the existing manifests and caches. Eight Islamiyat language sources and four Urdu sources remain held. Refresh the [Stream B inventory](grade-5-stream-b-inventory.json) with `curriculum/tools/export-grade5-stream-b.py` after updating the private SQL metadata and offline inventory.
 
 Grade 5 has zero course-level acceptances and zero cumulative papers at this checkpoint. Finish the remaining curriculum coverage, then write and privately validate both cumulative exams for each course. The full grade regression and Grade 6 readiness handoff are still outstanding.
+
+## Internal closure
+
+The [Grade 5 acceptance report](grade-5-internal-acceptance.md) and [machine-readable ledger](grade-5-completion-ledger.json) supersede the introductory checkpoints. All seven courses passed internal acceptance in the distinct `grade5-acceptance` profile on port 5505. The continuation queue is privately persisted under `output/local/grade5-acceptance`. Grade 6 remains unopened.
