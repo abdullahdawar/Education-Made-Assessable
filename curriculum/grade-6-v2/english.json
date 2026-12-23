@@ -1,0 +1,2446 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "stories-out-of-order",
+      "position": 1,
+      "state": "published",
+      "label": {
+        "en": "Stories Out of Order"
+      },
+      "description": {
+        "en": "Explain how a flashback changes the order in which a story reveals events."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Rs.01",
+          "label": {
+            "en": "Explain how a flashback changes the order in which a story reveals events."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Ri.09",
+          "label": {
+            "en": "Combine clues from different parts of a story to justify a prediction."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "At the canal gate Tara counted three fresh scratches. Last winter, before the gate jammed, her uncle had marked its repair date in chalk. Now the chalk had washed away, but a clean strip ran down the rusty hinge. Tara heard the rain growing louder. Across the canal, the caretaker carried a spanner instead of an umbrella."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "Start with the present action: Tara sees scratches. The phrase “Last winter” moves the reader to an earlier repair. “Now” returns to the present. The clean strip and the spanner together suggest recent work or an attempt to prevent trouble. The clean strip alone could simply have been washed by rain. A prediction is strongest when it explains why two details point in the same direction."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "List events first in the order read and then in the order they happened. Say why a writer might delay the repair information. Predict the caretaker’s next action using two details, then propose another possible action. A flashback interrupts the telling order. It does not change when anything happened. Write a fresh opening with a clear present-time return."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "stories-out-of-order-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Stories Out of Order"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "When did the uncle mark the gate?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Last winter"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "After the caretaker arrived"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "After Tara heard rain"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the time marker attached to the uncle."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word signals a return to Tara’s present?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Now"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Winter"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Before"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the first sentence after the remembered event."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does the final detail most strongly suggest?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The caretaker expects to work on something."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tara owns his tools."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The caretaker can stop the rain."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Consider why he carries a tool."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which clue supports a possibility of recent contact with the hinge?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The far bank itself"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tara’s name"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A clean strip on the hinge"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the change on the mechanism."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Why delay the repair detail until after the scratches?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To prove the scratches came last winter"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To turn the story into a weather report"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To let the reader wonder about the marks first"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about what a reader knows at each point."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which prediction uses two relevant clues?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The caretaker may check the gate because he has a tool and the storm is worsening."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The rain will stop because the caretaker arrived."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Tara will leave because she counted to three."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Require a reason connected to each clue."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which plan contains a flashback?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Open at the gate today, recall a repair, then return to today."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Tell the repair and then today in order."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Describe today and guess tomorrow."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "The telling must move to an earlier event."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Stories Out of Order"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M42 93h277 M62 82v22m115-22v22m120-22v22M292 53C245 13 100 13 68 50l14-4m-14 4 5-14\" fill=\"none\" stroke=\"#467667\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "List the canal events in calendar order."
+        },
+        {
+          "en": "Mark three time cues in the canal story and explain one cue’s effect."
+        },
+        {
+          "en": "Write a prediction about the hinge using two details and one reasonable uncertainty."
+        },
+        {
+          "en": "Rewrite the first four sentences in calendar order and compare the suspense."
+        },
+        {
+          "en": "Write a second narrator’s account from the caretaker’s side of the canal."
+        },
+        {
+          "en": "Draft a ninety-word story that returns from a short memory."
+        },
+        {
+          "en": "Ask someone to label your two time shifts and revise any unclear cue."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "poetry-and-voice",
+      "position": 2,
+      "state": "published",
+      "label": {
+        "en": "Poetry and Voice"
+      },
+      "description": {
+        "en": "Explain how figurative language builds imagery."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Rv.06",
+          "label": {
+            "en": "Explain how figurative language builds imagery."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Wc.06",
+          "label": {
+            "en": "Select language that suits the purpose and form of a poem."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "After the rain: “The street wears a silver coat. / A gutter drums beneath my feet. / One orange leaf, a paper boat, / slips past where shade and sunlight meet.” Read slowly. Name what you could see and hear."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "The coat is a metaphor for the bright surface. “Drums” gives the gutter a strong beat. The leaf becomes a boat in the speaker’s imagination. The word “slips” makes the movement seem quiet. Read the third line with a pause at the commas. Then read through the line break into the fourth line. Notice the difference in speed."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Replace “silver” with “dusty”. Explain which image changes and why. A metaphor can change more than a colour. It can tell readers how the speaker feels about an ordinary place. Describe one street scene in two moods. Edit one tired comparison so it comes from an exact observation."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "poetry-and-voice-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Poetry and Voice"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does the coat represent?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A sign for a tailor"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A coat dropped in the road"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Wet light on the street"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find what covers the street after rain."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word is strongest evidence of sound?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Orange"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Silver"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Drums"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Read with your ears in mind."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does the leaf resemble?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A shoe"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A paper boat"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A silver drum"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find the phrase between commas."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which word suggests gentle movement?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Slips"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Feet"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Street"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the verb describing the leaf."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which edit most changes the scene’s colour?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Read the third line faster."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Replace silver with dull brown."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Move the full stop."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for a visual detail."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is a sensible reading of “paper boat”?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The speaker folded the leaf into a boat."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The metaphor compares the leaf’s movement to a boat."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Someone explains how to sail."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Connect the image to the gutter."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which revision best keeps a quiet mood?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A thin ripple nudged the leaf."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The pavement exploded with cheers."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Footsteps thundered like a train."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Consider the force of each verb."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Poetry and Voice"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M35 82q40-28 80 0t80 0t80 0t55 0M150 61l28-19 26 19-28 7zM250 46v-20m9 24 14-16\" fill=\"none\" stroke=\"#467667\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw and label the four images in the rain poem."
+        },
+        {
+          "en": "Replace the gutter verb and explain the change in sound."
+        },
+        {
+          "en": "Write a short stanza using a different image for wet pavement."
+        },
+        {
+          "en": "Read your stanza twice and mark a place for a purposeful pause."
+        },
+        {
+          "en": "Describe a familiar object in an uneasy mood."
+        },
+        {
+          "en": "Write the same scene in a cheerful mood and compare one verb."
+        },
+        {
+          "en": "Write two sentences explaining how an image suggests a speaker’s attitude."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "drama-and-dialogue",
+      "position": 3,
+      "state": "published",
+      "label": {
+        "en": "Drama and Dialogue"
+      },
+      "description": {
+        "en": "Develop characters through playscript dialogue, staging and directions."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Wc.05",
+          "label": {
+            "en": "Develop characters through playscript dialogue, staging and directions."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "[A storeroom beside a school hall. One torch flickers.] IMAN: We need the spare cable. NOOR [blocking the cupboard]: It might be safer to wait. IMAN: The hall is filling up. [Noor takes a card marked DO NOT USE from a pocket.]"
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "A stage direction gives an actor a playable action. “Blocking the cupboard” shows reluctance without explaining Noor’s private thoughts. The card reveals a reason and changes the audience’s interpretation. Try reading the scene twice, first impatiently and then cautiously. Preserve the safety concern in both performances."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Give each character a goal. Add four short lines and one direction that complicates both goals. A script is written for an audience to hear and see. Convert an unplayable description such as “Noor remembers the notice” into a visible search of the pocket or a pause before speaking."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "drama-and-dialogue-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Drama and Dialogue"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What can an audience see Noor do first?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Repair a cable."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Recall the notice silently."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Block the cupboard."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Read the direction beside Noor’s name."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does Iman want?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A new hall."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A card for the pocket."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The spare cable."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Read Iman’s first line."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What makes Noor’s caution reasonable?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The size of the hall."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The warning card."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Iman’s name."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look at the reveal."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a playable direction?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Noor steps back."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Noor secretly knows everything."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Noor feels time passing."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose an action an actor can show."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What changes near the end?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A reason for waiting becomes visible."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The hall is suddenly empty."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Iman leaves the building."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look at the final direction."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which line gives a useful next step?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The storeroom has a name."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Let’s tell the teacher about the warning."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Forget it, nothing matters."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Fit both characters’ concerns."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which edit helps stage a pause?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Add a page of backstory."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Noor holds up the card before answering."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Remove all actions."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of something the actor can time."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Drama and Dialogue"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M54 99V27h252v72M71 27l45 69m173-69-45 69M141 94h78\" stroke=\"#467667\" stroke-width=\"5\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Give Iman and Noor separate goals in one sentence each."
+        },
+        {
+          "en": "Replace the blocking action with another visible sign of caution."
+        },
+        {
+          "en": "Mark the point where the audience learns about the warning."
+        },
+        {
+          "en": "Add a short exchange in which both characters find safe help."
+        },
+        {
+          "en": "Write a production note suggesting how the torch affects the scene."
+        },
+        {
+          "en": "Rehearse two readings and note which one makes the reveal clearer."
+        },
+        {
+          "en": "Draft a brief scene where a prop changes a decision."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "evidence-and-media",
+      "position": 4,
+      "state": "published",
+      "label": {
+        "en": "Evidence and Media"
+      },
+      "description": {
+        "en": "Combine explicit points from different parts of a text in a summary."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Ri.07",
+          "label": {
+            "en": "Combine explicit points from different parts of a text in a summary."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "A school bulletin reports that forty pupils tried a cycle route on Friday. It also says half wore high-visibility vests. A poster says “Everyone loves our new route!” A follow-up note says nine pupils requested a safer crossing. These records are a model exercise and the numbers are invented."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "A summary joins the trial count and its limitations. “Forty pupils tried the route, and nine pupils requested a safer crossing.” The poster’s wording is an opinion presented as universal. “Tried” does not mean “approved”. Ask who counted, what the count measures and which date it covers."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Write a neutral headline that keeps the figure and the crossing concern. Compare it with a persuasive headline. Check a claim by tracking its source and date. If the source is missing, label the uncertainty and specify what record would settle it."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "evidence-and-media-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Evidence and Media"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What did forty pupils do?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Try the route."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Wear a vest."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Praise every crossing."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Read exactly what the number measures."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which source gives a crossing concern?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Poster"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Follow-up note"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No source"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for the figure nine."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How many of the forty wore vests?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Forty"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nine"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Twenty"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find half of forty."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Why is the poster’s universal claim weak?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The route cannot be used twice."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Participation figures do not establish approval."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A poster can never mention facts."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Separate trying from approving."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which summary uses both formal notes?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Forty tried the route and nine requested a safer crossing."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Nine were the only riders."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All approved the route."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep both notes accurate."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which word best fits a neutral headline?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Disaster"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Triumph"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Trial"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Avoid a judgment not established by the data."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which evidence would test approval?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A drawing of a bike."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A dated survey with the responses and response count."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Another slogan."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Choose a record of opinion."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Evidence and Media"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><rect x=\"45\" y=\"30\" width=\"120\" height=\"70\" fill=\"none\" stroke=\"#467667\" stroke-width=\"4\"/><path d=\"M59 46h88m-88 16h64m-64 16h76m84-38h83v63h-83zM236 84l18-13 13 6 20-23\" stroke=\"#467667\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Mark each bulletin fact and the poster opinion in separate colours."
+        },
+        {
+          "en": "Write a two-sentence neutral summary of the reports."
+        },
+        {
+          "en": "Create a persuasive headline and identify its word choice."
+        },
+        {
+          "en": "Write a question about which pupils the trial might have missed."
+        },
+        {
+          "en": "Invent a dated follow-up survey with a clear response count."
+        },
+        {
+          "en": "Compare what the survey and participation count can show."
+        },
+        {
+          "en": "Rewrite an unsupported universal claim using a cautious scope."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "explain-a-process",
+      "position": 5,
+      "state": "published",
+      "label": {
+        "en": "Explain a Process"
+      },
+      "description": {
+        "en": "Carry an idea across an extended piece of writing."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Ws.01",
+          "label": {
+            "en": "Carry an idea across an extended piece of writing."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Wc.06",
+          "label": {
+            "en": "Use the structure and language of an explanation."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "A shaded jar outside slowly collects drops on its outer wall. Cooler glass cools the air close to it. If the air cools enough, some water vapour becomes liquid on the glass. That liquid may gather into larger drops. It does not mean the sealed jar leaked."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "Start with the phenomenon. Follow with causes in sequence. Use “because” for a cause, “so” for a consequence and “if” for a condition. A heading can let readers see the central question before they read. A labelled drawing should clarify a step, not repeat the title."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Compare “The jar looked wet and the air cooled” with “The glass cooled nearby air, so some water vapour condensed.” Explain which one shows a mechanism. Plan a short explanation of why a puddle shrinks. Give a condition that might change the speed and separate it from the main cause."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "explain-a-process-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Explain a Process"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does the first sentence establish?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "How to buy a jar."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Who emptied the jar."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Where drops appear."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the phenomenon."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What happens to nearby air?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It is trapped inside the jar."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It cools."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It becomes glass."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the second sentence."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which word signals a condition?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "So"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "If"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Jar"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for a requirement."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which sentence explains a consequence?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The glass was on a bench."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The jar had a lid and a label."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The air cooled, so liquid drops formed."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the result link."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is the likely source of the outer drops?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A proven leak"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Glass dissolving"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Water vapour in nearby air"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Follow the explanation."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What label would help on a diagram?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Blue title"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Cool nearby air"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Author’s age"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Choose a mechanism detail."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which editing question matters most?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Can I remove every cause word?"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Are all sentences exactly the same length?"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Would the sequence explain how the change happens?"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think of a reader learning the process."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Explain a Process"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M92 37h144m-126 0v53q0 18 18 18h73q18 0 18-18V37m50 24q-12 18 0 23 12-5 0-23m28-21q-9 13 0 17 9-4 0-17\" stroke=\"#467667\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Sketch the jar and label the nearby air and outer drops."
+        },
+        {
+          "en": "Underline the condition in the explanation and reword it."
+        },
+        {
+          "en": "Write two causes and results joined with because or so."
+        },
+        {
+          "en": "Compare the sealed-jar explanation with a leak claim."
+        },
+        {
+          "en": "Plan an explanation about a puddle changing size."
+        },
+        {
+          "en": "Expand the plan into two connected paragraphs."
+        },
+        {
+          "en": "Ask a reader to identify the condition and revise where needed."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "argument-and-listening",
+      "position": 6,
+      "state": "published",
+      "label": {
+        "en": "Argument and Listening"
+      },
+      "description": {
+        "en": "Organise reasons for an audience and purpose."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Wc.06",
+          "label": {
+            "en": "Organise reasons for an audience and purpose."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6SLs.01",
+          "label": {
+            "en": "Respond thoughtfully to a specific point made by a speaker."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "Sana proposes keeping the library open ten extra minutes so bus pupils can return books. Bilal welcomes extra time but says staff already supervise the exit. Hira suggests a supervised return box by the door. Which ideas address access, and which address staffing?"
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "Build a case with a claim, a reason and evidence. A reason can be plausible without being proved. Say what can be checked, such as the number of late returns. A fair reply restates an opposing point in words its speaker would recognise before offering an alternative."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "One student reads Sana’s and Bilal’s remarks aloud. The listener summarises Bilal’s staffing point and proposes a check. Then swap roles and evaluate Hira’s proposal. An objection is not a personal attack. Revise one sentence to acknowledge a real concern rather than dismiss it."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "argument-and-listening-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Argument and Listening"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Who raises staffing?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Hira"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Bilal"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sana"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for the exit supervision point."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which option avoids extending opening time?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A longer opening period."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A return box by the door."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A broader book collection."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find Hira’s alternative."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which detail would test late return demand?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A dated count of late returns."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The bus driver’s surname."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The shelf colour."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose evidence about access."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which is a fair reply to Bilal?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Everyone has free time."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The exit already needs staff, so let’s check whether one position can cover both."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "You hate libraries."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Restate the actual concern."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is a plausible reason for Sana’s plan?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Bus pupils may have a short return window."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All staff voted for it."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It will eliminate every late book."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the issue in the text, not an invented fact."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which conclusion avoids an unsupported promise?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The plan has already worked."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A box will solve every problem."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A short trial could show if the box helps."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use measured language."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What would help a listener follow the case?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An unrelated joke after every line."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Three different issues at once."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A clear claim followed by reasons."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about order."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Argument and Listening"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M39 36h125v43h-52l-15 17V79H39zm162 15h120v43h-65l-15 15V94h-40z\" stroke=\"#467667\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write the three speakers’ positions in separate sentences."
+        },
+        {
+          "en": "Create a tally design for late returns."
+        },
+        {
+          "en": "Draft a fair reply to Sana and give a reason."
+        },
+        {
+          "en": "Rehearse a thirty-second case for the return box."
+        },
+        {
+          "en": "Listen to a partner and answer one specific point."
+        },
+        {
+          "en": "Write a counterargument focused on supervision."
+        },
+        {
+          "en": "Draft a trial proposal with a measure of success."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "editing-and-word-building",
+      "position": 7,
+      "state": "published",
+      "label": {
+        "en": "Editing and Word Building"
+      },
+      "description": {
+        "en": "Use related words to distinguish similar-sounding suffixes."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Ww.02",
+          "label": {
+            "en": "Use related words to distinguish similar-sounding suffixes."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Rg.01",
+          "label": {
+            "en": "Explain effects of punctuation in context."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6Wp.05",
+          "label": {
+            "en": "Proofread and correct a draft."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "Draft: “The musicion practised three pieces, a march, a waltz and a folk song. Her decisian to enter changed after the show.” Think of music and decide before editing. Test a colon to introduce the list after a complete opening clause."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "Musician is connected to music. Decision is connected to decide. Both endings can sound similar. Check a dictionary rather than trusting sound alone. After “She practised three pieces”, a colon can introduce the list. A pair of dashes can mark a strongly inserted aside. Brackets quietly separate extra information."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Make two passes through the draft. First check meaning, sentence order and punctuation. Then check word endings and missing letters. Keep a log with the misspelling, correction and a mnemonic. An impressive mark does not fix an unclear sentence. Edit for what a reader needs to know."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "editing-and-word-building-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Editing and Word Building"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "How do you spell the person who makes music?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Musicshun"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Musician"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Musicion"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Start with music."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which word belongs to the decide family?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Decition"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Decisian"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Decision"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check the ending."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where does a colon best introduce a list?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Between every two list items."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "After a complete opening clause."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Inside a word."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the words before the mark."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which punctuation can set off a quiet aside?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Three full stops inside a word"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Brackets"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A lone apostrophe"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of optional information."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What should a spelling log include?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A correction and a memory aid."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Unrelated titles."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only the original error."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Build a record you can reuse."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which revision is clear?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Bring two things: a pencil and a notebook."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Bring two: things: a pencil and a notebook."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Bring: two things a pencil and a notebook."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the complete clause."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why proofread in passes?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Different passes make different errors easier to notice."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It removes the need to read for meaning."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It makes errors add interest."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose a plan you can explain."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Editing and Word Building"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><rect x=\"72\" y=\"21\" width=\"216\" height=\"86\" rx=\"4\" stroke=\"#467667\" stroke-width=\"4\" fill=\"none\"/><path d=\"M92 42h114m-114 19h163m-163 19h97m42 2 12 12 29-37\" fill=\"none\" stroke=\"#467667\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Correct the two invented spellings and explain the word families."
+        },
+        {
+          "en": "Find a new pair with similar-sounding endings."
+        },
+        {
+          "en": "Write a complete clause that introduces a three-item list."
+        },
+        {
+          "en": "Add a quiet explanatory aside and test a punctuation choice."
+        },
+        {
+          "en": "Rewrite a cluttered notice as two short sentences."
+        },
+        {
+          "en": "Proofread a partner’s draft for one specific feature."
+        },
+        {
+          "en": "Make a personal spelling log entry for a difficult word."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "english",
+      "slug": "research-and-present",
+      "position": 8,
+      "state": "published",
+      "label": {
+        "en": "Research and Present"
+      },
+      "description": {
+        "en": "Order main and supporting points for a listener."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6SLm.02",
+          "label": {
+            "en": "Order main and supporting points for a listener."
+          }
+        },
+        {
+          "reference": "Cambridge 0058 Stage 6 · 6SLp.04",
+          "label": {
+            "en": "Choose a format or medium for a presentation."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "read-and-notice",
+          "label": {
+            "en": "Read and notice"
+          },
+          "body": {
+            "en": "A class is explaining how to make its playground easier to use. A one-day observation records three crowded spaces. A map marks narrow paths but does not show how busy they are. A pupil interview explains how difficult it is to pass when bags sit beside one path."
+          }
+        },
+        {
+          "id": "try-the-method",
+          "label": {
+            "en": "Try the method"
+          },
+          "body": {
+            "en": "Begin with one main finding. Give the supporting observations next. Use a map when position matters and a table when comparing counts. Describe one limit, such as missing a rainy day. Put your recommendation last and say what information could change it."
+          }
+        },
+        {
+          "id": "review-and-extend",
+          "label": {
+            "en": "Review and extend"
+          },
+          "body": {
+            "en": "Prepare an accessible one-minute briefing. Practise with a listener who can explain your main and supporting points. Replace an unclear pointer such as “over there” with the named location. Ask whether any chart label will be hard to read and revise it."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "research-and-present-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Research and Present"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which source shows locations best?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A map."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A raw quotation alone."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A crowded-room sound."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose a spatial medium."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which is a limit of one-day observation?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The space does not exist."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Maps cannot be drawn."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Other days may differ."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think about sampling across time."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does the interview add?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "An explanation from one user."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A rule all pupils voted for."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "An exact count for every day."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Distinguish experience from measurement."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should usually be stated first?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The main finding."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The last supporting detail."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Every label on a map."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Give listeners a framework."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What replaces “over there” clearly?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Somewhere."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "At that thing."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The path beside the gate."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Name a location."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which medium helps compare counts?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A blank map."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A list of colours."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A labelled table."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Choose a representation with readable numbers."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which ending is useful?"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "There is nothing more to think about."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Everyone will agree."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Try moving bags and check access next week."
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Recommend a checkable next step."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Research and Present"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"9\" fill=\"#edf4f0\"/><path d=\"M51 26h259v79H51zm20 60 51-30 38 13 63-27 63 42m-166-28v24m103-38v31\" stroke=\"#467667\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write one main finding and two possible supporting details."
+        },
+        {
+          "en": "Choose a chart or map for the route observations."
+        },
+        {
+          "en": "Propose a way to gather evidence on a different day."
+        },
+        {
+          "en": "Write a recommendation with one limitation."
+        },
+        {
+          "en": "Rehearse the same briefing for pupils and staff."
+        },
+        {
+          "en": "Ask a listener to list the points in order and record their response."
+        },
+        {
+          "en": "Improve a visual label and explain why it helps."
+        }
+      ]
+    }
+  ]
+}

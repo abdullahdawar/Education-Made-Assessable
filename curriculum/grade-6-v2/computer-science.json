@@ -1,0 +1,1714 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "computer-science",
+      "position": 1,
+      "slug": "design-and-test-algorithms",
+      "state": "published",
+      "label": {
+        "en": "Design and Test Algorithms",
+        "ps": "الګوریتم جوړول او ازمویل"
+      },
+      "description": {
+        "en": "Decompose a problem and test an ordered algorithm with varied inputs.",
+        "ps": "ستونزه پر برخو ووېشئ او پر بېلابېلو معلوماتو الګوریتم وازمویئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 6 Computing · Computational thinking",
+          "label": {
+            "en": "Decompose a problem and test an ordered algorithm with varied inputs.",
+            "ps": "ستونزه پر برخو ووېشئ او پر بېلابېلو معلوماتو الګوریتم وازمویئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Model a loan",
+            "ps": "د پور بېلګه"
+          },
+          "body": {
+            "en": "A classroom kit can go out only if it is available and the borrower has a pass. Record each input as yes or no. Decide, record the result, and give a message. The kit colour does not affect this decision. Test the four combinations on cards with a partner. A borrower with a pass cannot take a kit that is already out.",
+            "ps": "د ټولګي سامان هغه وخت پور ورکول کېږي چې موجود وي او زده کوونکی اجازه ولري. هر شرط هو یا نه ولیکئ. پرېکړه وکړئ او پایله ثبت کړئ. د سامان رنګ پر پرېکړه اغېز نه لري. څلور حالتونه له ملګري سره وازمویئ."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Trace a fault",
+            "ps": "تېروتنه تعقیب کړئ"
+          },
+          "body": {
+            "en": "An incorrect rule accepts a pass or kit availability. Trace the case where only the pass is present. It says yes, but ought to say no. Replace or with and and rerun all four cases. Keep the same inputs so the old and new results can be compared.",
+            "ps": "ناسمه قاعده یوازې اجازه یا یوازې موجود سامان مني. هغه حالت تعقیب کړئ چې یوازې اجازه وي. ناسمه پایله هو ده، خو باید نه وي. یا په او بدل کړئ او څلور حالتونه بیا وازمویئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "design-and-test-algorithms-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Design and Test Algorithms",
+            "ps": "الګوریتم جوړول او ازمویل"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which input is irrelevant?",
+                "ps": "کوم معلومات پکار نه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Availability",
+                    "ps": "موجودیت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Kit colour",
+                    "ps": "د سامان رنګ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pass status",
+                    "ps": "اجازه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Only record inputs that change the decision.",
+                "ps": "یوازې د پرېکړې اړوند معلومات واخلئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Pass yes, kit no. Approve?",
+                "ps": "اجازه شته، سامان نشته. ومنو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No",
+                    "ps": "نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Always approve passes",
+                    "ps": "اجازه تل ومنئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Yes",
+                    "ps": "هو"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check both conditions.",
+                "ps": "دواړه شرطونه وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which joining word fits the loan rule?",
+                "ps": "کومه نښلوونکې کلمه سمه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "And",
+                    "ps": "او"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Neither condition",
+                    "ps": "هېڅ شرط"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Or",
+                    "ps": "یا"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Both must be true.",
+                "ps": "دواړه باید پوره شي."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which should the result tell a waiting pupil?",
+                "ps": "پایله زده کوونکي ته څه ووایي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Whether the loan can proceed",
+                    "ps": "پور کېدای شي که نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The number of doors",
+                    "ps": "د دروازو شمېر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The kit colour",
+                    "ps": "رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use the decision to form a message.",
+                "ps": "له پرېکړې پیغام جوړ کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is one useful failing test?",
+                "ps": "یوه ګټوره ناکامه ازموینه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Two unrelated colours",
+                    "ps": "دوه بې تړاوه رنګونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No inputs at all",
+                    "ps": "هېڅ معلومات"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Pass yes and unavailable kit",
+                    "ps": "اجازه شته او سامان نشته"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Try a case where just one condition is true.",
+                "ps": "یوازې یو شرط پوره کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "After changing the rule, what should you rerun?",
+                "ps": "د قاعدې له بدلولو وروسته څه ازمویو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the passed case",
+                    "ps": "یوازې بریالی حالت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No tests",
+                    "ps": "هېڅ ازموینه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "All four combinations",
+                    "ps": "ټول څلور حالتونه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "An edit can affect old cases too.",
+                "ps": "بدلون نورې پایلې هم بدلولی شي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why keep the same inputs?",
+                "ps": "ولې هماغه معلومات ساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Compare results fairly",
+                    "ps": "پایلې په سمه توګه پرتله کړو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide old results",
+                    "ps": "زړې پایلې پټې شي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Guarantee every case passes",
+                    "ps": "هر حالت بریالی شي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Change one thing at a time.",
+                "ps": "یو وخت یو شی بدل کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Design and Test Algorithms",
+          "ps": "الګوریتم جوړول او ازمویل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#eef5f4\"/><path d=\"M45 47h78v36H45zm102 18 36-30 36 30-36 30zm94-18h79v36h-79zM124 65h23m72 0h22\" fill=\"none\" stroke=\"#457668\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Make four cards for the kit inputs.",
+          "ps": "د سامان لپاره څلور کارډونه جوړ کړئ."
+        },
+        {
+          "en": "Trace the result of each card.",
+          "ps": "د هر کارډ پایله ولیکئ."
+        },
+        {
+          "en": "Draw an input-decision-output chart.",
+          "ps": "د ننوتلو، پرېکړې او وتلو شکل جوړ کړئ."
+        },
+        {
+          "en": "Replace and with or, then identify false approvals.",
+          "ps": "او په یا بدل کړئ او غلطې مننې ومومئ."
+        },
+        {
+          "en": "Define a loan rule for a hall key.",
+          "ps": "د تالار د کیلي قاعده جوړه کړئ."
+        },
+        {
+          "en": "Ask a peer to run a boundary case.",
+          "ps": "ملګری دې یو سرحدي حالت وازمويي."
+        },
+        {
+          "en": "Write advice for someone who leaves out a test.",
+          "ps": "د هېرې ازموینې لپاره لارښوونه ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "computer-science",
+      "position": 2,
+      "slug": "blocks-and-subroutines",
+      "state": "published",
+      "label": {
+        "en": "Blocks and Subroutines",
+        "ps": "بلاکونه او فرعي پروګرام"
+      },
+      "description": {
+        "en": "Combine a bounded repeat, a decision and a named reusable instruction.",
+        "ps": "ټاکلی تکرار، پرېکړه او بیا کارېدونکې لارښوونه سره یو ځای کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 6 Computing · Programming",
+          "label": {
+            "en": "Combine a bounded repeat, a decision and a named reusable instruction.",
+            "ps": "ټاکلی تکرار، پرېکړه او بیا کارېدونکې لارښوونه سره یو ځای کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Define a drawing block",
+            "ps": "د رسم بلاک جوړ کړئ"
+          },
+          "body": {
+            "en": "In a paper or offline block editor, define DRAW SQUARE with four repeats of move one and turn right ninety. Call it twice with a gap move between calls. A definition describes the job. The call runs it. Trace the pen position after each call on squared paper.",
+            "ps": "پر کاغذ یا افلاین بلاک سمونګر کې د مربع رسم بلاک جوړ کړئ. څلور ځله یو ګام واخلئ او ښي لور ته قائم تاو شئ. دوه ځله بلاک وچلوئ او منځ کې واټن ورکړئ. تعریف کار بیانوي او غوښتنه یې چلوي."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Add a decision",
+            "ps": "پرېکړه ورزیاته کړئ"
+          },
+          "body": {
+            "en": "If the flag is green, draw a square; otherwise draw one straight mark. Repeat the outer instruction three times with a fresh flag card at each repetition. Trace green, red, green. The loop still runs three times and chooses once per card. Change the square definition to draw a smaller square and see both calls change.",
+            "ps": "که بېرغ شین وي، مربع رسم کړئ، که نه یوه نېغه کرښه. بهرنی کار درې ځله وکړئ، هر وار نوی کارډ وګورئ. شین، سور، شین وازمویئ. درې وارونه کېږي او په هر وار یوه پرېکړه ده. د مربع تعریف بدل کړئ او دواړه رسمونه وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "blocks-and-subroutines-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Blocks and Subroutines",
+            "ps": "بلاکونه او فرعي پروګرام"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "How many side moves make a square?",
+                "ps": "مربع څو ضلعې حرکت غواړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Three",
+                    "ps": "درې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Four",
+                    "ps": "څلور"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Six",
+                    "ps": "شپږ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Count the sides.",
+                "ps": "ضلعې وشمېرئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What actually runs the named block?",
+                "ps": "نومولی بلاک څه چلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Its name on paper alone",
+                    "ps": "یوازې نوم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A call",
+                    "ps": "غوښتنه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Deleting a step",
+                    "ps": "پړاو پاکول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Distinguish definition and action.",
+                "ps": "تعریف او عمل بېل کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "How many cases does a three-step repeat handle?",
+                "ps": "درې وارې تکرار څو حالتونه اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Unlimited",
+                    "ps": "بې پای"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One",
+                    "ps": "یو"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Three",
+                    "ps": "درې"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the exact repeat count.",
+                "ps": "ټاکلی شمېر وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What does the red card draw?",
+                "ps": "سور کارډ څه رسموي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A square",
+                    "ps": "مربع"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Two circles",
+                    "ps": "دوې دایرې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One straight mark",
+                    "ps": "یوه نېغه کرښه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use the otherwise branch.",
+                "ps": "که نه لاره وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What draws for green, red, green?",
+                "ps": "شین، سور، شین څه رسموي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Three squares",
+                    "ps": "درې مربعې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Square, mark, square",
+                    "ps": "مربع، کرښه، مربع"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Mark, square, mark",
+                    "ps": "کرښه، مربع، کرښه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Trace one card at a time.",
+                "ps": "هر کارډ جلا وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which change affects all calls?",
+                "ps": "کوم بدلون ټولې غوښتنې بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Edit the named definition",
+                    "ps": "تعریف بدل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Change the paper title",
+                    "ps": "د کاغذ نوم بدل کړئ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Move an unrelated ruler",
+                    "ps": "بې تړاوه خط کش وخوځوئ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Calls share instructions.",
+                "ps": "غوښتنې یوه لارښوونه کاروي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why is a fixed repeat useful here?",
+                "ps": "ټاکلی تکرار ولې ګټور دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It ignores every card.",
+                    "ps": "ټول کارډونه پرېږدي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It stops after the planned cards.",
+                    "ps": "له ټاکلو کارډونو وروسته درېږي."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "It never stops.",
+                    "ps": "هېڅکله نه درېږي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check termination.",
+                "ps": "د درېدو حالت وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Blocks and Subroutines",
+          "ps": "بلاکونه او فرعي پروګرام"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#eef5f4\"/><path d=\"M47 40h115v49H47zm150 6h116v13H197zm0 25h116v13H197zM75 52h52v25H75zm87 12h35\" fill=\"none\" stroke=\"#457668\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a four-repeat block on paper.",
+          "ps": "څلور واره بلاک پر کاغذ رسم کړئ."
+        },
+        {
+          "en": "Trace a named square call on a grid.",
+          "ps": "د مربع بلاک پر خانو تعقیب کړئ."
+        },
+        {
+          "en": "Write a block for a three-point trail.",
+          "ps": "د درې ټکو لار بلاک ولیکئ."
+        },
+        {
+          "en": "Use a flag card to choose an action.",
+          "ps": "د بېرغ پر کارډ کار وټاکئ."
+        },
+        {
+          "en": "Trace red, green, red and label outputs.",
+          "ps": "سور، شین، سور تعقیب او پایلې ولیکئ."
+        },
+        {
+          "en": "Change a definition and explain the effect on two calls.",
+          "ps": "تعریف بدل او پر دوو غوښتنو اغېز ووایئ."
+        },
+        {
+          "en": "Review a peer’s bounded repeat and suggest a test.",
+          "ps": "د ملګري تکرار وګورئ او ازموینه ورکړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "computer-science",
+      "position": 3,
+      "slug": "query-and-summarise",
+      "state": "published",
+      "label": {
+        "en": "Query and Summarise",
+        "ps": "لټون او لنډیز"
+      },
+      "description": {
+        "en": "Choose fields, filter records and explain results using fictional data.",
+        "ps": "برخې وټاکئ او خیالي معلومات ولټوئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 6 Computing · Managing data",
+          "label": {
+            "en": "Choose fields, filter records and explain results using fictional data.",
+            "ps": "برخې وټاکئ او خیالي معلومات ولټوئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Read a record",
+            "ps": "ریکارډ ولولئ"
+          },
+          "body": {
+            "en": "Each row is one fictional library loan. Columns are code, genre, days and returned. A: history, six, yes. B: science, eight, no. C: science, three, yes. D: history, nine, no. Filter science to get B and C. Then require returned no as well. Only B remains.",
+            "ps": "هره کرښه د کتاب یو خیالي پور دی. برخې نښه، ډول، ورځې او بېرته سپارل دي. الف تاریخ شپږ هو، ب ساینس اته نه، ج ساینس درې هو او د تاریخ نهه نه. ساینس وټاکئ. ب او ج ښکاري. بیا نه سپارل شرط کړئ. یوازې ب پاتې کېږي."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Draw conclusions",
+            "ps": "پایله وباسئ"
+          },
+          "body": {
+            "en": "Sort unreturned rows by days from largest to smallest. D comes before B. A filter hides rows from the result and need not delete them. Compare counts by genre with a bar chart. Name the size and source of the sample before generalising. Use loan codes rather than pupil names.",
+            "ps": "نه سپارل شوي له زیاتو ورځو نه کمو ته سم کړئ. د له ب مخکې دی. چاڼ نورې کرښې پټوي خو نه یې پاکوي. د ډول شمېر په ستنیز ګراف پرتله کړئ. د ټولې پایلې نه مخکې د نمونې شمېر ووایئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "query-and-summarise-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Query and Summarise",
+            "ps": "لټون او لنډیز"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What does a row represent?",
+                "ps": "کرښه څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One field",
+                    "ps": "یوه برخه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All history loans",
+                    "ps": "د تاریخ ټول پورونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "One loan",
+                    "ps": "یو پور"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Follow one code.",
+                "ps": "یوه نښه وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which is a field name?",
+                "ps": "د برخې نوم کوم دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Row B",
+                    "ps": "د ب کرښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Genre",
+                    "ps": "ډول"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The whole table",
+                    "ps": "ټول جدول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Read the columns.",
+                "ps": "ستنې وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which codes match science?",
+                "ps": "کومې نښې ساینس دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "B and C",
+                    "ps": "ب او ج"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A and D",
+                    "ps": "الف او د"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A and B",
+                    "ps": "الف او ب"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Read genre only.",
+                "ps": "یوازې ډول وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Science and not returned?",
+                "ps": "ساینس او نه سپارل شوی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "D",
+                    "ps": "د"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "C",
+                    "ps": "ج"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "B",
+                    "ps": "ب"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use both conditions.",
+                "ps": "دواړه شرطونه وکاروئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which is first when unreturned days are largest first?",
+                "ps": "نه سپارل شوی په ډېرو ورځو کې لومړی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A",
+                    "ps": "الف"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "B",
+                    "ps": "ب"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "D",
+                    "ps": "د"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Compare nine and eight.",
+                "ps": "نهه او اته پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What does a filter do here?",
+                "ps": "چاڼ دلته څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Deletes all rows",
+                    "ps": "ټولې پاکوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Shows matching rows",
+                    "ps": "برابرې کرښې ښيي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Changes each date",
+                    "ps": "هره نېټه بدلوي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "The original table stays.",
+                "ps": "اصلي جدول پاتې دی."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Why use codes?",
+                "ps": "ولې نښې کاروو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Avoid unnecessary names",
+                    "ps": "بې ضرورته نومونه نه اخلو"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hide what a row means",
+                    "ps": "د کرښې مانا پټوؤ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Make days larger",
+                    "ps": "ورځې زیاتوؤ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about necessary data.",
+                "ps": "ضروري معلومات وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Query and Summarise",
+          "ps": "لټون او لنډیز"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#eef5f4\"/><path d=\"M52 30h255v76H52zm0 25h255m-255 26h255m-190-51v76m82-76v76\" stroke=\"#457668\" fill=\"none\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a table with four fictional loans.",
+          "ps": "د څلورو خیالي پورونو جدول رسم کړئ."
+        },
+        {
+          "en": "Label every field.",
+          "ps": "هره برخه ونوموئ."
+        },
+        {
+          "en": "Filter two matching rows by one choice.",
+          "ps": "د یوې ټاکنې سره دوه برابرې کرښې چاڼ کړئ."
+        },
+        {
+          "en": "Apply a second filter and explain the change.",
+          "ps": "دویم شرط او بدلون وښیئ."
+        },
+        {
+          "en": "Sort by days and check ties.",
+          "ps": "د ورځو له مخې سم او برابر وګورئ."
+        },
+        {
+          "en": "Draw a labelled bar chart of counts.",
+          "ps": "د شمېر ستنیز ګراف رسم کړئ."
+        },
+        {
+          "en": "Explain a limitation of the sample.",
+          "ps": "د نمونې یو حد بیان کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "computer-science",
+      "position": 4,
+      "slug": "routes-and-shared-messages",
+      "state": "published",
+      "label": {
+        "en": "Routes and Shared Messages",
+        "ps": "لارې او ګډ پیغامونه"
+      },
+      "description": {
+        "en": "Model message delivery and choose safe communication settings.",
+        "ps": "د پیغام تګ وښیئ او خوندي شریکول وټاکئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 6 Computing · Networks and digital communication",
+          "label": {
+            "en": "Model message delivery and choose safe communication settings.",
+            "ps": "د پیغام تګ وښیئ او خوندي شریکول وټاکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Deliver paper packets",
+            "ps": "کاغذي پیغامونه ورسوئ"
+          },
+          "body": {
+            "en": "Split a fictional note into three numbered cards. Label each with its destination. In groups, use either of two paper routes. A receiver puts them back in order and notices if card two is missing. A route may change without changing the intended recipient.",
+            "ps": "خیالي لیک پر درې شمېره لرونکو کارډونو ووېشئ. هر یو ته منزل ولیکئ. له دوو کاغذي لارو یوه وکاروئ. اخیستونکی کارډونه په ترتیب ږدي او ورک کارډ ویني. لاره بدلېدلی شي خو منزل هماغه وي."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Choose an audience",
+            "ps": "اورېدونکي وټاکئ"
+          },
+          "body": {
+            "en": "A draft class note needs feedback from one teacher. Share directly with that teacher rather than with a public audience. Check the recipient and remove unnecessary personal details. If a file is missing, ask for the missing part by its number. Practice with fictional paper cards only.",
+            "ps": "د ټولګي مسوده یوازې د استاد کتنه غواړي. مستقیم له استاد سره یې شریکه کړئ. اخیستونکی وګورئ او بې ضرورته شخصي معلومات لرې کړئ. که برخه ورکه وي په شمېره یې وغواړئ. یوازې خیالي کارډونه وکاروئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "routes-and-shared-messages-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Routes and Shared Messages",
+            "ps": "لارې او ګډ پیغامونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What label sends a card to the correct desk?",
+                "ps": "کومه نښه کارډ سم مېز ته رسوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Card colour",
+                    "ps": "رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Destination",
+                    "ps": "منزل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Paper size",
+                    "ps": "اندازه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find who should receive it.",
+                "ps": "اخیستونکی وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What helps restore the order?",
+                "ps": "څه ترتیب بېرته جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sequence numbers",
+                    "ps": "د ترتیب شمېرې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Longer routes",
+                    "ps": "اوږدې لارې"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "More decoration",
+                    "ps": "ډېر سینګار"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check one, two, three.",
+                "ps": "یو، دوه، درې وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is missing if cards one and three arrived?",
+                "ps": "که یو او درې راورسېدل څه ورک دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Nothing",
+                    "ps": "هېڅ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Card three",
+                    "ps": "درېیم کارډ"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Card two",
+                    "ps": "دویم کارډ"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Check for a gap.",
+                "ps": "تش ځای وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Can two cards follow different routes?",
+                "ps": "دوه کارډونه په دوو لارو تللی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only if they lose labels.",
+                    "ps": "یوازې که نښې ورکې شي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, if both reach the destination.",
+                    "ps": "هو، دواړه چې منزل ته ورسېږي."
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "No, never.",
+                    "ps": "نه، هېڅکله."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Paths and addresses differ.",
+                "ps": "لار او پته بېل دي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Who needs the draft for feedback?",
+                "ps": "مسوده د کتنې لپاره څوک غواړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The teacher only",
+                    "ps": "یوازې استاد"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Any stranger",
+                    "ps": "هر پردی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Everyone online",
+                    "ps": "ټول آنلاین خلک"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Match sharing to purpose.",
+                "ps": "شریکول له هدف سره برابر کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should you check before sharing?",
+                "ps": "له شریکولو مخکې څه وګورئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the font",
+                    "ps": "یوازې لیکبڼه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Recipient and necessary details",
+                    "ps": "اخیستونکی او ضروري معلومات"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Only the file colour",
+                    "ps": "یوازې رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about intended access.",
+                "ps": "د لاسرسي هدف وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should a receiver ask for after a loss?",
+                "ps": "له ورکېدو وروسته اخیستونکی څه وغواړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A different destination",
+                    "ps": "بل منزل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All names in the group",
+                    "ps": "ټول نومونه"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "The missing numbered part",
+                    "ps": "ورکه شمېره لرونکې برخه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Say exactly what was lost.",
+                "ps": "ورکه برخه وښیئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Routes and Shared Messages",
+          "ps": "لارې او ګډ پیغامونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#eef5f4\"/><path d=\"M48 65h54l56-32h47l57 32h50m-210 0 56 32h47l57-32\" fill=\"none\" stroke=\"#457668\" stroke-width=\"5\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw a three-card paper message.",
+          "ps": "درې کارډه پیغام رسم کړئ."
+        },
+        {
+          "en": "Label the intended desk on each card.",
+          "ps": "پر هر کارډ سم مېز ولیکئ."
+        },
+        {
+          "en": "Draw two possible classroom routes.",
+          "ps": "د ټولګي دوې لارې رسم کړئ."
+        },
+        {
+          "en": "Remove one card and write a precise request.",
+          "ps": "یو کارډ وباسئ او غوښتنه ولیکئ."
+        },
+        {
+          "en": "Explain the difference between a route and destination.",
+          "ps": "لار او منزل بېل کړئ."
+        },
+        {
+          "en": "Choose an audience for a fictional draft.",
+          "ps": "د خیالي مسودې اخیستونکي وټاکئ."
+        },
+        {
+          "en": "List a detail you can remove before sharing.",
+          "ps": "یو معلومات چې لرې کېدای شي ولیکئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "computer-science",
+      "position": 5,
+      "slug": "select-and-test-systems",
+      "state": "published",
+      "label": {
+        "en": "Select and Test Systems",
+        "ps": "سیستم وټاکئ او وازمویئ"
+      },
+      "description": {
+        "en": "Choose input, processing, output and storage for a classroom task.",
+        "ps": "د ټولګي کار لپاره ننوتل، پروسس، وتل او ساتل وټاکئ."
+      },
+      "objectives": [
+        {
+          "reference": "EMA Grade 6 Computing · Computer systems",
+          "label": {
+            "en": "Choose input, processing, output and storage for a classroom task.",
+            "ps": "د ټولګي کار لپاره ننوتل، پروسس، وتل او ساتل وټاکئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "label": {
+            "en": "Follow the data",
+            "ps": "معلومات تعقیب کړئ"
+          },
+          "body": {
+            "en": "A classroom temperature display needs a sensor for input, a program to compare readings, and a screen for output. Storage keeps results for next week. Compare a fixed threshold with a real reading. A warning is produced when a reading is above the threshold. Exactly equal does not count as above.",
+            "ps": "د ټولګي د تودوخې ښودنه حسګر، د پرتله کولو پروګرام او پرده غواړي. زېرمه راتلونکې اوونۍ ته پایلې ساتي. اندازه له ټاکلي حد سره پرتله کړئ. که اندازه تر حد لوړه وي خبر ورکول کېږي. له حد سره برابره لوړه نه ده."
+          }
+        },
+        {
+          "id": "lesson-2",
+          "label": {
+            "en": "Select and test",
+            "ps": "وټاکئ او وازمویئ"
+          },
+          "body": {
+            "en": "Use a paper model for a threshold of twenty degrees. The readings nineteen, twenty and twenty-one have outputs no warning, no warning and warning. If the screen is blank, check whether a reading was received before replacing the screen. Test each component separately. Compare a real sensor with typed data and explain when each is useful.",
+            "ps": "په کاغذي ماډل کې حد شل درجې دی. نولس او شل خبر نه ورکوي او یو ویشت خبر ورکوي. که پرده تشه وي لومړی وګورئ چې اندازه راغلې که نه. هره برخه جلا وازمویئ. حسګر او ټایپ شوې شمېره پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "select-and-test-systems-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Select and Test Systems",
+            "ps": "سیستم وټاکئ او وازمویئ"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which component senses temperature?",
+                "ps": "کومه برخه تودوخه اخلي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Storage",
+                    "ps": "زېرمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Screen",
+                    "ps": "پرده"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Sensor",
+                    "ps": "حسګر"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the input device.",
+                "ps": "د ننوتلو وسیله وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which part compares readings?",
+                "ps": "کومه برخه شمېرې پرتله کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Paper label",
+                    "ps": "کاغذي نښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Program",
+                    "ps": "پروګرام"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Blank screen",
+                    "ps": "تشه پرده"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find the processing step.",
+                "ps": "د پروسس پړاو وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where are weekly records kept?",
+                "ps": "اوونیز معلومات چېرته ساتل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Storage",
+                    "ps": "زېرمه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A warning alone",
+                    "ps": "یوازې خبر"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "A loose wire",
+                    "ps": "خلاص تار"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of later retrieval.",
+                "ps": "بیا لوستل په پام کې ونیسئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What does a reading of twenty-three produce?",
+                "ps": "درویشت درجې څه پایله لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No input",
+                    "ps": "معلومات نشته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No warning",
+                    "ps": "خبر نشته"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Warning",
+                    "ps": "خبر"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Compare to twenty.",
+                "ps": "له شلو سره پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What happens at exactly twenty?",
+                "ps": "په کره شلو څه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No warning",
+                    "ps": "خبر نشته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "System shutdown",
+                    "ps": "سیستم بندېږي"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Warning only",
+                    "ps": "یوازې خبر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Above excludes equality.",
+                "ps": "برابر له پورته بېل دی."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "First check after a blank display?",
+                "ps": "د تشې پردې لومړۍ کتنه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the paint colour",
+                    "ps": "یوازې رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "How old the desk is",
+                    "ps": "مېز څو کلن دی"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Whether a reading arrived",
+                    "ps": "اندازه راغلې که نه"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Follow information from input.",
+                "ps": "معلومات له ننوتلو تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "When is typed test data useful?",
+                "ps": "ټایپ شوي ازمویښتي معلومات کله ګټور دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To replace every real reading forever",
+                    "ps": "ټولې رښتینې شمېرې تل بدلول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To try known boundary values",
+                    "ps": "ټاکلي سرحدي شمېرې ازمویل"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "To measure real heat automatically",
+                    "ps": "رښتینې تودوخه خپله اندازه کول"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Known samples test the rule.",
+                "ps": "معلومې شمېرې قاعده ازمويي."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Select and Test Systems",
+          "ps": "سیستم وټاکئ او وازمویئ"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#eef5f4\"/><path d=\"M50 53h62v42H50zm98-12h68v65h-68zm106 12h60v42h-60zM112 74h36m68 0h38\" fill=\"none\" stroke=\"#457668\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Label the four parts of the temperature system.",
+          "ps": "د تودوخې د سیستم څلور برخې ونوموئ."
+        },
+        {
+          "en": "Trace a reading of eighteen.",
+          "ps": "د اتلس درجې اندازه تعقیب کړئ."
+        },
+        {
+          "en": "Compare two different warning thresholds.",
+          "ps": "د خبر دوه حدود پرتله کړئ."
+        },
+        {
+          "en": "Suggest one boundary test for a low-temperature alert.",
+          "ps": "د ټیټې تودوخې خبر لپاره یوه سرحدي ازموینه ورکړئ."
+        },
+        {
+          "en": "Draw one paper circuit as input-process-output.",
+          "ps": "د ننوتلو، کار او وتلو کاغذي ماډل رسم کړئ."
+        },
+        {
+          "en": "Explain when you might keep a daily record.",
+          "ps": "ورځنی ریکارډ کله ساتو؟"
+        },
+        {
+          "en": "Give a first check when the display shows nothing.",
+          "ps": "د تشې پردې د لومړۍ کتنې خبره وکړئ."
+        }
+      ]
+    }
+  ]
+}

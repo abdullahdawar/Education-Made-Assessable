@@ -1,0 +1,3849 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 1,
+      "slug": "breathing-and-blood",
+      "state": "published",
+      "label": {
+        "en": "Breathing and Blood",
+        "ps": "ساه او وینه"
+      },
+      "description": {
+        "en": "Trace the route of blood and explain transport.",
+        "ps": "د وینې لاره او د موادو لېږد تشریح کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bs.01",
+          "label": {
+            "en": "Trace the route of blood and explain transport.",
+            "ps": "د وینې لاره او د موادو لېږد تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bs.02",
+          "label": {
+            "en": "Explain how oxygen enters blood in lungs.",
+            "ps": "اکسیجن له سږو وینې ته څنګه ننوځي؟"
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "The heart pumps blood along arteries away from it, through tiny capillaries and back along veins. Capillaries connect the two and allow substances to pass between blood and nearby tissues. Blood carries oxygen and nutrients to cells and takes away waste. Air enters the lungs when we breathe in. Oxygen passes from air in tiny lung sacs into blood, and carbon dioxide passes in the opposite direction. Many vertebrates use similar systems, though fish usually exchange gases using gills.",
+            "ps": "زړه وینه د شریانونو له لارې لېږي. وینه له وېښته رګونو تېرېږي او بېرته په وریدونو زړه ته راځي. وېښته رګونه د وینې او حجرو تر منځ مواد تبادله کوي. وینه اکسیجن او غذايي مواد وړي او فاضله مواد راوړي. په سږو کې اکسیجن له وړو کڅوړو وینې ته ځي او کاربن ډای اکسایډ برعکس لوري ته ځي. ډېر ملا لرونکي ژوي ورته سیستم لري، خو کبان اکثر د ګیلو له لارې ګازونه تبادله کوي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Make a loop on paper with separate colours for travelling to and from the lungs. Use arrows for direction and a separate arrow showing oxygen crossing into the blood. Ask a partner to trace both routes and point out what your drawing cannot show, such as the scale of capillaries. An artery is named for direction, so the artery towards the lungs carries blood that is low in oxygen.",
+            "ps": "د سږو ته د تلو او راتلو لپاره په کاغذ بېل رنګونه وکاروئ. د لارې لوری په غشو او وینې ته د اکسیجن تېرېدل په بل غشي وښیئ. له ملګري وغواړئ دواړه لارې در وښيي او د رسم یوه نیمګړتیا ووایي؛ لکه د وړو رګونو کچه. شریان د لارې د لوري له امله نومول کېږي. سږو ته تلونکی شریان کم اکسیجن لرونکې وینه وړي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "breathing-and-blood-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Breathing and Blood",
+            "ps": "ساه او وینه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which vessel type takes blood away from the heart?",
+                "ps": "کوم رګ له زړه وینه وړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Artery",
+                    "ps": "شریان"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Vein",
+                    "ps": "ورید"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use direction as the clue.",
+                "ps": "لوري ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Where does oxygen enter blood from air?",
+                "ps": "اکسیجن له هوا وینې ته چېرته ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Inside heart valves",
+                    "ps": "د زړه په والو کې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "At tiny sacs in lungs",
+                    "ps": "د سږو په وړو کڅوړو کې"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find where air meets blood vessels.",
+                "ps": "هغه ځای ومومئ چې هوا د وینې رګونو ته نږدې ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What connects arteries and veins?",
+                "ps": "شریانونه او وریدونه څه سره نښلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Capillaries",
+                    "ps": "وېښته رګونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Air tubes",
+                    "ps": "هوايي نلونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of the smallest blood vessels.",
+                "ps": "وړو رګونو ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What carries dissolved food to cells?",
+                "ps": "حجرو ته حل شوي غذايي مواد څه وړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Inhaled air",
+                    "ps": "دننه شوې هوا"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Blood",
+                    "ps": "وینه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Identify the system that travels throughout the body.",
+                "ps": "هغه سیستم وګورئ چې ټول بدن ته رسېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which direction does carbon dioxide cross at the lungs?",
+                "ps": "کاربن ډای اکسایډ په سږو کې کوم لور ته ځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "From blood to air sacs",
+                    "ps": "له وینې هوايي کڅوړو ته"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "From air sacs to the body cells directly",
+                    "ps": "له کڅوړو نېغ حجرو ته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of the gas we breathe out.",
+                "ps": "هغه ګاز یاد کړئ چې بهر وباسو."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What defines a vein?",
+                "ps": "ورید څنګه پېژنو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It is an air passage.",
+                    "ps": "د هوا لار ده."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It carries blood towards the heart.",
+                    "ps": "زړه ته وینه راوړي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Trace the arrow back to the pump.",
+                "ps": "غشی بېرته تر پمپ تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does a paper loop fail to show?",
+                "ps": "کاغذي کړۍ څه نه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "True sizes of tiny capillaries",
+                    "ps": "د وېښته رګونو اصلي کچه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The arrows drawn on it",
+                    "ps": "رسم شوي غشي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare the drawing with a real vessel.",
+                "ps": "رسم له اصلي رګ سره پرتله کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which vessel type takes blood away from the heart? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم رګ له زړه وینه وړي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Where does oxygen enter blood from air? Write an explanation and draw or label one piece of evidence.",
+          "ps": "اکسیجن له هوا وینې ته چېرته ځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What connects arteries and veins? Write an explanation and draw or label one piece of evidence.",
+          "ps": "شریانونه او وریدونه څه سره نښلوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What carries dissolved food to cells? Write an explanation and draw or label one piece of evidence.",
+          "ps": "حجرو ته حل شوي غذايي مواد څه وړي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which direction does carbon dioxide cross at the lungs? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کاربن ډای اکسایډ په سږو کې کوم لور ته ځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What defines a vein? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ورید څنګه پېژنو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does a paper loop fail to show? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کاغذي کړۍ څه نه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Breathing and Blood",
+          "ps": "ساه او وینه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M172 87C105 47 143 19 177 43c31-28 65 8-5 44z M38 58h91m-14-10 14 10-14 10m112-10h91m-16-10 16 10-16 10\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 2,
+      "slug": "food-webs-and-energy",
+      "state": "published",
+      "label": {
+        "en": "Food Webs and Energy",
+        "ps": "د خوړو جال او انرژي"
+      },
+      "description": {
+        "en": "Read chains inside a web.",
+        "ps": "په جال کې د خوړو ځنځیر ولولئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Be.01",
+          "label": {
+            "en": "Read chains inside a web.",
+            "ps": "په جال کې د خوړو ځنځیر ولولئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Be.02",
+          "label": {
+            "en": "Trace harmful substances through a food chain.",
+            "ps": "په ځنځیر کې د زیانمنو موادو لاره وڅارئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Be.03",
+          "label": {
+            "en": "Trace the source and transfer of energy.",
+            "ps": "د انرژۍ سرچینه او لېږد وښیئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Sunlight supplies energy to grasses, which make sugars. A chain grass to cricket to frog to heron shows energy passing from food to eater. A web adds other links, such as cricket to lizard and lizard to heron. Arrows point to the eater. A harmful substance in food can pass along links too. A predator feeding on many contaminated prey may receive a greater amount of the substance. The web shows possible routes and does not predict an exact dose.",
+            "ps": "لمر واښه ته انرژي ورکوي چې بوره جوړه کړي. له واښو جیرجیرک ته، بیا چونګښې او اوبو مرغۍ ته انرژي ځي. جال نورې لارې هم لري؛ لکه جیرجیرک، چرموښکۍ او مرغۍ. غشی خوراک کوونکي ته وي. په خوراک کې زیانمن مواد هم تېرېدای شي. هغه ښکارکوونکی چې ډېر ککړ ښکار خوري، زیات مواد اخیستلای شي. جال لارې ښيي خو دقیقه اندازه نه ټاکي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "On paper mark grass as a producer. Add crickets, mice, lizards and owls. Use a reliable habitat guide to check plausible feeding links and use another colour for any uncertain links. Trace one complete path from grass. Explain what might happen if crickets decline, noting that an animal might have other food sources. Do not collect or handle animals.",
+            "ps": "پر کاغذ واښه تولیدوونکي ولیکئ. جیرجیرک، موږک، چرموښکۍ او بوم ورزیات کړئ. د استوګنځي له باور وړ لارښود څخه د خوړو تړاوونه وګورئ. شکمن تړاو په بل رنګ وښیئ. له واښو یوه پوره لاره وټاکئ. که جیرجیرک کم شي، څه کېدای شي؟ حیوان ښايي نور خواړه هم ولري. حیوانات مه نیسئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "food-webs-and-energy-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Food Webs and Energy",
+            "ps": "د خوړو جال او انرژي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Where does energy enter a grassland web?",
+                "ps": "انرژي د واښو جال ته له کومه راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sunlight",
+                    "ps": "لمر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Soil stones",
+                    "ps": "د خاورې کاڼي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the producer.",
+                "ps": "تولیدوونکي ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does grass to cricket mean in the web?",
+                "ps": "له واښو جیرجیرک ته غشی څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The grass hunts crickets.",
+                    "ps": "واښه جیرجیرک ښکار کوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The cricket feeds on grass.",
+                    "ps": "جیرجیرک واښه خوري."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Arrows follow energy.",
+                "ps": "غشي د انرژۍ لوری ښيي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is a complete feeding chain?",
+                "ps": "کوم د خوړو پوره ځنځیر دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Grass, cricket, frog",
+                    "ps": "واښه، جیرجیرک، چونګښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Frog, rock, sunlight",
+                    "ps": "چونګښه، کاڼی، لمر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Start at a producer.",
+                "ps": "له تولیدوونکي پیل وکړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Can contaminated prey pass the substance to a predator?",
+                "ps": "ککړ ښکار ښکارکوونکي ته مواد لېږدولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Never, because it has changed location.",
+                    "ps": "نه، ځکه ځای یې بدل شو."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, when eaten.",
+                    "ps": "هو، کله چې وخوړل شي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Follow the route of eaten material.",
+                "ps": "د خوړلو موادو لاره تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What is a food web?",
+                "ps": "د خوړو جال څه شی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Linked chains",
+                    "ps": "تړلي ځنځیرونه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "One disconnected arrow",
+                    "ps": "یو بېل غشی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for shared organisms.",
+                "ps": "شریک ژوي وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What if one prey type declines?",
+                "ps": "که د ښکار یوه ډله کمه شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Every predator must immediately disappear.",
+                    "ps": "هر ښکارکوونکی سملاسي ورکېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The predator may use other prey.",
+                    "ps": "ښکارکوونکی بل ښکار خوړلای شي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check for alternative links.",
+                "ps": "نور تړاوونه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Can the web give the exact concentration of a pollutant?",
+                "ps": "جال د ککړ موادو دقیقه اندازه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, the amount needs data.",
+                    "ps": "نه، اندازې ته معلومات پکار دي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, every arrow means one gram.",
+                    "ps": "هو، هر غشی یو ګرام دی."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Distinguish paths from measurements.",
+                "ps": "لاره له اندازې بېله کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Where does energy enter a grassland web? Write an explanation and draw or label one piece of evidence.",
+          "ps": "انرژي د واښو جال ته له کومه راځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does grass to cricket mean in the web? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له واښو جیرجیرک ته غشی څه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which is a complete feeding chain? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم د خوړو پوره ځنځیر دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Can contaminated prey pass the substance to a predator? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ککړ ښکار ښکارکوونکي ته مواد لېږدولای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is a food web? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د خوړو جال څه شی دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What if one prey type declines? Write an explanation and draw or label one piece of evidence.",
+          "ps": "که د ښکار یوه ډله کمه شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Can the web give the exact concentration of a pollutant? Write an explanation and draw or label one piece of evidence.",
+          "ps": "جال د ککړ موادو دقیقه اندازه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Food Webs and Energy",
+          "ps": "د خوړو جال او انرژي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M50 60h87m-14-8 14 8-14 8m77-8h100m-14-8 14 8-14 8M50 59l88-34m-15-3 15 3-8 12m70-12 100 34m-8-12 8 12-14 4\"/><circle cx=\"40\" cy=\"60\" r=\"10\"/><circle cx=\"165\" cy=\"60\" r=\"15\"/><circle cx=\"165\" cy=\"25\" r=\"15\"/><circle cx=\"315\" cy=\"60\" r=\"15\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 3,
+      "slug": "light-at-boundaries",
+      "state": "published",
+      "label": {
+        "en": "Light at Boundaries",
+        "ps": "رڼا د دوو موادو پر پوله"
+      },
+      "description": {
+        "en": "Describe reflection from a plane mirror.",
+        "ps": "له هوارې هندارې د رڼا انعکاس تشریح کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Ps.01",
+          "label": {
+            "en": "Describe reflection from a plane mirror.",
+            "ps": "له هوارې هندارې د رڼا انعکاس تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Ps.02",
+          "label": {
+            "en": "Describe how a change of medium can bend a ray.",
+            "ps": "په بل منځني کې د رڼا کږېدل تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Light rays change direction when reflected at a mirror. Draw a normal at right angles to the mirror. The reflected ray makes the same angle with the normal as the incoming ray. When light enters water from air at a slant, it slows down and bends towards the normal. This is refraction. The same ray bends away on entering air from water at a slant. A ray that enters along the normal changes speed without changing direction.",
+            "ps": "رڼا په هنداره لګېدو لوری بدلوي. د هندارې پر مخ عمودي کرښه رسم کړئ. راتلونکی او ستنېدونکی غشی له عمودي کرښې سره برابرې زاویې لري. له هوا اوبو ته په کږه لاره رڼا ننوځي، سرعت یې کمېږي او عمودي کرښې ته کږېږي. دې ته انکسار وایي. له اوبو هوا ته برعکس کږېږي. نېغ پر عمودي کرښه یې سرعت بدلېږي خو لوری نه."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Place a pencil in a transparent cup of water and observe it from above and to one side. Sketch the apparent position and trace one ray leaving water. The pencil does not physically bend. Use a card arrow or a dim torch and a teacher-set plane mirror on a table to trace reflection. Never use sunlight, a laser or shine a torch at anyone's eyes. Predict where the returning beam would land when the mirror is turned.",
+            "ps": "پنسل په روڼ ګیلاس اوبو کې کېږدئ. له پاسه او څنګ نه یې وګورئ. ښکاره ځای یې رسم او له اوبو راوتلې یوه کرښه وښیئ. پنسل په رښتیا نه کږېږي. د کاغذ غشی یا کمزورې څراغ او د استاد ایښې هنداره وکاروئ. لمر، لېزر او د چا سترګو ته څراغ مه کاروئ. که هنداره وڅرخي، راتلونکی ځای اټکل کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "light-at-boundaries-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Light at Boundaries",
+            "ps": "رڼا د دوو موادو پر پوله"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is the normal to a mirror surface?",
+                "ps": "د هندارې عمودي کرښه څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A line at right angles to the surface",
+                    "ps": "له سطحې سره قائمه کرښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A line running along the surface",
+                    "ps": "پر سطحې غځېدلې کرښه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of a right angle.",
+                "ps": "قائمې زاویې ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which angle equals the angle of incidence?",
+                "ps": "کومه زاویه د راتلو له زاویې سره برابره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Angle between the rays",
+                    "ps": "د دواړو غشو منځ زاویه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Reflection angle from the normal",
+                    "ps": "له عمودي کرښې د انعکاس زاویه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Measure from the same reference line.",
+                "ps": "له هماغې کرښې اندازه واخلئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What happens entering water from air at a slant?",
+                "ps": "له هوا اوبو ته په کږه ننوتلو څه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ray bends towards the normal.",
+                    "ps": "رڼا عمودي کرښې ته کږېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ray always travels along the surface.",
+                    "ps": "رڼا تل پر سطحه ځي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find the slower medium.",
+                "ps": "ورو منځنی وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What is refraction?",
+                "ps": "انکسار څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The return of light from a mirror",
+                    "ps": "له هندارې د رڼا ستنېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A direction change across different media at a slant",
+                    "ps": "په کږه له یوه منځني بل ته د لوري بدلون"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use the water–air boundary.",
+                "ps": "د اوبو او هوا پولې ته وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Why does an immersed pencil look broken?",
+                "ps": "په اوبو کې پنسل ولې مات ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Rays change direction leaving water.",
+                    "ps": "له اوبو راوتونکې رڼا لوری بدلوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The water snaps the pencil.",
+                    "ps": "اوبه پنسل ماتوي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Lift it out and compare.",
+                "ps": "ویې باسئ او پرتله یې کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which entry changes speed but not direction?",
+                "ps": "کومه لار سرعت بدلوي خو لوری نه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Any slanted entry",
+                    "ps": "هره کږه لار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Along the normal",
+                    "ps": "پر عمودي کرښه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Check for a zero angle.",
+                "ps": "صفر زاویه وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which light source is appropriate for the mirror task?",
+                "ps": "د هندارې کار ته کوم څراغ مناسب دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A dim teacher-supervised torch",
+                    "ps": "د استاد تر کتنې کمزورې څراغ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A laser aimed at faces",
+                    "ps": "سترګو ته لېزر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Protect everyone's eyes.",
+                "ps": "د ټولو سترګې خوندي وساتئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "What is the normal to a mirror surface? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د هندارې عمودي کرښه څه ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which angle equals the angle of incidence? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه زاویه د راتلو له زاویې سره برابره ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What happens entering water from air at a slant? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له هوا اوبو ته په کږه ننوتلو څه کېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is refraction? Write an explanation and draw or label one piece of evidence.",
+          "ps": "انکسار څه دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Why does an immersed pencil look broken? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په اوبو کې پنسل ولې مات ښکاري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which entry changes speed but not direction? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه لار سرعت بدلوي خو لوری نه؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which light source is appropriate for the mirror task? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د هندارې کار ته کوم څراغ مناسب دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Light at Boundaries",
+          "ps": "رڼا د دوو موادو پر پوله"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M18 69h324M178 19v90\" stroke=\"#6b7f98\"/><path d=\"M96 24l82 45 85-45m-18-1 18 1-8 14M178 69l37 38\" stroke=\"#b56a26\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 4,
+      "slug": "forces-weight-and-floating",
+      "state": "published",
+      "label": {
+        "en": "Forces, Weight and Floating",
+        "ps": "قوه، وزن او لامبل"
+      },
+      "description": {
+        "en": "Distinguish mass and weight.",
+        "ps": "کتله او وزن بېل کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pf.01",
+          "label": {
+            "en": "Distinguish mass and weight.",
+            "ps": "کتله او وزن بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pf.02",
+          "label": {
+            "en": "Compare weight in different gravities.",
+            "ps": "وزن په بېلو جاذبو کې پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pf.03",
+          "label": {
+            "en": "Show force size, direction and name.",
+            "ps": "د قوې اندازه، نوم او لوری وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pf.04",
+          "label": {
+            "en": "Predict effects of forces.",
+            "ps": "د قوو اغېز اټکل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pf.05",
+          "label": {
+            "en": "Explain effects of shape and mass on floating.",
+            "ps": "پر لامبلو د بڼې او کتلې اغېز تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Mass is the amount of matter and is measured in kilograms. Weight is the gravitational force, measured in newtons. A two kilogram object has a weight of about twenty newtons near Earth's surface. It weighs less on the Moon while its mass stays the same. Label force arrows with their names and sizes. Equal opposing forces can keep an object at rest or moving at constant speed in a straight line; an unbalanced force can change speed or direction.",
+            "ps": "کتله د مادې مقدار دی او په کیلوګرام اندازه کېږي. وزن د جاذبې قوه ده او په نیوټن اندازه کېږي. د دوه کیلو جسم وزن ځمکې ته نږدې شل نیوټن دی. په سپوږمۍ کې وزن کم خو کتله هماغه ده. د قوې غشو ته نوم او اندازه ولیکئ. برابرې مخالفې قوې جسم ارام یا په یو شان نېغ سرعت ساتلی شي. نابرابره قوه سرعت یا لوری بدلوي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Press a small piece of foil into a compact ball then float it in a shallow tray. Shape an equal mass into a wide, hollow boat and compare. Repeat both trials before changing the load. A floating object displaces water and the upward force balances weight. The wide hollow shape can displace more water before sinking. Dry spills promptly and keep water away from electrical devices.",
+            "ps": "د نرۍ المونیم پاڼې یوه ټوټه کلکه ګولۍ کړئ او د لږو اوبو پتنوس کې یې وګورئ. هماغه کتله د پلنې تشې کښتۍ په بڼه کړئ او پرتله یې کړئ. له بار زیاتولو مخکې دواړه تکرار کړئ. لامبېدونکی جسم اوبه بې ځایه کوي او پورته قوه وزن برابروي. تشه کښتۍ تر ډوبېدو مخکې زیاتې اوبه بې ځایه کوي. توی شوې اوبه وچې کړئ او له برېښنا یې لرې وساتئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "forces-weight-and-floating-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Forces, Weight and Floating",
+            "ps": "قوه، وزن او لامبل"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "What is measured in kilograms?",
+                "ps": "په کیلوګرام څه اندازه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mass",
+                    "ps": "کتله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Weight",
+                    "ps": "وزن"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Distinguish matter and force.",
+                "ps": "ماده له قوې بېله کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What changes on the Moon?",
+                "ps": "پر سپوږمۍ څه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mass",
+                    "ps": "کتله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Weight",
+                    "ps": "وزن"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Gravity is different.",
+                "ps": "جاذبه بدله ده."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What does a downward force arrow on a floating boat represent?",
+                "ps": "په لامبېدونکې کښتۍ ښکته غشی څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Weight",
+                    "ps": "وزن"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Upthrust",
+                    "ps": "پورته قوه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Follow the direction of gravity.",
+                "ps": "د جاذبې لوري ته وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "How should a larger force be drawn at the same scale?",
+                "ps": "لویه قوه په هماغه کچه څنګه رسمېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Shorter arrow",
+                    "ps": "لنډ غشی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Longer arrow",
+                    "ps": "اوږد غشی"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Match length to size.",
+                "ps": "اوږدوالی له اندازې سره برابر کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What can an unbalanced force change?",
+                "ps": "نابرابره قوه څه بدلولی شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The speed or direction",
+                    "ps": "سرعت یا لوری"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The amount of matter alone",
+                    "ps": "یوازې کتله"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about motion.",
+                "ps": "حرکت ته وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which variable changes when comparing the equal foil pieces?",
+                "ps": "د برابرو ټوټو په پرتله کې څه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mass",
+                    "ps": "کتله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Shape",
+                    "ps": "بڼه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "The pieces have equal mass.",
+                "ps": "ټوټې برابره کتله لري."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What upward force balances a floating object's weight?",
+                "ps": "کومه پورته قوه وزن برابروي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Upthrust from water",
+                    "ps": "د اوبو پورته قوه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Gravity from below",
+                    "ps": "له لاندې جاذبه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of the displaced water.",
+                "ps": "بې ځایه شوو اوبو ته وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "What is measured in kilograms? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په کیلوګرام څه اندازه کېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What changes on the Moon? Write an explanation and draw or label one piece of evidence.",
+          "ps": "پر سپوږمۍ څه بدلېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does a downward force arrow on a floating boat represent? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په لامبېدونکې کښتۍ ښکته غشی څه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How should a larger force be drawn at the same scale? Write an explanation and draw or label one piece of evidence.",
+          "ps": "لویه قوه په هماغه کچه څنګه رسمېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can an unbalanced force change? Write an explanation and draw or label one piece of evidence.",
+          "ps": "نابرابره قوه څه بدلولی شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which variable changes when comparing the equal foil pieces? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د برابرو ټوټو په پرتله کې څه بدلېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What upward force balances a floating object's weight? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه پورته قوه وزن برابروي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Forces, Weight and Floating",
+          "ps": "قوه، وزن او لامبل"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M139 43h80v35h-80z M180 41V10m-7 10 7-10 7 10m-7 60v31m-7-10 7 10 7-10 M20 81q15-16 30 0t30 0t30 0m124 0q15-16 30 0t30 0t30 0\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 5,
+      "slug": "circuits-and-conductors",
+      "state": "published",
+      "label": {
+        "en": "Circuits and Conductors",
+        "ps": "برېښنايي مدارونه او لېږدوونکي"
+      },
+      "description": {
+        "en": "Read and build standard electrical circuits.",
+        "ps": "برېښنايي مدار په نښو ولولئ او جوړ یې کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pe.01",
+          "label": {
+            "en": "Read and build standard electrical circuits.",
+            "ps": "برېښنايي مدار په نښو ولولئ او جوړ یې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Pe.02",
+          "label": {
+            "en": "Compare lamp brightness in series and parallel.",
+            "ps": "په لړۍ او موازي مدار کې رڼا پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cp.03",
+          "label": {
+            "en": "Distinguish electrical and thermal conductivity.",
+            "ps": "د برېښنا او تودوخې لېږد بېل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "A wire is a line; a cell has unequal plates; a lamp is a circle with a cross. A switch closes or opens a path. A buzzer converts an electrical supply into sound. Series lamps share one path; breaking a connection stops them all. Parallel lamps have separate branches across the cell, so opening one branch can leave another working. With identical lamps and the same suitable supply, lamps in series are usually dimmer than lamps in parallel.",
+            "ps": "تار په کرښه، حجره په اوږده او لنډه کرښه او څراغ په دایره کې په ضرب نښه وښیئ. سویچ لاره خلاصوي یا بندوي. بزر له برېښنا غږ جوړوي. لړۍ کې څراغونه یوه لاره لري او په پرې کېدو ټول بندېږي. موازي څانګې بېلې لارې لري. د یو شان څراغونو او مناسبې حجرې سره د لړۍ څراغونه عموماً کم روښانه وي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "With a teacher, build circuits using low-voltage battery holders only. Record brightness for one lamp, two in series and two in parallel. Use identical lamps and the same supply. Do not link the cell terminals directly or touch a hot part. A metal paperclip can complete a battery tester while dry plastic usually cannot. Thermal conduction is how heat travels through a material, which is a different property from carrying electric current.",
+            "ps": "له استاد سره یوازې د لږ ولتاژ وچې حجرې وکاروئ. د یوه، دوو په لړۍ او دوو موازي څراغونو رڼا ثبت کړئ. یوه حجره او یو ډول څراغونه وکاروئ. د حجرې سرونه نېغ مه تړوئ او تودې برخې ته لاس مه وروړئ. فلزي کلېپ مدار بشپړولی شي او وچ پلاستیک اکثر نه. د تودوخې لېږد د برېښنا له لېږد بېل خاصیت دی."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "circuits-and-conductors-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Circuits and Conductors",
+            "ps": "برېښنايي مدارونه او لېږدوونکي"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which diagram mark represents a cell?",
+                "ps": "د حجرې نښه کومه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One long and one short parallel line",
+                    "ps": "یوه اوږده او یوه لنډه موازي کرښه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A cross inside a circle",
+                    "ps": "په دایره کې ضرب"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare source and lamp symbols.",
+                "ps": "د سرچینې او څراغ نښې پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does an open switch do?",
+                "ps": "خلاص سویچ څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Makes another cell",
+                    "ps": "بله حجره جوړوي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Breaks the conducting path",
+                    "ps": "د برېښنا لار پرې کوي"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Trace a full loop.",
+                "ps": "کړۍ تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What happens when one series lamp is removed?",
+                "ps": "د لړۍ یو څراغ لرې شي، څه پېښېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Both go out.",
+                    "ps": "دواړه مړه کېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The other always brightens.",
+                    "ps": "بل تل روښانه کېږي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "There is only one path.",
+                "ps": "یوه لاره ده."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What happens to the other parallel branch when one opens?",
+                "ps": "د موازي یو ښاخ پرې شي، بل څه کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It must also break.",
+                    "ps": "بل هم حتماً پرې کېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It can remain lit.",
+                    "ps": "بل روښانه پاتې کېدای شي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Find its separate path.",
+                "ps": "بېله لاره یې وګورئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which usually conducts current?",
+                "ps": "کوم یو برېښنا عموماً لېږدوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Metal paperclip",
+                    "ps": "فلزي کلېپ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Dry plastic",
+                    "ps": "وچ پلاستیک"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose a metal connection.",
+                "ps": "فلزي تړاو وټاکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How should brightness tests keep the comparison fair?",
+                "ps": "د رڼا پرتله څنګه عادلانه کړئ؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Change lamps and batteries each time.",
+                    "ps": "هر وار څراغ او حجره بدله کړئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Use identical lamps and the same supply.",
+                    "ps": "یو شان څراغونه او یوه سرچینه وکاروئ."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Change just layout.",
+                "ps": "یوازې بڼه بدله کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is thermal conduction?",
+                "ps": "تودوخه لېږد څه دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Heat passing through a material",
+                    "ps": "له یوې مادې د تودوخې تېرېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A switch opening",
+                    "ps": "د سویچ خلاصېدل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Separate heat from charge movement.",
+                "ps": "تودوخه له برېښنا بېله کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which diagram mark represents a cell? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د حجرې نښه کومه ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does an open switch do? Write an explanation and draw or label one piece of evidence.",
+          "ps": "خلاص سویچ څه کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What happens when one series lamp is removed? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د لړۍ یو څراغ لرې شي، څه پېښېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What happens to the other parallel branch when one opens? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د موازي یو ښاخ پرې شي، بل څه کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which usually conducts current? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم یو برېښنا عموماً لېږدوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How should brightness tests keep the comparison fair? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د رڼا پرتله څنګه عادلانه کړئ؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is thermal conduction? Write an explanation and draw or label one piece of evidence.",
+          "ps": "تودوخه لېږد څه دی؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Circuits and Conductors",
+          "ps": "برېښنايي مدارونه او لېږدوونکي"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M20 26h130m25 0h165v71H180m-44 0H20V26 M150 8v36m24-28v20 M20 60h116m44 0h160\"/><circle cx=\"158\" cy=\"60\" r=\"22\"/><circle cx=\"158\" cy=\"97\" r=\"22\"/><path d=\"M142 45l31 30m0-30-31 30 M142 82l31 30m0-30-31 30\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 6,
+      "slug": "material-change-evidence",
+      "state": "published",
+      "label": {
+        "en": "Material Changes and Evidence",
+        "ps": "د موادو بدلون او نښې"
+      },
+      "description": {
+        "en": "Compare state-change temperatures and recognise mass of gases.",
+        "ps": "د حالت د بدلون تودوخه او د ګاز کتله وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cp.01",
+          "label": {
+            "en": "Compare state-change temperatures and recognise mass of gases.",
+            "ps": "د حالت د بدلون تودوخه او د ګاز کتله وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cp.02",
+          "label": {
+            "en": "Compare state-change temperatures and recognise mass of gases.",
+            "ps": "د حالت د بدلون تودوخه او د ګاز کتله وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cc.01",
+          "label": {
+            "en": "Explain reversible changes, dissolving and evaporation.",
+            "ps": "راګرځېدونکي بدلونونه، حل او تبخیر تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cc.02",
+          "label": {
+            "en": "Explain reversible changes, dissolving and evaporation.",
+            "ps": "راګرځېدونکي بدلونونه، حل او تبخیر تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cc.03",
+          "label": {
+            "en": "Explain reversible changes, dissolving and evaporation.",
+            "ps": "راګرځېدونکي بدلونونه، حل او تبخیر تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cc.04",
+          "label": {
+            "en": "Identify reactants, products and observations of change.",
+            "ps": "لومړني او جوړ شوي مواد او نښې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Cc.05",
+          "label": {
+            "en": "Identify reactants, products and observations of change.",
+            "ps": "لومړني او جوړ شوي مواد او نښې وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Melting and freezing change state without forming another substance and can reverse. At a fixed pressure each pure substance has a characteristic boiling temperature. Evaporation happens from the surface even below that point; boiling happens throughout. Gas particles are spread out but have mass. Compare the mass of an identical sealed container before and after a teacher adds more air without changing the container size.",
+            "ps": "ویلې کېدل او کنګل کېدل حالت بدلوي، نوې ماده نه جوړوي او بېرته راګرځي. په ټاکلي فشار کې خالص مواد ځانګړې جوش تودوخه لري. تبخیر تر جوش کمې تودوخې کې له سطحې کېږي. جوش په ټول مایع کې وي. د ګاز ذرې خپرې وي، خو کتله لري. د یوې ټینګې تړلې قوطي کتله د استاد له خوا د هوا له زیاتولو مخکې او وروسته وګورئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Compare sugar dissolving in equal amounts of cool and comfortably warm water using the same grain size and stirring schedule. Faster moving particles help explain a faster rate. Do not use boiling water or taste samples. A chemical reaction forms new substances from reactants. A teacher can demonstrate a few drops of vinegar on baking soda in an open cup. Gas, colour or temperature changes can indicate reactions; bubbles alone are not proof, as boiling makes water vapour without a new substance.",
+            "ps": "بوره په برابرو یخو او لږ ګرمو اوبو کې د یوې دانې کچې او ګډولو په شان وخت سره پرتله کړئ. تېزې ذرې د حل تېزوالی روښانوي. جوش اوبه مه کاروئ او مواد مه څکئ. کیمیاوي تعامل له لومړنیو موادو نوې ماده جوړوي. استاد په خلاص ګیلاس کې پر سوډا لږ سرکه اچولای شي. ګاز، رنګ یا تودوخه د تعامل نښې کېدای شي. یوازې بلبلې بسنه نه کوي، ځکه جوش هم بلبلې جوړوي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "material-change-evidence-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Material Changes and Evidence",
+            "ps": "د موادو بدلون او نښې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which physical change can reverse when cooled?",
+                "ps": "کوم فزیکي بدلون په سړېدو راګرځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting wax",
+                    "ps": "د موم ویلې کېدل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Burning paper",
+                    "ps": "د کاغذ سوځېدل"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check if a new substance formed.",
+                "ps": "د نوې مادې جوړېدل وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What can evaporate below boiling point?",
+                "ps": "تر جوش لاندې څه تبخیرېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No liquid at all",
+                    "ps": "هېڅ مایع نه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Surface water",
+                    "ps": "د سطحې اوبه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think about drying clothes.",
+                "ps": "د جامو وچېدو ته فکر وکړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where do bubbles form during boiling?",
+                "ps": "په جوش کې بلبلې چېرته جوړېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Throughout the liquid",
+                    "ps": "په ټول مایع کې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only above the liquid",
+                    "ps": "یوازې د مایع له پاسه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare the inside and surface.",
+                "ps": "دننه او سطحه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Why can extra air increase mass?",
+                "ps": "زیاته هوا ولې کتله زیاتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Empty space has extra mass.",
+                    "ps": "تش ځای زیاته کتله لري."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Air particles have mass.",
+                    "ps": "د هوا ذرې کتله لري."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Air is a material.",
+                "ps": "هوا ماده ده."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What changes in a fair dissolving test here?",
+                "ps": "په دې عادلانه حل ازموینه کې څه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Water temperature",
+                    "ps": "د اوبو تودوخه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Every variable",
+                    "ps": "ټول عاملونه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep stirring and sugar constant.",
+                "ps": "ګډول او بوره یو شان وساتئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What do reactants form in a chemical reaction?",
+                "ps": "لومړني مواد په تعامل کې څه جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only smaller unchanged pieces",
+                    "ps": "یوازې وړې هماغه ټوټې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Products",
+                    "ps": "نوي جوړ شوي مواد"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for a new substance.",
+                "ps": "نوې ماده وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Do bubbles alone always prove a reaction?",
+                "ps": "یوازې بلبلې تل تعامل ثابتوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, boiling can produce bubbles.",
+                    "ps": "نه، جوش هم بلبلې جوړوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, all bubbles are chemical changes.",
+                    "ps": "هو، ټولې بلبلې تعامل دي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Consider boiling pure water.",
+                "ps": "خالصو جوش اوبو ته فکر وکړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which physical change can reverse when cooled? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم فزیکي بدلون په سړېدو راګرځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can evaporate below boiling point? Write an explanation and draw or label one piece of evidence.",
+          "ps": "تر جوش لاندې څه تبخیرېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Where do bubbles form during boiling? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په جوش کې بلبلې چېرته جوړېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Why can extra air increase mass? Write an explanation and draw or label one piece of evidence.",
+          "ps": "زیاته هوا ولې کتله زیاتوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What changes in a fair dissolving test here? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په دې عادلانه حل ازموینه کې څه بدلېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What do reactants form in a chemical reaction? Write an explanation and draw or label one piece of evidence.",
+          "ps": "لومړني مواد په تعامل کې څه جوړوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Do bubbles alone always prove a reaction? Write an explanation and draw or label one piece of evidence.",
+          "ps": "یوازې بلبلې تل تعامل ثابتوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Material Changes and Evidence",
+          "ps": "د موادو بدلون او نښې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M35 38h90v55H35zm100 28h69m-13-8 13 8-13 8m21-28h99v55h-99\"/><circle cx=\"58\" cy=\"57\" r=\"4\"/><circle cx=\"68\" cy=\"59\" r=\"4\"/><circle cx=\"254\" cy=\"49\" r=\"4\"/><circle cx=\"291\" cy=\"76\" r=\"4\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 7,
+      "slug": "rocks-soils-and-fossils",
+      "state": "published",
+      "label": {
+        "en": "Rocks, Soils and Fossils",
+        "ps": "ډبرې، خاورې او فوسیلونه"
+      },
+      "description": {
+        "en": "Classify rocks and account for fossils.",
+        "ps": "ډبرې ډلبندي او فوسیلونه تشریح کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESp.01",
+          "label": {
+            "en": "Classify rocks and account for fossils.",
+            "ps": "ډبرې ډلبندي او فوسیلونه تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESp.02",
+          "label": {
+            "en": "Classify rocks and account for fossils.",
+            "ps": "ډبرې ډلبندي او فوسیلونه تشریح کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESp.03",
+          "label": {
+            "en": "Compare soils and effects on plants.",
+            "ps": "خاورې او پر بوټو اغېز پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESp.04",
+          "label": {
+            "en": "Compare soils and effects on plants.",
+            "ps": "خاورې او پر بوټو اغېز پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESc.01",
+          "label": {
+            "en": "Explain processes in the rock cycle.",
+            "ps": "د ډبرو په دوران کې عملونه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Igneous rock forms when molten rock cools. Sedimentary rock can form when transported particles settle and are pressed and cemented after burial. If an organism is buried, an imprint or mineral replacement can preserve a fossil. Heat and pressure change solid rock into metamorphic rock without melting it. Crystals, layers, fossils and banding offer clues; no single feature identifies every specimen. The cycle has many pathways, including erosion back to sediments and melting back to molten material.",
+            "ps": "اورنۍ ډبره د وېلې ډبرې په سړېدو جوړېږي. رسوبي ډبره د وړو ذرو په کښېناستو، ښخېدو، فشار او نښتلو جوړېږي. د ښخ شوي ژوي نښه یا د منرال بدیل فوسیل ساتلی شي. تودوخه او فشار کلکه ډبره بې له ویلې کېدو بدله شوې ډبره ګرځوي. بلور، طبقې او فوسیل نښې دي، خو یوه نښه تل بسنه نه کوي. تخریب ذرې جوړوي او ویلې کېدل مواد بېرته مایع کوي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Compare teacher-prepared sandy, clay-rich and compost-rich soil samples in cups with equal drainage holes. Pour equal volumes of water and time the first drainage. Sand grains are larger than clay particles; clay-rich soil often holds water longer. Organic matter can affect water retention and support plant growth, depending on the plant and drainage. Avoid dust, wear gloves if instructed and wash hands after the task. Build a branching key using observed grain size and texture.",
+            "ps": "د استاد شګلنه، خټینه او عضوي مواد لرونکې خاوره په برابر سوري لرونکو ګیلاسونو کې پرتله کړئ. برابرې اوبه واچوئ او د لومړي څاڅکي وخت واخلئ. د شګې دانې تر خټې غټې دي، خټینه خاوره زیات وخت اوبه ساتي. عضوي مواد د اوبو ساتنه او وده بدلوي؛ دا په بوټي او اوبو پورې اړه لري. له دوړو ځان وساتئ او لاسونه ووینځئ. د دانو او جوړښت له مخې د پېژندنې کیلي جوړه کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "rocks-soils-and-fossils-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Rocks, Soils and Fossils",
+            "ps": "ډبرې، خاورې او فوسیلونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which process forms igneous rock?",
+                "ps": "اورنۍ ډبره په څه جوړېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Molten material solidifies.",
+                    "ps": "وېلې ماده کلکېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sediments only become wet.",
+                    "ps": "رسوبونه یوازې لندېږي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of cooling magma.",
+                "ps": "د مګما سړېدو ته وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Why are many fossils in sedimentary rock?",
+                "ps": "ډېر فوسیلونه ولې په رسوبي ډبره کې وي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Melting preserves feathers exactly.",
+                    "ps": "ویلې کېدل بڼکې ساتي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Sediments can bury and preserve remains.",
+                    "ps": "رسوب پاتې شوني ښخولی او ساتلی شي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Consider burial.",
+                "ps": "ښخېدو ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What can change solid rock without melting it?",
+                "ps": "څه کلکه ډبره بې له ویلې کېدو بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Heat and pressure",
+                    "ps": "تودوخه او فشار"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Brief contact with air",
+                    "ps": "لږه شېبه هوا"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think of metamorphism.",
+                "ps": "د بڼې بدلون یاد کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "How does erosion affect rocks?",
+                "ps": "تخریب پر ډبرو څه اغېز لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Makes magma directly.",
+                    "ps": "نېغ مګما جوړوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Moves weathered particles.",
+                    "ps": "وړې ذرې لېږدوي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Follow sediment movement.",
+                "ps": "د ذرو لاره تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which soil has larger mineral particles?",
+                "ps": "کومه خاوره غټې دانې لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Sandy soil",
+                    "ps": "شګلنه خاوره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Clay-rich soil",
+                    "ps": "خټینه خاوره"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare sand and clay grains.",
+                "ps": "شګه او خټه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What should stay equal in a drainage comparison?",
+                "ps": "د اوبو په ازموینه کې څه برابر وساتو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Only the colour of labels",
+                    "ps": "یوازې د نښو رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Water volume and cup holes",
+                    "ps": "د اوبو مقدار او سوري"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Control the flow setup.",
+                "ps": "د اوبو لاره برابره کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Can soil composition influence plant growth?",
+                "ps": "د خاورې ترکیب د بوټو وده بدلوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Yes, through water and nutrients.",
+                    "ps": "هو، د اوبو او غذایي موادو له لارې."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Never, only the plant name matters.",
+                    "ps": "نه، یوازې نوم مهم دی."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the plant’s needs.",
+                "ps": "د بوټي اړتیاوې وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which process forms igneous rock? Write an explanation and draw or label one piece of evidence.",
+          "ps": "اورنۍ ډبره په څه جوړېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Why are many fossils in sedimentary rock? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ډېر فوسیلونه ولې په رسوبي ډبره کې وي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can change solid rock without melting it? Write an explanation and draw or label one piece of evidence.",
+          "ps": "څه کلکه ډبره بې له ویلې کېدو بدلوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How does erosion affect rocks? Write an explanation and draw or label one piece of evidence.",
+          "ps": "تخریب پر ډبرو څه اغېز لري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which soil has larger mineral particles? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه خاوره غټې دانې لري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What should stay equal in a drainage comparison? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د اوبو په ازموینه کې څه برابر وساتو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Can soil composition influence plant growth? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د خاورې ترکیب د بوټو وده بدلوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Rocks, Soils and Fossils",
+          "ps": "ډبرې، خاورې او فوسیلونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M25 40q60-15 120 0t120 0h70M25 60q60-15 120 0t120 0h70M25 80q60-15 120 0t120 0h70\"/><path d=\"M155 61q22-20 47 0-23 12-47 0z M202 61l14-8v15z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 8,
+      "slug": "solar-system-and-moon",
+      "state": "published",
+      "label": {
+        "en": "Solar System and Moon Phases",
+        "ps": "لمریز نظام او د سپوږمۍ پړاوونه"
+      },
+      "description": {
+        "en": "Model relative position and movement of Sun, planets and Moon.",
+        "ps": "د لمر، سیارو او سپوږمۍ ځای او حرکت وښیئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESs.01",
+          "label": {
+            "en": "Model relative position and movement of Sun, planets and Moon.",
+            "ps": "د لمر، سیارو او سپوږمۍ ځای او حرکت وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6ESs.02",
+          "label": {
+            "en": "Describe observed lunar phases through a month.",
+            "ps": "د میاشتې د سپوږمۍ لیدل شوي پړاوونه بیان کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "From the Sun outward, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Each planet orbits the Sun and spins. The Moon orbits Earth. Earth also carries the Moon around the Sun as they travel together. Sizes and distances are not to scale in our diagram. The Moon reflects sunlight. We see different portions of its illuminated half over a month. The ordinary phases are not caused by Earth's shadow.",
+            "ps": "له لمر څخه په ترتیب سیارې عطارد، زهره، ځمکه، مریخ، مشتري، زحل، اورانوس او نیپتون دي. هره سیاره پر خپل محور او د لمر چاپېره ګرځي. سپوږمۍ د ځمکې چاپېره ګرځي او له ځمکې سره د لمر چاپېره هم ځي. رسم دقیقې کچې نه ښيي. سپوږمۍ د لمر رڼا منعکسوي. د میاشتې په اوږدو کې د روښانه نیمې بېلابېلې برخې وینو. عادي پړاوونه د ځمکې له سیوري نه جوړېږي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Use a side lamp and a ball. Face different positions of the ball while the lamp stays fixed. Do not stare into the lamp or Sun. Sketch new, crescent, quarter, gibbous and full phases. Repeat the sequence in reverse fraction after full Moon. Keep a dated drawing diary across several weeks or use dated archived views during cloud. Write whether each change supports the model. A quarter Moon looks half lit in the sky; quarter refers to progress around its orbit.",
+            "ps": "څراغ یوه خوا او توپ وکاروئ. څراغ ثابت وساتئ او توپ په بېلو ځایونو کې وګورئ. څراغ یا لمر ته مه ځیر کېږئ. نوې، هلال، ربعه، زیاتې روښانه او بشپړه سپوږمۍ رسم کړئ. له بشپړې وروسته روښانه برخه ورو ورو کمېږي. څو اونۍ د نېټې رسمونه ثبت کړئ یا په ورېځو کې ثبت شوي انځورونه وګورئ. ربعه له ځمکې نیمه ښکاري، خو نوم د مدار د برخې دی."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "solar-system-and-moon-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Solar System and Moon Phases",
+            "ps": "لمریز نظام او د سپوږمۍ پړاوونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which planet is between Venus and Mars?",
+                "ps": "د زهرې او مریخ منځ کې کومه سیاره ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Earth",
+                    "ps": "ځمکه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Jupiter",
+                    "ps": "مشتري"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Recall the order from the Sun.",
+                "ps": "له لمره ترتیب یاد کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What does the Moon orbit?",
+                "ps": "سپوږمۍ د څه چاپېره ګرځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Mars",
+                    "ps": "مریخ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Earth",
+                    "ps": "ځمکه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Identify Earth's natural satellite.",
+                "ps": "د ځمکې طبیعي سپوږمکۍ وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What lights the Moon?",
+                "ps": "سپوږمۍ څه روښانوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Sun",
+                    "ps": "لمر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Its own burning surface",
+                    "ps": "خپله بلېدونکې سطحه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about reflection.",
+                "ps": "انعکاس ته فکر وکړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What changes across ordinary phases?",
+                "ps": "په عادي پړاوونو کې څه بدلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The Moon's actual size",
+                    "ps": "د سپوږمۍ اصلي کچه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The lit portion visible to us",
+                    "ps": "موږ ته ښکاره روښانه برخه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare viewpoint and shape.",
+                "ps": "لیدلوری او بڼه پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "How does the first quarter normally look?",
+                "ps": "لومړۍ ربعه څنګه ښکاري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Half the disc bright",
+                    "ps": "نیم مخ روښانه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "The full disc bright",
+                    "ps": "ټول مخ روښانه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Quarter refers to progress through the cycle.",
+                "ps": "ربعه د مدار پړاو ښيي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which view follows a waxing crescent as it grows?",
+                "ps": "له پراخېدونکي هلال وروسته څه راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Waning crescent",
+                    "ps": "کمېدونکی هلال"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "First quarter",
+                    "ps": "لومړۍ ربعه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Follow the increasing fraction.",
+                "ps": "زیاتېدونکې برخه تعقیب کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What can be a limitation of an orbit drawing?",
+                "ps": "د مدار په رسم کې یوه نیمګړتیا څه ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Distances are not to scale.",
+                    "ps": "واټنونه په اصلي کچه نه دي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "A drawing cannot show a single labelled object.",
+                    "ps": "رسم یو نوم لرونکی شی نه ښيي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check which relationships are simplified.",
+                "ps": "ساده شوي تړاوونه وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which planet is between Venus and Mars? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د زهرې او مریخ منځ کې کومه سیاره ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does the Moon orbit? Write an explanation and draw or label one piece of evidence.",
+          "ps": "سپوږمۍ د څه چاپېره ګرځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What lights the Moon? Write an explanation and draw or label one piece of evidence.",
+          "ps": "سپوږمۍ څه روښانوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What changes across ordinary phases? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په عادي پړاوونو کې څه بدلېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How does the first quarter normally look? Write an explanation and draw or label one piece of evidence.",
+          "ps": "لومړۍ ربعه څنګه ښکاري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which view follows a waxing crescent as it grows? Write an explanation and draw or label one piece of evidence.",
+          "ps": "له پراخېدونکي هلال وروسته څه راځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can be a limitation of an orbit drawing? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د مدار په رسم کې یوه نیمګړتیا څه ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Solar System and Moon Phases",
+          "ps": "لمریز نظام او د سپوږمۍ پړاوونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><circle cx=\"65\" cy=\"60\" r=\"27\" stroke=\"#bf8730\"/><circle cx=\"220\" cy=\"60\" r=\"16\"/><ellipse cx=\"220\" cy=\"60\" rx=\"71\" ry=\"43\"/><circle cx=\"275\" cy=\"32\" r=\"7\" fill=\"#83a6a7\"/><path d=\"M95 48h88m-88 12h88m-88 12h88\" stroke=\"#bf8730\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 9,
+      "slug": "health-and-body-defences",
+      "state": "published",
+      "label": {
+        "en": "Health and Body Defences",
+        "ps": "روغتیا او د بدن دفاع"
+      },
+      "description": {
+        "en": "Recognise infectious diseases and their causes.",
+        "ps": "ساري ناروغۍ او لاملونه وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bp.02",
+          "label": {
+            "en": "Recognise infectious diseases and their causes.",
+            "ps": "ساري ناروغۍ او لاملونه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bp.03",
+          "label": {
+            "en": "Explain everyday prevention and personal protection.",
+            "ps": "د ورځني مخنیوي او ځان ساتنې دلیل ووایئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bp.04",
+          "label": {
+            "en": "Describe the body’s physical and chemical defences.",
+            "ps": "د بدن فزیکي او کیمیاوي دفاع تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "The body has several lines of defence. Intact skin acts as a barrier. Sticky mucus traps some material we breathe in. Acid in the stomach helps destroy many swallowed germs. Some illnesses are infectious and can be caused by bacteria, viruses, fungi or parasites. Many other illnesses are not infectious. A classroom model of a shield can represent barriers, but cannot show the full immune response.",
+            "ps": "بدن څو دفاعي لارې لري. روغ پوستکی خنډ دی. لزج مخاط له ساه سره ځینې مواد نیسي. د معدې تېزاب د تېر شوو ډېرو جراثیمو په له منځه وړلو کې مرسته کوي. ځینې ناروغۍ ساري دي او باکتریاوې، ویروسونه، فنجي یا پرازیتونه یې لامل کېدای شي. ډېرې نورې ناروغۍ ساري نه دي. د ډال نمونه خنډونه ښيي خو ټوله دفاع نه ښيي."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Create a poster showing safe drinking water, handwashing before eating, and good food hygiene. Discuss why a screen or bed net can limit insect bites. When illness or injury occurs, tell an adult and follow local health guidance. Design a paper puzzle that matches each action with its protective purpose. Use drawings only and never handle unknown biological material.",
+            "ps": "د څښلو پاکو اوبو، تر خوړو مخکې د لاس مینځلو او د خوړو پاکوالي انځور جوړ کړئ. ووایئ جالۍ یا د خوب جال ولې د حشرې چیچل کموي. د ناروغۍ یا ټپ په وخت مشر ته ووایئ او روغتیایي لارښوونه تعقیب کړئ. په کاغذ هر کار له حفاظتي موخې سره وتړئ. یوازې رسمونه وکاروئ او نامعلوم ژوندي مواد مه لمس کوئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "health-and-body-defences-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Health and Body Defences",
+            "ps": "روغتیا او د بدن دفاع"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which defence covers most of the body?",
+                "ps": "کومه دفاع د بدن ډېره برخه پوښي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Skin",
+                    "ps": "پوستکی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Bone",
+                    "ps": "هډوکی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about the outer barrier.",
+                "ps": "بهرني خنډ ته وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What helps trap inhaled material?",
+                "ps": "د ساه له لارې راغلي مواد څه نیسي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Stomach muscles",
+                    "ps": "د معدې عضلې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Mucus",
+                    "ps": "مخاط"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look in the nose and airways.",
+                "ps": "پوزه او هوايي لارې وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What can help destroy swallowed germs?",
+                "ps": "تېر شوي جراثیم څه کمولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Stomach acid",
+                    "ps": "د معدې تېزاب"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Hair colour",
+                    "ps": "د وېښتانو رنګ"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Consider the stomach.",
+                "ps": "معدې ته پام وکړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Are all illnesses infectious?",
+                "ps": "ایا ټولې ناروغۍ ساري دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Yes, every illness spreads.",
+                    "ps": "هو، هره ناروغي خپرېږي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "No, many have other causes.",
+                    "ps": "نه، ډېرې نور لاملونه لري."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Recall injury and conditions with other causes.",
+                "ps": "ټپ او نور لاملونه یاد کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "When does handwashing protect food hygiene?",
+                "ps": "د لاس مینځل کله د خوړو پاکوالی ساتي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Before eating or handling food",
+                    "ps": "د خوړو له خوړلو یا لمس مخکې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only after leaving the kitchen",
+                    "ps": "یوازې له پخلنځي وتلو وروسته"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think when food is touched.",
+                "ps": "د خوړو د لمس وخت وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How does a screen help around a bed?",
+                "ps": "جالۍ د کټ شاوخوا څنګه مرسته کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Repairs skin by magic.",
+                    "ps": "پوستکی په جادو جوړوي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Blocks many biting insects.",
+                    "ps": "ډېر چیچونکي حشرات بندوي."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Think of a physical barrier.",
+                "ps": "فزیکي خنډ وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What does the shield model represent best?",
+                "ps": "د ډال نمونه څه ښه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "A barrier",
+                    "ps": "خنډ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "All immune reactions exactly",
+                    "ps": "ټول دفاعي غبرګونونه په دقت"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "A model simplifies.",
+                "ps": "نمونه شیان ساده کوي."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which defence covers most of the body? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کومه دفاع د بدن ډېره برخه پوښي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What helps trap inhaled material? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ساه له لارې راغلي مواد څه نیسي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can help destroy swallowed germs? Write an explanation and draw or label one piece of evidence.",
+          "ps": "تېر شوي جراثیم څه کمولای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Are all illnesses infectious? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ایا ټولې ناروغۍ ساري دي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "When does handwashing protect food hygiene? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د لاس مینځل کله د خوړو پاکوالی ساتي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How does a screen help around a bed? Write an explanation and draw or label one piece of evidence.",
+          "ps": "جالۍ د کټ شاوخوا څنګه مرسته کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What does the shield model represent best? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ډال نمونه څه ښه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Health and Body Defences",
+          "ps": "روغتیا او د بدن دفاع"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M178 16l70 22v30q-17 30-70 43-53-13-70-43V38zm0 25v40m-20-20h40\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 10,
+      "slug": "puberty-and-human-development",
+      "state": "published",
+      "label": {
+        "en": "Puberty and Human Development",
+        "ps": "بلوغ او انساني وده"
+      },
+      "description": {
+        "en": "Name the main parts of human reproductive anatomy.",
+        "ps": "د مثل تولید د سیستم اصلي برخې ونوموئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bs.03",
+          "label": {
+            "en": "Name the main parts of human reproductive anatomy.",
+            "ps": "د مثل تولید د سیستم اصلي برخې ونوموئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6Bp.01",
+          "label": {
+            "en": "Describe physical changes during puberty.",
+            "ps": "د بلوغ فزیکي بدلونونه تشریح کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Puberty is the period when a child's body gradually develops towards adult maturity. Timing and pace differ from person to person. Common changes include growing taller, body hair, oilier skin and stronger body odour. Some people develop breasts and begin menstruation. Some experience a deeper voice, more facial hair and begin producing sperm. Respect privacy. Never infer maturity from height or compare classmates’ bodies.",
+            "ps": "بلوغ هغه وخت دی چې د ماشوم بدن ورو ورو د لویوالي خوا ته وده کوي. وخت او تېزوالی د هر چا بېل وي. قد، د بدن وېښتان، غوړه پوستکي او د بدن بوی بدلېدای شي. ځینې کسان سینه وده کوي او میاشتنۍ دوره پیلېږي. د ځینو غږ ډبلېږي، د مخ وېښتان او سپرم جوړېدل پیلېږي. د نورو شخصي حریم وساتئ. له قد څخه بلوغ مه اټکلوئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Use a teacher-approved anatomy diagram to locate ovaries, fallopian tubes, uterus, cervix and vagina, and testes, scrotum, sperm ducts, penis and urethra. Ovaries hold and release egg cells. Testes make sperm cells. The uterus is where a pregnancy can develop. Menstruation is the release of some uterine lining when a pregnancy has not begun during that cycle. Use fictional case cards and never collect personal information. Ask a trusted adult or a health professional about individual concerns.",
+            "ps": "د استاد له منظور شوي شکل څخه تخمدانونه، د هګۍ نلونه، رحم، د رحم خوله او مهبل پیدا کړئ؛ بیضې، د بیضو کڅوړه، د سپرم نلونه، تناسلي غړی او د ادرار نل هم وپېژنئ. تخمدان هګۍ خوشې کوي. بیضې سپرم جوړوي. امیندوارۍ په رحم کې وده کولی شي. میاشتنۍ دوره کې که امیندوارۍ نه وي پیل شوې د رحم د پوښ ځینې مواد وځي. خیالي کارډونه وکاروئ او شخصي معلومات مه راټولوئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "puberty-and-human-development-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Puberty and Human Development",
+            "ps": "بلوغ او انساني وده"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Does puberty begin at exactly the same age for everyone?",
+                "ps": "بلوغ د ټولو په یوه عمر پیلېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "No, timing varies.",
+                    "ps": "نه، وخت توپیر لري."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Yes, everyone starts together.",
+                    "ps": "هو، ټول یو ځای پیلېږي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Think about normal variation.",
+                "ps": "عادي توپیر یاد کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which organ can release egg cells?",
+                "ps": "کوم غړی هګۍ خوشې کولای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Stomach",
+                    "ps": "معده"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ovary",
+                    "ps": "تخمدان"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Locate it on the anatomy diagram.",
+                "ps": "پر شکل یې وګورئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Where are sperm cells made?",
+                "ps": "سپرم چېرته جوړېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Testes",
+                    "ps": "بیضې"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Lungs",
+                    "ps": "سږي"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the teacher-approved labels.",
+                "ps": "د استاد منظور شوي نومونه وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Where can a pregnancy develop?",
+                "ps": "امیندوارۍ چېرته وده کوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Cervix alone",
+                    "ps": "یوازې د رحم خوله"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Uterus",
+                    "ps": "رحم"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Locate the organ with a changing lining.",
+                "ps": "هغه غړی ومومئ چې پوښ یې بدلېږي."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "What can happen to the skin during puberty?",
+                "ps": "په بلوغ کې پوستکی څنګه بدلېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "It can become oilier.",
+                    "ps": "غوړوالی یې زیاتېدای شي."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "It becomes permanently waterproof.",
+                    "ps": "تل اوبه نه پرېږدي."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Recall normal physical changes.",
+                "ps": "عادي بدلونونه یاد کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is shed during menstruation?",
+                "ps": "په میاشتنۍ دوره کې څه وځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "The whole uterus",
+                    "ps": "ټول رحم"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Some of the uterine lining",
+                    "ps": "د رحم د پوښ ځینې مواد"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "A lining is not the whole organ.",
+                "ps": "پوښ ټول غړی نه دی."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "How should someone discuss a private concern?",
+                "ps": "شخصي اندېښنه څنګه شریکه کړي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Talk to a trusted adult or health professional.",
+                    "ps": "له باور وړ مشر یا روغتیایي کارکوونکي سره خبرې وکړئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Post classmates' personal details.",
+                    "ps": "د ټولګیوالو معلومات خپاره کړئ."
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Respect privacy and seek support.",
+                "ps": "شخصي حریم وساتئ او مرسته وغواړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Does puberty begin at exactly the same age for everyone? Write an explanation and draw or label one piece of evidence.",
+          "ps": "بلوغ د ټولو په یوه عمر پیلېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which organ can release egg cells? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم غړی هګۍ خوشې کولای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Where are sperm cells made? Write an explanation and draw or label one piece of evidence.",
+          "ps": "سپرم چېرته جوړېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Where can a pregnancy develop? Write an explanation and draw or label one piece of evidence.",
+          "ps": "امیندوارۍ چېرته وده کوي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What can happen to the skin during puberty? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په بلوغ کې پوستکی څنګه بدلېدای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is shed during menstruation? Write an explanation and draw or label one piece of evidence.",
+          "ps": "په میاشتنۍ دوره کې څه وځي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "How should someone discuss a private concern? Write an explanation and draw or label one piece of evidence.",
+          "ps": "شخصي اندېښنه څنګه شریکه کړي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Puberty and Human Development",
+          "ps": "بلوغ او انساني وده"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M45 95h272m-260 0V75h48v20m31 0V55h48v40m31 0V31h48v64\"/><path d=\"M54 36h119m-10-8 10 8-10 8\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 11,
+      "slug": "planning-and-measuring",
+      "state": "published",
+      "label": {
+        "en": "Planning and Measuring",
+        "ps": "پلان او اندازه کول"
+      },
+      "description": {
+        "en": "Use and evaluate diagrams as models.",
+        "ps": "شکلونه د نمونو په توګه وکاروئ او وارزوئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSm.01",
+          "label": {
+            "en": "Use and evaluate diagrams as models.",
+            "ps": "شکلونه د نمونو په توګه وکاروئ او وارزوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSm.02",
+          "label": {
+            "en": "Use and evaluate diagrams as models.",
+            "ps": "شکلونه د نمونو په توګه وکاروئ او وارزوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSp.01",
+          "label": {
+            "en": "Choose an enquiry, predict, control variables and plan safe work.",
+            "ps": "څېړنه وټاکئ، اټکل او خوندي پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSp.02",
+          "label": {
+            "en": "Choose an enquiry, predict, control variables and plan safe work.",
+            "ps": "څېړنه وټاکئ، اټکل او خوندي پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSp.03",
+          "label": {
+            "en": "Choose an enquiry, predict, control variables and plan safe work.",
+            "ps": "څېړنه وټاکئ، اټکل او خوندي پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSp.04",
+          "label": {
+            "en": "Choose an enquiry, predict, control variables and plan safe work.",
+            "ps": "څېړنه وټاکئ، اټکل او خوندي پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSp.05",
+          "label": {
+            "en": "Choose an enquiry, predict, control variables and plan safe work.",
+            "ps": "څېړنه وټاکئ، اټکل او خوندي پلان جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.01",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.02",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.03",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.04",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.05",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.06",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.07",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSc.08",
+          "label": {
+            "en": "Classify, use equipment safely, repeat and record appropriate measurements, and check secondary sources.",
+            "ps": "ډلبندي، خوندي اندازه او تکرار وکړئ او سرچینې وګورئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "Different questions need different enquiries. To classify kitchen objects, use a key of observable features. To find how a shadow changes, observe it over time. To look for links between shoe size and height, seek a pattern; a link cannot alone prove cause. To explain past discoveries, research reliable secondary sources. To ask whether ramp height changes rolling distance, run a fair test. Treat a labelled side-view sketch as a model and state what it leaves out.",
+            "ps": "بېلې پوښتنې بېلې څېړنې غواړي. د کور د شیانو لپاره د ښکاره ځانګړنو کیلي وکاروئ. د سیوري بدلون د وخت په تېرېدو وګورئ. د بوټ د اندازې او قد تړاو څېړل نمونه موندل دي، خو تړاو پخپله لامل نه ثابتوي. د زړو موندنو لپاره باوري سرچینې وګورئ. د تختې لوړوالی او واټن په عادله ازموینه وڅېړئ. د څنګ رسم یوه نمونه ده؛ نیمګړتیا یې ووایئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "Predict the rolling distance from two low ramp heights. Height is changed, distance is measured, and car, surface and starting method are kept the same. Place a stop at the end of a clear track. Mark the same point of the toy car before measuring with a ruler at ground level. Record in centimetres and repeat each height with several runs. Separate observations of measured distances from interpretations. Compare textbook and museum explanations if researching wheel design.",
+            "ps": "له دوو ټیټو تختو د موټر واټن اټکل کړئ. لوړوالی بدلېږي، واټن اندازه کېږي، موټر، سطحه او د پیل طریقه ثابته وي. تشه لاره او په پای کې بند ځای وکاروئ. د موټر هماغه ټکی وټاکئ او په ځمکه کرښه له سانتي متره اندازه کړئ. هر لوړوالی څو ځله تکرار کړئ. اندازې له تشریح بېلې ولیکئ. د څرخ په څېړنه کې درسي کتاب او موزیم پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "planning-and-measuring-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Planning and Measuring",
+            "ps": "پلان او اندازه کول"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which enquiry tests whether ramp height affects distance?",
+                "ps": "د تختې لوړوالی او واټن په کومه څېړنه وګورو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Fair test",
+                    "ps": "عادله ازموینه"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Unrelated book review",
+                    "ps": "بې تړاوه کتاب کتنه"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Change just one variable.",
+                "ps": "یوه اندازه بدله کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Which enquiry follows a shadow through the day?",
+                "ps": "د ورځې سیوری په څه څارو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One instant guess",
+                    "ps": "یوه شېبه اټکل"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Observation over time",
+                    "ps": "د وخت کتنه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Collect repeated observations.",
+                "ps": "تکراري کتنې وکړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "What is the dependent variable of the ramp investigation?",
+                "ps": "د تختې په ازموینه کې کومه پایله اندازه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Rolling distance",
+                    "ps": "د تګ واټن"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Ramp height",
+                    "ps": "د تختې لوړوالی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Find what is measured.",
+                "ps": "اندازه کېدونکی شی وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "What should stay the same?",
+                "ps": "څه باید هماغه پاتې شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ramp height",
+                    "ps": "د تختې لوړوالی"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Toy car and surface",
+                    "ps": "لوبیز موټر او سطحه"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Keep controls fixed.",
+                "ps": "ثابت عاملونه هماغسې وساتئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Choose an instrument for short distances.",
+                "ps": "لنډ واټن ته اله وټاکئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Ruler",
+                    "ps": "خط کش"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Thermometer",
+                    "ps": "ترمامیتر"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Match tool to quantity.",
+                "ps": "اله له اندازې سره وتړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Why repeat measurements?",
+                "ps": "ولې اندازه تکرار کړو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "To guarantee every value matches",
+                    "ps": "ټولې پایلې خامخا برابرول"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "To check whether results are reliable",
+                    "ps": "د پایلو باور کتل"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Look for variation.",
+                "ps": "توپیر وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What should a strong secondary source include?",
+                "ps": "باوري سرچینه څه ولري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Identifiable author and evidence",
+                    "ps": "پېژندل کېدونکی لیکوال او ثبوت"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Anonymous unsupported claim",
+                    "ps": "بې نومه بې ثبوته ادعا"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check origin and support.",
+                "ps": "اصل او ثبوت وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which enquiry tests whether ramp height affects distance? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د تختې لوړوالی او واټن په کومه څېړنه وګورو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which enquiry follows a shadow through the day? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د ورځې سیوری په څه څارو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is the dependent variable of the ramp investigation? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د تختې په ازموینه کې کومه پایله اندازه کېږي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What should stay the same? Write an explanation and draw or label one piece of evidence.",
+          "ps": "څه باید هماغه پاتې شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Choose an instrument for short distances. Write an explanation and draw or label one piece of evidence.",
+          "ps": "لنډ واټن ته اله وټاکئ. دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Why repeat measurements? Write an explanation and draw or label one piece of evidence.",
+          "ps": "ولې اندازه تکرار کړو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What should a strong secondary source include? Write an explanation and draw or label one piece of evidence.",
+          "ps": "باوري سرچینه څه ولري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Planning and Measuring",
+          "ps": "پلان او اندازه کول"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M25 60h310m-290-18v18m40-10v10m40-18v18m40-10v10m40-18v18m40-10v10m40-18v18m40-10v10\"/><path d=\"M29 75h304v17H29z\"/></g></svg>"
+      }
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "position": 12,
+      "slug": "data-and-science-in-context",
+      "state": "published",
+      "label": {
+        "en": "Data and Science in Context",
+        "ps": "معلومات او په ټولنه کې ساینس"
+      },
+      "description": {
+        "en": "Compare predictions, interpret patterns and improve enquiries.",
+        "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSa.01",
+          "label": {
+            "en": "Compare predictions, interpret patterns and improve enquiries.",
+            "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSa.02",
+          "label": {
+            "en": "Compare predictions, interpret patterns and improve enquiries.",
+            "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSa.03",
+          "label": {
+            "en": "Compare predictions, interpret patterns and improve enquiries.",
+            "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSa.04",
+          "label": {
+            "en": "Compare predictions, interpret patterns and improve enquiries.",
+            "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6TWSa.05",
+          "label": {
+            "en": "Compare predictions, interpret patterns and improve enquiries.",
+            "ps": "اټکلونه پرتله، نمونې تشریح او څېړنې ښې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6SIC.01",
+          "label": {
+            "en": "Connect evidence and scientific work to local choices and environmental effects.",
+            "ps": "ثبوت او علم له سیمه ییزو پرېکړو او چاپېریال سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6SIC.02",
+          "label": {
+            "en": "Connect evidence and scientific work to local choices and environmental effects.",
+            "ps": "ثبوت او علم له سیمه ییزو پرېکړو او چاپېریال سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6SIC.03",
+          "label": {
+            "en": "Connect evidence and scientific work to local choices and environmental effects.",
+            "ps": "ثبوت او علم له سیمه ییزو پرېکړو او چاپېریال سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6SIC.04",
+          "label": {
+            "en": "Connect evidence and scientific work to local choices and environmental effects.",
+            "ps": "ثبوت او علم له سیمه ییزو پرېکړو او چاپېریال سره وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0097 Stage 6 · 6SIC.05",
+          "label": {
+            "en": "Connect evidence and scientific work to local choices and environmental effects.",
+            "ps": "ثبوت او علم له سیمه ییزو پرېکړو او چاپېریال سره وتړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "core-evidence",
+          "label": {
+            "en": "Model and explain",
+            "ps": "نمونه او تشریح"
+          },
+          "body": {
+            "en": "A group predicted a taller ramp would carry a toy car farther. For the low ramp they recorded twenty, twenty-one and nineteen centimetres; the high ramp gave thirty, thirty-one and twelve. Twelve is far from the other high ramp results. Keep and label it, check whether the car met an obstacle and repeat. The overall pattern mostly supports the prediction. A larger real force downhill can explain why the toy accelerates faster. Use a table for raw repeats, bars for categories, dots for repeated values, a line for change over time and a scatter graph for paired numerical variables.",
+            "ps": "ډلې اټکل وکړ چې له لوړې تختې موټر لرې ځي. ټیټه تخته شل، یوویشت او نولس سانتي متره وه. لوړه تخته دېرش، یو دېرش او دولس وه. دولس له نورو بېل دی. په ثبت کې یې پرېږدئ، د خنډ کتنه او اندازه بیا واخلئ. عمومي بڼه اټکل تر ډېره تائیدوي؛ پر ځوړه زیاته قوه موټر ګړندی کوي. خامې اندازې په جدول، ډلې په ستنو، تکرار په ټکو، وخت په کرښه او جوړې شمېرې په خپرو ټکو وښیئ."
+          }
+        },
+        {
+          "id": "investigate",
+          "label": {
+            "en": "Investigate and check",
+            "ps": "څېړنه او کتنه"
+          },
+          "body": {
+            "en": "A local water technician checks samples and equipment. An engineer may propose a pump. A pump can improve access but needs energy and maintenance. Use published measurements and interviews with responsible staff rather than guessing, and do not handle unsafe water. Compare ordinary use and effects during shortages. New measurements can change a conclusion. Explain an improvement such as more observations in different weeks and how it strengthens the evidence.",
+            "ps": "سیمه ییز تخنیکر د اوبو نمونې او وسایل ګوري. انجنیر پمپ وړاندیزولی شي. پمپ لاسرسی ښه کوي خو انرژي او ساتنه غواړي. خپرې اندازې او د مسؤل کارکوونکو خبرې وکاروئ او ناامنو اوبو ته لاس مه وروړئ. عادي وخت له کمښت سره پرتله کړئ. نوي معلومات پایله بدلولای شي. په بېلو اونیو کې زیاتې کتنې او د ثبوت ښه والی تشریح کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "data-and-science-in-context-rounds",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Data and Science in Context",
+            "ps": "معلومات او په ټولنه کې ساینس"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which value stands out in the high-ramp trials?",
+                "ps": "د لوړې تختې کومه اندازه بېله ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Twelve centimetres",
+                    "ps": "دولس سانتي متره"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Thirty-one centimetres",
+                    "ps": "یو دېرش سانتي متره"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare with the other high-ramp values.",
+                "ps": "له نورو لوړو پایلو سره پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What is best after discovering an unexpected value?",
+                "ps": "نااشنا اندازه وموندل شي، څه ښه دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Delete it silently.",
+                    "ps": "په پټه یې پاک کړئ."
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Keep it, investigate and repeat.",
+                    "ps": "ثبت یې وساتئ، وګورئ او تکرار کړئ."
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Science needs traceable records.",
+                "ps": "علم د کتلو وړ ثبت غواړي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which plot shows readings against successive times?",
+                "ps": "د وخت پرله پسې اندازه په څه ښیو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Line graph",
+                    "ps": "خطي ګراف"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Unlabelled categories",
+                    "ps": "بې نومه ډلې"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look for continuity in time.",
+                "ps": "د وخت تسلسل وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Which plot can show height and shoe length as paired quantities?",
+                "ps": "قد او د بوټ اوږدوالی په جوړو څه ښيي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "One total only",
+                    "ps": "یوازې یو ټولیز شمېر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Scatter graph",
+                    "ps": "د خپرو ټکو ګراف"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Plot both measures for each pair.",
+                "ps": "هره جوړه دواړه اندازې لري."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which worker may check local water quality?",
+                "ps": "کوم کارکوونکی د اوبو کیفیت ګوري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Water technician",
+                    "ps": "د اوبو تخنیکر"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Someone guessing without a test",
+                    "ps": "بې ازموینې اټکل کوونکی"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Choose evidence-based work.",
+                "ps": "له ثبوته کار وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "What is an engineering trade-off for a pump?",
+                "ps": "پمپ کې کومه ګټه او لګښت پرتله شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Colour alone",
+                    "ps": "یوازې رنګ"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Access and energy use",
+                    "ps": "لاسرسی او د انرژۍ مصرف"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Consider effects on daily use.",
+                "ps": "ورځنی اغېز وګورئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "When may a scientific conclusion change?",
+                "ps": "علمي پایله کله بدلېدای شي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "When better evidence appears",
+                    "ps": "کله چې ښه ثبوت راشي"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Only when the author changes name",
+                    "ps": "یوازې د لیکوال په نوم بدلولو"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Compare new and old measurements.",
+                "ps": "نوې او زاړې اندازې پرتله کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "homework": [
+        {
+          "en": "Which value stands out in the high-ramp trials? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د لوړې تختې کومه اندازه بېله ده؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is best after discovering an unexpected value? Write an explanation and draw or label one piece of evidence.",
+          "ps": "نااشنا اندازه وموندل شي، څه ښه دي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which plot shows readings against successive times? Write an explanation and draw or label one piece of evidence.",
+          "ps": "د وخت پرله پسې اندازه په څه ښیو؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which plot can show height and shoe length as paired quantities? Write an explanation and draw or label one piece of evidence.",
+          "ps": "قد او د بوټ اوږدوالی په جوړو څه ښيي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "Which worker may check local water quality? Write an explanation and draw or label one piece of evidence.",
+          "ps": "کوم کارکوونکی د اوبو کیفیت ګوري؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "What is an engineering trade-off for a pump? Write an explanation and draw or label one piece of evidence.",
+          "ps": "پمپ کې کومه ګټه او لګښت پرتله شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        },
+        {
+          "en": "When may a scientific conclusion change? Write an explanation and draw or label one piece of evidence.",
+          "ps": "علمي پایله کله بدلېدای شي؟ دلیل ولیکئ او د یوه ثبوت رسم یا نوم ورکړئ."
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Data and Science in Context",
+          "ps": "معلومات او په ټولنه کې ساینس"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 120\"><rect width=\"360\" height=\"120\" rx=\"12\" fill=\"#edf5f2\"/><g fill=\"none\" stroke=\"#296e63\" stroke-width=\"4\"><path d=\"M50 21v75h262m-233-13 61-16 58-19 65-18\" /><circle cx=\"141\" cy=\"36\" r=\"6\" fill=\"#ae7040\"/></g></svg>"
+      }
+    }
+  ]
+}

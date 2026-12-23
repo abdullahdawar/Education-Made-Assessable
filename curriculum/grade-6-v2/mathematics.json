@@ -1,0 +1,3062 @@
+{
+  "units": [
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 1,
+      "slug": "sequence-rules-and-signed-values",
+      "state": "published",
+      "label": {
+        "en": "Sequence Rules and Signed Values",
+        "ps": "د لړۍ قاعدې او مثبت منفي شمېرې"
+      },
+      "description": {
+        "en": "Extend constant steps using signed numbers, decimals and fractions.",
+        "ps": "مثبت، منفي، اعشاري او کسري ګامونه وغځوئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nc.01",
+          "label": {
+            "en": "Extend constant steps using signed numbers, decimals and fractions.",
+            "ps": "مثبت، منفي، اعشاري او کسري ګامونه وغځوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nc.02",
+          "label": {
+            "en": "Model varying quantities with letters.",
+            "ps": "بدلېدونکي مقدارونه په تورو وښیئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nc.03",
+          "label": {
+            "en": "Use a position-to-term rule.",
+            "ps": "د ځای له قاعدې غړی پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nc.04",
+          "label": {
+            "en": "Generate terms using square numbers.",
+            "ps": "د مربع عددونو لړۍ جوړه کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.01",
+          "label": {
+            "en": "Estimate and calculate with signed integers.",
+            "ps": "د مثبتو او منفي عددونو حساب اټکل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "negative-steps",
+          "label": {
+            "en": "Across zero",
+            "ps": "له صفره هاخوا"
+          },
+          "body": {
+            "en": "Begin at one half and subtract three quarters. Rename one half as two quarters. The next term is negative one quarter; then negative one. A number line makes the common step visible. Try a step of negative four tenths from two tenths. For a debt example, negative eight plus eleven is positive three. Estimate the sign before computing. A negative result need not mean a mistake.",
+            "ps": "له نیم نه درې څلورمې کمې کړئ. نیم دوه څلورمې دي، نو بل عدد منفي یوه څلورمه او بیا منفي یو دی. په کرښه برابر ګامونه ښکاري. له دوو لسمو څلور لسمې کمې کړئ. منفي اته جمع یوولس مثبت درې دي. له حساب مخکې نښه اټکل کړئ."
+          }
+        },
+        {
+          "id": "position-rule",
+          "label": {
+            "en": "Predict a distant term",
+            "ps": "لرې غړی پیدا کړئ"
+          },
+          "body": {
+            "en": "The sequence seven, eleven, fifteen adds four each time. It is four times position plus three. For position twenty the result is eighty-three. Always test position one, because counting the gaps as positions makes the first term wrong. In a bus model, a plus b represents the total riders in two groups and a minus b the difference when a is larger. In a square pattern position six has thirty-six tiles. Sketch positions three and four and predict position seven.",
+            "ps": "اووه، یوولس، پنځلس هر ځل څلور زیاتوي. قاعده د ځای څلور چنده جمع درې ده. شلم غړی درې اتیا دی. لومړی ځای وازمویئ. په بس کې الف جمع ب د دوو ډلو ټوله شمېره ده، او الف منفي ب توپیر دی. شپږم مربع شپږ دېرش خانې لري. درېیم او څلورم رسم او اووم اټکل کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "sequence-rules-and-signed-values-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Sequence Rules and Signed Values",
+            "ps": "د لړۍ قاعدې او مثبت منفي شمېرې"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Continue 0.4, 0.1, −0.2.",
+                "ps": "۰٫۴، ۰٫۱، منفي ۰٫۲ ته دوام ورکړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "−0.5",
+                    "ps": "−0.5"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "0.5",
+                    "ps": "0.5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "−0.1",
+                    "ps": "−0.1"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Subtract three tenths each time.",
+                "ps": "هر ځل درې لسمې کمې کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "What follows 1/2, 0, −1/2?",
+                "ps": "له نیم، صفر او منفي نیم وروسته څه راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "1",
+                    "ps": "1"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "−1/4",
+                    "ps": "−1/4"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "−1",
+                    "ps": "−1"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Use one equal half step left.",
+                "ps": "نیم چپ ګام واخلئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Evaluate −7 + 12 − 9.",
+                "ps": "منفي اووه جمع دولس، بیا نهه کم کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "−4",
+                    "ps": "−4"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "14",
+                    "ps": "14"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "First reach positive five.",
+                "ps": "لومړی مثبت پنځه ته ورسېږئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find term twelve of 3n + 2.",
+                "ps": "د 3n + 2 دولسم غړی پیدا کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "38",
+                    "ps": "38"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "36",
+                    "ps": "36"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "41",
+                    "ps": "41"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Replace n with twelve.",
+                "ps": "د n پر ځای دولس ولیکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Find position one of 6n − 1.",
+                "ps": "د 6n − 1 لومړی غړی پیدا کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "0",
+                    "ps": "0"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "5",
+                    "ps": "5"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Start n at one.",
+                "ps": "n له یوه پیل کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "How many tiles in square position eight?",
+                "ps": "په اتم مربع کې څو خانې دي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "56",
+                    "ps": "56"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "64",
+                    "ps": "64"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "16",
+                    "ps": "16"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Multiply eight rows by eight columns.",
+                "ps": "اته کرښې په اتو ستنو ضرب کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "If a=15 and b=9, find a−b.",
+                "ps": "که الف پنځلس او ب نهه وي فرق پیدا کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "24",
+                    "ps": "24"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "−6",
+                    "ps": "−6"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Subtract the second group from the first.",
+                "ps": "دویمه ډله له لومړۍ کمه کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Sequence Rules and Signed Values",
+          "ps": "د لړۍ قاعدې او مثبت منفي شمېرې"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M30 72h300m-240-12v24m60-24v24m60-24v24m60-24v24\" stroke=\"#31635e\" stroke-width=\"4\"/><path d=\"m203 40-51 0 10-8m-10 8 10 8\" stroke=\"#985a28\" stroke-width=\"4\" fill=\"none\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "List six terms starting at 1.2 with a step of −0.4.",
+          "ps": "له ۱٫۲ نه د منفي ۰٫۴ په ګام شپږ غړي ولیکئ."
+        },
+        {
+          "en": "Use drawings to model term five of square arrays.",
+          "ps": "د پنځم مربع غړي شکل رسم کړئ."
+        },
+        {
+          "en": "Find term 23 of 5n−2.",
+          "ps": "د 5n−2 درې ویشتم غړی ومومئ."
+        },
+        {
+          "en": "Compare −16+9 and −9+16 on a line.",
+          "ps": "منفي ۱۶ جمع ۹ او منفي ۹ جمع ۱۶ پر کرښه پرتله کړئ."
+        },
+        {
+          "en": "Write a rule for seven, twelve and seventeen.",
+          "ps": "د اووه، دولس او اوولس قاعده ولیکئ."
+        },
+        {
+          "en": "Use two letters to model difference in team scores.",
+          "ps": "د لوبډلو د نمرو فرق په دوو تورو وښیئ."
+        },
+        {
+          "en": "Explain why the third step follows the fourth term.",
+          "ps": "ووایئ چې درېیم ګام څلورم غړي ته ولې رسېږي."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 2,
+      "slug": "operations-factors-and-cubes",
+      "state": "published",
+      "label": {
+        "en": "Operations, Factors and Cubes",
+        "ps": "عملونه، عاملونه او مکعب عددونه"
+      },
+      "description": {
+        "en": "Use arithmetic laws to simplify calculations.",
+        "ps": "د حساب قوانین د اسانتیا لپاره وکاروئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.02",
+          "label": {
+            "en": "Use arithmetic laws to simplify calculations.",
+            "ps": "د حساب قوانین د اسانتیا لپاره وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.03",
+          "label": {
+            "en": "Explain how brackets change order.",
+            "ps": "قوسونه ترتیب څنګه بدلوي؟"
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.04",
+          "label": {
+            "en": "Estimate and multiply up to ten thousand by up to two digits.",
+            "ps": "ضرب اټکل او بیا حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.05",
+          "label": {
+            "en": "Estimate and divide up to one thousand by up to two digits.",
+            "ps": "وېش اټکل او بیا حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.06",
+          "label": {
+            "en": "Find shared factors and multiples.",
+            "ps": "ګډ عاملونه او مضربونه ومومئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.07",
+          "label": {
+            "en": "Apply divisibility tests for three, six and nine.",
+            "ps": "پر درې، شپږ او نهه وېش وازمویئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ni.08",
+          "label": {
+            "en": "Recognise cubes through one hundred twenty-five.",
+            "ps": "تر یو سل پنځه ویشتو مکعبونه وپېژنئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "group-and-estimate",
+          "label": {
+            "en": "Choose a calculation strategy",
+            "ps": "د حساب لاره غوره کړئ"
+          },
+          "body": {
+            "en": "Estimate 3980 times nineteen with 4000 times twenty. Then compute 3980 times twenty minus 3980, which is 75620. To divide 672 by twenty-one, estimate about thirty and test twenty-one times thirty-two. Multiplication ordinarily precedes addition; brackets move addition first. Compare six plus two times four with the same expression when the addition is bracketed. Arithmetic laws justify rewriting, even when mental shortcuts look unfamiliar.",
+            "ps": "درې زره نهه سوه اتیا په نولس د څلور زره په شل اټکل کړئ. بیا د شلو له ضربه یو وار کم کړئ. حاصل پنځه اویا زره شپږ سوه شل دی. شپږ سوه دوه اویا پر یو ویشت نږدې دېرش دی، دوه دېرش په ضرب وازمویئ. قوس د جمع ځای بدلوي. بې قوسه لومړی ضرب وکړئ."
+          }
+        },
+        {
+          "id": "factor-reasoning",
+          "label": {
+            "en": "Shared factors and cubes",
+            "ps": "ګډ عاملونه او مکعبونه"
+          },
+          "body": {
+            "en": "Twelve and eighteen share the factors one, two, three and six, and their least positive common multiple is thirty-six. A digit sum of eighteen means divisibility by three and nine. Divisibility by six requires evenness and divisibility by three. The cube of four is sixty-four because four layers each contain a square of sixteen. Check whether twenty-seven and eighty-one are cubes using nearby known cubes.",
+            "ps": "دولس او اتلس ګډ عاملونه یو، دوه، درې او شپږ دي. تر ټولو کوچنی مثبت ګډ مضرب شپږ دېرش دی. د رقمونو جمع اتلس د درې او نهه وېش ښيي. پر شپږ وېش لپاره عدد جفت او پر درې وېشل کېدونکی وي. د څلور مکعب څلور پوړونه لري چې هر یو شپاړس دی، ټول څلور شپېته."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "operations-factors-and-cubes-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Operations, Factors and Cubes",
+            "ps": "عملونه، عاملونه او مکعب عددونه"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Evaluate (9+3)×4.",
+                "ps": "نهه جمع درې په قوس کې په څلور ضرب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "48",
+                    "ps": "48"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "21",
+                    "ps": "21"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "36",
+                    "ps": "36"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Add within brackets first.",
+                "ps": "لومړی په قوس کې جمع وکړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Calculate 1240 × 18.",
+                "ps": "۱۲۴۰ په ۱۸ ضرب کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "24800",
+                    "ps": "24800"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "21080",
+                    "ps": "21080"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "22320",
+                    "ps": "22320"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Think twenty groups minus two groups.",
+                "ps": "شل ډلې منفي دوه ډلې."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Calculate 816 ÷ 24.",
+                "ps": "۸۱۶ پر ۲۴ ووېشئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "32",
+                    "ps": "32"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "34",
+                    "ps": "34"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "36",
+                    "ps": "36"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use multiplication to verify the quotient.",
+                "ps": "حاصل په ضرب وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find the greatest common factor of 18 and 24.",
+                "ps": "د ۱۸ او ۲۴ تر ټولو لوی ګډ عامل؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "12",
+                    "ps": "12"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "18",
+                    "ps": "18"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "List factors of both numbers.",
+                "ps": "د دواړو عاملونه ولیکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Least positive common multiple of 8 and 12?",
+                "ps": "د ۸ او ۱۲ کوچنی مثبت ګډ مضرب؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "12",
+                    "ps": "12"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "48",
+                    "ps": "48"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "24",
+                    "ps": "24"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "List the first few multiples.",
+                "ps": "لومړني مضربونه ولیکئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Which number is divisible by nine?",
+                "ps": "کوم عدد پر نهه وېشل کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "244",
+                    "ps": "244"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "234",
+                    "ps": "234"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "236",
+                    "ps": "236"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Add the digits.",
+                "ps": "رقمونه جمع کړئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Find the cube of five.",
+                "ps": "د پنځه مکعب ومومئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "125",
+                    "ps": "125"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "25",
+                    "ps": "25"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "15",
+                    "ps": "15"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use three copies as factors.",
+                "ps": "پنځه درې وار ضرب کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Operations, Factors and Cubes",
+          "ps": "عملونه، عاملونه او مکعب عددونه"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"m130 48 65-25 62 27-62 26zm0 0v48l65 22 62-22V50m-62 26v42\" fill=\"#c9dfd0\" stroke=\"#31635e\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Estimate then compute 5280 times 14.",
+          "ps": "۵۲۸۰ په ۱۴ اټکل او حساب کړئ."
+        },
+        {
+          "en": "Check 756 divided by 28 by multiplication.",
+          "ps": "۷۵۶ پر ۲۸ په ضرب وګورئ."
+        },
+        {
+          "en": "Insert brackets to make nine plus four times three equal thirty-nine.",
+          "ps": "په ۹ جمع ۴ ضرب ۳ کې داسې قوس کېږدئ چې ۳۹ شي."
+        },
+        {
+          "en": "List the factors of 36 shared with 54.",
+          "ps": "د ۳۶ او ۵۴ ګډ عاملونه ولیکئ."
+        },
+        {
+          "en": "Compare the least common multiples of 12 and 15 and of 8 and 14.",
+          "ps": "د ۱۲ او ۱۵ او د ۸ او ۱۴ کوچني ګډ مضربونه پرتله کړئ."
+        },
+        {
+          "en": "Test 342 for divisibility by three, six and nine.",
+          "ps": "۳۴۲ پر درې، شپږ او نهه وازمویئ."
+        },
+        {
+          "en": "Draw three layers of nine cubes and give the cube number.",
+          "ps": "د نهو مکعبونو درې پوړونه رسم او مکعب عدد ومومئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 3,
+      "slug": "thousandths-and-decimal-operations",
+      "state": "published",
+      "label": {
+        "en": "Thousandths and Decimal Operations",
+        "ps": "زرمي او اعشاري حساب"
+      },
+      "description": {
+        "en": "Explain digit values through thousandths.",
+        "ps": "تر زرمو د رقم ارزښت بیان کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Np.01",
+          "label": {
+            "en": "Explain digit values through thousandths.",
+            "ps": "تر زرمو د رقم ارزښت بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Np.02",
+          "label": {
+            "en": "Scale by powers of ten using place value.",
+            "ps": "د لسو په قوتونو د ځای له مخې ضرب او وېش وکړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Np.03",
+          "label": {
+            "en": "Compose and regroup decimals.",
+            "ps": "اعشاري عدد په برخو او بیا سره جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Np.04",
+          "label": {
+            "en": "Round hundredths to a tenth or whole.",
+            "ps": "سلمې نږدې لسمې یا پوره عدد ته ورسوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.09",
+          "label": {
+            "en": "Estimate and add or subtract decimals.",
+            "ps": "اعشاري جمع او تفریق اټکل او حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.10",
+          "label": {
+            "en": "Estimate and multiply decimals by whole numbers.",
+            "ps": "اعشاري عدد په پوره عدد ضرب او اټکل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.11",
+          "label": {
+            "en": "Estimate and divide decimals by whole numbers.",
+            "ps": "اعشاري عدد پر پوره عدد ووېشئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "place-first",
+          "label": {
+            "en": "Regroup and scale",
+            "ps": "ځای او برخې"
+          },
+          "body": {
+            "en": "Two point zero three five is two wholes, three hundredths and five thousandths, or 2035 thousandths. Multiplying by one hundred makes 203.5. The digits move relative to place columns. The decimal point separates the columns and is not a movable digit. Round 4.86 to 4.9 at the nearest tenth and 5 at the nearest whole. Draw the two number lines and label the midpoints.",
+            "ps": "دوه اعشاریه صفر درې پنځه دوه پوره، درې سلمې او پنځه زرمي دي. په سل ضرب ۲۰۳٫۵ دی. رقمونه د ارزښت په ستنو کې ځای بدلوي. اعشاري نښه رقم نه دی. ۴٫۸۶ نږدې لسمې ته ۴٫۹ او پوره ته پنځه دی. کرښې او منځني ټکي رسم کړئ."
+          }
+        },
+        {
+          "id": "shopping-estimates",
+          "label": {
+            "en": "Measure and estimate",
+            "ps": "اندازه او اټکل"
+          },
+          "body": {
+            "en": "Three pieces of rope each 2.45 m total 7.35 m. Estimate with 2.5 m. From a roll of ten metres, 2.65 m remain. To share 7.35 m equally among five, use 735 centimetres divided by five, 147 centimetres. Align equal place values for addition and subtraction. Use a unit check and reverse operation after calculating.",
+            "ps": "درې رسۍ چې هره ۲٫۴۵ متره وي، ټولې ۷٫۳۵ متره دي. په دوه نیم متره یې اټکل کړئ. له لس متره ۲٫۶۵ پاتې کېږي. اووه متره او پنځه دېرش سانتي پر پنځو ووېشئ: یو متر او اووه څلوېښت سانتي هر یوه ته. د ځای ارزښت برابر کړئ او سرچپه حساب وګورئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "thousandths-and-decimal-operations-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Thousandths and Decimal Operations",
+            "ps": "زرمي او اعشاري حساب"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which digit represents thousandths in 8.306?",
+                "ps": "په ۸٫۳۰۶ کې د زرمو رقم؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "3",
+                    "ps": "3"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0",
+                    "ps": "0"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Look at the third decimal place.",
+                "ps": "درېیم اعشاري ځای وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Find 4.038 times one hundred.",
+                "ps": "۴٫۰۳۸ په سل ضرب؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "40.38",
+                    "ps": "40.38"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "4038",
+                    "ps": "4038"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "403.8",
+                    "ps": "403.8"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Move each digit two places toward larger values.",
+                "ps": "رقمونه دوه لوی ځایونه یوسئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Round 9.64 to one decimal place.",
+                "ps": "۹٫۶۴ نږدې لسمه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "10",
+                    "ps": "10"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "9.6",
+                    "ps": "9.6"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9.7",
+                    "ps": "9.7"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Compare with midpoint 9.65.",
+                "ps": "له ۹٫۶۵ سره پرتله کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find 7.4 + 2.36.",
+                "ps": "۷٫۴ جمع ۲٫۳۶؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "9.76",
+                    "ps": "9.76"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "9.40",
+                    "ps": "9.40"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9.67",
+                    "ps": "9.67"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Write 7.4 as 7.40.",
+                "ps": "۷٫۴ په ۷٫۴۰ ولیکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Find 8.15 − 2.8.",
+                "ps": "۸٫۱۵ نه ۲٫۸ کم؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "6.07",
+                    "ps": "6.07"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "5.95",
+                    "ps": "5.95"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "5.35",
+                    "ps": "5.35"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Align tenths before regrouping.",
+                "ps": "لومړی لسمې برابرې کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Find 3.75 × 12.",
+                "ps": "۳٫۷۵ په ۱۲ ضرب؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "44",
+                    "ps": "44"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "45",
+                    "ps": "45"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "4.5",
+                    "ps": "4.5"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use ten copies plus two.",
+                "ps": "لس او بیا دوه نقلونه."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Divide 8.64 by eight.",
+                "ps": "۸٫۶۴ پر اته؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "1.08",
+                    "ps": "1.08"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "1.8",
+                    "ps": "1.8"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.108",
+                    "ps": "0.108"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check by multiplying your quotient by eight.",
+                "ps": "حاصل په اته ضرب وګورئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Thousandths and Decimal Operations",
+          "ps": "زرمي او اعشاري حساب"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M38 33h284v65H38zm70 0v65m70-65v65m70-65v65\" fill=\"none\" stroke=\"#315f56\" stroke-width=\"3\"/><circle cx=\"106\" cy=\"75\" r=\"5\" fill=\"#985d33\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Regroup 7.028 into thousandths.",
+          "ps": "۷٫۰۲۸ په زرمو کې ولیکئ."
+        },
+        {
+          "en": "List the changes when 0.306 is multiplied by 1000.",
+          "ps": "۰٫۳۰۶ په زر ضرب کړئ او د رقمونو ځای بیان کړئ."
+        },
+        {
+          "en": "Round 12.49 to the nearest whole and tenth.",
+          "ps": "۱۲٫۴۹ نږدې پوره او لسمې ته ورسوئ."
+        },
+        {
+          "en": "Add 24.8 and 6.175 using a place chart.",
+          "ps": "۲۴٫۸ او ۶٫۱۷۵ په جدول کې جمع کړئ."
+        },
+        {
+          "en": "Subtract 4.78 from 10.5 and estimate first.",
+          "ps": "له ۱۰٫۵ نه ۴٫۷۸ له اټکل وروسته کم کړئ."
+        },
+        {
+          "en": "Find the cost of 16 items at 3.45 rupees each.",
+          "ps": "د ۳٫۴۵ روپۍ شپاړس توکو بیه پیدا کړئ."
+        },
+        {
+          "en": "Share 26.64 metres among eight equal pieces.",
+          "ps": "۲۶٫۶۴ متره پر اتو برابرو برخو ووېشئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 4,
+      "slug": "fraction-calculation",
+      "state": "published",
+      "label": {
+        "en": "Fraction Calculation",
+        "ps": "د کسرونو حساب"
+      },
+      "description": {
+        "en": "Interpret proper and improper fractions as division.",
+        "ps": "کسرونه د وېش په بڼه وپېژنئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.01",
+          "label": {
+            "en": "Interpret proper and improper fractions as division.",
+            "ps": "کسرونه د وېش په بڼه وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.02",
+          "label": {
+            "en": "Use proper and improper fractions as operators.",
+            "ps": "حقیقي او غیر حقیقي کسرونه پر مقدار وکاروئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.03",
+          "label": {
+            "en": "Write equivalent fractions in simplest form.",
+            "ps": "برابر کسر ساده کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.05",
+          "label": {
+            "en": "Add and subtract with unlike denominators.",
+            "ps": "نابرابر مخرج کسرونه جمع او منفي کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.06",
+          "label": {
+            "en": "Estimate products and divisions of fractions and whole numbers.",
+            "ps": "د کسر او پوره عدد ضرب او وېش اټکل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "equal-pieces",
+          "label": {
+            "en": "Equal pieces and unlike denominators",
+            "ps": "برابرې برخې او بېل مخرجونه"
+          },
+          "body": {
+            "en": "Five thirds is five shared by three, or one and two thirds. Five thirds of twelve is twenty: divide by three first, then multiply by five. To simplify eighteen twenty-fourths divide both counts by six. For two thirds plus three quarters use twelfths: eight plus nine gives seventeen twelfths. Estimate above one; do not add the denominators.",
+            "ps": "پنځه درېیمې یعنې پنځه پر درې، یو پوره او دوه درېیمې. د دولسو پنځه درېیمې شل دي. اتلس څلرویشتمې پر شپږ ساده کړئ. دوه درېیمې او درې څلورمې په دولسمو کې اته جمع نهه، اوولس دولسمې دي. مخرجونه مه جمع کوئ."
+          }
+        },
+        {
+          "id": "scale-and-share",
+          "label": {
+            "en": "Scaling and sharing fractional measures",
+            "ps": "کسري اندازې ضرب او ووېشئ"
+          },
+          "body": {
+            "en": "Six copies of three fifths add to eighteen fifths. Sharing three fifths among two gives three tenths to each person. To subtract one sixth from five eighths use twenty-fourths: fifteen minus four is eleven twenty-fourths. Draw the same-length bars and verify each renamed amount. If a group is halved by division its amount must decrease.",
+            "ps": "د درې پنځمو شپږ نقلونه اتلس پنځمې دي. درې پنځمې په دوو کې درې لسمې دي. له پنځو اتمو یوه شپږمه کمول: پنځلس څلرویشتمې نه څلور کمې، یوولس پاتې. برابرې پټې رسم کړئ. پر دوه وېش مقدار کموي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "fraction-calculation-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Fraction Calculation",
+            "ps": "د کسرونو حساب"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Find 5/4 of sixteen.",
+                "ps": "د شپاړسو ۵/۴؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "20",
+                    "ps": "20"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "12",
+                    "ps": "12"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Divide by four before taking five groups.",
+                "ps": "لومړی پر څلور وېش."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Simplify 21/35.",
+                "ps": "۲۱/۳۵ ساده کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "7/5",
+                    "ps": "7/5"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2/5",
+                    "ps": "2/5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "3/5",
+                    "ps": "3/5"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Both numbers have seven as a factor.",
+                "ps": "دواړه پر اووه وېشل کېږي."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Find 1/3 + 1/4.",
+                "ps": "۱/۳ جمع ۱/۴؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "1/12",
+                    "ps": "1/12"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "7/12",
+                    "ps": "7/12"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "2/7",
+                    "ps": "2/7"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Use equal twelfths.",
+                "ps": "برابرې دولسمې وکاروئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Find 5/6 − 1/4.",
+                "ps": "۵/۶ نه ۱/۴ کم؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "7/12",
+                    "ps": "7/12"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "4/2",
+                    "ps": "4/2"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "1/2",
+                    "ps": "1/2"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Rename both in twelfths.",
+                "ps": "دواړه په دولسمو ولیکئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Find 4 × 2/7.",
+                "ps": "۴ په ۲/۷ ضرب؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "8/28",
+                    "ps": "8/28"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2/28",
+                    "ps": "2/28"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "8/7",
+                    "ps": "8/7"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Four groups of two sevenths.",
+                "ps": "د دوو اوومو څلور ډلې."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Divide 2/3 by five.",
+                "ps": "۲/۳ پر پنځه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "2/8",
+                    "ps": "2/8"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2/15",
+                    "ps": "2/15"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "10/3",
+                    "ps": "10/3"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Split each third into five pieces.",
+                "ps": "هره درېیمه پر پنځو برخو ووېشئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Express seven fifths as a mixed number.",
+                "ps": "اووه پنځمې په مخلوط عدد؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "1 2/5",
+                    "ps": "1 2/5"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2 1/5",
+                    "ps": "2 1/5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "1 5/7",
+                    "ps": "1 5/7"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Take five fifths as one whole.",
+                "ps": "پنځه پنځمې یو پوره."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Fraction Calculation",
+          "ps": "د کسرونو حساب"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M42 35h270v58H42z M96 35v58m54-58v58m54-58v58m54-58v58\" fill=\"#c7ded1\" stroke=\"#315f56\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Draw 11/3 as a sharing calculation.",
+          "ps": "۱۱/۳ د وېش په بڼه رسم کړئ."
+        },
+        {
+          "en": "Find 7/4 of twenty-eight.",
+          "ps": "د ۲۸ ۷/۴ پیدا کړئ."
+        },
+        {
+          "en": "Reduce 45/60 to simplest form.",
+          "ps": "۴۵/۶۰ ساده کړئ."
+        },
+        {
+          "en": "Estimate and add 3/5 and 2/3.",
+          "ps": "۳/۵ او ۲/۳ اټکل او جمع کړئ."
+        },
+        {
+          "en": "Subtract 2/9 from 5/6 on equal bars.",
+          "ps": "له ۵/۶ نه ۲/۹ په برابرو پټو کم کړئ."
+        },
+        {
+          "en": "Make five copies of a three-eighths measure.",
+          "ps": "د درې اتمو پنځه نقلونه جوړ کړئ."
+        },
+        {
+          "en": "Share 7/10 of a litre among three cups.",
+          "ps": "۷/۱۰ لیټر په درې ګیلاسونو ووېشئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 5,
+      "slug": "percentages-ratio-and-proportion",
+      "state": "published",
+      "label": {
+        "en": "Percentages, Ratio and Proportion",
+        "ps": "سلنه، نسبت او تناسب"
+      },
+      "description": {
+        "en": "Connect equivalent fractions, decimals and percentages.",
+        "ps": "برابر کسر، اعشاري او سلنه وتړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.04",
+          "label": {
+            "en": "Connect equivalent fractions, decimals and percentages.",
+            "ps": "برابر کسر، اعشاري او سلنه وتړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.07",
+          "label": {
+            "en": "Find percentages of shapes and whole numbers.",
+            "ps": "د شکل او پوره عدد سلنه پیدا کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.08",
+          "label": {
+            "en": "Compare quantities expressed in several forms.",
+            "ps": "په بېلو بڼو مقدارونه پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.12",
+          "label": {
+            "en": "Explain direct proportion.",
+            "ps": "نېغ تناسب بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Nf.13",
+          "label": {
+            "en": "Use equivalent ratios.",
+            "ps": "برابر نسبتونه وکاروئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "same-value",
+          "label": {
+            "en": "One amount in three forms",
+            "ps": "یو مقدار په درې بڼو"
+          },
+          "body": {
+            "en": "Fifteen percent of eighty is twelve: one percent is eight tenths and fifteen groups give twelve. On a hundred grid fifteen cells represent 15/100, 0.15 and fifteen percent. Compare three tenths with one quarter by rewriting them as thirty and twenty-five hundredths. Percent depends on the whole, so forty percent of ten is less than twenty percent of thirty.",
+            "ps": "د اتیا پنځلس سلنه دولس ده. یوه سلنه اته لسمې دي. په سل خانو کې پنځلس، پنځلس سلمې او پنځلس سلنه ده. درې لسمې او څلورمه په دېرشو او پنځه ویشتو سلمو پرتله کړئ. سلنه د پوره مقدار سره تړلې ده."
+          }
+        },
+        {
+          "id": "recipes-and-price",
+          "label": {
+            "en": "Scale both quantities",
+            "ps": "دواړه مقدارونه برابر زیات کړئ"
+          },
+          "body": {
+            "en": "Mix two cups of concentrate and five of water. A double batch needs four and ten. Adding two to both gives four and seven, a stronger mix. If three notebooks cost ninety rupees at a constant price, five cost one hundred fifty. A fixed delivery charge would break direct proportion for the full bill. Check a table by dividing each price by its notebook count.",
+            "ps": "دوه ګیلاسه شربت او پنځه اوبه ګډې کړئ. دوه چنده څلور او لس دي. دواړو ته دوه زیاتول نسبت بدلوي. درې کتابچې نوي روپۍ وي، پنځه په هماغه بیه یو سل پنځوس دي. د رسولو ثابت فیس د ټول بل تناسب بدلوي. د هرې کرښې بیه پر شمېر ووېشئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "percentages-ratio-and-proportion-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Percentages, Ratio and Proportion",
+            "ps": "سلنه، نسبت او تناسب"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Convert 0.35 to a percentage.",
+                "ps": "۰٫۳۵ په سلنه واړوئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "35%",
+                    "ps": "35%"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "3.5%",
+                    "ps": "3.5%"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.35%",
+                    "ps": "0.35%"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Count hundredths.",
+                "ps": "سلمې وشمېرئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Find five percent of 260.",
+                "ps": "د ۲۶۰ پنځه سلنه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "52",
+                    "ps": "52"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "130",
+                    "ps": "130"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "13",
+                    "ps": "13"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find one percent and multiply by five.",
+                "ps": "یوه سلنه پنځه چنده کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Which is greatest?",
+                "ps": "کوم لوی دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "55%",
+                    "ps": "55%"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "3/5",
+                    "ps": "3/5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.58",
+                    "ps": "0.58"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Write all in hundredths.",
+                "ps": "ټول په سلمو ولیکئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Give an equivalent ratio to 3:4.",
+                "ps": "له ۳:۴ سره برابر نسبت؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "9:12",
+                    "ps": "9:12"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "6:7",
+                    "ps": "6:7"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "3:8",
+                    "ps": "3:8"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Use one multiplier for both terms.",
+                "ps": "دواړه په یوه عدد ضرب کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Four pencils cost 120 rupees. Seven at the same rate?",
+                "ps": "څلور پنسلونه ۱۲۰ روپۍ. اووه څو؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "240",
+                    "ps": "240"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "180",
+                    "ps": "180"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "210",
+                    "ps": "210"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Find the unit price.",
+                "ps": "د یوه بیه پیدا کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Twenty-five percent of which is 18?",
+                "ps": "د کوم عدد ۲۵ سلنه ۱۸ ده؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "90",
+                    "ps": "90"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "72",
+                    "ps": "72"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "45",
+                    "ps": "45"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "A quarter is eighteen.",
+                "ps": "یوه څلورمه اتلس ده."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Which is exactly one percent of a thousand?",
+                "ps": "د زرو یوه سلنه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "10",
+                    "ps": "10"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "1",
+                    "ps": "1"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "100",
+                    "ps": "100"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Divide by one hundred.",
+                "ps": "پر سل ووېشئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Percentages, Ratio and Proportion",
+          "ps": "سلنه، نسبت او تناسب"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M35 40h290v46H35z M122 40v46m87-46v46\" fill=\"#d0e4d3\" stroke=\"#315f56\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Shade twenty-five percent on a hundred grid.",
+          "ps": "په سل خانو پنځه ویشت سلنه رنګ کړئ."
+        },
+        {
+          "en": "Order 0.62, 3/5 and sixty-five percent.",
+          "ps": "۰٫۶۲، ۳/۵ او ۶۵ سلنه ترتیب کړئ."
+        },
+        {
+          "en": "Find fifteen percent of two hundred forty.",
+          "ps": "د ۲۴۰ پنځلس سلنه پیدا کړئ."
+        },
+        {
+          "en": "Write two equivalent forms of thirty-five hundredths.",
+          "ps": "د پنځه دېرشو سلمو دوه برابرې بڼې ولیکئ."
+        },
+        {
+          "en": "Scale the drink ratio 4:7 by three.",
+          "ps": "د څښاک ۴:۷ نسبت درې چنده کړئ."
+        },
+        {
+          "en": "Calculate the cost of eleven tiles if four cost 160.",
+          "ps": "څلور خانې ۱۶۰ روپۍ وي، د یوولسو بیه پیدا کړئ."
+        },
+        {
+          "en": "Compare forty percent of eighty and thirty percent of one hundred fifty.",
+          "ps": "د اتیا څلوېښت سلنه د یو سل پنځوس دېرش سلنې سره پرتله کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 6,
+      "slug": "geometric-measures-and-time",
+      "state": "published",
+      "label": {
+        "en": "Geometric Measures and Time",
+        "ps": "هندسي اندازې او وخت"
+      },
+      "description": {
+        "en": "Convert time intervals between decimals and mixed units.",
+        "ps": "اعشاري وخت ګډو واحدونو ته واړوئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gt.01",
+          "label": {
+            "en": "Convert time intervals between decimals and mixed units.",
+            "ps": "اعشاري وخت ګډو واحدونو ته واړوئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.01",
+          "label": {
+            "en": "Classify quadrilaterals by properties.",
+            "ps": "څلورضلعي شکلونه ډلبندي کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.02",
+          "label": {
+            "en": "Identify the parts of a circle.",
+            "ps": "د دایرې برخې وپېژنئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.03",
+          "label": {
+            "en": "Calculate right-triangle area.",
+            "ps": "د قائم مثلث مساحت حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.04",
+          "label": {
+            "en": "Sketch compound solids.",
+            "ps": "ګډ مجسم شکل رسم کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.05",
+          "label": {
+            "en": "Distinguish capacity and volume.",
+            "ps": "ظرفیت او حجم بېل کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.06",
+          "label": {
+            "en": "Recognise and draw nets of common solids.",
+            "ps": "د مجسمو شکلونو جالونه رسم کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.07",
+          "label": {
+            "en": "Find surface area from faces.",
+            "ps": "د مخونو له مساحته سطحه حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.08",
+          "label": {
+            "en": "Describe rotational symmetry up to order four.",
+            "ps": "تر څلورمې درجې دوراني تقارن بیان کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.09",
+          "label": {
+            "en": "Draw, measure and classify angles.",
+            "ps": "زاویه رسم، اندازه او ډلبندي کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.10",
+          "label": {
+            "en": "Use 180 degrees for triangle angles.",
+            "ps": "د مثلث زاویې په ۱۸۰ درجو حساب کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gg.11",
+          "label": {
+            "en": "Construct circles to a specified size.",
+            "ps": "دایره د ټاکلې اندازې رسم کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "angles-and-area",
+          "label": {
+            "en": "Use what remains invariant",
+            "ps": "ثابتې ځانګړنې وکاروئ"
+          },
+          "body": {
+            "en": "A square has right angles, equal edges, parallel opposite sides and quarter-turn symmetry. A non-square rectangle has half-turn symmetry. Use a protractor with its zero line on one ray; read the scale beginning at that ray. A triangle with fifty and sixty degrees has a remaining seventy. A right triangle cut from an eight-by-five rectangle has area twenty. A compass set to three centimetres draws a circle with diameter six; circumference names the boundary, not the width.",
+            "ps": "مربع برابرې ضلعې او قائمې زاویې لري. د ربعې په تاو هماغسې ښکاري. عادي مستطیل په نیم تاو هماغسې وي. د زاویې آلې صفر پر یوې کرښې کېږدئ. په مثلث کې پنځوس او شپېته وي، بله اویا ده. د اته پر پنځه مستطیل نیم مثلث شل مساحت لري. په درې سانتي شعاع دایره شپږ سانتي قطر لري."
+          }
+        },
+        {
+          "id": "solids-and-time",
+          "label": {
+            "en": "Fold surfaces and convert units",
+            "ps": "سطحې تاو او واحدونه بدل کړئ"
+          },
+          "body": {
+            "en": "Sketch a box with a triangular prism on top. Compare its side and front. Draw and fold nets for a cube, cuboid, triangular prism and square pyramid. To cover a closed box measuring two, three and five centimetres, count each pair of faces: twice six plus ten plus fifteen makes sixty-two square centimetres. Volume measures occupied three-dimensional space; capacity measures what the container can hold. Two and a quarter minutes equal two minutes and fifteen seconds because a quarter of sixty is fifteen.",
+            "ps": "بکس او پر سر مثلثي منشور رسم کړئ او مخونه پرتله کړئ. د مکعب، مستطیل بکس، منشور او هرم جالونه تاو کړئ. د دوه، درې او پنځه سانتي بکس د مخونو ټول مساحت دوه وار شپږ جمع لس جمع پنځلس، دوه شپېته دی. حجم نیولی ځای او ظرفیت د لوښي د دننه مقدار دی. دوه او څلورمه دقیقه دوه دقیقې او پنځلس ثانیې دي."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "geometric-measures-and-time-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Geometric Measures and Time",
+            "ps": "هندسي اندازې او وخت"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Find the third angle after 52° and 68°.",
+                "ps": "له ۵۲ او ۶۸ وروسته درېیمه زاویه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "60°",
+                    "ps": "60°"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "70°",
+                    "ps": "70°"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "120°",
+                    "ps": "120°"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Subtract the known sum from 180.",
+                "ps": "معلومه مجموعه له ۱۸۰ کمه کړئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Diameter if radius is 4.5 cm?",
+                "ps": "که شعاع ۴٫۵ وي قطر؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "2.25 cm",
+                    "ps": "2.25 cm"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "14 cm",
+                    "ps": "14 cm"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "9 cm",
+                    "ps": "9 cm"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Two radii make one diameter.",
+                "ps": "دوې شعاعوې یو قطر."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Area of a right triangle with perpendicular sides seven and six?",
+                "ps": "د اووه او شپږ ضلعو قائم مثلث مساحت؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "13",
+                    "ps": "13"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "21",
+                    "ps": "21"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "42",
+                    "ps": "42"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Halve the matching rectangle.",
+                "ps": "برابر مستطیل نیم کړئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Order of rotation of a square?",
+                "ps": "د مربع دوراني درجه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "2",
+                    "ps": "2"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "1",
+                    "ps": "1"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Count matches within one complete turn.",
+                "ps": "په پوره تاو کې ورته حالتونه وشمېرئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Surface area of a closed cube of edge four?",
+                "ps": "د څلور څنډې مکعب د سطحې مساحت؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "64",
+                    "ps": "64"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "16",
+                    "ps": "16"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "96",
+                    "ps": "96"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "There are six square faces.",
+                "ps": "شپږ مربع مخونه دي."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Rectangular pyramid with a square base has how many faces?",
+                "ps": "د مربع تل لرونکی هرم څو مخونه لري؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "5",
+                    "ps": "5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Count the base and four triangles.",
+                "ps": "تل او څلور مثلثونه وشمېرئ."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "Convert 3.75 minutes to minutes and seconds.",
+                "ps": "۳٫۷۵ دقیقې په دقیقو او ثانیو کې؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "3 min 45 s",
+                    "ps": "3 min 45 s"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "3 min 75 s",
+                    "ps": "3 min 75 s"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "3 min 15 s",
+                    "ps": "3 min 15 s"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Multiply the fractional minute by sixty.",
+                "ps": "کسري دقیقه په شپېتو ضرب کړئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Geometric Measures and Time",
+          "ps": "هندسي اندازې او وخت"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><circle cx=\"99\" cy=\"62\" r=\"38\" fill=\"none\" stroke=\"#315f56\" stroke-width=\"4\"/><path d=\"M61 62h76m48 36h115V33z\" fill=\"none\" stroke=\"#315f56\" stroke-width=\"4\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write 4.2 minutes in minutes and seconds.",
+          "ps": "۴٫۲ دقیقې په دقیقو او ثانیو ولیکئ."
+        },
+        {
+          "en": "Draw a rectangle and a rhombus with their symmetry properties.",
+          "ps": "مستطیل او لوزي له تقارن سره رسم کړئ."
+        },
+        {
+          "en": "Draw a six-centimetre-diameter circle and label its parts.",
+          "ps": "د شپږ سانتي قطر دایره او برخې رسم کړئ."
+        },
+        {
+          "en": "Find the area of half a nine-by-eight rectangle.",
+          "ps": "د ۹ پر ۸ نیم مستطیل مساحت پیدا کړئ."
+        },
+        {
+          "en": "Sketch a house shape using a cuboid and a triangular prism.",
+          "ps": "له بکس او مثلثي منشوره د کور بڼه رسم کړئ."
+        },
+        {
+          "en": "Draw a cuboid net and find the surface of a two-by-three-by-four box.",
+          "ps": "د ۲،۳،۴ بکس جال او سطحې مساحت پیدا کړئ."
+        },
+        {
+          "en": "Construct a triangle with angles forty and fifty degrees and name its third angle.",
+          "ps": "د څلوېښت او پنځوس درجې مثلث رسم او درېیمه زاویه ووایئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 7,
+      "slug": "coordinates-and-transformations",
+      "state": "published",
+      "label": {
+        "en": "Coordinates and Transformations",
+        "ps": "مختصات او د شکل بدلون"
+      },
+      "description": {
+        "en": "Plot signed and fractional coordinates in four quadrants.",
+        "ps": "په څلور برخو کې منفي او کسري ټکي رسم کړئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gp.01",
+          "label": {
+            "en": "Plot signed and fractional coordinates in four quadrants.",
+            "ps": "په څلور برخو کې منفي او کسري ټکي رسم کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gp.02",
+          "label": {
+            "en": "Make shapes on the four-quadrant grid.",
+            "ps": "په څلورو برخو کې شکل جوړ کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gp.03",
+          "label": {
+            "en": "Match vertices after a translation.",
+            "ps": "له لېږد وروسته برخې سره برابرې کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gp.04",
+          "label": {
+            "en": "Reflect across horizontal, vertical or diagonal mirrors.",
+            "ps": "په افقي، عمودي او کږه هنداره کې انعکاس کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Gp.05",
+          "label": {
+            "en": "Rotate a shape a quarter turn around a vertex.",
+            "ps": "شکل د کونج چاپېره ربع تاو کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "plot-and-slide",
+          "label": {
+            "en": "Plot and slide",
+            "ps": "رسم او لېږد"
+          },
+          "body": {
+            "en": "Plot A at negative two, one half by moving two left and half up. Connect it to B at one, one half and C at one, negative one. A translation three right and one down adds three to every x and subtracts one from every y. A becomes one, negative one half. Join every original vertex to its image to check that all arrows match. A slide does not turn a shape.",
+            "ps": "الف د منفي دوه او نیم په ځای کې رسم کړئ: دوه چپ او نیم بره. ب په یو او نیم، ج په یو او منفي یو کې کېږدئ. درې ښي او یو کوز لېږد هر افقي عدد درې زیاتوي او عمودي یو کموي. الف یو او منفي نیم شو. غشي له اصلي ټکو تر نوو ټکو پرتله کړئ."
+          }
+        },
+        {
+          "id": "mirror-and-turn",
+          "label": {
+            "en": "Compare mirrors and turns",
+            "ps": "انعکاس او تاو پرتله کړئ"
+          },
+          "body": {
+            "en": "A vertical mirror keeps y and gives the same horizontal distance on the other side. A horizontal mirror keeps x. Across y equals x, swap the coordinates, so negative two, four becomes four, negative two. For a quarter-turn clockwise around a vertex, a relative vector two right and one up becomes one right and two down. Keep the pivot fixed and compare distances before and after. A reflection reverses handedness; a turn does not.",
+            "ps": "په عمودي هنداره کې لوړوالی هماغه او افقي واټن بلې غاړې ته وي. په افقي هنداره کې افقي عدد ثابت دی. د افقي او عمودي عدد د برابرې کرښې لپاره عددونه سره بدل کړئ. د ستنې پر لوري ربع تاو کې دوه ښي او یو بره، یو ښي او دوه کوز کېږي. د تاو مرکز ثابت وساتئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "coordinates-and-transformations-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Coordinates and Transformations",
+            "ps": "مختصات او د شکل بدلون"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which coordinate lies left of the y-axis and above the x-axis?",
+                "ps": "کوم ټکی چپ او بره دی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(−3,2)",
+                    "ps": "(−3,2)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(2,−3)",
+                    "ps": "(2,−3)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(−3,−2)",
+                    "ps": "(−3,−2)"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Check the sign of each coordinate.",
+                "ps": "د دواړو نښې وګورئ."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Move (−2,−1) four right and three up.",
+                "ps": "منفي ۲،منفي ۱ څلور ښي او درې بره یوسئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(−6,2)",
+                    "ps": "(−6,2)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(2,−4)",
+                    "ps": "(2,−4)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(2,2)",
+                    "ps": "(2,2)"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Add separate horizontal and vertical changes.",
+                "ps": "افقي او عمودي بدلون جلا جمع کړئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Reflect (4,−3) across x=1.",
+                "ps": "۴،منفي ۳ د x=1 پر کرښه منعکس کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(4,3)",
+                    "ps": "(4,3)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(−2,−3)",
+                    "ps": "(−2,−3)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(−4,−3)",
+                    "ps": "(−4,−3)"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Start three units from the mirror.",
+                "ps": "له هندارې درې خانې واټن وګورئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Reflect (−3,4) across y=2.",
+                "ps": "منفي ۳،۴ د y=2 پر کرښه منعکس کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(−3,0)",
+                    "ps": "(−3,0)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(3,4)",
+                    "ps": "(3,4)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(−3,−4)",
+                    "ps": "(−3,−4)"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Keep the horizontal value.",
+                "ps": "افقي عدد وساتئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Reflect (−2,3) across the diagonal y=x.",
+                "ps": "منفي ۲،۳ پر y=x منعکس کړئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(−3,2)",
+                    "ps": "(−3,2)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(2,−3)",
+                    "ps": "(2,−3)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(3,−2)",
+                    "ps": "(3,−2)"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Swap horizontal and vertical positions.",
+                "ps": "افقي او عمودي ځای بدل کړئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Turn (3,1) clockwise around (1,1) by 90 degrees.",
+                "ps": "۳،۱ د ۱،۱ چاپېره ښي تاو ربع واړوئ."
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "(−1,1)",
+                    "ps": "(−1,1)"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "(1,−1)",
+                    "ps": "(1,−1)"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "(1,3)",
+                    "ps": "(1,3)"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Two right becomes two down from the pivot.",
+                "ps": "دوه ښي دوه کوز کېږي."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "What is the y coordinate of (−2.5,1.5)?",
+                "ps": "د منفي ۲٫۵،۱٫۵ عمودي عدد؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "1.5",
+                    "ps": "1.5"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "−2.5",
+                    "ps": "−2.5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "2.5",
+                    "ps": "2.5"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Read the second value.",
+                "ps": "دویم عدد ولولئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Coordinates and Transformations",
+          "ps": "مختصات او د شکل بدلون"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M38 65h284m-142-48v100\" stroke=\"#315f56\" stroke-width=\"3\"/><path d=\"m148 48-35 42h35zm64 0 35 42h-35z\" fill=\"#b5d8c5\" stroke=\"#315f56\" stroke-width=\"3\"/></svg>"
+      },
+      "homework": [
+        {
+          "en": "Plot one point in each quadrant with fractional coordinates.",
+          "ps": "په هره برخه کې یو کسري ټکی رسم کړئ."
+        },
+        {
+          "en": "Join four points to make a rectangle across the axes.",
+          "ps": "څلور ټکي وتړئ چې له محورونو تېر مستطیل جوړ شي."
+        },
+        {
+          "en": "Translate your rectangle three left and label both sets of vertices.",
+          "ps": "مستطیل درې چپ یوسئ او دواړه کونجونه په نښه کړئ."
+        },
+        {
+          "en": "Reflect (−4,2) across the vertical line x=−1.",
+          "ps": "منفي ۴،۲ پر x=−1 منعکس کړئ."
+        },
+        {
+          "en": "Reflect (5,−2) across the horizontal line y=−1.",
+          "ps": "۵،منفي ۲ پر y=−1 منعکس کړئ."
+        },
+        {
+          "en": "Reflect (1,−4) across y=x and label the original.",
+          "ps": "۱،منفي ۴ پر y=x منعکس او اصل په نښه کړئ."
+        },
+        {
+          "en": "Turn a three-point arrow a quarter turn around its tip.",
+          "ps": "درې ټکي لرونکی غشی د سر چاپېره ربع تاو کړئ."
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "subject": "mathematics",
+      "position": 8,
+      "slug": "statistics-and-experimental-chance",
+      "state": "published",
+      "label": {
+        "en": "Statistics and Experimental Chance",
+        "ps": "احصایه او ازمایښتي چانس"
+      },
+      "description": {
+        "en": "Plan investigations with predictions and appropriate data.",
+        "ps": "اټکل او مناسب معلومات د پلټنې لپاره وټاکئ."
+      },
+      "objectives": [
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ss.01",
+          "label": {
+            "en": "Plan investigations with predictions and appropriate data.",
+            "ps": "اټکل او مناسب معلومات د پلټنې لپاره وټاکئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ss.02",
+          "label": {
+            "en": "Choose displays for categorical, discrete and continuous data.",
+            "ps": "د بېلو معلوماتو مناسب ګراف وټاکئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ss.03",
+          "label": {
+            "en": "Calculate and interpret mean, median, mode and range.",
+            "ps": "اوسط، منځنی، تکراري عدد او واټن معلوم کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Ss.04",
+          "label": {
+            "en": "Compare sets, patterns, variation and predictions.",
+            "ps": "ډلې، بڼې، توپیر او اټکلونه پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Sp.01",
+          "label": {
+            "en": "Compare outcomes with probability and proportion language.",
+            "ps": "چانسونه په احتمال او تناسب پرتله کړئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Sp.02",
+          "label": {
+            "en": "Distinguish mutually exclusive events.",
+            "ps": "هغه پېښې بېلې کړئ چې په یو وار نه کېږي."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Sp.03",
+          "label": {
+            "en": "Investigate chances that require repeated experiments.",
+            "ps": "د ډېرو ازموینو له لارې چانس وپلټئ."
+          }
+        },
+        {
+          "reference": "Cambridge 0096 Stage 6 · 6Sp.04",
+          "label": {
+            "en": "Predict and analyse frequencies in chance trials.",
+            "ps": "د چانس د پېښو تکرار اټکل او تحلیل کړئ."
+          }
+        }
+      ],
+      "lessons": [
+        {
+          "id": "display-and-summarise",
+          "label": {
+            "en": "Collect and explain evidence",
+            "ps": "معلومات راټول او بیان کړئ"
+          },
+          "body": {
+            "en": "Predict whether more reading time goes with more pages, then record time and pages for several voluntary trials. A scatter graph pairs each time with its pages. A line graph shows a time series. A pie or waffle chart shows parts of a whole; bars compare categories. For two yes-or-no properties try a Carroll chart or Venn regions. Record counts in a frequency table or dot plot and group continuous measures into disjoint intervals. For two, four, four, six and nine the mean is five, middle four, mode four and range seven. Two modes can tie. Report how sample choices affect a comparison.",
+            "ps": "اټکل کړئ چې له ډېر لوست وخت سره پاڼې زیاتېږي. وخت او پاڼې په جوړو کې ثبت کړئ. خپور ګراف جوړې ښيي، خطي ګراف د وخت بدلون. دایروي او خانې د ټولې برخې ښيي او ستنې ډلې پرتله کوي. دوه ځانګړنې په کارول یا وین کې وښیئ. شمېر په تکرار جدول او ټکو کې ولیکئ. دوه، څلور، څلور، شپږ، نهه اوسط پنځه، منځنی څلور، ډېر تکرار څلور او واټن اووه لري."
+          }
+        },
+        {
+          "id": "one-trial-or-many",
+          "label": {
+            "en": "Predict and repeat a trial",
+            "ps": "اټکل او تکراري ازموینه"
+          },
+          "body": {
+            "en": "On one die roll, rolling one and rolling six cannot both happen; they are mutually exclusive. Rolling an even number and rolling above three can overlap at four or six. A fair die should give around twenty sixes in one hundred twenty rolls, but exact outcomes vary. To estimate the chance that a bottle cap lands open side up, agree on a toss method, repeat many times and compare proportions across batches. Do not assume the two faces are equally likely.",
+            "ps": "په یو تاس کې یو او شپږ په یو وار نه راځي. جفت او تر درې پورته بیا په څلور او شپږ کې یو ځای کېږي. په سل او شلو وارونو کې شاوخوا شل شپږ تمه لرو، خو شمېر بدلېږي. د بوتل سرپوښ پرانیستې خوا اټکل لپاره د غورځولو یوه لاره وټاکئ او ډېر وارونه تکرار کړئ. برخې پرتله کړئ."
+          }
+        }
+      ],
+      "activities": [
+        {
+          "id": "statistics-and-experimental-chance-practice",
+          "type": "multiple-choice",
+          "title": {
+            "en": "Statistics and Experimental Chance",
+            "ps": "احصایه او ازمایښتي چانس"
+          },
+          "rounds": [
+            {
+              "id": "round-1",
+              "prompt": {
+                "en": "Which display pairs each learner’s time and pages?",
+                "ps": "د هر زده کوونکي وخت او پاڼې کوم ګراف جوړوي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "Scatter",
+                    "ps": "Scatter"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "Pie",
+                    "ps": "Pie"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "Single tally",
+                    "ps": "Single tally"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Each observation contains two values.",
+                "ps": "هره کتنه دوه عددونه لري."
+              }
+            },
+            {
+              "id": "round-2",
+              "prompt": {
+                "en": "Mean of 2, 3, 7 and 8?",
+                "ps": "د ۲،۳،۷،۸ اوسط؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "5",
+                    "ps": "5"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Divide the sum by four.",
+                "ps": "مجموعه پر څلور ووېشئ."
+              }
+            },
+            {
+              "id": "round-3",
+              "prompt": {
+                "en": "Median of 2, 4, 7 and 9?",
+                "ps": "د ۲،۴،۷،۹ منځنی؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "7",
+                    "ps": "7"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "5.5",
+                    "ps": "5.5"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "4",
+                    "ps": "4"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "Average the middle pair.",
+                "ps": "د منځ دوو اوسط واخلئ."
+              }
+            },
+            {
+              "id": "round-4",
+              "prompt": {
+                "en": "Range of 12, 14, 15, 21?",
+                "ps": "د ۱۲،۱۴،۱۵،۲۱ واټن؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "9",
+                    "ps": "9"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "12",
+                    "ps": "12"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "33",
+                    "ps": "33"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Subtract minimum from maximum.",
+                "ps": "کوچنی له لوی کم کړئ."
+              }
+            },
+            {
+              "id": "round-5",
+              "prompt": {
+                "en": "Which single-die pairs are mutually exclusive?",
+                "ps": "د یوه تاس کومه جوړه په یو وار نه راځي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "even and 4",
+                    "ps": "even and 4"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "above 2 and 4",
+                    "ps": "above 2 and 4"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "1 and 5",
+                    "ps": "1 and 5"
+                  }
+                }
+              ],
+              "answer": "choice-3",
+              "hint": {
+                "en": "Look for impossible overlap.",
+                "ps": "ګډه پایله وګورئ."
+              }
+            },
+            {
+              "id": "round-6",
+              "prompt": {
+                "en": "Expected sixes in sixty fair rolls?",
+                "ps": "په شپېتو عادلانه وارونو کې څو شپږ تمه کېږي؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "30",
+                    "ps": "30"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "10",
+                    "ps": "10"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "6",
+                    "ps": "6"
+                  }
+                }
+              ],
+              "answer": "choice-2",
+              "hint": {
+                "en": "One out of six in the long run.",
+                "ps": "له شپږو نږدې یو."
+              }
+            },
+            {
+              "id": "round-7",
+              "prompt": {
+                "en": "A cap lands open up 18 out of 40 times. Estimated proportion?",
+                "ps": "پوښ له ۴۰ وارونو ۱۸ پرانیستی شو. اټکلي برخه؟"
+              },
+              "choices": [
+                {
+                  "id": "choice-1",
+                  "label": {
+                    "en": "0.45",
+                    "ps": "0.45"
+                  }
+                },
+                {
+                  "id": "choice-2",
+                  "label": {
+                    "en": "0.18",
+                    "ps": "0.18"
+                  }
+                },
+                {
+                  "id": "choice-3",
+                  "label": {
+                    "en": "0.55",
+                    "ps": "0.55"
+                  }
+                }
+              ],
+              "answer": "choice-1",
+              "hint": {
+                "en": "Divide successes by trials.",
+                "ps": "بریاوې پر وارونو ووېشئ."
+              }
+            }
+          ]
+        }
+      ],
+      "illustration": {
+        "label": {
+          "en": "Statistics and Experimental Chance",
+          "ps": "احصایه او ازمایښتي چانس"
+        },
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\"><rect x=\"8\" y=\"8\" width=\"344\" height=\"114\" rx=\"10\" fill=\"#edf4f0\"/><path d=\"M50 30v72h260\" stroke=\"#315f56\" stroke-width=\"3\" fill=\"none\"/><g fill=\"#5a977b\"><circle cx=\"81\" cy=\"86\" r=\"5\"/><circle cx=\"119\" cy=\"78\" r=\"5\"/><circle cx=\"165\" cy=\"72\" r=\"5\"/><circle cx=\"194\" cy=\"56\" r=\"5\"/><circle cx=\"243\" cy=\"48\" r=\"5\"/><circle cx=\"285\" cy=\"36\" r=\"5\"/></g></svg>"
+      },
+      "homework": [
+        {
+          "en": "Write two survey questions and predict a class result.",
+          "ps": "د سروې دوې پوښتنې او د ټولګي پایله اټکل کړئ."
+        },
+        {
+          "en": "Make a frequency table and bar chart for transport choices.",
+          "ps": "د تګ لارو تکرار جدول او ستنې جوړې کړئ."
+        },
+        {
+          "en": "Make a dot plot and a summary for book counts.",
+          "ps": "د کتاب شمېر په ټکو او لنډیز وښیئ."
+        },
+        {
+          "en": "Compare two sets for mean, median, mode and range.",
+          "ps": "دوې ډلې په اوسط، منځني، تکرار او واټن پرتله کړئ."
+        },
+        {
+          "en": "Draw a scatter plot of paired growing time and height.",
+          "ps": "د ودې وخت او لوړوالی په خپور ګراف کې رسم کړئ."
+        },
+        {
+          "en": "Write an overlapping and an exclusive pair of die outcomes.",
+          "ps": "د تاس ګډې او بېلې پېښې ولیکئ."
+        },
+        {
+          "en": "Plan and compare twenty and eighty cap tosses.",
+          "ps": "د سرپوښ شل او اتیا غورځونې پلان او پرتله کړئ."
+        }
+      ]
+    }
+  ]
+}
