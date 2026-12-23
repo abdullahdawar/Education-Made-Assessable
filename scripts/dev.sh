@@ -24,6 +24,21 @@ if [[ $mode == stop ]]; then
 fi
 [[ $mode == start ]] || { echo 'Usage: scripts/dev.sh [start|stop]' >&2; exit 2; }
 
+# Load an explicitly configured, private, worktree-independent narration profile.
+# Explicit asset/bundle/manifest environment variables retain their old behavior.
+config_dir="$HOME/.config/education-made-assessable/profiles/$profile"
+if [[ $profile != standard && -d $config_dir && -z ${EMA_ASSETS:-} && -z ${EMA_BUNDLE:-} && -z ${EMA_NARRATION_MANIFEST:-} ]]; then
+  for item in assets bundle manifest experimental; do
+    [[ -f "$config_dir/$item" && -r "$config_dir/$item" ]] || { echo "Incomplete narration profile: $item" >&2; exit 2; }
+  done
+  IFS= read -r EMA_ASSETS < "$config_dir/assets"
+  IFS= read -r EMA_BUNDLE < "$config_dir/bundle"
+  IFS= read -r EMA_NARRATION_MANIFEST < "$config_dir/manifest"
+  IFS= read -r review_tracks < "$config_dir/experimental"
+  [[ $review_tracks == 0 || $review_tracks == 1 ]] || { echo 'Invalid narration review setting.' >&2; exit 2; }
+  export EMA_ASSETS EMA_BUNDLE EMA_NARRATION_MANIFEST
+  if [[ -z ${EMA_EXPERIMENTAL_NARRATION+x} ]]; then export EMA_EXPERIMENTAL_NARRATION=$review_tracks; fi
+fi
 mysql_bin=${EMA_MYSQL_BIN:-/usr/local/mysql/bin}
 web_port=${EMA_WEB_PORT:-5173}
 api_port=${EMA_API_PORT:-8080}
@@ -121,6 +136,10 @@ if [[ $default_content == true && -n $bundle && ! -f $bundle ]]; then
   "$state/migration-venv/bin/python" curriculum/tools/migrate-grade-1-v2.py
 fi
 mkdir -p "$EMA_ASSETS/resources"
+# Validate explicit narration references before importing either bundle or tracks.
+if [[ -n ${EMA_NARRATION_MANIFEST:-} && -n $bundle ]]; then
+  python3 scripts/narration-health.py --assets "$EMA_ASSETS" --bundle "$bundle" --manifest "$EMA_NARRATION_MANIFEST"
+fi
 if [[ -n $bundle ]]; then
   "$runtime/api" content import "$bundle"
   if [[ $default_content == true ]]; then touch "$state/grade-1-imported"; fi
