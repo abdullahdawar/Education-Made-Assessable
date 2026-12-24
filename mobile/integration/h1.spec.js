@@ -9,7 +9,7 @@ test("Private authenticated reading without official delivery", async ({
   test.skip(!dir, "Reader isolated fixture only");
   const rows = JSON.parse(readFileSync(join(dir, "audit.json")));
   const courses = [...new Set(rows.map((r) => r.course))];
-  expect(courses).toHaveLength(["4", "5"].includes(courses[0][1]) ? 7 : 6);
+  expect(courses).toHaveLength(["4", "5", "6"].includes(courses[0][1]) ? 7 : 6);
   const grade = courses[0][1];
   let ctx, p;
   async function open(offline) {

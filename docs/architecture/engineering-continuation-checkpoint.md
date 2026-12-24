@@ -1,3 +1,55 @@
+# Stage 3 · Grade 6 and consolidated private reader checkpoint
+
+Integration baseline 9750278. Grade 6 source and Stream B inventory are pinned to the verified Grade 6 branch head 1491217e481a1239138780c8d6b1340ea762a627. All 58 preserved units matched canonical positions, IDs, labels and supported text. Source hashes including three excluded Arabic fields, public activities and resource metadata matched the inventory. See [unit results and unsigned comparison hashes](grade6-reader-evidence.json).
+
+| Grade 6 course | Units | Lessons | Local rounds passed | PDFs compared |
+| --- | ---: | ---: | ---: | ---: |
+| Computer Science | 5 | 10 | 35 | 80 |
+| English | 8 | 24 | 56 | 64 |
+| Islamiyat | 8 | 16 | 0 of 56, held | 128 |
+| Mathematics | 8 | 16 | 56 | 128 |
+| Pakistan Studies | 11 | 22 | 77 | 176 |
+| Science | 12 | 24 | 84 | 192 |
+| Urdu | 6 | 12 | 42 | 48 |
+
+The English and Urdu courses use their own languages. The others use English and Pashto. The browser checked 112 English, 88 Pashto and 12 Urdu bodies, unit selection after switching languages and first-section direction per language per unit. All 350 eligible multiple-choice rounds passed through local tiles in the last selected language, including a first-round retry check per eligible unit. Each of the 102 notes PDFs, 714 homework PDFs and 58 illustrations had two distinct local files with matching bytes and inventory hashes. None was delivered.
+
+TestPilot passed in 42.65 seconds (browser case 31.2 seconds). Seven authenticated signed revision 3 installs used a disposable learner and local test key. Last-unit bookmarks survived a cold offline restart, empty-outbox reconnect and seven signed revision 4 replacements with unchanged text. The harness required zero official definitions, events and credits. Mobile build, lint, 14 tests, integration vet and diff checks passed.
+
+## Six-grade gap matrix
+
+Reconciled each grade’s saved evidence against its pinned canonical unit keys and local PASS offline logs, checking unique course and unit pairs, row counts and PASS updated course sets. All 39 courses and 379 unit keys matched across the six staged runs. Only Grade 6 was rerun here. Grade 1 uses H1 identifiers and Grade 4 uses the corrected 48320e3 source. The unified tracked snapshot alone still lacks ten Grade 4 units.
+
+| Grade | Courses | Unit IDs | Local rounds passed | Remaining grade-specific gaps |
+| --- | ---: | ---: | ---: | --- |
+| 1 | 6 | 63 | 0 | English projections only. Map 188 sections to 166 source lessons, verify language coverage and obtain safe activity configurations. |
+| 2 | 6 | 60 | 172 | 98 require illustrations, 91 specialized, 10 selection limits, 49 religious holds. |
+| 3 | 6 | 65 | 378 | 77 religious holds. Ordered tiles do not establish gesture equivalence. |
+| 4 | 7 | 72 | 399 | 105 religious holds, three Arabic fields excluded, map clearance pending. Includes 14 program rounds. |
+| 5 | 7 | 61 | 350 | 77 religious holds, two Arabic fields excluded. |
+| 6 | 7 | 58 | 350 | 56 religious holds, three Arabic fields excluded. |
+| Total | 39 | 379 | 1,649 | 563 held or unsupported rounds in Grades 2–6. Grade 1 activities uncounted. |
+
+Across grades, separate resource integrity from delivery. PDFs, illustrations and recorded narration require admission and rights checks. Activity state remains transient. Official assessment, progression, credit and nonempty submission sync are outside these reader tests. Preserve H1 and independent educational, religious, language, media and native-device gates. No release approval. Stop here pending stage selection. The first coverage question is Grade 1 lesson and language mapping.
+
+## Grade 6 reproduction
+
+From ema-int, preserve output/local/int/projection-23 and unset other reader batch variables. The verified audit directory was g6-exeG6r.
+
+```sh
+export EMA_G6_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_G6_REVIEW="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade6-acceptance && pwd)"
+umask 077
+dest=$(mktemp -d "$PWD/output/local/int/g6-XXXXXX")
+python3 -B mobile/tools/g6.py "$dest" "$EMA_G6_ASSETS"
+bash backend/integration/verify.sh >output/local/int/g6-run.log 2>&1
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/g6-unit.log 2>&1)
+(cd backend && go vet ./integration)
+git diff --check
+```
+
+Earlier checkpoint instructions below are historical.
+
 # Stage 3 · Grade 5 private reader checkpoint
 
 Integration baseline 5effaa2. The seven Grade 5 curriculum files and Stream B inventory at 1491217e481a1239138780c8d6b1340ea762a627 match the Grade 5 branch at 2ad7356. All 61 preserved projections matched canonical order, identifiers, labels and supported text. The converter also checks the inventory’s source hashes, public activity configuration and resource metadata. See [per-unit results and unsigned comparison hashes](grade5-reader-evidence.json).
