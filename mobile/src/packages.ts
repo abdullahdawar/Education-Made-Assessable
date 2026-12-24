@@ -189,7 +189,7 @@ export function validate(c: Course, m: Manifest) {
           f.choices.includes(f.correct),
       );
     });
-    u.rounds?.forEach(checkRound);
+    u.rounds?.forEach((r) => checkRound(r));
     for (const [lang, docs] of Object.entries(u.documents ?? {})) {
       ensure(["en", "ps", "ur"].includes(lang));
       for (const path of [docs.notes, docs.homework])

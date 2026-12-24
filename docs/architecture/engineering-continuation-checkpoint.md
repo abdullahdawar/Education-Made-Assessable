@@ -1,3 +1,40 @@
+# Stage 3 · Grade 2 private reading checkpoint
+
+Stop after this batch. Integration baseline 889cb68. Stream A source 1491217e481a1239138780c8d6b1340ea762a627. The [per-unit resource manifest and evidence](grade2-reader-evidence.json) records relative paths, SHA-256, sizes, supported languages, local activity counts and exclusions. It contains no learner data, solutions or assessment definitions. It is unsigned comparison evidence only.
+
+| Course | Units | Lessons | Tested languages | Local practice passed | PDF comparisons |
+| --- | ---: | ---: | --- | ---: | ---: |
+| Mathematics | 13 | 38 | English, Pashto | 0 | 208 |
+| English | 12 | 24 | English | 84 | 96 |
+| Science | 10 | 30 | English, Pashto | 0 | 160 |
+| Urdu | 10 | 20 | Urdu | 61 | 80 |
+| Islamiyat | 7 | 14 | English, Pashto | 0 | 112 |
+| Pakistan Studies | 8 | 16 | English, Pashto | 27 | 128 |
+
+The pinned public sources matched all 60 canonical positions, unit IDs, lesson IDs, labels, projected texts and source hashes in projection-23. Chrome compared 122 English, 98 Pashto and 20 Urdu lesson bodies offline and checked direction on the first section per unit and language. Two Arabic fields were excluded pending qualified review. No language, religious or educational sign-off is inferred.
+
+Six authenticated downloads used local ephemeral signatures. Bookmarks survived a cold offline browser restart. Reconnection synced an empty objective outbox and installed six signed revision 4 replacements retaining the same material and bookmarks. No practice definition, submission or credit rows were created in isolated MySQL. No official exams, grading, progression or narration files were attached. Native devices, audio quality and distribution rights remain untested.
+
+172 public activity rounds across 26 units used the bounded tile player with correct submissions and a wrong first attempt per participating unit. Feedback and selections are local and transient. These are ordered selection adaptations, without claims of gesture equivalence. Exclusions among 420 rounds comprise 91 specialized mathematics rounds, 70 science and 28 Pakistan Studies rounds requiring illustrations, 9 Urdu and 1 Pakistan Studies rounds exceeding current limits, and 49 Islamiyat rounds held for review. Keep limits intact. The 98 notes, 686 homework PDFs and 60 illustrations matched byte-for-byte between Grade 2 review and unified asset directories. No PDF or SVG delivery, rendering review or publication authorization is implied.
+
+## Reproduction
+
+Use the existing preserved projection-23 candidates, Grade 2 review resource directory and unified resource directory in read-only mode. Set EMA_G2_REVIEW and EMA_G2_ASSETS to the respective absolute paths above their resources directories. Run sequentially from ema-int with EMA_H1_ASSETS unset for Grade 2.
+
+```sh
+python3 -B mobile/tools/g2.py "$(mktemp -d "$PWD/output/local/int/g2-XXXXXX")" "$EMA_G2_ASSETS"
+EMA_G2_ASSETS="${EMA_G2_ASSETS:?}" EMA_G2_REVIEW="${EMA_G2_REVIEW:?}" bash backend/integration/verify.sh
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test)
+(cd backend && go vet ./integration)
+(root="${EMA_G2_ASSETS:?}" && unset EMA_G2_ASSETS && EMA_H1_ASSETS="$root" bash backend/integration/verify.sh)
+```
+
+For the last command use the same unified root as Grade 2. Grade 2 TestPilot passed in 32.64 s, Chrome in 25.3 s. All 14 mobile tests, lint, TypeScript build, Go integration vet and Grade 1 regression passed. Grade 1 TestPilot took 13.43 s. Logs are output/local/int/g2-run.log, g2-unit.log and g2-h1-regression.log.
+
+Next on selection only, reconcile the six Grade 3 courses and 65 units against Stream A metadata and independently compare private resource copies before signing any test fixtures. The Grade 4 deficit of nine Islamiyat units and one Pakistan Studies unit remains deferred. Historical notes follow.
+
+---
+
 # Stage 3 · Grade 1 private H1 reader gate
 
 Stop here. Resume only on selection of the next batch. Base 698a608, Stream A handoff 1491217e481a1239138780c8d6b1340ea762a627. [Unit evidence](grade1-h1-evidence.json). Prior stage notes below are historical.

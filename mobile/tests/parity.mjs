@@ -189,3 +189,42 @@ test("ordered and binary practice preserve versioned choices and two distinct cr
     ],
   );
 });
+
+test("reader practice validates Urdu fields and keeps the graded reader limits", async () => {
+  const { checkBook } = await import("../src/reader.ts");
+  const { hash } = await import("../src/vault.ts");
+  const label = { ur: "سبق" };
+  const round = {
+    id: "one",
+    tiles: [label, label],
+    take: 2,
+    solution: [1, 0],
+    prompt: label,
+    hint: label,
+    explain: label,
+  };
+  const unit = {
+    id: "example",
+    label,
+    programs: [],
+    pages: [
+      { id: "page", label, body: label, hashes: { ur: await hash(label.ur) } },
+    ],
+    practice: [round],
+  };
+  const book = { mode: "reader", title: "Example", units: [unit] };
+  await checkBook(book);
+  assert.throws(() => checkRound(round));
+  for (const bad of [
+    { hint: { en: "missing" } },
+    { solution: [2, 1] },
+    { take: 5 },
+    { grid: {} },
+    { tiles: Array(7).fill(label) },
+  ]) {
+    unit.practice = [{ ...round, ...bad }];
+    await assert.rejects(checkBook(book));
+  }
+  unit.practice = [round, round];
+  await assert.rejects(checkBook(book));
+});

@@ -106,14 +106,24 @@ func TestPilot(t *testing.T) {
 	_, e = rand.Read(cursor)
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
-	if assets := os.Getenv("EMA_H1_ASSETS"); assets != "" {
-		dir, err := os.MkdirTemp(out, "h1-")
+	assets, batch, prefix := os.Getenv("EMA_H1_ASSETS"), "h1", "g1-"
+	if g2, requested := os.LookupEnv("EMA_G2_ASSETS"); requested {
+		if assets != "" || g2 == "" {
+			t.Fatal("require one reader batch")
+		}
+		assets, batch, prefix = g2, "g2", "g2-"
+	}
+	if assets != "" {
+		dir, err := os.MkdirTemp(out, batch+"-")
 		check(err)
 		defer os.RemoveAll(dir)
-		cmd := exec.Command("python3", "../../mobile/tools/h1.py", dir, assets)
+		cmd := exec.Command("python3", "-B", "../../mobile/tools/"+batch+".py", dir, assets)
 		cmd.Stderr = os.Stderr
 		check(cmd.Run())
-		courses := []string{"g1-mathematics", "g1-english", "g1-science", "g1-urdu", "g1-pakistan-studies", "g1-islamiyat"}
+		courses := []string{}
+		for _, subject := range []string{"mathematics", "english", "science", "urdu", "pakistan-studies", "islamiyat"} {
+			courses = append(courses, prefix+subject)
+		}
 		first := signedReaders(t, dir, learner, db, clock, cursor, private, 3, courses)
 		next := signedReaders(t, dir, learner, db, clock, cursor, private, 4, courses)
 		var updated atomic.Bool
@@ -139,7 +149,7 @@ func TestPilot(t *testing.T) {
 		for _, args := range [][]string{{"run", "build"}, {"exec", "--", "playwright", "test", "--config=pilot.config.js", "h1.spec.js"}} {
 			c := exec.Command("npm", args...)
 			c.Dir = "../../mobile"
-			c.Env = append(os.Environ(), "VITE_EMA_PIN="+pin, "EMA_H1_DIR="+dir, "EMA_INVITE="+invite, "EMA_CERT="+base64.StdEncoding.EncodeToString(cert[:]))
+			c.Env = append(os.Environ(), "VITE_EMA_PIN="+pin, "EMA_READER_DIR="+dir, "EMA_INVITE="+invite, "EMA_CERT="+base64.StdEncoding.EncodeToString(cert[:]))
 			c.Stdout = os.Stdout
 			c.Stderr = os.Stderr
 			check(c.Run())
@@ -147,7 +157,7 @@ func TestPilot(t *testing.T) {
 		var total int
 		check(db.QueryRow("SELECT (SELECT COUNT(*) FROM v3_events)+(SELECT COUNT(*) FROM v3_credit)+(SELECT COUNT(*) FROM v3_practice)").Scan(&total))
 		if total != 0 || !updated.Load() {
-			t.Fatal("H1 isolation failed")
+			t.Fatal("reader isolation failed")
 		}
 		return
 	}

@@ -1,14 +1,15 @@
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-test("H1 authenticated reading without official delivery", async ({
+test("Private authenticated reading without official delivery", async ({
   playwright,
 }, info) => {
-  const dir = process.env.EMA_H1_DIR;
-  test.skip(!dir, "H1 isolated fixture only");
+  const dir = process.env.EMA_READER_DIR;
+  test.skip(!dir, "Reader isolated fixture only");
   const rows = JSON.parse(readFileSync(join(dir, "audit.json")));
   const courses = [...new Set(rows.map((r) => r.course))];
   expect(courses).toHaveLength(6);
+  const grade = courses[0][1];
   let ctx, p;
   async function open(offline) {
     ctx = await playwright.chromium.launchPersistentContext(
@@ -28,6 +29,9 @@ test("H1 authenticated reading without official delivery", async ({
     if (!offline) await p.getByLabel(/Invitation/).fill(process.env.EMA_INVITE);
     await p.getByText("Open profile", { exact: true }).click();
     await expect(p.getByText("My courses")).toBeVisible();
+    await p
+      .getByRole("combobox", { name: "Grade", exact: true })
+      .selectOption(grade);
   }
   const select = (course) =>
     p
@@ -49,11 +53,45 @@ test("H1 authenticated reading without official delivery", async ({
       await expect(unit().locator("option")).toHaveCount(book.units.length);
       for (const [i, u] of book.units.entries()) {
         await unit().selectOption(String(i));
-        await expect(p.locator("article section > p")).toHaveText(
-          u.pages.map((page) => page.body.en),
-        );
+        for (const lang of grade === "2"
+          ? Object.keys(u.pages[0].body)
+          : ["en"]) {
+          await p.getByLabel("Lesson language").selectOption(lang);
+          await expect(p.locator("article section > p")).toHaveText(
+            u.pages.map((page) => page.body[lang]),
+          );
+          await expect(p.locator("article section").first()).toHaveAttribute(
+            "dir",
+            lang === "en" ? "ltr" : "rtl",
+          );
+        }
+        const game = p.locator(".activities");
+        for (const [n, r] of (u.practice ?? []).entries()) {
+          await game.locator("select").selectOption(String(n));
+          async function play(wrong) {
+            for (const choice of r.solution)
+              await game
+                .locator("[data-tile]")
+                .nth(wrong ? (choice + 1) % r.tiles.length : choice)
+                .click();
+            await game
+              .getByText("Check activity", { exact: true })
+              .press("Enter");
+            await expect(game.getByRole("status")).toContainText(
+              wrong ? "Try again" : "Correct!",
+            );
+          }
+          if (n === 0) await play(true);
+          await play(false);
+        }
         await expect(p.locator("fieldset,nav button,audio")).toHaveCount(0);
-        console.log("PASS offline", course, u.id, u.pages.length);
+        console.log(
+          "PASS offline",
+          course,
+          u.id,
+          u.pages.length,
+          u.practice?.length ?? 0,
+        );
       }
     }
     await expect(p.getByText(/0 pending · 0 confirmed/)).toBeVisible();

@@ -1,3 +1,4 @@
+import { checkRound, type Round } from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
 type Local = Partial<Record<Locale, string>>;
@@ -12,6 +13,7 @@ export type Book = {
     label: Local;
     pages: { id: string; label: Local; body: Local; hashes: Local }[];
     programs: Exercise[];
+    practice?: Round[];
   }[];
 };
 export function language(values: Local, preferred: Locale): Locale {
@@ -74,6 +76,15 @@ export async function checkBook(book: Book) {
     local(u.label);
     ids(u.pages);
     ids(u.programs);
+    if (u.practice) {
+      ensure(u.practice.length <= 7);
+      ids(u.practice);
+      for (const round of u.practice) {
+        ensure(!round.grid);
+        for (const lang of Object.keys(u.pages[0].body) as Locale[])
+          checkRound(round, lang);
+      }
+    }
     ensure(u.pages.length);
     for (const p of u.pages) {
       local(p.body);

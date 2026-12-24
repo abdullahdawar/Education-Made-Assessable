@@ -32,7 +32,7 @@ export function response(r: Round, picks: number[]) {
   );
   return picks.join(".");
 }
-export function checkRound(r: Round) {
+export function checkRound(r: Round, required: Locale = "en") {
   ensure(
     /^[a-z0-9_-]{1,80}$/.test(r.id) &&
       Number.isInteger(r.take) &&
@@ -44,7 +44,7 @@ export function checkRound(r: Round) {
   );
   for (const field of [r.prompt, r.explain, r.hint, ...r.tiles]) {
     ensure(
-      field.en &&
+      field[required] &&
         Object.entries(field).every(
           ([k, s]) =>
             ["en", "ps", "ur"].includes(k) &&

@@ -1,3 +1,4 @@
+import { Activities } from "./Tiles.tsx";
 import { useState } from "react";
 import { type Book, type Exercise, language, translate } from "./reader.ts";
 import { runProgram } from "./programGrid.ts";
@@ -58,6 +59,13 @@ export function Reader({
             </section>
           );
         })}
+        {!!u.practice?.length && (
+          <ReaderPractice
+            key={u.id}
+            rounds={u.practice}
+            lang={language(u.pages[0].body, lang)}
+          />
+        )}
         {u.programs.map((r) => (
           <Robot key={r.id} exercise={r} lang={lang} />
         ))}
@@ -117,5 +125,28 @@ function Robot({ exercise, lang }: { exercise: Exercise; lang: Locale }) {
       ))}
       <button onClick={() => set([])}>Reset</button>
     </section>
+  );
+}
+
+function ReaderPractice({
+  rounds,
+  lang,
+}: {
+  rounds: import("./rounds.ts").Round[];
+  lang: Locale;
+}) {
+  const [done, set] = useState<number[]>([]);
+  return (
+    <div lang={lang} dir={lang === "en" ? "ltr" : "rtl"}>
+      <p>
+        Practice only · {done.length}/{rounds.length}
+      </p>
+      <Activities
+        rounds={rounds}
+        lang={lang}
+        done={done}
+        finish={(n) => set((prev) => (prev.includes(n) ? prev : [...prev, n]))}
+      />
+    </div>
   );
 }
