@@ -113,6 +113,12 @@ func TestPilot(t *testing.T) {
 		}
 		assets, batch, prefix = g2, "g2", "g2-"
 	}
+	if g3, requested := os.LookupEnv("EMA_G3_ASSETS"); requested {
+		if assets != "" || g3 == "" {
+			t.Fatal("require one reader batch")
+		}
+		assets, batch, prefix = g3, "g3", "g3-"
+	}
 	if assets != "" {
 		dir, err := os.MkdirTemp(out, batch+"-")
 		check(err)

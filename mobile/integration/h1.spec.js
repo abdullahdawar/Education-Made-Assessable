@@ -53,7 +53,7 @@ test("Private authenticated reading without official delivery", async ({
       await expect(unit().locator("option")).toHaveCount(book.units.length);
       for (const [i, u] of book.units.entries()) {
         await unit().selectOption(String(i));
-        for (const lang of grade === "2"
+        for (const lang of grade !== "1"
           ? Object.keys(u.pages[0].body)
           : ["en"]) {
           await p.getByLabel("Lesson language").selectOption(lang);

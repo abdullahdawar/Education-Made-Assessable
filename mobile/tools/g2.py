@@ -1,4 +1,4 @@
-"""Build private Grade 2 readers using pinned public fields and local resource comparisons."""
+"""Build private Grade 2 and 3 readers using pinned public fields and local resource comparisons."""
 from collections import Counter
 import hashlib
 import json
@@ -35,31 +35,36 @@ def practice(unit, languages):
                 continue
             options = r["choices"]
             order = [c["id"] for c in options]
-            take = len(r["answer"])
+            answer = [r["answer"]] if isinstance(r["answer"],str) else r["answer"]
+            take = len(answer)
             if len(order) ** take > 256 or take > 4 or len(order) > 6:
                 held["selectionLimit"] += 1
                 continue
             check(len(set(order)) == len(order), unit["slug"])
             labels = [localized(c["label"]) for c in options]
-            fields = [localized(r[k]) for k in ("prompt", "hint", "explanation")]
+            fields = [localized(r[k]) for k in ("prompt", "hint")]
+            solution = [order.index(v) for v in answer]
+            fields.append(localized(r["explanation"]) if "explanation" in r else
+                          {lang: " → ".join(labels[i][lang] for i in solution) for lang in languages})
             check(all(set(languages) <= set(x) for x in labels + fields), unit["slug"])
             rounds.append(dict(id=r["id"], prompt=fields[0], hint=fields[1], explain=fields[2],
-                               tiles=labels, take=take, solution=[order.index(v) for v in r["answer"]]))
+                               tiles=labels, take=take, solution=solution))
     check(len(rounds)+sum(held.values()) == 7, unit["slug"])
     return rounds, held
 
 
-def main(dest, assets):
+def main(dest, assets, grade=2):
+    check(grade in (2,3), "grade")
     local = ROOT / "output/local/int"
-    check(dest.parent == local and dest.name.startswith("g2-") and not any(dest.iterdir()), "output")
-    review = Path(os.environ["EMA_G2_REVIEW"]).resolve()
-    inventory = source("docs/grade-2-content-inventory.json")["subjects"]
+    check(dest.parent == local and dest.name.startswith(f"g{grade}-") and not any(dest.iterdir()), "output")
+    review = Path(os.environ[f"EMA_G{grade}_REVIEW"]).resolve()
+    inventory = source(f"docs/grade-{grade}-content-inventory.json")["subjects"]
     audit = []
     for subject, expected in inventory.items():
-        name = "g2-" + subject
+        name = f"g{grade}-" + subject
         book = json.loads((local / "projection-23" / (name+".json")).read_text())
         check(book["course"] == name and book["revision"] == 3 and book["mode"] == "reader", name)
-        units = source("curriculum/grade-2-v2/"+subject+".json")["units"]
+        units = source(f"curriculum/grade-{grade}-v2/"+subject+".json")["units"]
         check(len(units)==expected["units"] and sum(len(u["lessons"]) for u in units)==expected["lessonTopics"], name)
         languages = {"english":["en"], "urdu":["ur"]}.get(subject, ["en","ps"])
         out = []
@@ -78,7 +83,7 @@ def main(dest, assets):
                 files += [f"lecture-{lang}.pdf"]+[f"homework-{lang}-{n}.pdf" for n in range(1,8)]
             resources=[]
             for file in files:
-                rel=Path("resources")/("grade-2-"+slug+"-review")/file
+                rel=Path("resources")/(f"grade-{grade}-"+slug+"-review")/file
                 for base in (assets,review):
                     check((base/rel).resolve().is_relative_to(base/"resources"),slug)
                 raw=(assets/rel).read_bytes()
@@ -88,9 +93,9 @@ def main(dest, assets):
             out.append(dict(id=slug,label=localized(u["label"]),pages=pages,programs=[],practice=rounds))
             audit.append(dict(course=name,unit=slug,pages=len(pages),languages=languages,
                               activityRounds=len(rounds),held=held,resources=resources))
-        payload=dict(course=name,mode="reader",revision=3,title="Grade 2 · "+subject.replace("-"," ").title(),units=out)
+        payload=dict(course=name,mode="reader",revision=3,title=f"Grade {grade} · "+subject.replace("-"," ").title(),units=out)
         (dest/(name+".json")).write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")))
-    check(len(audit)==60 and sum(len(u["resources"]) for u in audit)==844,"inventory")
+    check((len(audit),sum(len(u["resources"]) for u in audit))=={2:(60,844),3:(65,929)}[grade],"inventory")
     (dest/"audit.json").write_text(json.dumps(audit,indent=2)+"\n")
 
 

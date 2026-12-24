@@ -1,3 +1,41 @@
+# Stage 3 · Grade 3 private reading checkpoint
+
+Stop at Grade 3 pending stage selection. Integration baseline b6b394b. Pinned public curriculum 1491217e481a1239138780c8d6b1340ea762a627. The [unit evidence and file hashes](grade3-reader-evidence.json) contain comparison metadata only. Treat the manifest as unsigned and unapproved for distribution.
+
+| Course | Units | Lessons | Languages | Local rounds | PDF comparisons |
+| --- | ---: | ---: | --- | ---: | ---: |
+| English | 12 | 36 | English | 84 | 96 |
+| Islamiyat | 11 | 25 | English, Pashto | 0 | 176 |
+| Mathematics | 12 | 35 | English, Pashto | 84 | 192 |
+| Pakistan Studies | 8 | 17 | English, Pashto | 56 | 128 |
+| Science | 12 | 24 | English, Pashto | 84 | 192 |
+| Urdu | 10 | 29 | Urdu | 70 | 80 |
+
+The converter compares each canonical position, slug, label, page ID, localized body and hash against the preserved projection-23 candidate. Independent Grade 3 review and unified classroom copies matched byte-for-byte across 108 notes PDFs, 756 homework PDFs and 65 illustrations. No standalone files were delivered. The signed reader contains text and bounded public activity configurations only. No recorded narration, official assessments, confidential marking material or approval claims.
+
+The private browser test checks 137 English, 101 Pashto and 29 Urdu bodies offline, with direction checked on the first section per unit per language. Activities use the last selected language for each unit. Single-choice games use one tile. Sequences and drag-and-drop tasks use ordered button selection. Where the public source lacks an explanation the player repeats the successful label sequence. No equivalence claim for physical gestures. The test checks retry feedback on the first round of each eligible unit and correct feedback for every mapped round. Game state is transient. All 77 religious practice rounds remain held. Reading tests cannot establish religious, linguistic, educational or distribution approval.
+
+The authenticated harness uses a disposable learner and local ephemeral signing key. It checks all six signed revision 3 installs, offline bookmarks after a cold browser restart, reconnection with an empty outbox and six signed revision 4 replacements with unchanged text. It requires zero objective practice definitions, events and credits. Official progression and assessment synchronization are outside this batch. H1 remains unchanged.
+
+All 65 units and 378 mapped rounds passed. Grade 3 TestPilot passed in 71.40 seconds, Chrome in 58.1 seconds. All six updates passed. Mobile build, lint, 14 tests and Go integration vet passed. The shared converter reproduced the saved Grade 2 public practice mappings without changing the earlier evidence. Local logs are output/local/int/g3-run.log and g3-unit.log.
+
+## Reproduction
+
+From ema-int, use absolute read-only resource roots with the preserved projection-23 folder under output/local/int. Leave other batch variables unset.
+
+```sh
+export EMA_G3_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_G3_REVIEW="$(cd ../../grade-3-v2/Education-Made-Assessable/output/local/grade3-review && pwd)"
+python3 -B mobile/tools/g3.py "$(mktemp -d "$PWD/output/local/int/g3-XXXXXX")" "$EMA_G3_ASSETS"
+bash backend/integration/verify.sh
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test)
+(cd backend && go vet ./integration)
+```
+
+On selection of Grade 4 only, reconcile the seven courses and 72 canonical units before signing fixtures. The preserved 62-unit projection is short nine Islamiyat units and one Pakistan Studies unit. Keep the existing Grade 1 and Grade 2 evidence below.
+
+---
+
 # Stage 3 · Grade 2 private reading checkpoint
 
 Stop after this batch. Integration baseline 889cb68. Stream A source 1491217e481a1239138780c8d6b1340ea762a627. The [per-unit resource manifest and evidence](grade2-reader-evidence.json) records relative paths, SHA-256, sizes, supported languages, local activity counts and exclusions. It contains no learner data, solutions or assessment definitions. It is unsigned comparison evidence only.
