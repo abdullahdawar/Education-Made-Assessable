@@ -107,17 +107,13 @@ func TestPilot(t *testing.T) {
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
 	assets, batch, prefix := os.Getenv("EMA_H1_ASSETS"), "h1", "g1-"
-	if g2, requested := os.LookupEnv("EMA_G2_ASSETS"); requested {
-		if assets != "" || g2 == "" {
-			t.Fatal("require one reader batch")
+	for _, grade := range []string{"2", "3", "4"} {
+		if root, requested := os.LookupEnv("EMA_G" + grade + "_ASSETS"); requested {
+			if assets != "" || root == "" {
+				t.Fatal("require one reader batch")
+			}
+			assets, batch, prefix = root, "g"+grade, "g"+grade+"-"
 		}
-		assets, batch, prefix = g2, "g2", "g2-"
-	}
-	if g3, requested := os.LookupEnv("EMA_G3_ASSETS"); requested {
-		if assets != "" || g3 == "" {
-			t.Fatal("require one reader batch")
-		}
-		assets, batch, prefix = g3, "g3", "g3-"
 	}
 	if assets != "" {
 		dir, err := os.MkdirTemp(out, batch+"-")
@@ -129,6 +125,9 @@ func TestPilot(t *testing.T) {
 		courses := []string{}
 		for _, subject := range []string{"mathematics", "english", "science", "urdu", "pakistan-studies", "islamiyat"} {
 			courses = append(courses, prefix+subject)
+		}
+		if batch == "g4" {
+			courses = append(courses, prefix+"computer-science")
 		}
 		first := signedReaders(t, dir, learner, db, clock, cursor, private, 3, courses)
 		next := signedReaders(t, dir, learner, db, clock, cursor, private, 4, courses)

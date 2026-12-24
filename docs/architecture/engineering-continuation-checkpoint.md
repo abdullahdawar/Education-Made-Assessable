@@ -1,3 +1,41 @@
+# Stage 3 · Grade 4 private reader checkpoint
+
+Baseline e4749e0. The unified snapshot at 1491217 had 62 Grade 4 units. Grade 4 source 48320e3d8f7f00ecdbc53f72da8b4783d4c1806d supplied nine missing Islamiyat units and one Pakistan Studies unit. All 62 existing projections matched. Only the two affected books needed repair in private scratch storage. The converter checks canonical order, IDs, labels, supported lesson text and SHA-256. See [per-unit results and unsigned comparison hashes](grade4-reader-evidence.json).
+
+| Course | Units | Lessons | Local rounds passed | PDFs compared |
+| --- | ---: | ---: | ---: | ---: |
+| Computer Science | 4 | 12 | 14 tile and 14 program | 64 |
+| English | 9 | 27 | 63 | 72 |
+| Islamiyat | 15 | 43 | 0 of 105, held for review | 240 |
+| Mathematics | 10 | 31 | 70 | 160 |
+| Pakistan Studies | 11 | 36 | 77 | 176 |
+| Science | 10 | 30 | 70 | 160 |
+| Urdu | 13 | 39 | 91 | 104 |
+
+English and Urdu courses use their own language. The other five use English and Pashto. Offline checks cover 179 English, 152 Pashto and 39 Urdu lesson bodies, with direction on each unit’s first section per language. Three Arabic fields remain excluded. Activities use the last selected language. Tile tests exercise first-round retry and every correct sequence through buttons. Robot tests check goal and reset. Activity progress is transient. Gesture equivalence remains unverified.
+
+The first run failed in Pakistan Studies after a language switch remounted the reader before its bookmark write completed. Moving the language key to the article preserves unit selection while resetting localized activity state.
+
+Independent copies matched byte-for-byte for 122 notes PDFs, 854 homework PDFs and 72 illustrations. These files and recorded narration remain outside the packages. Retain H1 and all educational, religious, language, media and rights reviews including map clearance. Computing remains limited to the existing 4P.02 and 4P.03 scope. No native-device or release approval.
+
+TestPilot passed in 53.63 seconds (browser case 41.3 seconds). All 72 unit log entries and 14 robot results matched the audit. Seven signed revision 3 installs used a disposable authenticated learner and local test key. Last-unit bookmarks survived cold offline restart, reconnect with an empty outbox and seven signed revision 4 updates with unchanged text. Zero official definitions, events or credit. No official assessment sync or unlocks. Mobile build, lint, 14 tests, integration vet and diff checks passed. Logs remain under output/local/int. Cumulative private reading evidence now covers 25 courses and 260 units. Stop here pending selection of the next grade. Earlier reports below retain their original scope.
+
+## Reproduction
+
+Run from ema-int with preserved output/local/int/projection-23 and other grade variables unset. Use a fresh audit directory on repeat runs.
+
+```sh
+export EMA_G4_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_G4_REVIEW="$(cd ../../grade-4-v2/Education-Made-Assessable/output/local/grade4-accelerated-qa && pwd)"
+umask 077
+mkdir output/local/int/g4-audit
+python3 -B mobile/tools/g4.py output/local/int/g4-audit "$EMA_G4_ASSETS"
+bash backend/integration/verify.sh >output/local/int/g4-run.log 2>&1
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/g4-unit.log 2>&1)
+(cd backend && go vet ./integration)
+git diff --check
+```
+
 # Stage 3 · Grade 3 private reading checkpoint
 
 Stop at Grade 3 pending stage selection. Integration baseline b6b394b. Pinned public curriculum 1491217e481a1239138780c8d6b1340ea762a627. The [unit evidence and file hashes](grade3-reader-evidence.json) contain comparison metadata only. Treat the manifest as unsigned and unapproved for distribution.

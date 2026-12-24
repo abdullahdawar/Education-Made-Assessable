@@ -336,7 +336,7 @@ function Library({ v }: { v: Vault }) {
       </main>
       {book && (
         <Reader
-          key={book.course + book.revision + lang}
+          key={book.course + book.revision}
           book={book}
           bookmark={state.bookmarks?.[id]}
           save={(unit) =>

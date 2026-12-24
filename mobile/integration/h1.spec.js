@@ -1,3 +1,4 @@
+import { runProgram } from "../src/programGrid.ts";
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -8,7 +9,7 @@ test("Private authenticated reading without official delivery", async ({
   test.skip(!dir, "Reader isolated fixture only");
   const rows = JSON.parse(readFileSync(join(dir, "audit.json")));
   const courses = [...new Set(rows.map((r) => r.course))];
-  expect(courses).toHaveLength(6);
+  expect(courses).toHaveLength(courses[0][1] === "4" ? 7 : 6);
   const grade = courses[0][1];
   let ctx, p;
   async function open(offline) {
@@ -57,13 +58,41 @@ test("Private authenticated reading without official delivery", async ({
           ? Object.keys(u.pages[0].body)
           : ["en"]) {
           await p.getByLabel("Lesson language").selectOption(lang);
-          await expect(p.locator("article section > p")).toHaveText(
+          await expect(p.locator("article section[lang] > p")).toHaveText(
             u.pages.map((page) => page.body[lang]),
           );
           await expect(p.locator("article section").first()).toHaveAttribute(
             "dir",
             lang === "en" ? "ltr" : "rtl",
           );
+        }
+        for (const [j, { grid }] of u.programs.entries()) {
+          const panel = p.locator("article section:not([lang])").nth(j);
+          const queue = [[]],
+            seen = new Set();
+          let route;
+          while (queue.length) {
+            const path = queue.shift();
+            const state = runProgram(grid, path);
+            if (state.collision || seen.has(state.position)) continue;
+            if (state.position === grid.goal) {
+              route = path;
+              break;
+            }
+            seen.add(state.position);
+            if (path.length < grid.maxBlocks)
+              grid.commands.forEach((_, k) => queue.push([...path, k]));
+          }
+          expect(route).toBeDefined();
+          for (const k of route) await panel.getByRole("button").nth(k).click();
+          await expect(panel.getByRole("status")).toContainText(
+            "Reached the goal!",
+          );
+          await panel.getByText("Reset", { exact: true }).click();
+          await expect(panel.getByRole("status")).not.toContainText(
+            "Reached the goal!",
+          );
+          console.log("PASS program", course, u.id, j + 1);
         }
         const game = p.locator(".activities");
         for (const [n, r] of (u.practice ?? []).entries()) {
