@@ -36,6 +36,6 @@ A short local startup microbenchmark on an Intel i9-9880H used generated plain t
 EMA_V3_TEST=0 GOMAXPROCS=2 go test -run '^$' -bench '^BenchmarkDirectoryVerify$' -benchtime=3x -benchmem .
 ```
 
-## Integration extension · 21 December
+## Document admission · 21 December
 
-Stream B added Approval.ReviewedFiles for exact path to digest pins on learner PDFs and passive SVG files in the integration branch. Stream C must review and carry this change before independent backend releases serve these resources. The PDF header, trailer and tag checks are preliminary. Require review of the exact rendered document and a trusted sanitization process before release. The SVG allowlist rejects executable elements and external references. The test harness computes synthetic approvals for isolated fixtures. Never use that shortcut to approve production assets.
+The integrated loader also accepts restricted static SVG up to 64 KiB and student PDFs up to 4 MiB. Require Approval.ReviewedFiles with the exact relative path and lowercase SHA-256 in addition to the signed inventory, review and rights evidence. Never produce this allowlist automatically from unreviewed files for release. Use a document review environment to inspect all pages, remove test sections, hidden content, annotations, embedded files and active features, and review the exact exported bytes. PDF marker checks are a secondary screen. The SVG subset permits simple geometry, groups and text only. The client must use inert image rendering. See TestReviewedDocuments. Replacement exams and protected schemes must remain outside the build.

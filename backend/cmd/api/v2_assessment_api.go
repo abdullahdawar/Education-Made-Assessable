@@ -293,6 +293,22 @@ func v2ListAssessments(ctx context.Context, db *sql.DB, learner, unit int64, fir
 	return items, history.Err()
 }
 
+// Hold all versions of the affected unit until independently reviewed
+// replacements are mapped. Do not change submitted attempts or unlocks.
+func v2CheckAssessmentHold(ctx context.Context, tx *sql.Tx, unit int64) error {
+	var held bool
+	err := tx.QueryRowContext(ctx, `SELECT c.grade=1 AND LOWER(c.subject)='mathematics'
+ AND (u.position=1 OR LOWER(u.slug) IN ('counting','counting-collections','grade-1-mathematics-counting'))
+ FROM v2_units u JOIN v2_courses c ON c.id=u.course_id WHERE u.id=? FOR SHARE`, unit).Scan(&held)
+	if err != nil {
+		return err
+	}
+	if held {
+		return v2ErrLocked
+	}
+	return nil
+}
+
 func v2StartAttempt(ctx context.Context, db *sql.DB, learner, assessment int64, now time.Time) (v2Attempt, bool, error) {
 	tx, err := db.BeginTx(ctx, &sql.TxOptions{Isolation: sql.LevelReadCommitted})
 	if err != nil {
@@ -321,6 +337,9 @@ func v2StartAttempt(ctx context.Context, db *sql.DB, learner, assessment int64, 
 		return item, false, tx.Commit()
 	}
 	if !errors.Is(err, sql.ErrNoRows) {
+		return v2Attempt{}, false, err
+	}
+	if err = v2CheckAssessmentHold(ctx, tx, unit); err != nil {
 		return v2Attempt{}, false, err
 	}
 	result, err := tx.ExecContext(ctx, `INSERT INTO v2_attempts (learner_id,version_id,assessment_id,responses,started_at)

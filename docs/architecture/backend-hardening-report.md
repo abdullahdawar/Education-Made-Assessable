@@ -44,3 +44,7 @@ git diff --cached --check
 ```
 
 See [handoff](backend-integration-handoff.md) for integration changes and [privacy review](student-data-protection.md) for required institutional decisions. No mobile, authoring or narration files changed. No production or legal assurance is implied.
+
+## 21 December closure
+
+The [operational report](backend-operational-readiness.md) supersedes the earlier verification summary. Review the [current findings](security-remediation-register.md) and [release checklist](backend-release-readiness.md) before any acceptance decision.

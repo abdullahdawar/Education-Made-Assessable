@@ -165,6 +165,13 @@ func changes(q *request) (response, error) {
 		if after < 0 || !hmac.Equal([]byte(q.cursor(after)), []byte(token)) {
 			return nil, problem(410)
 		}
+		var high int64
+		if err := q.row("SELECT last_seq FROM v3_learners WHERE id=?", q.learner).Scan(&high); err != nil {
+			return nil, err
+		}
+		if after > high {
+			return nil, problem(410)
+		}
 	}
 	rows, err := q.tx.QueryContext(q.Context(), "SELECT seq,payload,result FROM v3_events WHERE learner=? AND seq>? ORDER BY seq LIMIT 101", q.learner, after)
 	if err != nil {

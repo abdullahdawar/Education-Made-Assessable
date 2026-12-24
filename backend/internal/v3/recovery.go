@@ -42,7 +42,8 @@ func (q *request) recoverSession(secret string, pendingKey []byte, proof string)
 	if (!rotation && !bytes.Equal(q.pub, pendingKey)) || !signed(q.pub, "ema-v3-recover\n"+purpose+"\n"+hash([]byte(secret)), proof) {
 		return nil, forbidden
 	}
-	result, err := q.tx.ExecContext(q.Context(), "DELETE FROM v3_recovery WHERE device=? AND spent=? AND rotation=? AND expires>?", q.device, spent, rotation, q.Now().Unix())
+	q.now = max(q.now, q.Now().Unix())
+	result, err := q.tx.ExecContext(q.Context(), "DELETE FROM v3_recovery WHERE device=? AND spent=? AND rotation=? AND expires>?", q.device, spent, rotation, q.now)
 	if err != nil {
 		return nil, err
 	}

@@ -22,6 +22,13 @@ func (q *request) tokens() (Session, error) {
 	return Session{q.learner, b64.EncodeToString(a), b64.EncodeToString(b)}, nil
 }
 
+// A row lock can outlive the credential. Never authorize using only
+// the timestamp captured before waiting for the lock.
+func (q *request) liveUntil(expiry int64) bool {
+	q.now = max(q.now, q.Now().Unix())
+	return q.now < expiry
+}
+
 func enroll(q *request) (response, error) {
 	var in struct{ EnrollmentCode, DevicePublicKey, RecoveryProof string }
 	if strict(q.body, &in) != nil || len(in.EnrollmentCode) < 16 {
@@ -42,6 +49,9 @@ func enroll(q *request) (response, error) {
 	}
 	if err != nil {
 		return nil, err
+	}
+	if !q.liveUntil(expires) {
+		return nil, unauthorized
 	}
 	if !validDeviceKey(pub) {
 		return nil, bad
@@ -86,12 +96,16 @@ func (q *request) authorize(active bool) error {
 		return unauthorized
 	}
 	var verified bool
-	err := q.row("SELECT id,learner,pub,active FROM v3_devices WHERE access_hash=? AND access_until>? AND revoked=0 FOR UPDATE", digest([]byte(token)), q.now).Scan(&q.device, &q.learner, &q.pub, &verified)
+	var expires int64
+	err := q.row("SELECT id,learner,pub,active,access_until FROM v3_devices WHERE access_hash=? AND access_until>? AND revoked=0 FOR UPDATE", digest([]byte(token)), q.now).Scan(&q.device, &q.learner, &q.pub, &verified, &expires)
 	if err == sql.ErrNoRows {
 		return unauthorized
 	}
 	if err != nil {
 		return err
+	}
+	if !q.liveUntil(expires) {
+		return unauthorized
 	}
 	if verified != active {
 		return forbidden
@@ -139,14 +153,15 @@ func verify(q *request) (response, error) {
 		return nil, forbidden
 	}
 	var challenge string
-	err := q.row("SELECT challenge FROM v3_devices WHERE id=? AND challenge_until>?", q.device, q.now).Scan(&challenge)
+	var expires int64
+	err := q.row("SELECT challenge,challenge_until FROM v3_devices WHERE id=? AND challenge_until>?", q.device, q.now).Scan(&challenge, &expires)
 	if err == sql.ErrNoRows {
 		return nil, forbidden
 	}
 	if err != nil {
 		return nil, err
 	}
-	if !signed(q.pub, "verify\n"+q.device+"\n"+challenge, in.Signature) {
+	if !q.liveUntil(expires) || !signed(q.pub, "verify\n"+q.device+"\n"+challenge, in.Signature) {
 		return nil, forbidden
 	}
 	if err = q.exec("UPDATE v3_devices SET active=1,challenge=NULL,challenge_until=NULL WHERE id=?", q.device); err != nil {
@@ -177,6 +192,9 @@ func rotate(q *request) (response, error) {
 	}
 	if err != nil {
 		return nil, err
+	}
+	if !q.liveUntil(expires) {
+		return nil, unauthorized
 	}
 	if !signed(q.pub, "refresh\n"+hash([]byte(in.RefreshToken)), in.Proof) {
 		return nil, forbidden

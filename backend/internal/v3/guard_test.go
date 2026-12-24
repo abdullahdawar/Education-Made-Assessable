@@ -91,3 +91,31 @@ func TestEmbeddedPilotOrigin(t *testing.T) {
 		}
 	}
 }
+
+func TestDelayedWindow(t *testing.T) {
+	const route = "POST /api/v3/sessions"
+	g, err := newGuard(Config{Limits: map[string]int{route: 1}})
+	check(t, err)
+	if !g.allow(route, 120, "ip:one") || g.allow(route, 119, "ip:one") || g.allow(route, 121, "ip:one") || !g.allow(route, 180, "ip:one") {
+		t.Fatal("rate window moved backward")
+	}
+}
+
+func TestAmbiguousSignedRequest(t *testing.T) {
+	for _, key := range []string{"Authorization", "X-Nonce", "X-Proof", "Range"} {
+		r := httptest.NewRequest("GET", "https://localhost/api/v3/changes", nil)
+		r.Pattern = "GET /api/v3/changes"
+		r.Header.Add(key, "first")
+		r.Header.Add(key, "second")
+		if validRequest(r) {
+			t.Fatal("duplicate", key)
+		}
+	}
+	for _, query := range []string{"after=a&after=b", "after=%zz", "after=a&role=staff", "base=other"} {
+		r := httptest.NewRequest("GET", "https://localhost/api/v3/changes?"+query, nil)
+		r.Pattern = "GET /api/v3/changes"
+		if validRequest(r) {
+			t.Fatal("ambiguous query accepted")
+		}
+	}
+}
