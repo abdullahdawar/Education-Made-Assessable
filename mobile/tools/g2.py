@@ -20,7 +20,7 @@ def check(ok, context):
         raise ValueError(context)
 
 
-def practice(unit, languages):
+def practice(unit, languages, grade=None):
     rounds, held = [], Counter()
     for activity in unit["activities"]:
         if activity["type"] == "specialized":
@@ -37,7 +37,8 @@ def practice(unit, languages):
             order = [c["id"] for c in options]
             answer = [r["answer"]] if isinstance(r["answer"],str) else r["answer"]
             take = len(answer)
-            if len(order) ** take > 256 or take > 4 or len(order) > 6:
+            local_four = grade == 2 and len(order) == 6 and take == 4
+            if (len(order) ** take > 256 and not local_four) or take > 4 or len(order) > 6:
                 held["selectionLimit"] += 1
                 continue
             check(len(set(order)) == len(order), unit["slug"])
@@ -112,7 +113,7 @@ def main(dest, assets, grade=2, pin=PIN, repair=None):
                 check(grade==4 and subject=="computer-science" and len(programs)==7,slug)
                 rounds,held=[],{}
             else:
-                rounds,held=practice(u,languages)
+                rounds,held=practice(u,languages,grade)
             out.append(dict(id=slug,label=localized(u["label"]),pages=pages,programs=programs,practice=rounds))
             audit.append(dict(course=name,unit=slug,pages=len(pages),languages=languages,
                               activityRounds=len(rounds),programs=len(programs),held=held,resources=resources))

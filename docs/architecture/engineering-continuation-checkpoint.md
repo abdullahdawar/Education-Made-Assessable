@@ -1,3 +1,33 @@
+# Stage 3c · Grade 2 local practice increment
+
+Baseline 205833f. The pinned Grade 2 source and [prior per-unit evidence](grade2-reader-evidence.json) are unchanged. Apply the following seven additional local passes to the original 172. Each was previously counted under selectionLimit. Browser checks exercised wrong feedback, retry and correct feedback on every added sequence.
+
+| Unit | Rounds | Tested language |
+| --- | --- | --- |
+| urdu2-joining | 4 | Urdu |
+| urdu2-grammar | 7 | Urdu |
+| urdu2-punctuation | 6 | Urdu |
+| urdu2-writing | 3, 6 | Urdu |
+| urdu2-notices | 4 | Urdu |
+| government-rights-services | 7 | Pashto |
+
+The Grade 2 converter now admits six tiles with exactly four picks in the local reader. This path compares one ordered sequence directly. It never enumerates the 1,296 possible strings. The submission validator retains the 256-combination limit. No form, event, credit, media, progression or API change. Tile selection does not establish drag gesture equivalence.
+
+179 of 420 Grade 2 rounds passed (84 English course, 67 Urdu course, 28 Pakistan Studies). Staged cumulative total 1,877. Remaining nonreligious gaps are 98 illustration-dependent, 91 specialized Mathematics and three five-pick rounds (urdu2-joining 5 and 7, urdu2-punctuation 5). The 49 religious holds remain. Stop at this checkpoint. If selected next, review the three five-pick configurations against the existing four-pick and six-tile limits before any scope change.
+
+TestPilot passed in 45.31 seconds, Chrome in 32.2 seconds. All 60 unit log counts matched the earlier ledger plus these seven additions. Six signed downloads, cold offline bookmarks, reconnect, six signed updates and zero official practice definitions, events and credits passed in the disposable harness. Build, lint, 15 mobile tests and diff checks passed. The new regression checks that the submitted path rejects the local exception.
+
+Use the same Grade 2 resource roots as the earlier checkpoint with other batch variables unset.
+
+```sh
+export EMA_G2_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_G2_REVIEW="${EMA_G2_REVIEW:?absolute path to grade2-review}"
+bash backend/integration/verify.sh >output/local/int/g2c.log 2>&1
+grep '^PASS local-four ' output/local/int/g2c.log
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/g2c-unit.log 2>&1)
+git diff --check
+```
+
 # Stage 3b · Grade 1 safe export integration
 
 Integration baseline fe65f5b. Stream A f62db2c3233977f942a57577c87e668310482147. Only the unsigned source map and two safe local exports were read from A. The converter pins all three file digests and checks canonical IDs, localized SHA-256, prior matches and differences against the unchanged B crosswalk. H1 remains held. [Per-unit offline evidence and excluded Pashto IDs](grade1-export-evidence.json) records hashes and counts only.

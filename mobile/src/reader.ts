@@ -1,4 +1,4 @@
-import { checkRound, type Round } from "./rounds.ts";
+import { checkReaderRound, type Round } from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
 type Local = Partial<Record<Locale, string>>;
@@ -83,7 +83,7 @@ export async function checkBook(book: Book) {
         ensure(!round.grid);
         local(round.prompt);
         for (const lang of Object.keys(u.practice[0].prompt) as Locale[])
-          checkRound(round, lang);
+          checkReaderRound(round, lang);
       }
     }
     ensure(u.pages.length);

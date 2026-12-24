@@ -33,14 +33,28 @@ export function response(r: Round, picks: number[]) {
   return picks.join(".");
 }
 export function checkRound(r: Round, required: Locale = "en") {
+  checkTiles(r, required);
+  ensure(r.tiles.length ** r.take <= 256);
+}
+
+// Local reader tiles compare one sequence directly. Never enumerate or submit it.
+export function checkReaderRound(r: Round, required: Locale) {
+  ensure(!r.grid);
+  checkTiles(r, required);
+  ensure(
+    r.tiles.length ** r.take <= 256 ||
+      (r.tiles.length === 6 && r.take === 4),
+  );
+}
+
+function checkTiles(r: Round, required: Locale) {
   ensure(
     /^[a-z0-9_-]{1,80}$/.test(r.id) &&
       Number.isInteger(r.take) &&
       r.take >= 1 &&
       r.take <= 4 &&
       r.tiles.length >= 2 &&
-      r.tiles.length <= 6 &&
-      r.tiles.length ** r.take <= 256,
+      r.tiles.length <= 6,
   );
   for (const field of [r.prompt, r.explain, r.hint, ...r.tiles]) {
     ensure(

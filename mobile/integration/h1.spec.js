@@ -145,8 +145,10 @@ test("Private authenticated reading without official delivery", async ({
                 wrong ? "Try again" : "Correct!",
               );
             }
-            if (n === 0) await play(true);
+            const extended = r.tiles.length === 6 && r.take === 4;
+            if (n === 0 || extended) await play(true);
             await play(false);
+            if (extended) console.log("PASS local-four", course, u.id, r.id);
           }
           if (locale)
             console.log(

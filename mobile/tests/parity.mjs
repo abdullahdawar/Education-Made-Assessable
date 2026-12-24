@@ -228,3 +228,29 @@ test("reader practice validates Urdu fields and keeps the graded reader limits",
   unit.practice = [round, round];
   await assert.rejects(checkBook(book));
 });
+
+test("six tiles and four picks stay local to reader practice", async () => {
+  const { checkReaderRound } = await import("../src/rounds.ts");
+  const t = { en: "Example" };
+  const r = {
+    id: "local",
+    prompt: t,
+    hint: t,
+    explain: t,
+    tiles: Array(6).fill(t),
+    take: 4,
+    solution: [0, 3, 2, 5],
+  };
+  checkReaderRound(r, "en");
+  assert.throws(() => checkRound(r));
+  assert.throws(() => checkReaderRound(r, "ps"));
+  for (const change of [
+    { tiles: Array(5).fill(t), solution: [0, 1, 2, 3] },
+    { tiles: Array(7).fill(t) },
+    { take: 5, solution: [0, 1, 2, 3, 4] },
+    { grid: {} },
+    { solution: [0, 1, 2, 6] },
+  ]) {
+    assert.throws(() => checkReaderRound({ ...r, ...change }, "en"));
+  }
+});
