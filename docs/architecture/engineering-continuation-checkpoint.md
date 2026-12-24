@@ -1,3 +1,41 @@
+# Stage 3 · Grade 5 private reader checkpoint
+
+Integration baseline 5effaa2. The seven Grade 5 curriculum files and Stream B inventory at 1491217e481a1239138780c8d6b1340ea762a627 match the Grade 5 branch at 2ad7356. All 61 preserved projections matched canonical order, identifiers, labels and supported text. The converter also checks the inventory’s source hashes, public activity configuration and resource metadata. See [per-unit results and unsigned comparison hashes](grade5-reader-evidence.json).
+
+| Course | Units | Lessons | Local rounds passed | PDFs compared |
+| --- | ---: | ---: | ---: | ---: |
+| Computer Science | 5 | 10 | 35 | 80 |
+| English | 8 | 17 | 56 | 64 |
+| Islamiyat | 11 | 22 | 0 of 77, held for review | 176 |
+| Mathematics | 11 | 23 | 77 | 176 |
+| Pakistan Studies | 9 | 18 | 63 | 144 |
+| Science | 10 | 21 | 70 | 160 |
+| Urdu | 7 | 14 | 49 | 56 |
+
+The 125 lessons cover 111 English, 94 Pashto and 14 Urdu bodies. English and Urdu courses each use their own language. The other five use English and Pashto. Two Arabic fields in appendix-hadith-and-practice were hash checked and excluded. The browser checks the selected unit immediately after language selection, every supported lesson body and the first section’s direction per language per unit. All 350 eligible multiple-choice rounds use local tiles in the last selected language, with a retry check on the first round of each eligible unit. Game state is transient.
+
+The unified classroom and independent Grade 5 acceptance copies matched the inventory for 107 notes PDFs, 749 homework PDFs and 61 illustrations. No standalone files or recorded narration were delivered. H1 remains in force. Religious practice, official assessments, unlocks and credit remain excluded. No independent educational, language, religious, media rights, native-device or release approvals are implied.
+
+TestPilot passed in 45.39 seconds (browser case 32.0 seconds). All 61 unit logs matched the audit. The isolated authenticated learner installed seven signed revision 3 packages using local test keys. Last-unit bookmarks survived a cold offline restart, reconnect with an empty outbox and seven signed revision 4 replacements with unchanged text. The harness required zero official practice definitions, events and credits. This leaves official assessment sync untested in this batch. Mobile build, lint, 14 tests, Go integration vet and diff checks passed.
+
+Cumulative private reading evidence covers 32 courses and 321 units. Stop at Grade 5 pending next stage selection. Prior evidence follows unchanged.
+
+## Reproduction
+
+From ema-int with projection-23 preserved under output/local/int and other reader batch variables unset, run the following commands. The verified audit directory was g5-LUr7yW.
+
+```sh
+export EMA_G5_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_G5_REVIEW="$(cd ../../grade-5-v2/Education-Made-Assessable/output/local/grade5-acceptance && pwd)"
+umask 077
+dest=$(mktemp -d "$PWD/output/local/int/g5-XXXXXX")
+python3 -B mobile/tools/g5.py "$dest" "$EMA_G5_ASSETS"
+bash backend/integration/verify.sh >output/local/int/g5-run.log 2>&1
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/g5-unit.log 2>&1)
+(cd backend && go vet ./integration)
+git diff --check
+```
+
 # Stage 3 · Grade 4 private reader checkpoint
 
 Baseline e4749e0. The unified snapshot at 1491217 had 62 Grade 4 units. Grade 4 source 48320e3d8f7f00ecdbc53f72da8b4783d4c1806d supplied nine missing Islamiyat units and one Pakistan Studies unit. All 62 existing projections matched. Only the two affected books needed repair in private scratch storage. The converter checks canonical order, IDs, labels, supported lesson text and SHA-256. See [per-unit results and unsigned comparison hashes](grade4-reader-evidence.json).

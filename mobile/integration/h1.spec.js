@@ -9,7 +9,7 @@ test("Private authenticated reading without official delivery", async ({
   test.skip(!dir, "Reader isolated fixture only");
   const rows = JSON.parse(readFileSync(join(dir, "audit.json")));
   const courses = [...new Set(rows.map((r) => r.course))];
-  expect(courses).toHaveLength(courses[0][1] === "4" ? 7 : 6);
+  expect(courses).toHaveLength(["4", "5"].includes(courses[0][1]) ? 7 : 6);
   const grade = courses[0][1];
   let ctx, p;
   async function open(offline) {
@@ -58,6 +58,7 @@ test("Private authenticated reading without official delivery", async ({
           ? Object.keys(u.pages[0].body)
           : ["en"]) {
           await p.getByLabel("Lesson language").selectOption(lang);
+          await expect(unit()).toHaveValue(String(i));
           await expect(p.locator("article section[lang] > p")).toHaveText(
             u.pages.map((page) => page.body[lang]),
           );

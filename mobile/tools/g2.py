@@ -1,4 +1,4 @@
-"""Build private Grades 2–4 readers using pinned public fields and local resource comparisons."""
+"""Build private Grades 2–5 readers using pinned public fields and local resource comparisons."""
 from collections import Counter
 import hashlib
 import json
@@ -54,11 +54,20 @@ def practice(unit, languages):
 
 
 def main(dest, assets, grade=2, pin=PIN, repair=None):
-    check(grade in (2,3) or (grade==4 and repair), "grade")
+    check(grade in (2,3,5) or (grade==4 and repair), "grade")
     local = ROOT / "output/local/int"
     check(dest.parent == local and dest.name.startswith(f"g{grade}-") and not any(dest.iterdir()), "output")
     review = Path(os.environ[f"EMA_G{grade}_REVIEW"]).resolve()
-    inventory = source(f"docs/grade-{grade}-content-inventory.json",pin)["subjects"]
+    if grade == 5:
+        manifest = source("docs/grade-5-stream-b-inventory.json",pin)["units"]
+        inventory = {}
+        for row in manifest:
+            counts = inventory.setdefault(row["course"],dict(units=0,lessonTopics=0))
+            counts["units"] += 1
+            counts["lessonTopics"] += len(row["lessons"])
+        check(len(inventory)==7,"courses")
+    else:
+        inventory = source(f"docs/grade-{grade}-content-inventory.json",pin)["subjects"]
     audit = []
     for subject, expected in inventory.items():
         name = f"g{grade}-" + subject
@@ -92,6 +101,12 @@ def main(dest, assets, grade=2, pin=PIN, repair=None):
                 raw=(assets/rel).read_bytes()
                 check(raw==(review/rel).read_bytes() and raw, str(rel))
                 resources.append(dict(path=str(rel),bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest()))
+            if grade == 5:
+                row = manifest[len(audit)]
+                check((row["course"],row["unit"],row["position"])==(subject,slug,i),slug)
+                check(row["lessons"]==[dict(id=p["id"],sources={k:hashlib.sha256(v.encode()).hexdigest() for k,v in p["body"].items() if v}) for p in u["lessons"]],slug+" lessons")
+                check(row["activities"]==u["activities"] and not prior["programs"],slug+" practice")
+                check(resources==[{k:r[k] for k in ("path","bytes","sha256")} for r in row["resources"]],slug+" files")
             programs = prior["programs"]
             if programs:
                 check(grade==4 and subject=="computer-science" and len(programs)==7,slug)
@@ -103,7 +118,7 @@ def main(dest, assets, grade=2, pin=PIN, repair=None):
                               activityRounds=len(rounds),programs=len(programs),held=held,resources=resources))
         payload=dict(course=name,mode="reader",revision=3,title=f"Grade {grade} · "+subject.replace("-"," ").title(),units=out)
         (dest/(name+".json")).write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")))
-    check((len(audit),sum(len(u["resources"]) for u in audit))=={2:(60,844),3:(65,929),4:(72,1048)}[grade],"inventory")
+    check((len(audit),sum(len(u["resources"]) for u in audit))=={2:(60,844),3:(65,929),4:(72,1048),5:(61,917)}[grade],"inventory")
     (dest/"audit.json").write_text(json.dumps(audit,indent=2)+"\n")
 
 

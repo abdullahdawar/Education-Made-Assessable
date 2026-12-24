@@ -107,7 +107,7 @@ func TestPilot(t *testing.T) {
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
 	assets, batch, prefix := os.Getenv("EMA_H1_ASSETS"), "h1", "g1-"
-	for _, grade := range []string{"2", "3", "4"} {
+	for _, grade := range []string{"2", "3", "4", "5"} {
 		if root, requested := os.LookupEnv("EMA_G" + grade + "_ASSETS"); requested {
 			if assets != "" || root == "" {
 				t.Fatal("require one reader batch")
@@ -126,7 +126,7 @@ func TestPilot(t *testing.T) {
 		for _, subject := range []string{"mathematics", "english", "science", "urdu", "pakistan-studies", "islamiyat"} {
 			courses = append(courses, prefix+subject)
 		}
-		if batch == "g4" {
+		if batch == "g4" || batch == "g5" {
 			courses = append(courses, prefix+"computer-science")
 		}
 		first := signedReaders(t, dir, learner, db, clock, cursor, private, 3, courses)
