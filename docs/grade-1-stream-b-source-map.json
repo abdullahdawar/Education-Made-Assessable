@@ -1,0 +1,3143 @@
+{
+  "source": "unified Grade 1 classroom",
+  "release": "held",
+  "signature": "unsigned",
+  "lessons": [
+    {
+      "course": "g1-mathematics",
+      "unit": "counting",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "4b2bc92cb36be64e59b2c3841744d44d7902e7abc3c07c18ede7a05ecad910a2",
+        "ps": "1c68426d8cda40ece569e84b28c8450ef7270f1479d80f18a1ae21eef124f553"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "number-names",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d549a69c3d3b7ee8cc42d9f0c99a88d5a0c7dcded16740fef651fb1cba25fdfa",
+        "ps": "1b5119a4473a9a828e5c80c505336b8fec56284107bd8e7c8dc71f633063f0e0"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "number-names",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "fba0b28df1e4eed3809ded4d486c0a612ac2e90bf55cc06529b40eeddd860a56",
+        "ps": "2121c394872c887bfb64324616117255836bfa66a8df931dd0426b52e5d38961"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "number-names",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "20f70615528038e3f2891990be4f0207114d8b193c02d90a281d58ad5e878246",
+        "ps": "92793f0b35876671675e603a34291988b1e1c4ac990caac1d434515e7929eec1"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-03",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "34fa953d813cd6808243b2065164d35a47732fbe5f2aa7326632c1d3849f3e84",
+        "ps": "7089e9e928aac514e673fe9ea1873f1b5501caf38380f5f0e4027e6df6cfd2fa"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-03",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "05d55ae8a02b6ed6fb8d74621721b8dc48709873502167d9d1eac483c0e92860",
+        "ps": "331bf9dd2500af2f4d6e1064b4e7cb17d2833101628eb42b593b67d58778a8c6"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-03",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "cb23743ca6846e2222653b8c50841d727be673ca1c3c82c8524345e374c8a54e",
+        "ps": "ad4285ac4b5d579713a016ddd79f1d715185f06cd639ada241fc9ec463bc43cd"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-04",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "3a5ad6750f47a76d85942854adbe2c23ecb0ac1abd070fb4f5257fb92fb335c0",
+        "ps": "59680f8b374fc769876846a27ea2facdca7413625abc5edabc53484e0101096a"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-04",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "7521503afbc555f6f194bd4e48ab0bf7460c5ca5544275d1a7822e437eb4f5cc",
+        "ps": "ece8c3cbae42332e5f22b75d582fb4aa1223e9700d51416b2b38374a65a37810"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-04",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "fe91c5d00546310c0b5ba7d26fc09b643b0bf55057cd4308b18d99394028f86b",
+        "ps": "471e45886bc00954c28805bb2fcfd70fb3014c8a27f0bbef8c5b5a52c6df66c5"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-05",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "53b1a1ec15a59805ef0abca392487629fdb52a6d96541a0adbec8f5d30751691",
+        "ps": "edf65ad4f048d36f888fd282975323de8f2148ce48cb7796d66d145ef50cb147"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-05",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1a1892f17a33f105c740635366733714d452ea81602d024f835b2324f47adbe6",
+        "ps": "10dba19f28e723623f60be04178446c016454bd1f8a418e7a8dc9afad1268731"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-06",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "378216e041ac8670379e8fcbd9fc1615e6b7fa5b8fe8c3946a8cce1e9b29f689",
+        "ps": "cae8b093d2a1cc123faba07d240f3f27c476cbcbf7261ab635bf5b795f837704"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-06",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0d0c464a9126ae60280335e1c02dc33ec41fd20920267c3f98c0e87a34e04e95",
+        "ps": "620d890fea8d08dfcc49c1912ba975a5636a2cf6a5300d9805d7c7e11a148c16"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-06",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "9dc5e4a8c69fae095be0fcdfe0ef052ea46eac56151ad5c1e15d0def224cc56c",
+        "ps": "cd633354c049412fcc03380e594374e2e5e3a9bcaa735983f0abb201e5423aa5"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-07",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "5b1316d45d0585095641ce8e34129fc03ec6b84cba27151e057d21b39b76a01d",
+        "ps": "a9c847e8ef80f636ec2399ed52f1984c6101a786721e05fd93aabb1a0bf6de8f"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-07",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "db568ad7794ab400248a749ccab0fd737539b127a7742170b3f7eabf18fde814",
+        "ps": "5777667fc0199e77690217cab18e58c7d0cd3bcf853e42ea6b39392eca132d2f"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-07",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0d046529f9791aaaa8f5615daafa14223c3ccc3b84371361339e443874863aeb",
+        "ps": "bd57dfca5b300139c6112e0f65e78c5ff5acdc8fcc8d9b8538638ecf794e6de4"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-07",
+      "id": "lesson-4",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6d9ef7586dae9cfc6bb056ddd1afcd547fa8fe899aea26f1366664f885fc69fd",
+        "ps": "8442b554a5be4d6c00e3156b5c8d0fcdc5560c858610febfc1ad398fc267a0bb"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-08",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "bafa30da3b72b9aa0615013f378d0523ba242140f8542ea3beb9f2ffdd27155c",
+        "ps": "5f17e4718886580e0000878bdb20d026d59d0a56178b4dd9381fd665f1854c20"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-09",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1c1a52123c304b0e0ea150f3a6a983f3fa82187119819791cb775052b21df27a",
+        "ps": "b1396aac596fa87519b0609e16ac00cf3ee6dcdc543c16cb554ca36a0d367e51"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-09",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a358e4c952efcbc6063d620ced8600c33e2c60cb544e2563815ffad6054c9b22",
+        "ps": "44e609b47eec056b6519100101a42e41627683157ae334454e000a71410a23c4"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-09",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "ffa39b4f9c7be1c3bdbf7d97642bae3739e4f1e15a0b6d36222a2f090099cb71",
+        "ps": "f081cdbf250b7acef0e9bf5a9a5aeef92445dfa9b85f02480cbdcb45f3576591"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-09",
+      "id": "lesson-4",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "319bfe8863a642aa27f881c51c2f513ec9f19a5c4e6aaa3bfd113c2df33fae84",
+        "ps": "f845e64d1211ceef716f5cc4cb10dac7a489795ac103b247291f94a53223c097"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-10",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "de981b0c7ee7017b3bc290647c76e38f4dcf18bc1adb6d050d092440c3a78909",
+        "ps": "ab781d8af0595001085878aff235747b216049e13e09210a3fa4e1acfe1be794"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-11",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e1c8aa9ff997f3c8d2d13bfae3f8fab004cb1c4d483ec7304da58dc91abab50b",
+        "ps": "7062b393c7e252085696bf91cbeaeb099f52e293278dcb750ba5e3d4bb5df35f"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-11",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "45dadaa178b9c23a56d408641bf4bb768239e1c0cc093942acaf9f15393130e7",
+        "ps": "bebac638e4c0ae79b720803d32780907761655d51b4c2f0d71ea9950b8dbcf24"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-11",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0fae305f75c498b7633eaad695480ac0fee3be9df8c72e96194883fa3fe20e39",
+        "ps": "e0d88f785eda62b0e2637477ecd6713ab371dcc570c50816679c24e9045dea86"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-11",
+      "id": "lesson-4",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2550be77bb9a65c999864035688e0e0fe7b8103c0f62f624f4575039ef01e88b",
+        "ps": "5ea407bb231f69af25c98cf95bcbe15709f25297300a5dc80b23ffa6a930b11c"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-12",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "aa8a0fb78d19e722d393bb2479aa6b8aa0d609f7b4a4c5238e9b866d64f4a595",
+        "ps": "d99dde87b56e39ef0a303e8a46d365a3d415070a57c342f9c13d75988a1107ac"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-12",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "b0d65f8210581b1cc89a2da7b022a041fe59b98568189f55e7f5f9654f52925d",
+        "ps": "09be2b8a9e0632695519521bd7f8b45cfb7e672c333c6b2a8de3aef921003cac"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-12",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6bc999cd3550b11b507bef7e6050e97b7841ed218e3ea6c7675d6cc86901f250",
+        "ps": "528d9955ff53eac5d0d6416ca95670fd67460f918c53a4f52f2691c98b4ddfc8"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-13",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e729a264dfb11fb0ba804d4966e0660ea2ef77d2d5fb9c3a3febeee6820ca0ba",
+        "ps": "eb0c8f6cc6b92b1808a502e54c3b83ba0582ccfe12d69ea80669d1d75da2a997"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-13",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d2e1d650f1ad4367f6d9eb9e62afcd7eefec0267e34f16715604c23a60ced995",
+        "ps": "faa87a7cd4b68fda78a8c15022ff9cab495b79d5110b6d0b599e7cc308e82158"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-13",
+      "id": "lesson-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "80e9366958cf1826c3f7cbef87768490de35de0c5aa3a6c913f00a3696e424a6",
+        "ps": "32d5edb4a7664c9cd4fb6761e99c73a719fd00d16bf7128769448a3ca156ea7a"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-01",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "7a8dd806c66f3f60d752a1158946c93afd500fbe4992249a3193cddb116fe59c",
+        "ps": "262c93809541622824b58a72170bb128c81ed0dc359bee3795398c517ea520ab"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-02",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e469d5471641960818cb1b80f70955e4a3868d8130541c6e211b28c506e2ab97",
+        "ps": "06a578f20bb85346c7903846bf2b0c0ea7ba6041cf3eee77c50138b1cb365fdf"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-02",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "cceb4a175884bbc75b939595b048175abfc3b49e05fd4d207b0a50e56585730e",
+        "ps": "cceb4a175884bbc75b939595b048175abfc3b49e05fd4d207b0a50e56585730e"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-02",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "5a5cd4b00836fcbfd67dc9e1b9fa7c926e2485fd2480ad454fd0129f49f96226",
+        "ps": "5a5cd4b00836fcbfd67dc9e1b9fa7c926e2485fd2480ad454fd0129f49f96226"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-02",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "629a7abcb3babcea5fa558ee3160fb70bb9caf3ce42de6735d39a8183fc3713e",
+        "ps": "5a174355c6cc936959c94a0978d4f6155b7a24059a1ee2c5b22e9527de577fa8"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-03",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e38774ce42d3d287e18e957f3718c8173552ff7ae62debd50557c54de14eb9c1",
+        "ps": "8955ed32106c2fcc5c170599e882494132fc03b91714f683cc6192ca4363aefa"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-03",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "310290492a5c241c932f844216443fe51f01d9111dac4a9dbf58ca765ee8cf74",
+        "ps": "310290492a5c241c932f844216443fe51f01d9111dac4a9dbf58ca765ee8cf74"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-03",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "bd61fcc896db95928dc1aed322a355a405b5e963cfc71ebdb74bd18c5a53d992",
+        "ps": "bd61fcc896db95928dc1aed322a355a405b5e963cfc71ebdb74bd18c5a53d992"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-03",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d3b9eabf3ad87eb0e4916d811bfa5fb21a98b022d3ae39e189b9119a108035c4",
+        "ps": "5880ae3b145e4a8312bad0257f2e44696080d8c3190416fff835c2fb91dd2f15"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-04",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6de2d926af9d9793966f248e190b50513bba40239e867cd7658f4025088cf4a9",
+        "ps": "74f987354177dad217f87b2c3955991e64d35dd99076995105234c1a373a92fd"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-04",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "bc799fada89f5e7d01ad3508caf7575a55b85dee94feb9d37300a0496dcaf75b",
+        "ps": "bc799fada89f5e7d01ad3508caf7575a55b85dee94feb9d37300a0496dcaf75b"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-04",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "7d81558bca88314bc30e3d7bc7eccea0682971f5522a43413c2ad14f1ff535c2",
+        "ps": "7d81558bca88314bc30e3d7bc7eccea0682971f5522a43413c2ad14f1ff535c2"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-04",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "7bb70eac004e4e3eecdbcc19cf5deb17f704e950d4ac87a0aedcd16bbc1e35df",
+        "ps": "ecfd75f26efce7f6643c1d0d82ae55e29f6189f1a4d8a3c4f0ea581ad78e32a3"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-05",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a2a5caa6afe083a067f1188c63eea15b29f92801999f03a477ce4009c24083ec",
+        "ps": "9e7e9613d951f4b46f51eb4f4bd9b75d42d7ec994a4d2606e23bdc35001786e1"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-05",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2295ecf41e2d6e8080f460e39b2bc8d1a43bff9b3e310202900fc1f8d9ef6963",
+        "ps": "2295ecf41e2d6e8080f460e39b2bc8d1a43bff9b3e310202900fc1f8d9ef6963"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-05",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "b8e3f6be479deac855d96ea6020aef8d519207b20087169653a25d804cf40702",
+        "ps": "b8e3f6be479deac855d96ea6020aef8d519207b20087169653a25d804cf40702"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-05",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "c2799607f51c9014bf043ee739332328b655941495e8311ed4004d7226dc8edd",
+        "ps": "a20615cc0b2a2afb4a2df763bda633f5bb9477b1ecdaed9963c4c4eb2da1e52c"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-06",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e427b32bfc8b0a7101855b8959b6f5995afe4b70b3db624621a25a4e77b9be2b",
+        "ps": "5d8203ef2d0141fc81a712673fba6cf01929ac4c541a16cbd1c888902f591f3a"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-06",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e52b3054c2ee8b0176eea38adc249ac8933fe67946a1aa626d8b8754917ca21c",
+        "ps": "e52b3054c2ee8b0176eea38adc249ac8933fe67946a1aa626d8b8754917ca21c"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-06",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "16c62fc1463c12e17fa6a29558984e8843c3fa2d0a922710c66859e2ea3603f5",
+        "ps": "16c62fc1463c12e17fa6a29558984e8843c3fa2d0a922710c66859e2ea3603f5"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-06",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "dee3e88564b3ed1d6b4ff1d2525f9e0698ccb7e6adfedf03028ad980f215a2bb",
+        "ps": "179e604c53032f8cdff2c462cff90a5c378c1e096bc060f2f96a803f1e0e492e"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-07",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "14f22f2879c18eaccac5164453df8e417edd138578ed8ed2d1a0a15e28cd5ae3",
+        "ps": "ccd22a8118030432cc3bfcb973ddb415cc06fcade5c0c9138ede128452dbde38"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-07",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "45f2f408f3dcd1095dff9a9e1864e666f4a9a3d00c39b2351af1ae34e2e650bd",
+        "ps": "45f2f408f3dcd1095dff9a9e1864e666f4a9a3d00c39b2351af1ae34e2e650bd"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-07",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "958e6816c3ffe4b557836a4960825fde1ce19c5674c1045c6ccbde0443e2698f",
+        "ps": "958e6816c3ffe4b557836a4960825fde1ce19c5674c1045c6ccbde0443e2698f"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-07",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "04963daf58271c9e4db364ee63fffa6ccf9285249bc6aca93a7b70838c7672cb",
+        "ps": "3485a16f5d127856c0615c5a4b6318093976b2b91bad19d0a995483aa6333791"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-08",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "57ac5e04cca270af449adc0b8f461bbcdfe6a6ada19148536eb633f4aeca557a",
+        "ps": "c9f4e9f0c2021fe107932865e147c6edfba33afdd1882b685461cd6b4fb586e2"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-08",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "3d395ac32c68ec2637e0b096916c42954fbe610cbf7ccca8f62bac9bb9fd91d6",
+        "ps": "3d395ac32c68ec2637e0b096916c42954fbe610cbf7ccca8f62bac9bb9fd91d6"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-08",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d189f6c1f734494042faf2ae267c73ffee63504720c516f1f0abd701e0ae5e39",
+        "ps": "d189f6c1f734494042faf2ae267c73ffee63504720c516f1f0abd701e0ae5e39"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-08",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "00220ea407b004cdfd2a23edfd008e1404f2dd0348bbc8dd57ebf9269fb61395",
+        "ps": "8133279dd39ca40722896a46f88869ce5cd876367ddc0edab1a44b26719e44cc"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-09",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "331a297fe046f5ceefd2d044d4c11b0935df0439620429d4948864ba29323a97",
+        "ps": "746635d21576107cf1fc24c31b8564a8a27ce15000e097005742a7ce3bbbd927"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-09",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "9bce11a1d9575e5e312ab91268db70c539b5055af3ed9c8aa559beb0f5170025",
+        "ps": "9bce11a1d9575e5e312ab91268db70c539b5055af3ed9c8aa559beb0f5170025"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-09",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "15f06ec3f90cea93742869bc58c951eba2da4e1644e6b4001e5b010f22f44ead",
+        "ps": "15f06ec3f90cea93742869bc58c951eba2da4e1644e6b4001e5b010f22f44ead"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-09",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "4a8672320f988d9a104f198d7831b2b720178a7a0e759cb2c08e57dc477f9b1f",
+        "ps": "901e7bea23e9a5ac09af94be6329c8b59dfbf43b8f0db298ab245636576f21ad"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-10",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f1c352985d4f96988d03f6063221889f0be159ab232c81232a3a98a011276196",
+        "ps": "1df22dafd81dcf8a1088919a8a9767eda3f0fabda9e78e95d276a140eb20a809"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-10",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e7933fec1a83285482f756f352614071a54e8a056717d66796222adbbb2eb44c",
+        "ps": "e7933fec1a83285482f756f352614071a54e8a056717d66796222adbbb2eb44c"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-10",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "8cef0f8e84fd25e895e100c38169cc5a203cc1a9c9e6b0109be8367eb9c10e89",
+        "ps": "8cef0f8e84fd25e895e100c38169cc5a203cc1a9c9e6b0109be8367eb9c10e89"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-10",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "27bf1ba00181852aac0689c51b9d59f93f5327c9f506c3ca18b194be51243154",
+        "ps": "99a7e008039beb9eb1634e4149d9f458e5a04051bcbdcbfaf87c98546576ad80"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-11",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "9bc95b40ed744c49994b91850806eb1204acd54cf4027c89dd533a88650673f6",
+        "ps": "08814940e581c0ada999f690da94b6092bcbe941a8ab6530322f08ea3e13c646"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-11",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a0ce7ce6c63db14adb90f4f4d88c5e4554c610279bf915fc5a6ee39c506ce76c",
+        "ps": "a0ce7ce6c63db14adb90f4f4d88c5e4554c610279bf915fc5a6ee39c506ce76c"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-11",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "23879aab337e2ba62ed80c0d745a6214e326ad12d252ce5c7f072ef7a346ba44",
+        "ps": "23879aab337e2ba62ed80c0d745a6214e326ad12d252ce5c7f072ef7a346ba44"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-11",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d4546a37e78aa280cc7b5dde0cfa2834b42eecd1e54a3daff7347e1c24f3a4b7",
+        "ps": "b2028176268910344f2b2a76d43f0851156a329a58cfd32146014c2062fa1b4e"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-12",
+      "id": "concept",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "162e631235d599e400d69bd704429200ec7d3479d6f8f1d860e3c418446d8ea3",
+        "ps": "481df72fc734f8941a0421d4f8d9c60978916124e8d3227e58a09634bf2ff3e0"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-12",
+      "id": "reading-and-example",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2c4a2dfedf19de7c902736c8a8c1242c7b0fb1703fd012a52dd6befdc14c7f8d",
+        "ps": "2c4a2dfedf19de7c902736c8a8c1242c7b0fb1703fd012a52dd6befdc14c7f8d"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-12",
+      "id": "practice",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "369c6b53e3eeb3fd6bbd5fead099cc0647ccc3626321db80b085b167dec36cdf",
+        "ps": "369c6b53e3eeb3fd6bbd5fead099cc0647ccc3626321db80b085b167dec36cdf"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-12",
+      "id": "adult-observation",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "584dbc035f42518f417524e2b15297cf5ce4a91120bc702784a75421d18d11d4",
+        "ps": "ad98465c19614ceff01ecf863fbda2862e7f9affedc1fd24b4c1675a2cd464aa"
+      },
+      "priorMatches": [],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-01",
+      "id": "lesson-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "07ee30f679a65a5c8ee7b2e7796eb3953d9e312174ffec9a1125addf1296d3ea",
+        "ps": "3c4b744dd5c07ad8fb9033977e3ff307402a0df10d3a1972ff53bc853a64dc57"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-01",
+      "id": "lesson-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6e0c40aa90e2813051dc5261a0997bca893c91e7d90a99f0a1692b8b31c83a5c",
+        "ps": "0966b03824d5574cf6cbc22b63a4d677620e43002fcd96815c5963995774a10f"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-02",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a448d34bb66a8ae159826098dbe52b83cacb59cb99f3728c0610d465fc3a6b25",
+        "ps": "e57908749a0653eed4da53c9f76972ebbea52b32f500ef6796c387fc47e0be11"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-02",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f194c56bbf0e8bb08c10804d5b33466ab313a5e6304f89059d64c0069b08a4e7",
+        "ps": "02b2235db9650b56f999c952daf00e4e98aee3b269c4c0b5a4477e53098dcb17"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-02",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "361d2d4911b39b375fadff1257ab0777c2dbc4dc010c9534c9ecbc9f554f7d08",
+        "ps": "f6d9e3bca146319dcfe6fe31c0b0578dced7f9b1bce33bb7803dc63f4d99efb3"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-03",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "5df4fcdc4f3f657b47e2d5f183d9ef969891d1a44d3e57143a85169f0e3678dc",
+        "ps": "fedb7a672756558e388117047cbfc3147dd0e514803cde3e67e3f077551cc26a"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-03",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "d19db0690ff3aa3418d1df489708e3b7c940dc0500523aa677af40cf432be1d5",
+        "ps": "e45892a50f43e2c9e20f9251af67b41b7df2073eee6a32859b387a33467ee57f"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-03",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "81363d6fa1789ecf82577b0a85e0a3e69196d3a99abb8f125ff742e10238fb7d",
+        "ps": "064e1b935b57da47bff746a774be338c3cfc036bee7838e3e3d9e6b89148d8cf"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-04",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2eedddd2adf0ca6b375dc4c6d38cdf5bcf54d7c223451349a82156faabd2bf21",
+        "ps": "4cea227e53b9e72e0d8c6b9903d47e656dee5a54617c896044dd4784c7a641cd"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-04",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "21d25fae76c4c14ba6ed5096e123ea3c972b7c27b9794f87af804a35cdde82c6",
+        "ps": "ac2619f7b29158f0ebab38c4c32193763b52a962ce9510d2085e0851e81bb3c1"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-04",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "887a11735e77704ee806e4bcb26cc359f972f57ae81dafd1c0a3594f071fb318",
+        "ps": "ed20d433caf936ea48178aa0b91035c50039070d624de9f9a8327ee27378f5ca"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-05",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f279abb0bb9fb2f1272418285d74556283aa6477f648e904770dcaf134d2a65c",
+        "ps": "f9e544eaa7576f6b2ac8228365dca274bb835fc610de9d746fd8042a1afcec6e"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-05",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "054baa08a2e73d2765c8c738941f4406a5d23c9f518960f09f1915f6f9ebd6be",
+        "ps": "6bbf709c48c8b07104cea24d012a34d36597b98323f8952e5bc33254aea9ba51"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-05",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "967e9874306444e2cbac770b91680aeba1834dbefc496cc3e58761bf11d64b35",
+        "ps": "b44766e49c963d4aad54b5b0756f8469b7f5276cfe55101422e9e709d03b7d45"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-06",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2650391f9a61543bd14aed76a6bf6d93728989cb6dac0f1c59de7ba0daf5eb3d",
+        "ps": "8524246babbb9364f1e24681e09e8a91fbeb88b29a7f19a792afa1b43c13d8cb"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-06",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "c7a5513472bee79443f7c3fa4caead2abc63ec364fe5e93ab0803ef1c18ddd44",
+        "ps": "8a016bc0c8d7bd25b5770c00b4ef0372f1c3a50c008a0e6ebbea2d4a2afdd3cb"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-06",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "3a66aa274e097d1f1f5b89ff1582bfccd41ccead2abf013e76f3c5849e73c3f2",
+        "ps": "60d00c01e237a11c5fcb3db79047fbe1e5ffe03695e30a9064899d303b027fc0"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-07",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "76d475bdcdd16265c318a044bfe82335bb9dbebac7001a0414f40d92f2c41a1c",
+        "ps": "5f2170a8f74c63b5e1504bc58c1eea2c4f4a297f748a8acf080cf1a2d9c1897b"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-07",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "bd13748de6b7cecb507c3fff941423a6e1a322199b0eb5308a7ddca29947eae6",
+        "ps": "667f6ea079f73e61b7eb61843dd80eae2136132473137c80c9d38641e92fe28f"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-07",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "23ca2c857a7df5c170cdb0a112f0e3e56e4fcd3ca51a9d31b96f4c58f94b915b",
+        "ps": "95d54d2127e3ad1748e580d6b6fee9f9519bac0d8286d15eb47c3ab2c4d34a8f"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-08",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "86b53b2f759bb0d31543458be464ae2f36775688f9c2accc775aedce77cdc769",
+        "ps": "fddf3349b494243fb2afc8423537129c82737c580d495bbb8f3653f252d91e12"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-08",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "8075932f92c6908a7cd3640e8a5bd7ff1addc4c626b26c020adcfea64a8a42f5",
+        "ps": "d5643c99d3c55f93a552e2567cbee32705472eb26be12a2dab32b07b1e56ce1f"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-08",
+      "id": "topic-3",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f42ac7b487dcd6689017b1357f776910b24f8c4302209b23acd34fe938593213",
+        "ps": "a916e7783ec1bdc7b916ac1e646bcf9e78aa843332ebba8c27ad8144a3e562cf"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-01-listen",
+      "id": "spoken-directions",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "09f97b8d7f0826b89fef6e048b98ddb8224dd5b786c3bfeeb4ba97210e708064",
+        "ps": "9d5a1d688b08c9b496bf40c9aca86a805fec82a4ea840fb24588333612b54f70",
+        "ur": "7da49a8cd6439fc85fa6453c51a4c1de9eab907fa2e96969140afbd13bb82e77"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-01-listen",
+      "id": "turns-and-introductions",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1abed281a8065c40ea6c206361ad28c00edd5433a0f6d7a03f5a87091bebff45",
+        "ps": "3b330839814c70db42874966d41058eb2ed7bf6e2787aac917337db554d3ae8d"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-02-first-letters",
+      "id": "read-the-row",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "391d70a538d41f2da6e1317431cb80719f2f5b0c57f7101d7e490b3c84c83311",
+        "ps": "9ff7fef89852be6ac100fafc05eb71076f10c97dfbb5c96277592debfe41187c",
+        "ur": "409e2e0feefea4736519f4221fd39c2a6bfd0f26313edde4cd815038d012f82b"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-02-first-letters",
+      "id": "write-the-dots",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "7801b0f514e51f72138fcdf7fec02e265135968de2f36664d7bccd3fff733b56",
+        "ps": "89b53e46fe6494e9b320a3f6f73006bae027cfd01715a2a5c58be185ea2a3a3b"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-03-later-letters",
+      "id": "middle-groups",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6dd09aa66a46b9eb81493c872a00e51321c7011aa39536ce8e478ae995ba422f",
+        "ps": "241d0c0d7949293e1c531b7d6481c708b5f4f2c153b634c71095e27d2a81b634"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-03-later-letters",
+      "id": "last-letters",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "ed0aa1ac83c8a941e05e807623a4f97d9219cd32b4ba9361bc56dc6bd3c43ae2",
+        "ps": "950c7905e28bf6eaa015929d2bda74ea2a6b5034ee2c78f86ea633da1e8d1739"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-04-joining",
+      "id": "joined-shapes",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2e7c994a34080833da032df259953cdeb396347f8853d38fd5980d4d71dfea5a",
+        "ps": "498c6d14f3d4f5d8100cf904fcf2bcb47b188ebba147410ee10426193ceedccc"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-04-joining",
+      "id": "broken-joins",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6d9eeb1a4abd106dd45a0bcdf8b424725feee95c499bc0125af63ef48dda2896",
+        "ps": "ad0b0e852dc70f5dc4a6af8c65c60a54f4c3766378817068acc97308a378311b"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-05-vowels",
+      "id": "vowel-marks",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "7fd8d0256dd3732eafb64981b6d112dbbfe83d56939a355b5fd801551376f7d1",
+        "ps": "1474cbe045e5775f7f33a127ae9849b9ace29dcaa3ebdba879f060e8d5f61dc6",
+        "ur": "57438462762c6dcb7bf8c6204439d0e170eccc943e0e6525d6e319c606b4e7f9"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-05-vowels",
+      "id": "heavy-sounds",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "1d9ff61114c6936aa9c68d9cec093ee01a7615448879a73cd2dde75ecfee0c67",
+        "ps": "aa639a5feca5c1df7daf6ccabe3a89cd403b93e021ab33a47607f250ee5f1e1f",
+        "ur": "945edd386bcc4788775932ed25c12208b0541eef900056a3278a285512a33db3"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-06-blend",
+      "id": "blend-and-point",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "9ef9162f80b881357f4d0eb489ca532786fbc6997572dca5aa7c4591837c5101",
+        "ps": "258e72e4bb975220f577f5fc5494ddb3f02497995e7ef47e8410b8c4f5bbbaa5"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-06-blend",
+      "id": "notice-special-forms",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "96e2e5b1c9cd3308aacd66db8c46f5d9cb1f617e513307e01d336d6fc2dd4214",
+        "ps": "5a08f7e6d08612cba54b5745b6323c20028f6bb1237ffdda4190f1e3394922d2"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-07-word-meanings",
+      "id": "one-many",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "0033055e7e526998e2e6b79e8e4bec854c846e6725ad00c17d6cd138306feed4",
+        "ps": "ab4e7523a924ded5cce3963fec932e26f471f103ada9490375840779ba6e55fd",
+        "ur": "c754f9e6d3eeacf89d0a5d9d073c392f2f562431e0162ede41dd9cbc4b93cd8e"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-07-word-meanings",
+      "id": "opposite-clues",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "387988ab982daa5e9d0c8499b0683dc5a6973c41660f1dcae1e9e1129cf766ca",
+        "ps": "6471589bf4d1f9a4f6e30ed90263a0f2c454ff62d8e5a30ebe0316be45a5db37"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-08-sentences",
+      "id": "name-action",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "a31fc885bfc8ee4497b96d6b114bc4e36d7989740e5b370eb14528c45cd1ee01",
+        "ps": "2ed37dfeb8480a475ca266fdbc4e0fbc939ee7cf1b76e6ec924ae6c44b20f02c",
+        "ur": "224a9dbd23e398dbad6fa87005c9688445ce600f6370a0602ff45026140246ce"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-08-sentences",
+      "id": "end-marks",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "2461e91083b76188fb89c8cbd105a12876b5148f72d4e29c12d4b4e6cf3afb4b",
+        "ps": "10ac3735ea4d2db7f0f0001e81a86eca8582ffaac7511ec679c851ea94ac5f53"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-09-picture-story",
+      "id": "picture-clues",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "eb98d83696bb456df3b18da7c75b63476b043fea9a065401a75a024b0b210561",
+        "ps": "29dc9c156c74d16acc98d57911e1afe8afb46d433e084cc0013935043948ff88"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-09-picture-story",
+      "id": "story-order",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "6f27d1a5c13d82c28c650a79e18e46067b39e80c2f4da4c7a3a56d322964479d",
+        "ps": "0e3b91424afd205f6f4b5c4673bb1b9a059ba59ab9e3b8895ad3617c10e78caa",
+        "ur": "7019d2a49115f3b502659446f0d7fcdb7cea0aebd0223d8670b652160533930c"
+      },
+      "priorMatches": [],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-10-read-aloud",
+      "id": "poem",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "ba275716e78edfce1b0350b739da53ee4a6629a4092d38c2c425562482736405",
+        "ps": "eba992e64f2e29fc437ffbe6d6d88587e950d54db2f8a95f38e4f3765863f5e1"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-10-read-aloud",
+      "id": "prose",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1bd43d37b3127fa0b9f71e76529c4aa81fae1721bce7c06f33c4c0d368ee4162",
+        "ps": "15141307708c059ec4021d982e0cd00dd214537d2fe7ca6ced0737ac2899d305"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-10-read-aloud",
+      "id": "riddle",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1df0ac287fd2c002684dfb19920d24d927e28f675286897e6c4eec390b01e770",
+        "ps": "7d2a9621c7d76e6bf365749a77eddbab71d63801a5b3eb52496da112af5ea1cb"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "id": "signs",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "91032aef5469832692e6e6daba9956405b3d16f9ffb94f7469c568a7a9ab9f2d",
+        "ps": "29b6de0fcfbacfbb1aee0181882203eab2a108f1c0d25d08c079d23b96cad2a2"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "id": "number-words",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "e8657b648247afe25c3f6e0b34042a32f2936f4ea238397ec0b537fd8a5504fb",
+        "ps": "3b65a7b9c7ae9d32303a93286ca98d9029fa4464a73c11e2aa9b66fa67d4c784"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "id": "context",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "fbc51ca163766446eb155f13d0fe72a69705f2f0e456dd2b78e227d1855f8b05",
+        "ps": "43a19242a2aacec6b180a9c60cf4c517b786387e488534cdf4013d2b57e4e888"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-12-write-and-share",
+      "id": "time",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "83c613a084b498e99d02edd61475f57982c74fe26f5fc860faedeb4b7fe0e6a3",
+        "ps": "2cd870f0d9e33c67e4093be777a7fdd00e46fb7b946e770d31957ad523ddb6de"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-12-write-and-share",
+      "id": "draft",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0a44559fb579e699cd0993993cca87ed9f735354407c399ee21b22ce8797f9fd",
+        "ps": "e60478725debdadb04c58275bb322ec36f19480cb9920c579d1de93fedb468d1"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-12-write-and-share",
+      "id": "longer-reading",
+      "locales": [
+        "en",
+        "ps",
+        "ur"
+      ],
+      "hashes": {
+        "en": "6d09c4df36c6455d0cf4b5f7c3c08f5fe5e46726b8e054726ecfb7c3eb3fc0d3",
+        "ps": "73f5931b0cd8d3f817128bbf47bf1138a34227b925f07e7f7c86399ad61760dd",
+        "ur": "24b796554e4664b1a1fbefee799168d60c7e76108ec71e2d12104cd353f6f204"
+      },
+      "priorMatches": [
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "myself",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "969449d6f31336908d92d244bd814808e807efb3d6084d69efa95d83991c39cb",
+        "ps": "ba8b29b0ac9fde7efffcb5a3edfabee96c2fbd2c5afd4944f510314ca6a982b1"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "myself",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "21f6eedfe5bed56ba6b89a5ebb3d045fcf9aa5dc5dcc4897d422e1eaf701eccc",
+        "ps": "b02690212bc1535fa55cc9e4e827de194990851c445c827cedd6f0e426cd7ec0"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "family-and-friends",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6f8c5c82cf2274a07007a3ca1ca306a2694aaeee20d43da6d69b29cd360adaec",
+        "ps": "0afe4f1120ff85ed5b6771136495e81d18a28523e05188dc1d4d3579f4191159"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "family-and-friends",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "49f2b3d22cb6c51ef97b7d47f60272f6e12ec658b2d372d4fdfadedc55ced413",
+        "ps": "0a0b24c632c87d21794cd6247c4ee9aaaf3419e39ac334c3a04bd6692cf642d0"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "school-and-games",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "237209a896f95e6b16ce8b4af819c84a7382050c689854152135a9fb3ecfc2a1",
+        "ps": "0fe9406ca2c81f2bf35f0d74f1d918884db4a58fd75e4b1320b0822e3ce22e47"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "school-and-games",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "44a8a0baf0e21667bfd3d79308e7981905e07bbb7d049a375bad936114f5e0ba",
+        "ps": "13810f097d4a5622ee25a4148e54308f0f98aecb6cf56598f1fda026a65f8dd9"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "neighbourhood",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6f5c437db7036457309ad3c711113cad9c2ba2a09dab4cb3efe27f499da96fb9",
+        "ps": "2033b46d8f8b0527bb13ed715e2145d76266d5ff3ad18ccdea2ac9492b3a9604"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "neighbourhood",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "874471d460f8ac17d2bdde5bcb660cc676665163090be439bf2426cfe0472d09",
+        "ps": "de29ac62ab3ebe0deb4e54d1d4549849db49d3c2c7ff6a62b10bf5da4b2c3e0a"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a49f92a9f625deca1db65ec90d766c9bf49971878c4cdafb30091e69abc2e280",
+        "ps": "a4f7ab02bc7cb7f3051bc7cc0d88eb0010ea5585987d2b3cf8ad635f555cc00e"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "aef6b289416f1f3746e6164ff44d1118bbf9b498ed5686b958ba421c60ae811b",
+        "ps": "e2b7eb488938a8f1c560cf161dccfdd60a72d756cbad71edd69f833f741d5365"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "c4f4dd5f6f9cef85534e831dbef711a03ab86942c0400a59fd5a0f26a387ad35",
+        "ps": "24b1a4fe54b995069e9c71a328484df83670b85256331ae7ab9e2e172bf7356b"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "8b6d055fecb44c480aec3caf599bed670e7a38ae6c15fd57296950b805ffe67a",
+        "ps": "1442be3b83859a5ff740bbf15b6f7518c73b2068d25d0f44bd9e202890182eb8"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "getting-around",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "67a1a524300b9a47665ab20083f104f9e5e0002f6549bbb780fb06ba8b291694",
+        "ps": "07adef7827563a070e4746ea0fe64df40cdb7b587576ac05f43f066bfe30f381"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "getting-around",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "100af76682495d45afbba94239315a1787d198bdd03af6f7733c63e59c7756d6",
+        "ps": "b6ff0561d27f4bc502365f85536c63b4ee30d9b2867bf997197084a499426278"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "clean-and-healthy",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "ae04a40ec7942b1d98263e22e10ef2c81361488dad8eb9022a63ad4f7212b12b",
+        "ps": "0617d62bc754451096eacfaa8cb1b78c5b71b69f6cedc51e5584a6a903111b02"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "clean-and-healthy",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "5dd0b419a2c62202c3f8a35d3e84c309f246cb24f3ee6c839464dfeb11799099",
+        "ps": "3c8f1c8ab896e5c0b24988410867f5f7f1340329782bc07566860d3e690ccef5"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "quran-reading",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "58c2a63df0aa0f0da477230e363699e93c1e86a26faa2fbcacb473cf29a717c1",
+        "ps": "d4b70910d7cf350bbd24559809e4897f680149d0dccf47df6d660049b5cdb652"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "quran-reading",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f1f7122e607f3dd9359ef04d7eff1a5361f3c1df497558b81febbc0350d5cbfd",
+        "ps": "2d2d2b81f25c4a27072cbdfa3e4979aad176a5d7c7914cb31e7bf614819737c2"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "quran-meaning",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "40a8b789dc4ffc4cb6b8995a558321635fb293a799077ad133f473bc817763f9",
+        "ps": "72b8050b7f011f3f814bafe4897409694f7319d0080d60e3d561ede2797f55ea"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "quran-meaning",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f198bd24e5cac103048bc593deddf3d6f79225b287fd6d41b14a7132a36133cd",
+        "ps": "d667b532b9980ab542c0bf4328fa6edb9692b8047526a7f99a55e610e353cf3d"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "daily-words",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "b57a599a8862bdd9c22d69bfabc9422bc7c0cc37c3f63925b2dd668149d1a055",
+        "ps": "5794e6dcee05b328ccfaa536a97c95394d8eba00cf78abc16bfda2edebd8748d"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "daily-words",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "4588b21b1df24bc6e4881e0c3d0adc137de7c1fc841ce64f14fa6e882f4d1499",
+        "ps": "578112e7a90e2d6a7cc091100b22a6ac2b2785e94168c9dcbc4292f1aa26dff9"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "dua-for-learning",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "dad179d21de18979fa73de0117d4c9321e9a5d9346c307a5b29414416998cfdd",
+        "ps": "59230a8ee6e75962f7b3466e8cf8bbb2aaaffe3e9f672b4fd69ba853afbdbd59"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "dua-for-learning",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "f6dd10f5891e3350ec9290673700478b5174389154e65c914e7c34ee4c7432cd",
+        "ps": "b101c1cbd497c20e64365e440f19ba7b5b34cd81ad6edaa3788ebd6b1975996c"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "tawhid",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "81d304d244356e6ead5387def7c277d9b620bb1ab6cd8dcca59b51f98fc52961",
+        "ps": "367fb8f4c5ae759f6fb13436114e22c6d85bca0c9acad4908b671fa68f04f563"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "tawhid",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "83c612d3773876ec3ee5df822458a7ce1d0eaca1705904b72d1b6d44c630e506",
+        "ps": "e923afa85ed38b6a68e5fdd048d22ed38abb887c176c66b34db8dcf946d9e9a3"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "prayer",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "634729b89b85abf115cf0e25cc5738390a220a15662136db15b0ac7c61f49341",
+        "ps": "14ba87203ebde8e880422ff25cef7f3b36e31a7508a92f307f74e30003918c81"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "prayer",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "cb7a6a63dceeb414b0ef35d5d9131ba2f9c46c420d54aabd2d7c34c960ab266c",
+        "ps": "d2584b166ee8620e477ef68d98662d5751cee3434e8e87d56f6c0c6aa002626c"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "prophets",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0676342c2bee2c3f7bd7e29ec3bd9bbbde9a23861ae2d496ee36096e9e623754",
+        "ps": "5fd7ee1451ef9859e272a1b8511c02663c8df15885b301d3c039b9caf07bd8b0"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "prophets",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "4cd071dff6b6064ebd0731dc278a5b71ea99efe2b9dc8a9da10082546fa1beb5",
+        "ps": "5d8d19745d4013566fd8bbb8dabfa19483cfa31923c95aa56ad3f5756fa7943e"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "seerah",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "55d05827c2f8f3c4aae1be5763dbbbab303b9306f1a02aac57beb2895a2ca994",
+        "ps": "237b574e936b7f877c5a2de3dc5b2e7c967c9e2b80b150bd1e39c8b06343849c"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "seerah",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "a07550a77d4118acdfa29901c200cdcf6bf15cbab568fc4600279d4e90492691",
+        "ps": "e036d46473891ac302dedae5d058033fc4ea4f7ece30ccad011ab70daa1d0fdc"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "cleanliness",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "9cb4a892de896cc099c731e8da84feb4328c7c42982414b26211bf307541b377",
+        "ps": "cb8c7080ad333fa92fefee808b4065243ca937101a5746f394a0207d544bd76f"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "cleanliness",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "0bc651d0553a1bbbad812a113a935717495b747fe90104f79d4b79d2857fc819",
+        "ps": "60e117a143fd645a01750686d679d20127bec0e0b0c3ab57143426df9d9e83e6"
+      },
+      "priorMatches": [
+        "en",
+        "ps"
+      ],
+      "priorMismatch": []
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "salam",
+      "id": "topic-1",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "6a226aaf99d9ad46efc0e99c4f2865541ee0fa63c8c86d40ff2c82859ac336a5",
+        "ps": "d3538f6d0442b05cc013556ca4676b7997560729590b12a51aa7d68626c7c8f8"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    },
+    {
+      "course": "g1-islamiyat",
+      "unit": "salam",
+      "id": "topic-2",
+      "locales": [
+        "en",
+        "ps"
+      ],
+      "hashes": {
+        "en": "1279e8fd81422ddb96ec4a22164e13b4982baa915947efcc70aa380ecc361031",
+        "ps": "1a81ed3611d229a68c673b98cc747d31a00c316c8c071d51ba28830f996001bb"
+      },
+      "priorMatches": [
+        "en"
+      ],
+      "priorMismatch": [
+        "ps"
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-03",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-04",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-05",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-06",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-07",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-08",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-09",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-11",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-12",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-mathematics",
+      "unit": "maths-13",
+      "id": "maths-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-01",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-02",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-03",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-04",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-05",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-06",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-07",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-08",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-09",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-10",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-11",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-english",
+      "unit": "english-12",
+      "id": "english-practice",
+      "type": "word-construction"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-01",
+      "id": "science-practice",
+      "type": "sequencing"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-02",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-03",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-04",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-05",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-06",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-07",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-science",
+      "unit": "science-08",
+      "id": "science-practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-01-listen",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-02-first-letters",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-03-later-letters",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-04-joining",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-05-vowels",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-06-blend",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-07-word-meanings",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-08-sentences",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-09-picture-story",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-10-read-aloud",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-11-signs-and-numbers",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-urdu",
+      "unit": "urdu-12-write-and-share",
+      "id": "practice",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "myself",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "family-and-friends",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "school-and-games",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "neighbourhood",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "faith-and-courtesy",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "pakistan-and-flag",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "getting-around",
+      "id": "apply",
+      "type": "multiple-choice"
+    },
+    {
+      "course": "g1-pakistan-studies",
+      "unit": "clean-and-healthy",
+      "id": "apply",
+      "type": "multiple-choice"
+    }
+  ]
+}
