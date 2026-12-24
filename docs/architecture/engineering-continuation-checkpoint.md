@@ -1,3 +1,32 @@
+# Stage 3 · Grade 1 private H1 reader gate
+
+Stop here. Resume only on selection of the next batch. Base 698a608, Stream A handoff 1491217e481a1239138780c8d6b1340ea762a627. [Unit evidence](grade1-h1-evidence.json). Prior stage notes below are historical.
+
+| Subject | Offline units passed | English projection sections | Local PDF hashes | Updated |
+| --- | ---: | ---: | ---: | --- |
+| English | 12 | 36 | 192 | yes |
+| Islamiyat | 10 | 20 | 160 | yes |
+| Mathematics | 13 | 66 | 208 | yes |
+| Pakistan Studies | 8 | 16 | 128 | yes |
+| Science | 8 | 23 | 128 | yes |
+| Urdu | 12 | 27 | 192 | yes |
+
+All six private reading fixtures passed enrollment, signed revision 3 download, offline text comparison, last-unit bookmark recovery after Chrome restart, reconnect with empty outbox and signed revision 4 replacement. Revision 4 exercises re-signing and revision handling with the same text. Zero practice definitions, events and credits in disposable MySQL. No assessment navigation, recorded audio or form controls in the reader. The authenticated pilot ran in 17.46 seconds after interrupting an initial stalled run and switching to role-based selectors. Mobile build, 13 tests, lint and integration vet passed.
+
+Only the existing pinned reading projections were signed locally. Legacy English and Mathematics IDs were mapped by position and checked against the canonical IDs. The 188 sections do not establish coverage of all 166 V2 lessons. Urdu-course English text was tested, not Urdu-language delivery. The 1,008 PDFs and 63 illustrations matched exact handoff hashes and lengths locally. They were not packaged or visually reviewed. Activity identifiers alone cannot establish approved configurations. All six official entry points remain held. No draft access, attempt capability, practice credit, new progression, language or media approvals. The prior independent mathematics practice fixture was not used.
+
+The deferred patch remains unapplied. Its 39 preserved candidates contain 369 units against 379 in the unified inventory. Grade 4 Islamiyat has 6 of 15 and Pakistan Studies 10 of 11. Other course unit counts agree. Later grades have no new browser evidence. Next selected batch should reconcile the six Grade 2 courses and 60 canonical unit IDs against a safe handoff, then verify signed reading first and separately review activity eligibility. Rebuild the stale Grade 4 projections only at their own gate.
+
+Reproduce in ema-int with the preserved private projection-23 directory under output/local/int. Verify input digests against mobile/tools/h1-inputs.json. If missing, recover those exact safe projections from the private archive before testing. Keep the grade worktree read-only. Logs are output/local/int/h1.log and h1-unit.log.
+
+```sh
+asset_root="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)" && EMA_H1_ASSETS="$asset_root" bash backend/integration/verify.sh
+(cd mobile && node_modules/.bin/oxlint src integration && npm test)
+(cd backend && go vet ./integration)
+```
+
+---
+
 # Stage 1 closed · Stream B plus Stream C
 
 Stop here pending the next stage selection. Combined merge 21198e71a095ef36e1ba98c89994c452b4c03b5d joins integration 10a3d42 and Stream C d9a9083. The only conflict was publishing documentation. Kept Stream C's document admission rules. Backend commands and internal V3 match the closure exactly. No new migration or API change required.

@@ -31,24 +31,40 @@ func readers(t *testing.T, out, learner string, db *sql.DB, clock func() time.Ti
 	if result, err := cmd.CombinedOutput(); err != nil {
 		t.Fatalf("convert: %s %v", result, err)
 	}
+	return signedReaders(t, directory, learner, db, clock, cursor, key, 3, []string{"g1-mathematics", "g1-english", "g3-mathematics", "g2-urdu", "g4-computer-science"})
+}
+
+func signedReaders(t *testing.T, directory, learner string, db *sql.DB, clock func() time.Time, cursor []byte, key ed25519.PrivateKey, revision int, courses []string) http.Handler {
+	check := func(err error) {
+		t.Helper()
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
 	var packages []v3.Package
-	for _, course := range []string{"g1-mathematics", "g1-english", "g3-mathematics", "g2-urdu", "g4-computer-science"} {
+	for _, course := range courses {
 		data, err := os.ReadFile(filepath.Join(directory, course+".json"))
 		check(err)
+		if revision == 4 {
+			var obj map[string]any
+			check(json.Unmarshal(data, &obj))
+			obj["revision"] = revision
+			data = marshal(obj)
+		}
 		var book struct {
 			Course, Mode string
 			Revision     int
 			Units        []struct{ ID string }
 		}
 		check(json.Unmarshal(data, &book))
-		if book.Mode != "reader" || book.Course != course || book.Revision != 3 {
+		if book.Mode != "reader" || book.Course != course || book.Revision != revision {
 			t.Fatal(course)
 		}
-		if course != "g1-mathematics" {
+		if revision == 3 && course != "g1-mathematics" {
 			_, err = db.Exec("INSERT INTO v3_grants VALUES(?,?)", learner, course)
 			check(err)
 		}
-		m := v3.Manifest{Schema: 1, Course: course, Revision: 3, Locale: "mul", MinimumReader: 1, KeyID: "pilot"}
+		m := v3.Manifest{Schema: 1, Course: course, Revision: revision, Locale: "mul", MinimumReader: 1, KeyID: "pilot"}
 		for _, u := range book.Units {
 			m.Units = append(m.Units, v3.Unit{ID: u.ID, Forms: []v3.Form{}})
 		}

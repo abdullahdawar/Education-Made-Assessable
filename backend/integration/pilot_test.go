@@ -106,6 +106,51 @@ func TestPilot(t *testing.T) {
 	_, e = rand.Read(cursor)
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
+	if assets := os.Getenv("EMA_H1_ASSETS"); assets != "" {
+		dir, err := os.MkdirTemp(out, "h1-")
+		check(err)
+		defer os.RemoveAll(dir)
+		cmd := exec.Command("python3", "../../mobile/tools/h1.py", dir, assets)
+		cmd.Stderr = os.Stderr
+		check(cmd.Run())
+		courses := []string{"g1-mathematics", "g1-english", "g1-science", "g1-urdu", "g1-pakistan-studies", "g1-islamiyat"}
+		first := signedReaders(t, dir, learner, db, clock, cursor, private, 3, courses)
+		next := signedReaders(t, dir, learner, db, clock, cursor, private, 4, courses)
+		var updated atomic.Bool
+		mux := http.NewServeMux()
+		mux.HandleFunc("/api/v3/", func(w http.ResponseWriter, r *http.Request) {
+			if r.URL.Query().Get("base") != "" {
+				updated.Store(true)
+			}
+			if updated.Load() {
+				next.ServeHTTP(w, r)
+			} else {
+				first.ServeHTTP(w, r)
+			}
+		})
+		mux.Handle("/", http.FileServer(http.Dir("../../mobile/dist")))
+		server := httptest.NewUnstartedServer(mux)
+		server.Listener.Close()
+		server.Listener, e = net.Listen("tcp", "127.0.0.1:8493")
+		check(e)
+		server.StartTLS()
+		defer server.Close()
+		cert := sha256.Sum256(server.Certificate().RawSubjectPublicKeyInfo)
+		for _, args := range [][]string{{"run", "build"}, {"exec", "--", "playwright", "test", "--config=pilot.config.js", "h1.spec.js"}} {
+			c := exec.Command("npm", args...)
+			c.Dir = "../../mobile"
+			c.Env = append(os.Environ(), "VITE_EMA_PIN="+pin, "EMA_H1_DIR="+dir, "EMA_INVITE="+invite, "EMA_CERT="+base64.StdEncoding.EncodeToString(cert[:]))
+			c.Stdout = os.Stdout
+			c.Stderr = os.Stderr
+			check(c.Run())
+		}
+		var total int
+		check(db.QueryRow("SELECT (SELECT COUNT(*) FROM v3_events)+(SELECT COUNT(*) FROM v3_credit)+(SELECT COUNT(*) FROM v3_practice)").Scan(&total))
+		if total != 0 || !updated.Load() {
+			t.Fatal("H1 isolation failed")
+		}
+		return
+	}
 	reference, e := os.MkdirTemp(out, "reference-")
 	check(e)
 	defer os.RemoveAll(reference)

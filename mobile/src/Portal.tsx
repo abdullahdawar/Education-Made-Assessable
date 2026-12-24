@@ -338,6 +338,15 @@ function Library({ v }: { v: Vault }) {
         <Reader
           key={book.course + book.revision + lang}
           book={book}
+          bookmark={state.bookmarks?.[id]}
+          save={(unit) =>
+            void v
+              .edit((d) => {
+                (d.bookmarks ??= {})[id] = unit;
+              })
+              .then(() => tick((i) => i + 1))
+              .catch(() => say("Bookmark could not be saved."))
+          }
           lang={lang}
         />
       )}

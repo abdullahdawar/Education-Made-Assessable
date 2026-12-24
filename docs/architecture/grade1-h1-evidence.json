@@ -1,0 +1,822 @@
+[
+  {
+    "course": "g1-english",
+    "unit": "english-01",
+    "previous": "english-1",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-02",
+    "previous": "english-2",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-03",
+    "previous": "english-3",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-04",
+    "previous": "english-4",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-05",
+    "previous": "english-5",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-06",
+    "previous": "english-6",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-07",
+    "previous": "english-7",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-08",
+    "previous": "english-8",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-09",
+    "previous": "english-9",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-10",
+    "previous": "english-10",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-11",
+    "previous": "english-11",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-english",
+    "unit": "english-12",
+    "previous": "english-12",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "english-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "quran-reading",
+    "previous": "quran-reading",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "quran-meaning",
+    "previous": "quran-meaning",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "daily-words",
+    "previous": "daily-words",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "dua-for-learning",
+    "previous": "dua-for-learning",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "tawhid",
+    "previous": "tawhid",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "prayer",
+    "previous": "prayer",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "prophets",
+    "previous": "prophets",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "seerah",
+    "previous": "seerah",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "cleanliness",
+    "previous": "cleanliness",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-islamiyat",
+    "unit": "salam",
+    "previous": "salam",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "recall"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "counting",
+    "previous": "counting",
+    "pages": 1,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "counting-adventure"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "number-names",
+    "previous": "names",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "number-explorer"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-03",
+    "previous": "maths-3",
+    "pages": 6,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-04",
+    "previous": "maths-4",
+    "pages": 6,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-05",
+    "previous": "maths-5",
+    "pages": 4,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-06",
+    "previous": "maths-6",
+    "pages": 6,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-07",
+    "previous": "maths-7",
+    "pages": 8,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-08",
+    "previous": "maths-8",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-09",
+    "previous": "maths-9",
+    "pages": 8,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice",
+      "shape-sorter"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-10",
+    "previous": "maths-10",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-11",
+    "previous": "maths-11",
+    "pages": 8,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-12",
+    "previous": "maths-12",
+    "pages": 6,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-mathematics",
+    "unit": "maths-13",
+    "previous": "maths-13",
+    "pages": 6,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "maths-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "myself",
+    "previous": "myself",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "family-and-friends",
+    "previous": "family-and-friends",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "school-and-games",
+    "previous": "school-and-games",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "neighbourhood",
+    "previous": "neighbourhood",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "faith-and-courtesy",
+    "previous": "faith-and-courtesy",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "pakistan-and-flag",
+    "previous": "pakistan-and-flag",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "getting-around",
+    "previous": "getting-around",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-pakistan-studies",
+    "unit": "clean-and-healthy",
+    "previous": "clean-and-healthy",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "apply"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-01",
+    "previous": "science-01",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-02",
+    "previous": "science-02",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-03",
+    "previous": "science-03",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-04",
+    "previous": "science-04",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-05",
+    "previous": "science-05",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-06",
+    "previous": "science-06",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-07",
+    "previous": "science-07",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-science",
+    "unit": "science-08",
+    "previous": "science-08",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "science-practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-01-listen",
+    "previous": "urdu-01-listen",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-02-first-letters",
+    "previous": "urdu-02-first-letters",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-03-later-letters",
+    "previous": "urdu-03-later-letters",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-04-joining",
+    "previous": "urdu-04-joining",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-05-vowels",
+    "previous": "urdu-05-vowels",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-06-blend",
+    "previous": "urdu-06-blend",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-07-word-meanings",
+    "previous": "urdu-07-word-meanings",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-08-sentences",
+    "previous": "urdu-08-sentences",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-09-picture-story",
+    "previous": "urdu-09-picture-story",
+    "pages": 2,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-10-read-aloud",
+    "previous": "urdu-10-read-aloud",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-11-signs-and-numbers",
+    "previous": "urdu-11-signs-and-numbers",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  },
+  {
+    "course": "g1-urdu",
+    "unit": "urdu-12-write-and-share",
+    "previous": "urdu-12-write-and-share",
+    "pages": 3,
+    "verifiedPDFs": 16,
+    "verifiedIllustrations": 1,
+    "official": "held",
+    "activityIds": [
+      "practice"
+    ],
+    "verified": "offline English projection and resource hashes"
+  }
+]

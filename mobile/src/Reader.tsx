@@ -4,8 +4,23 @@ import { runProgram } from "./programGrid.ts";
 import { Narrator } from "./Narrator.tsx";
 import type { Locale } from "./vault.ts";
 
-export function Reader({ book, lang }: { book: Book; lang: Locale }) {
-  const [index, select] = useState(0);
+export function Reader({
+  book,
+  lang,
+  bookmark,
+  save,
+}: {
+  book: Book;
+  lang: Locale;
+  bookmark?: string;
+  save?: (id: string) => void;
+}) {
+  const [index, select] = useState(() =>
+    Math.max(
+      0,
+      book.units.findIndex((u) => u.id === bookmark),
+    ),
+  );
   const u = book.units[index];
   return (
     <main>
@@ -13,7 +28,14 @@ export function Reader({ book, lang }: { book: Book; lang: Locale }) {
       <p>Reading and activities · no assessment credit</p>
       <label>
         Unit{" "}
-        <select value={index} onChange={(e) => select(+e.target.value)}>
+        <select
+          value={index}
+          onChange={(e) => {
+            const n = +e.target.value;
+            select(n);
+            save?.(book.units[n].id);
+          }}
+        >
           {book.units.map((u, i) => (
             <option key={u.id} value={i}>
               {i + 1}. {translate(u.label, lang)}
