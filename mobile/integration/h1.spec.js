@@ -75,6 +75,11 @@ test("Private authenticated reading without official delivery", async ({
               ),
             )
             .toEqual(expected);
+          if (grade === "1" && u.practice?.length && lang === "ur") {
+            await expect(
+              p.locator(".activities .tiles > p").first(),
+            ).toHaveText(u.practice[0].prompt.en);
+          }
           if (grade === "1") {
             console.log(
               "PASS language",
@@ -114,23 +119,43 @@ test("Private authenticated reading without official delivery", async ({
           console.log("PASS program", course, u.id, j + 1);
         }
         const game = p.locator(".activities");
-        for (const [n, r] of (u.practice ?? []).entries()) {
-          await game.locator("select").selectOption(String(n));
-          async function play(wrong) {
-            for (const choice of r.solution)
-              await game
-                .locator("[data-tile]")
-                .nth(wrong ? (choice + 1) % r.tiles.length : choice)
-                .click();
-            await game
-              .getByText("Check activity", { exact: true })
-              .press("Enter");
-            await expect(game.getByRole("status")).toContainText(
-              wrong ? "Try again" : "Correct!",
-            );
+        const locales =
+          grade === "1" && u.practice?.length ? ["en", "ps"] : [null];
+        for (const locale of locales) {
+          if (locale) {
+            await p.getByLabel("Lesson language").selectOption(locale);
+            await expect(unit()).toHaveValue(String(i));
           }
-          if (n === 0) await play(true);
-          await play(false);
+          for (const [n, r] of (u.practice ?? []).entries()) {
+            await game.locator("select").selectOption(String(n));
+            if (locale)
+              await expect(game.locator(".tiles > p").first()).toHaveText(
+                r.prompt[locale],
+              );
+            async function play(wrong) {
+              for (const choice of r.solution)
+                await game
+                  .locator("[data-tile]")
+                  .nth(wrong ? (choice + 1) % r.tiles.length : choice)
+                  .click();
+              await game
+                .getByText("Check activity", { exact: true })
+                .press("Enter");
+              await expect(game.getByRole("status")).toContainText(
+                wrong ? "Try again" : "Correct!",
+              );
+            }
+            if (n === 0) await play(true);
+            await play(false);
+          }
+          if (locale)
+            console.log(
+              "PASS practice",
+              course,
+              u.id,
+              locale,
+              u.practice.length,
+            );
         }
         await expect(p.locator("fieldset,nav button,audio")).toHaveCount(0);
         console.log(

@@ -63,7 +63,7 @@ export function Reader({
           <ReaderPractice
             key={u.id}
             rounds={u.practice}
-            lang={language(u.pages[0].body, lang)}
+            lang={language(u.practice[0].prompt, lang)}
           />
         )}
         {u.programs.map((r) => (

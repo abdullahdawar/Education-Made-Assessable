@@ -1,3 +1,43 @@
+# Stage 3b · Grade 1 safe export integration
+
+Integration baseline fe65f5b. Stream A f62db2c3233977f942a57577c87e668310482147. Only the unsigned source map and two safe local exports were read from A. The converter pins all three file digests and checks canonical IDs, localized SHA-256, prior matches and differences against the unchanged B crosswalk. H1 remains held. [Per-unit offline evidence and excluded Pashto IDs](grade1-export-evidence.json) records hashes and counts only.
+
+| Course | Units | English | Pashto | Urdu | Local rounds |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 12 | 45 | 44 | 0 | 84 |
+| Islamiyat | 10 | 20 | 10 | 0 | 0 |
+| Mathematics | 13 | 35 | 35 | 0 | 64 |
+| Pakistan Studies | 8 | 16 | 16 | 0 | 24 |
+| Science | 8 | 23 | 23 | 0 | 25 |
+| Urdu | 12 | 27 | 26 | 8 | 24 |
+| Total | 63 | 166 | 154 | 8 | 221 |
+
+All 166 canonical lessons now have an English body, including the 34 earlier gaps. The 12 conflicting Pashto bodies remain excluded pending source reconciliation (ten Islamiyat, English 07 concept and Urdu 09 story-order). Nineteen Urdu lessons lack Urdu text. Where a requested locale is absent, English fallback does not count toward locale coverage.
+
+The 50 supplied public configurations cover 221 distinct rounds, exercised in both English and Pashto. The reader selects the practice language from the first round independently of lesson language and validates all rounds against that language set. Urdu practice falls back to English. Tests check localized prompts, first-round retry and correct feedback for each ordered tile sequence. For 88 rounds without explanations the player displays the successful selection sequence. Activity state is transient. Counting, number-names, maths-10 and all ten Islamiyat units have no admitted configuration. Across staged grades this adds 221 to 1,649 distinct local rounds. Earlier grade results were not rerun here.
+
+No change to official credit, held assessments, religious review, language approval, media or distribution rights. No PDF, illustration or recording delivery. The tracked unified snapshot still needs coordinated repair of ten Grade 4 units. Stop at this dependency checkpoint.
+
+## Verification and reproduction
+
+TestPilot passed in 64.98 s, Chrome case 54.2 s. Verified six signed revision 3 downloads with a disposable authenticated learner and local test key, exact offline text and direction for 328 admitted bodies, 442 round executions, last-unit bookmarks across cold offline restart, empty-outbox reconnect and six signed revision 4 updates with unchanged content. The isolated database check required zero official practice definitions, events and credits. Two export tests and 14 mobile regression tests passed, as did build, lint, integration vet and diff checks. Log counts were checked against each audit row. No full earlier-grade pilot rerun or native-device claim.
+
+From ema-int with the prior local projection-23 retained for unit labels and all other batch variables unset, use a fresh directory. The original audit was h1-1xSeGg.
+
+```sh
+export EMA_H1_HANDOFF="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade1-stream-b && pwd)"
+umask 077
+dest=$(mktemp -d "$PWD/output/local/int/h1-XXXXXX")
+python3 -B mobile/tools/h1_export.py "$dest" "$EMA_H1_HANDOFF"
+bash backend/integration/verify.sh >output/local/int/h1-export.log 2>&1
+python3 -B mobile/tools/test_h1_export.py -v
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/h1-export-unit.log 2>&1)
+(cd backend && go vet ./integration)
+git diff --check
+```
+
+Earlier reports below retain their historical scope.
+
 # Stage 3b · Grade 1 source coverage remains partial
 
 Baseline 9feb219. Private regression and source fixtures use separate disposable learners and signing keys. Keep the prior 39-course, 379-unit result scoped to reading projections. The unified tracked snapshot still lacks nine Grade 4 Islamiyat units and one Pakistan Studies unit. Coordinate that repair later.

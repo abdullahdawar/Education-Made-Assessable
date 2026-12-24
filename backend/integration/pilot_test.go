@@ -107,6 +107,13 @@ func TestPilot(t *testing.T) {
 	check(e)
 	pin := base64.RawURLEncoding.EncodeToString(pub)
 	assets, batch, prefix := os.Getenv("EMA_H1_ASSETS"), "h1", "g1-"
+	handoff := os.Getenv("EMA_H1_HANDOFF")
+	if handoff != "" {
+		if assets != "" || os.Getenv("EMA_H1_QUEUE") != "" {
+			t.Fatal("require one H1 input")
+		}
+		assets = handoff
+	}
 	for _, grade := range []string{"2", "3", "4", "5", "6"} {
 		if root, requested := os.LookupEnv("EMA_G" + grade + "_ASSETS"); requested {
 			if assets != "" || root == "" {
@@ -120,6 +127,9 @@ func TestPilot(t *testing.T) {
 		check(err)
 		defer os.RemoveAll(dir)
 		converter := batch
+		if handoff != "" {
+			converter = "h1_export"
+		}
 		if batch == "h1" && os.Getenv("EMA_H1_QUEUE") != "" {
 			converter = "h1_lessons"
 		}

@@ -81,7 +81,8 @@ export async function checkBook(book: Book) {
       ids(u.practice);
       for (const round of u.practice) {
         ensure(!round.grid);
-        for (const lang of Object.keys(u.pages[0].body) as Locale[])
+        local(round.prompt);
+        for (const lang of Object.keys(u.practice[0].prompt) as Locale[])
           checkRound(round, lang);
       }
     }
