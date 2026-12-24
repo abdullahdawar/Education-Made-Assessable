@@ -119,7 +119,11 @@ func TestPilot(t *testing.T) {
 		dir, err := os.MkdirTemp(out, batch+"-")
 		check(err)
 		defer os.RemoveAll(dir)
-		cmd := exec.Command("python3", "-B", "../../mobile/tools/"+batch+".py", dir, assets)
+		converter := batch
+		if batch == "h1" && os.Getenv("EMA_H1_QUEUE") != "" {
+			converter = "h1_lessons"
+		}
+		cmd := exec.Command("python3", "-B", "../../mobile/tools/"+converter+".py", dir, assets)
 		cmd.Stderr = os.Stderr
 		check(cmd.Run())
 		courses := []string{}

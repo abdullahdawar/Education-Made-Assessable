@@ -54,18 +54,36 @@ test("Private authenticated reading without official delivery", async ({
       await expect(unit().locator("option")).toHaveCount(book.units.length);
       for (const [i, u] of book.units.entries()) {
         await unit().selectOption(String(i));
-        for (const lang of grade !== "1"
-          ? Object.keys(u.pages[0].body)
-          : ["en"]) {
+        for (const lang of new Set(
+          u.pages.flatMap((page) => Object.keys(page.body)),
+        )) {
           await p.getByLabel("Lesson language").selectOption(lang);
           await expect(unit()).toHaveValue(String(i));
-          await expect(p.locator("article section[lang] > p")).toHaveText(
-            u.pages.map((page) => page.body[lang]),
-          );
-          await expect(p.locator("article section").first()).toHaveAttribute(
-            "dir",
-            lang === "en" ? "ltr" : "rtl",
-          );
+          const sections = p.locator("article section[lang]");
+          const expected = u.pages.map(({ body }) => {
+            const locale = body[lang] ? lang : body.en ? "en" : "ps";
+            return [locale, locale === "en" ? "ltr" : "rtl", body[locale]];
+          });
+          await expect
+            .poll(() =>
+              sections.evaluateAll((nodes) =>
+                nodes.map((node) => [
+                  node.lang,
+                  node.dir,
+                  node.querySelector("p").textContent,
+                ]),
+              ),
+            )
+            .toEqual(expected);
+          if (grade === "1") {
+            console.log(
+              "PASS language",
+              course,
+              u.id,
+              lang,
+              u.pages.filter((page) => page.body[lang]).length,
+            );
+          }
         }
         for (const [j, { grid }] of u.programs.entries()) {
           const panel = p.locator("article section:not([lang])").nth(j);

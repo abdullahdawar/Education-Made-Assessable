@@ -1,3 +1,49 @@
+# Stage 3b · Grade 1 source coverage remains partial
+
+Baseline 9feb219. Private regression and source fixtures use separate disposable learners and signing keys. Keep the prior 39-course, 379-unit result scoped to reading projections. The unified tracked snapshot still lacks nine Grade 4 Islamiyat units and one Pakistan Studies unit. Coordinate that repair later.
+
+[Lesson crosswalk](grade1-lesson-crosswalk.json) covers all 166 canonical lesson IDs. Each prior list names legacy section IDs within the same canonical unit. Each hashes map admits only tested bodies for the separate source fixture. Empty hashes mean no supported body was verified. A link alone establishes neither text equality nor educational equivalence.
+
+| Subject | Old sections | Source lessons | Tested lessons | English bodies | Pashto bodies |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 36 | 45 | 11 | 11 | 1 |
+| Mathematics | 66 | 35 | 35 | 4 | 32 |
+| Science | 23 | 23 | 23 | 22 | 20 |
+| Pakistan Studies | 16 | 16 | 16 | 16 | 14 |
+| Islamiyat | 20 | 20 | 20 | 20 | 18 |
+| Urdu | 27 | 27 | 27 | 0 | 27 |
+| Total | 188 | 166 | 132 | 73 | 112 |
+
+## Interpretation and next gate
+
+- Mathematics groups models or explanation/example pairs by source lesson. Science 01 uses positional candidates only because both original hashes differ. English 01 maps three fragments to one lesson. English 02–12 map intro to concept and text/model to reading-and-example. Their practice and adult-observation lessons have no prior sections. Thus 144 lessons have candidate links, 22 have none. The original queue comparison matched at least one language on 69 lessons after stripping Markdown emphasis for Counting only.
+- The new fixture uses the pinned language-review queue for English hashes, the tracked Pashto audit for written Pashto and unified source hashes where available. All 79 overlapping Pashto source hashes differ from the older queue. Only 69 updated bodies could be verified from pinned lesson materials. The other 43 tested Pashto bodies match the written audit without current unified hash confirmation. Narration metadata is used for comparison only. No recordings or narration-only Urdu excerpts were imported. Labels can fall back to English.
+- Stream A needs to supply a lesson-only export with canonical IDs, supported written locales, exact bodies, labels and SHA-256 for the missing pairs in the crosswalk. Prioritize English 01 lesson-1 and the 33 non-concept lessons in English 02–12. English 01 is absent from the new fixture. Verify the current written Urdu presentation separately. No Urdu-language body was admitted. Reconcile the ten unmatched newer Pashto sources before replacing prior projections. Do not infer that every lesson requires every locale.
+- H1 inventory supplies activity IDs and types only. Request separately admitted public configurations, including prompts, choices, feedback and permitted local evaluation rules. No Grade 1 rounds added. Keep all official forms, answer keys, candidates, progression, religious, language, rights and media gates closed. The 1,008 PDFs and 63 illustrations were hash checked only.
+
+## Evidence and reproduction
+
+Source TestPilot 19.00 s, Chrome 8.8 s. All 62 admitted units and 185 bodies passed. Original regression TestPilot 18.65 s, Chrome 9.3 s. All 63 units, 188 English and 152 Pashto sections passed. Original text is historical evidence only. Each run checked exact rendered text, locale, direction and fallback per section, six authenticated downloads, cold offline last-unit bookmarks, empty-outbox reconnect, six signed updates with unchanged text and zero official definitions, events or credits. Three admission tests, 14 mobile tests, lint, build, integration vet and diff checks passed.
+
+Use the preserved projection-23 folder. Set EMA_H1_QUEUE to the absolute path of the platform-v2 grade1-language-review/queue.json source-hash metadata. Its digest is pinned in h1_map.py. Leave other grade variables unset.
+
+```sh
+export EMA_H1_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)"
+export EMA_H1_QUEUE="${EMA_H1_QUEUE:?}"
+bash backend/integration/verify.sh >output/local/int/h1-source.log 2>&1
+(unset EMA_H1_QUEUE && bash backend/integration/verify.sh >output/local/int/h1b.log 2>&1)
+umask 077
+dest=$(mktemp -d "$PWD/output/local/int/h1-XXXXXX")
+python3 -B mobile/tools/h1.py "$dest" "$EMA_H1_ASSETS"
+python3 -B mobile/tools/h1_map.py "$dest" "$EMA_H1_QUEUE" output/local/int/h1b.log >output/local/int/h1b-map.json
+python3 -B mobile/tools/test_h1_lessons.py -v
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/h1b-unit.log 2>&1)
+(cd backend && go vet ./integration)
+git diff --check
+```
+
+Stop at this partial checkpoint. Earlier evidence follows.
+
 # Stage 3 · Grade 6 and consolidated private reader checkpoint
 
 Integration baseline 9750278. Grade 6 source and Stream B inventory are pinned to the verified Grade 6 branch head 1491217e481a1239138780c8d6b1340ea762a627. All 58 preserved units matched canonical positions, IDs, labels and supported text. Source hashes including three excluded Arabic fields, public activities and resource metadata matched the inventory. See [unit results and unsigned comparison hashes](grade6-reader-evidence.json).
