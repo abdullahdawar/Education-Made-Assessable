@@ -49,6 +49,7 @@ def recover(assets, config):
     sources = dict(source_index(read(assets / "import.json")))
     states = Counter()
     selected = {}
+    admission_holds = {}
     candidates = defaultdict(list)
     for item in config:
         manifest = Path(item["manifest"])
@@ -61,6 +62,13 @@ def recover(assets, config):
         if admission_path and Path(admission_path).is_file():
             admitted = {(e["Grade"], e["Subject"], e["Unit"], e["Section"]): e
                         for e in read(Path(admission_path))}
+        if admission_path:
+            held_path = Path(admission_path).with_name("held.json")
+            if held_path.is_file():
+                for item_hold in read(held_path):
+                    hold_key = tuple(item_hold[field] for field in ("Grade", "Subject", "Unit", "Section")) + ("ps",)
+                    if sources.get(hold_key) == item_hold.get("SourceHash"):
+                        admission_holds[hold_key] = item_hold["Reason"]
         for row in read(manifest):
             try:
                 key = tuple(row[k] for k in ("Grade", "Subject", "Unit", "Section", "Language"))
@@ -139,13 +147,30 @@ def recover(assets, config):
             voice=voice, narrator=narrator, sourceHash=row["SourceHash"], audioHash=row["AudioHash"],
             original=str(original), path=path.as_posix(), distribution="private-review",
             experimental=row["Experimental"], otherValidCandidates=len(candidates[key])-1))
-    missing = [dict(grade=k[0], subject=k[1], unit=k[2], lesson=k[3], language=k[4], sourceHash=h,
-                    status="held" if k[1] == "islamiyat" or k[4] in {"ar", "ur"} else "no-source-matched-track")
-               for k, h in sorted(sources.items()) if not any((*k, v) in selected for v in VOICES.get(k[4], []))]
-    english_voice_gaps = [dict(grade=k[0], subject=k[1], unit=k[2], lesson=k[3], language=k[4],
-                               sourceHash=h, voice=voice)
-                          for k, h in sorted(sources.items()) if k[4] == "en" and k[1] != "islamiyat"
-                          for voice in sorted(VOICES["en"]) if (*k, voice) not in selected]
+    def gap_status(key):
+        grade, subject, _, _, language = key
+        if subject == "islamiyat" or language in {"ar", "ur"}:
+            return "held", "religious wording, recitation or Urdu review"
+        if language not in allowed.get(subject, []):
+            return "outside-language-policy", "written presentation has no narration lane"
+        if key in admission_holds:
+            return "held", admission_holds[key]
+        if grade == 1 and language == "en":
+            return "held", "outside the completed Grade 1 eligibility-filtered English set"
+        return "no-source-matched-track", "eligible work still requires reconciliation"
+
+    missing = []
+    english_voice_gaps = []
+    for key, source_hash in sorted(sources.items()):
+        grade, subject, unit, lesson, language = key
+        available = {voice for voice in VOICES.get(language, []) if (*key, voice) in selected}
+        row = dict(grade=grade, subject=subject, unit=unit, lesson=lesson, language=language, sourceHash=source_hash)
+        status, reason = gap_status(key)
+        if not available:
+            missing.append(dict(row, status=status, reason=reason))
+        if language == "en" and subject != "islamiyat" and language in allowed.get(subject, []):
+            for voice in sorted(VOICES["en"] - available):
+                english_voice_gaps.append(dict(row, voice=voice, status=status, reason=reason))
     write_json(assets / "narration-manifest.json", output)
     write_json(assets / "narration-inventory.json", dict(tracks=inventory, missing=missing, englishVoiceGaps=english_voice_gaps, scan=dict(states)))
     print(json.dumps(dict(tracks=len(output), missing=len(missing), scan=dict(states)), sort_keys=True))
