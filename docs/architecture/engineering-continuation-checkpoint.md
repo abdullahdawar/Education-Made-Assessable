@@ -1,3 +1,14 @@
+# Stage 1 closed · Stream B plus Stream C
+
+Stop here pending the next stage selection. Combined merge 21198e71a095ef36e1ba98c89994c452b4c03b5d joins integration 10a3d42 and Stream C d9a9083. The only conflict was publishing documentation. Kept Stream C's document admission rules. Backend commands and internal V3 match the closure exactly. No new migration or API change required.
+
+- `EMA_PDF_PYTHON="$PWD/output/local/int/pdf21/bin/python" bash backend/integration/verify.sh` passed TestPilot in 103.03 s. See output/local/int/combined23.log. Isolated Chrome profiles, loopback TLS and socket-only ema_v3_backend_test. The 13-unit reference verified 105 activities, bilingual downloads, offline restarts, lost enrollment and refresh recovery, dropped sync receipt and duplicate retry. The SQL assertions found 27 events, 26 correctly graded submissions and 26 distinct credits. Corrupt update rejected, signed revision 2 installed, second profile reconciled, reader revision 3 retained history and expiry hid content.
+- `GOMAXPROCS=2 backend/internal/v3/verify.sh` passed Go tests, vet, isolated MySQL and race checks. See output/local/int/backend23.log. 19 named passes including TestCountingHold, TestRecoveryAfterRestart, TestCredentialDeadlineAfterWait and TestReviewedDocuments. Optional TestReconnectLoad skipped in this run.
+
+No backend incompatibility found. The V2 counting hold remains active. No approval of classroom materials, recording distribution, physical-device behavior or release is implied. No grade-specific environment changed. Before any future expansion, obtain stage selection. Deferred converter work for 74fa0cd is preserved locally in output/local/int/deferred-reading23.7UIMLp with generated candidates under output/local/int/projection-23. The patch passes git apply --check and is excluded from this merge. Recheck before applying in a later stage. No expanded-course acceptance is claimed.
+
+---
+
 # Stream B continuation · 21 December 2026
 
 Use the registered ema-int checkout on integration/ema-v3. Start with git status -sb and git log -5 --oneline. Remote and local began at b375fb3. Stream C was at 90e8752. The interrupted 17 December reference implementation and passing parity17c.log were recovered. cdd68af checkpoints the signed reference, resource policy, games and browser journey. 801fd74 adds local review, rights expiry, credit replay evidence and storage regressions. No preview listener was identified on the integration ports at recovery. Keep any existing demos and classroom services independent.
