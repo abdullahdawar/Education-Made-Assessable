@@ -92,18 +92,19 @@ func narrationSource(sections []narrationSection, key, language string) string {
 }
 
 type narrationAsset struct {
-	ID                               int64   `json:"id"`
-	Section                          string  `json:"section"`
-	Narrator                         string  `json:"narrator"`
-	Label                            string  `json:"label"`
-	Language                         string  `json:"language"`
-	Duration                         float64 `json:"duration"`
-	Experimental                     bool    `json:"experimental"`
-	URL                              string  `json:"url"`
+	ID                               int64           `json:"id"`
+	Section                          string          `json:"section"`
+	Narrator                         string          `json:"narrator"`
+	Label                            string          `json:"label"`
+	Language                         string          `json:"language"`
+	Duration                         float64         `json:"duration"`
+	Experimental                     bool            `json:"experimental"`
+	URL                              string          `json:"url"`
+	WordTiming                       json.RawMessage `json:"wordTiming,omitempty"`
 	sourceHash, assetPath, audioHash string
 }
 
-const narrationSelect = `SELECT a.id,a.section_id,n.id,n.label,n.language,a.duration,(a.status<>'published'),a.source_hash,a.path,a.audio_hash,c.subject,a.model_version
+const narrationSelect = `SELECT a.id,a.section_id,n.id,n.label,n.language,a.duration,(a.status<>'published'),a.source_hash,a.path,a.audio_hash,c.subject,a.model_version,a.settings
  FROM v2_narration a JOIN v2_narrators n ON n.id=a.narrator_id AND n.config_hash=a.config_hash
  JOIN v2_units u ON u.id=a.unit_id JOIN v2_courses c ON c.id=u.course_id
  WHERE a.unit_id=? AND ((a.status='published' AND NOT n.experimental) OR (? AND a.status IN ('generated','under-review','approved','experimental')))`
@@ -125,7 +126,8 @@ func availableNarration(ctx context.Context, db *sql.DB, unit int64, content v2C
 	for rows.Next() {
 		var a narrationAsset
 		var subject, model string
-		if err := rows.Scan(&a.ID, &a.Section, &a.Narrator, &a.Label, &a.Language, &a.Duration, &a.Experimental, &a.sourceHash, &a.assetPath, &a.audioHash, &subject, &model); err != nil {
+		var settings []byte
+		if err := rows.Scan(&a.ID, &a.Section, &a.Narrator, &a.Label, &a.Language, &a.Duration, &a.Experimental, &a.sourceHash, &a.assetPath, &a.audioHash, &subject, &model, &settings); err != nil {
 			return nil, err
 		}
 		if !narrationAllowed(subject, a.Language) || narrationRejected(a.Narrator, model) {
@@ -134,6 +136,16 @@ func availableNarration(ctx context.Context, db *sql.DB, unit int64, content v2C
 		source := narrationSource(sections, a.Section, a.Language)
 		if strings.TrimSpace(source) == "" || narrationHash(source) != a.sourceHash {
 			continue
+		}
+		var metadata struct {
+			WordTiming struct {
+				SourceHash string          `json:"sourceHash"`
+				AudioHash  string          `json:"audioHash"`
+				Cues       json.RawMessage `json:"cues"`
+			} `json:"wordTiming"`
+		}
+		if json.Unmarshal(settings, &metadata) == nil && metadata.WordTiming.SourceHash == a.sourceHash && metadata.WordTiming.AudioHash == a.audioHash {
+			a.WordTiming = metadata.WordTiming.Cues
 		}
 		a.URL = fmt.Sprintf("/api/v2/units/%d/narration/%d", unit, a.ID)
 		tracks = append(tracks, a)

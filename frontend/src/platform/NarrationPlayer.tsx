@@ -9,6 +9,8 @@ export interface NarrationSection {
   body?: Localized
 }
 
+export type Highlight = (value: { section: string; language: string; start: number; end: number } | null) => void
+
 interface Track {
   id: number
   section: string
@@ -17,6 +19,7 @@ interface Track {
   language: string
   duration: number
   experimental: boolean
+  wordTiming?: unknown
   url: string
 }
 
@@ -28,8 +31,8 @@ function remember(language: NarrationLanguage, narrator: string) {
   try { localStorage.setItem(`ema.narrator.${language}`, narrator) } catch { /* storage is optional */ }
 }
 
-export default function NarrationPlayer({ unit, language, sections, allowed, guidedRecitation }: {
-  unit: string; language: Language; sections: NarrationSection[]; allowed: NarrationLanguage[]; guidedRecitation?: boolean
+export default function NarrationPlayer({ unit, language, sections, allowed, guidedRecitation, highlight }: {
+  unit: string; language: Language; sections: NarrationSection[]; allowed: NarrationLanguage[]; guidedRecitation?: boolean; highlight: Highlight
 }) {
   const [sectionId, setSection] = useState(sections[0]?.id ?? '')
   const [sound, setSound] = useState({ volume: 1, muted: false })
@@ -41,7 +44,7 @@ export default function NarrationPlayer({ unit, language, sections, allowed, gui
   if (!locale) return null
   return <>
     <NarrationSession key={`${language}/${locale}`} unit={unit} language={language} locale={locale} sections={sections}
-      sectionId={sectionId} setSection={setSection} sound={sound} setSound={setSound}
+      highlight={highlight} sectionId={sectionId} setSection={setSection} sound={sound} setSound={setSound}
       localePicker={<label>{pick(language,'Narration language','د غږ ژبه')}
         {allowed.length > 1 ? <select value={locale} onChange={e => setSelection({ presentation:language, locale:e.target.value as NarrationLanguage })}>
           {allowed.map(item => <option key={item} value={item}>{languageNames[item]}</option>)}
@@ -58,7 +61,8 @@ const languageNames = { en: "English", ps: "پښتو", ur: "اردو" }
 
 type Sound = { volume: number; muted: boolean }
 
-function NarrationSession({ unit, language, locale, sections, sectionId, setSection, sound, setSound, localePicker }: {
+function NarrationSession({ unit, language, locale, sections, sectionId, setSection, sound, setSound, localePicker, highlight }: {
+  highlight: Highlight
   unit: string; language: Language; sections: NarrationSection[]
   sectionId: string; setSection: (id: string) => void
   sound: Sound; setSound: (sound: Sound) => void
@@ -81,6 +85,44 @@ function NarrationSession({ unit, language, locale, sections, sectionId, setSect
   const track = findTrack(sections[index])
   const fullAvailable = locale !== 'ur' && sections.length > 1 && sections.every(findTrack)
   const playing = track && intent?.id === track.id
+
+  const audioHost = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const audio = audioHost.current?.querySelector('audio')
+    const source = sections[index]?.body
+    const body = typeof source === 'object' ? source[locale] : undefined
+    if (!playing || !audio || !body || !Array.isArray(track.wordTiming)) return
+    const cues = track.wordTiming as { start: number; end: number; from: number; to: number }[]
+    let previousTime = 0
+    let previousOffset = 0
+    for (const cue of cues) {
+      if (!cue || !Number.isFinite(cue.from) || !Number.isFinite(cue.to) ||
+          cue.from < previousTime || cue.to <= cue.from || cue.to > track.duration ||
+          !Number.isInteger(cue.start) || !Number.isInteger(cue.end) ||
+          cue.start < previousOffset || cue.end <= cue.start || cue.end > body.length ||
+          !/^[\p{L}\p{M}\p{N}]+$/u.test(body.slice(cue.start, cue.end)) ||
+          /[\p{L}\p{M}\p{N}]/u.test(body[cue.start - 1] ?? '') ||
+          /[\p{L}\p{M}\p{N}]/u.test(body[cue.end] ?? '')) return
+      previousTime = cue.to
+      previousOffset = cue.end
+    }
+    let frame = 0
+    let last: typeof cues[number] | undefined
+    function update() {
+      const cue = audio!.ended || audio!.error ? undefined :
+        cues.find(c => c.from <= audio!.currentTime && audio!.currentTime < c.to)
+      if (cue !== last) {
+        last = cue
+        highlight(cue ? { section: track!.section, language: locale, start: cue.start, end: cue.end } : null)
+      }
+      frame = requestAnimationFrame(update)
+    }
+    update()
+    return () => {
+      cancelAnimationFrame(frame)
+      highlight(null)
+    }
+  }, [playing, track, sections, index, locale, highlight])
 
   const inspect = (next: number) => {
     setIntent(undefined)
@@ -128,14 +170,14 @@ function NarrationSession({ unit, language, locale, sections, sectionId, setSect
       <p dir="rtl" lang="ur">{sections[index].body.ur}</p>
     </details>}
     {track?.experimental && <p>{tr('Experimental audio for review', 'د ارزونې لپاره ازمایښتي غږ')}</p>}
-    {playing ? <Recording key={`${track.id}/${intent.attempt}`} src={track.url} speed={speed} language={language} sound={sound} setSound={setSound}
+    <div ref={audioHost}>{playing ? <Recording key={`${track.id}/${intent.attempt}`} src={track.url} speed={speed} language={language} sound={sound} setSound={setSound}
       ended={() => {
         if (intent.continuous && index + 1 < sections.length) start(index + 1, true)
       }} /> : <p role="status">
       {error ? tr('Narration is unavailable. You can continue reading.', 'غږ نشته. لوستلو ته دوام ورکړئ.')
         : !data ? tr('Checking for narration…', 'غږ لټول کېږي…')
           : track ? duration : tr('Audio is unavailable for this section.', 'د دې برخې غږ نشته.')}
-    </p>}
+    </p>}</div>
   </section>
 }
 

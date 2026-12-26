@@ -25,3 +25,4 @@
 }
 .narration-settings select { min-width: 0; }
 .classroom-narration audio { display: block; width: min(100%, 34rem); margin-block: .75rem; }
+.spoken-word { background: #ffdf86; color: #19312a; border-radius: .18em; }

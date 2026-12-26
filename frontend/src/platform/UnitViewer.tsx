@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect } from 'react'
-import NarrationPlayer from './NarrationPlayer'
+import { lazy, Suspense, useEffect, useState, useMemo } from 'react'
+import NarrationPlayer, { type Highlight } from './NarrationPlayer'
 import './narration.css'
 import { AssessmentList } from './Assessment'
 import { FetchStatus } from './Platform'
@@ -20,12 +20,13 @@ export default function UnitViewer({ unitId, language, navigate }: {
   const contentText = urdu ? { lang: 'ur', dir: 'rtl' as const } : {}
   const resources = data?.resources ?? []
   const lessons = data?.lessons ?? []
-  const sections = lessons.flatMap((lesson, index) => {
+  const [cue, highlight] = useState<Parameters<Highlight>[0]>(null)
+  const sections = useMemo(() => lessons.flatMap((lesson, index) => {
     const id = lesson.id || `lesson-${index + 1}`
     return lesson.sections?.length
       ? lesson.sections.map(section => ({ ...section, id: `${id}/${section.id}` }))
       : [{ id, label: lesson.label, body: lesson.body }]
-  })
+  }), [lessons])
   const photos = resources.filter(resource => ['image', 'illustration'].includes(resource.kind))
   const notes = resources.filter(resource => ['notes', 'teaching-notes', 'teaching_notes'].includes(resource.kind))
   const worksheets = resources.filter(resource => ['worksheet', 'homework', 'homework_worksheet'].includes(resource.kind))
@@ -59,13 +60,19 @@ export default function UnitViewer({ unitId, language, navigate }: {
       <section id="lessons" className="platform-panel unit-section">
         <h2>{tr('Lessons', 'درسونه')}</h2>
         {!lessons.length && <p>{tr('Lesson content is being prepared.', 'د درس منځپانګه چمتو کېږي.')}</p>}
-        {!!sections.length && <NarrationPlayer key={unitId} unit={unitId} language={language} sections={sections} allowed={data.narrationLanguages ?? []} guidedRecitation={data.guidedRecitation} />}
+        {!!sections.length && <NarrationPlayer highlight={highlight} key={unitId} unit={unitId} language={language} sections={sections} allowed={data.narrationLanguages ?? []} guidedRecitation={data.guidedRecitation} />}
         {sections.map(section => {
           const body = typeof section.body === 'string' ? section.body : section.body?.[contentLanguage]
           const arabic = typeof section.body === 'object' ? section.body.ar : undefined
           return <article className="lesson" key={section.id} {...contentText}>
             {text(section.label, language) && <h3>{text(section.label, language)}</h3>}
-            {body ? body.split(/\n\s*\n/).filter(Boolean).map((paragraph, i) => <p key={i}>{paragraph}</p>)
+            {body ? body.split(/(\n\s*\n)/).map((paragraph, i, parts) => {
+              if (i % 2 || !paragraph) return null
+              const offset = parts.slice(0, i).join('').length
+              const active = cue?.section === section.id && cue.language === contentLanguage &&
+                cue.start >= offset && cue.end <= offset + paragraph.length
+              return <p key={i}>{active ? <>{paragraph.slice(0, cue.start - offset)}<mark className="spoken-word">{paragraph.slice(cue.start - offset, cue.end - offset)}</mark>{paragraph.slice(cue.end - offset)}</> : paragraph}</p>
+            })
               : <p>{tr('Lesson notes are unavailable in this language.', 'درسي یادښتونه په دې ژبه کې نشته.')}</p>}
             {arabic && !body?.includes(arabic) && <blockquote className="lesson-quotation" lang="ar" dir="rtl">{arabic}</blockquote>}
           </article>

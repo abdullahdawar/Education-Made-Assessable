@@ -1,0 +1,5 @@
+# Optional word timing contract
+
+A trusted private manifest may provide Settings.wordTiming containing sourceHash and audioHash (exact SHA-256 values of the UTF-8 lesson body and MP3 bytes) and cues. The server exposes only the cue array as wordTiming after matching both hashes against the admitted track. Each cue has start and end (half-open UTF-16 offsets into the exact section body) and from and to (half-open seconds on the original media clock). Cues must be ordered, nonoverlapping and within duration. Use verified word boundaries only. Gaps clear the highlight. V3 can adapt validated speech boundaries to this format for the same text and audio revision. No inferred timing or release permission follows from this contract.
+
+The local Chromium fixture uses synthetic silence and two cues to verify seeking, pause, punctuation, gaps and ending. Run tests/browser/timed-words.mjs from frontend with EMA_PLAYWRIGHT_ROOT, EMA_CHROME_PATH and EMA_WORD_SCREENSHOT set. Recorded manifests have no word boundaries. No recorded alignment was established.
