@@ -491,3 +491,181 @@ main + main {
   background-color: #ffe28a;
   text-decoration: underline solid #775000;
 }
+
+/* Upper primary: compact subject controls and a landscape reading link. */
+.study {
+  background: #f0f5f8;
+  color: #172e49;
+  min-height: 100vh;
+}
+.study .library {
+  padding-bottom: 8px;
+}
+.study .library header {
+  align-items: center;
+}
+.study .filters {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  gap: 12px;
+}
+.study .filters label {
+  margin: 0;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 650;
+}
+.study select {
+  width: 100%;
+  margin-top: 5px;
+  color: #172e49;
+  font-size: 17px;
+}
+.study :is(button, select, summary) {
+  min-height: 48px;
+  box-sizing: border-box;
+}
+.study summary {
+  padding-block: 10px;
+  margin: 0;
+}
+.study :is(button, select, summary, a, [tabindex]):focus-visible {
+  outline: 3px solid #174ac0;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px white;
+}
+.studyLink {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: 20px;
+  border-radius: 18px;
+  background: #1a3959;
+  color: white;
+  padding: 20px 36% 20px 20px;
+  text-decoration: none;
+  font-size: 16px;
+}
+.studyLink strong {
+  display: block;
+  font-size: clamp(22px, 4vw, 32px);
+  margin: 4px 0 12px;
+  line-height: 1.45;
+}
+.studyLink span:last-child {
+  color: #a4f3df;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.horizon {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 42%;
+  max-height: 100%;
+  z-index: -1;
+}
+.study .installInfo,
+.study .library details {
+  font-size: 16px;
+}
+.study .reader article section {
+  border-inline-start: 5px solid #328785;
+}
+.study .reader article section > p {
+  line-height: 1.85;
+  max-width: 62ch;
+}
+.study .practiceCard {
+  background: #dfeef5;
+  border-radius: 18px;
+  padding: clamp(16px, 4vw, 30px);
+}
+.study .practiceCard > p {
+  margin: 0;
+  font-weight: 700;
+}
+.study .practiceCard button {
+  background: #174e66;
+  color: white;
+}
+.study .practiceCard [data-tile] {
+  background: white;
+  color: #14384b;
+  border: 2px solid #488395;
+}
+.study .practiceCard button:enabled:hover {
+  background: #10324a;
+  color: white;
+}
+.feedbackIcon {
+  display: none;
+}
+:is(.story, .study) .practiceCard .feedbackIcon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 8px;
+}
+.study .practiceCard [data-feedback]:not(:empty) {
+  padding: 14px;
+  border-radius: 12px;
+  background: #fff2cc;
+  color: #63420d;
+}
+.study .practiceCard [data-feedback="success"]:not(:empty) {
+  background: #c4f5e0;
+  color: #14483c;
+}
+@media (max-width: 580px) {
+  .study .filters {
+    grid-template-columns: 1fr 2.4fr;
+  }
+  .study .filters label:last-child {
+    grid-column: 1/-1;
+  }
+  .studyLink {
+    padding-inline-start: 14px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.story, .study) .reader article {
+    animation: openLesson 200ms ease-out;
+  }
+  :is(.story, .study) .practiceCard [data-feedback="success"] .feedbackIcon {
+    animation: affirm 360ms ease-out;
+  }
+  :is(.story, .study) .practiceCard [data-feedback="retry"] .feedbackIcon {
+    animation: hint 300ms ease-out;
+  }
+}
+@keyframes openLesson {
+  from {
+    transform: translateY(5px);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes affirm {
+  0% {
+    transform: scale(0.82) rotate(-9deg);
+  }
+  65% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes hint {
+  from {
+    transform: translateY(4px);
+    opacity: 0.5;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}

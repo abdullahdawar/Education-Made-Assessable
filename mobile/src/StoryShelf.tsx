@@ -152,3 +152,27 @@ export function BookFriend() {
     </svg>
   );
 }
+
+export function Horizon() {
+  return (
+    <svg
+      aria-hidden="true"
+      className="horizon"
+      viewBox="0 0 240 155"
+      fill="none"
+    >
+      <circle cx="163" cy="67" r="39" fill="#ffd48e" />
+      <path
+        stroke="#adbff0"
+        strokeWidth="2"
+        strokeLinecap="round"
+        d="m83 36 9 5 10-8m-45 21 7 3 7-5"
+      />
+      <path fill="#547598" d="M16 155 113 59 166 101 218 70 240 87V155Z" />
+      <path fill="#d7f4fb" d="m82 90 31-31 35 28-23-7-7 8-13-10z" />
+      <path fill="#247c83" d="m51 155 51-47 49 12 55-34 34 18v51Z" />
+      <path fill="#50c8b8" d="m58 155 83-28 29 6 70-27v49z" />
+      <path fill="#163a56" d="m144 155 96-31v31z" />
+    </svg>
+  );
+}

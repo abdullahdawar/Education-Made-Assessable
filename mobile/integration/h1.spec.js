@@ -73,12 +73,15 @@ test("Private authenticated reading without official delivery", async ({
       }
     }
     const phase = process.env.EMA_UX;
-    if (phase === "after" && grade === "1") {
-      await select("g1-english");
+    const polish = phase === "polish" && ["1", "6"].includes(grade);
+    if (polish || (phase === "after" && grade === "1")) {
+      const course = "g" + grade + "-english";
+      await select(course);
       await unit().selectOption("1");
-      await expect(p.locator("article section h2").first()).toContainText(
-        "Sound teams",
-      );
+      if (grade === "1")
+        await expect(p.locator("article section h2").first()).toContainText(
+          "Sound teams",
+        );
       const capture = async (target, name) => {
         for (const [width, height] of [
           [390, 844],
@@ -92,16 +95,32 @@ test("Private authenticated reading without official delivery", async ({
           expect(
             await p.evaluate(() => document.documentElement.scrollWidth),
           ).toBeLessThanOrEqual(width);
+          if (polish) {
+            for (const selector of ["article", "[data-feedback] svg"]) {
+              const names = await p
+                .locator(selector)
+                .evaluateAll((nodes) =>
+                  nodes.map((n) => getComputedStyle(n).animationName),
+                );
+              expect(names.every((n) => n === "none")).toBe(true);
+            }
+          }
           await p.screenshot({
             path: join(
               dir,
               "..",
-              "ux-" + phase + "-" + name + "-" + width + ".png",
+              "ux-" +
+                (polish ? phase + grade : phase) +
+                "-" +
+                name +
+                "-" +
+                width +
+                ".png",
             ),
           });
         }
       };
-      {
+      if (grade === "1") {
         await p.setViewportSize({ width: 390, height: 844 });
         await p.emulateMedia({ reducedMotion: "reduce" });
         await expect(p.locator("[data-resume]")).toHaveCount(0);
@@ -138,6 +157,10 @@ test("Private authenticated reading without official delivery", async ({
         await p.locator("#reading-1").blur();
         console.log("PASS saved section after offline restart");
       }
+      if (grade === "6") {
+        await p.locator(".studyLink").press("Enter");
+        await expect(p.locator("#reader")).toBeFocused();
+      }
       for (const width of [390, 1280]) {
         await p.setViewportSize({ width, height: 900 });
         const audit = await new AxeBuilder({ page: p })
@@ -153,7 +176,7 @@ test("Private authenticated reading without official delivery", async ({
       await capture(p.locator(".activities"), "activity");
       {
         const game = p.locator(".activities");
-        const example = JSON.parse(readFileSync(join(dir, "g1-english.json")))
+        const example = JSON.parse(readFileSync(join(dir, course + ".json")))
           .units[1].practice[0];
         for (const pick of example.solution)
           await game
@@ -175,6 +198,19 @@ test("Private authenticated reading without official delivery", async ({
         await p.keyboard.press("Enter");
         await expect(game.getByRole("status")).toContainText("Correct!");
         await capture(game, "success");
+        if (polish) {
+          await p.emulateMedia({ reducedMotion: "no-preference" });
+          await expect(p.locator("article")).toHaveCSS(
+            "animation-name",
+            "openLesson",
+          );
+          await expect(game.locator(".feedbackIcon")).toHaveCSS(
+            "animation-name",
+            "affirm",
+          );
+          await p.emulateMedia({ reducedMotion: "reduce" });
+          console.log("PASS feedback and reduced motion", grade);
+        }
       }
       await p.evaluate(() => window.scrollTo(0, 0));
     }
@@ -336,7 +372,7 @@ test("Private authenticated reading without official delivery", async ({
       );
       console.log("PASS updated", course);
     }
-    if (phase === "after" && grade === "1") {
+    if ((polish || phase === "after") && grade === "1") {
       await p.getByLabel("Lesson language").selectOption("en");
       await p.locator("[data-resume]").press("Enter");
       await expect(unit()).toHaveValue("1");

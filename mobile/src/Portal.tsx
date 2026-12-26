@@ -1,4 +1,4 @@
-import { BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
+import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
 import { language, translate } from "./reader.ts";
 import { Reader } from "./Reader.tsx";
 import { useEffect, useMemo, useState } from "react";
@@ -185,7 +185,7 @@ function Library({ v }: { v: Vault }) {
   }, [busy, state, sync]);
   const completed = course ? credits(state, course) : [];
   return (
-    <div className={grade === 1 ? "story" : undefined}>
+    <div className={grade === 1 ? "story" : grade >= 4 ? "study" : undefined}>
       <main className="library">
         <header>
           <span>EMA / My library</span>
@@ -285,6 +285,18 @@ function Library({ v }: { v: Vault }) {
             <a className="openBook" href="#reader">
               Open <bdi lang={lang}>{subjectName(subject, lang)}</bdi>{" "}
               <span aria-hidden="true">↓</span>
+            </a>
+          )}
+          {grade >= 4 && book && (
+            <a className="studyLink" href="#reader">
+              <Horizon />
+              <span>
+                Grade {grade} · {book.units.length} units
+              </span>
+              <strong lang={lang} dir="auto">
+                {subjectName(subject, lang)}
+              </strong>
+              <span>Open reader ↓</span>
             </a>
           )}
           <p className="installInfo">

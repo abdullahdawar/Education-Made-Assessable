@@ -1,3 +1,22 @@
+# Focused learner polish · local checkpoint
+
+Built on df900eda639c89df8daebd90c6895ea162e01a51. No remote operations in this stage. Keep the pending read-along commit and this checkpoint together. The verified two-commit incremental bundle at output/local/int/learner-polish.bundle requires c3364d2afb702db45e32c0866afef04af729dead.
+
+Grade 1 retains the illustrated shelf and saved lesson. Grades 4–6 use a compact study layout with an original landscape, subject label and unit count taken from the installed, unexpired reader. The link moves keyboard focus to the reader. The count represents book size, never completion. Local practice uses a check mark for a correct answer and a lightbulb for a retry, alongside the existing feedback. A short lesson entrance and one-time icon motion run only with no reduced-motion preference. No changes to grading, storage, speech, admission, recovery or H1.
+
+Private English Unit 2 evidence is in output/local/int/polish-gallery.html. The 30 local captures include library, reading, practice, retry and correct states at 390 × 844, 768 × 1024 and 1280 × 900 for Grades 1 and 6. Tests checked horizontal overflow and disabled article and icon animations under reduced motion, enabled lesson and success animations under normal motion, keyboard retry and success, and axe WCAG 2 A/AA tags at widths 390 and 1280. Grade 1 also checked saved-section focus after cold restart and signed update. Grade 6 represented the shared upper-grade layout. Grades 4 and 5 were not exercised separately. No native-device, educational, linguistic or release sign-off.
+
+Disposable signed TestPilot passed for Grade 6 in 55.19 s (58 units, 350 distinct rounds, seven updates) and Grade 1 in 89.80 s (63 units, 221 distinct rounds, six updates). Both used the isolated socket-only database and synthetic profiles. The harness checked empty official credit, offline reopen and reconnect. Both mobile builds, all four axe checks, 20 mobile tests, lint and diff checks passed. These repeat prior rounds. The staged total remains 1,880.
+
+From ema-int with other batch variables unset, use the local private exports and run sequentially.
+
+```sh
+EMA_G6_ASSETS="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/unified-classroom && pwd)" EMA_G6_REVIEW="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade6-acceptance && pwd)" EMA_UX=polish bash backend/integration/verify.sh >output/local/int/polish6.log 2>&1
+EMA_H1_HANDOFF="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade1-stream-b && pwd)" EMA_UX=polish bash backend/integration/verify.sh >output/local/int/polish1.log 2>&1
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/polish-unit.log 2>&1)
+git diff --check
+```
+
 # Grade 1 · Local voice read-along
 
 Integration baseline c3364d2. A's 6cd020a timing contract informed exact half-open UTF-16 offsets. This path consumes browser events on the exact signed lesson text. It neither reads recorded timing metadata nor generates cues. Only an installed voice matching the displayed body language can play. Grade 1 highlights use a CSS Custom Highlight range over the single original text node. This preserves selection, punctuation, direction and screen-reader text without a live announcement per word or animation.

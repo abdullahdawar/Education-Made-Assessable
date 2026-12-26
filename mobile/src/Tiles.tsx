@@ -100,6 +100,26 @@ export function Tiles({
       <p role="status" aria-atomic="true" data-feedback={result}>
         {result && (
           <>
+            <svg
+              className="feedbackIcon"
+              aria-hidden="true"
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path
+                d={
+                  result === "success"
+                    ? "m5 17 7 7 15-17M7 4v7M3.5 7.5h7M25 20v7M21.5 23.5h7"
+                    : "M13 23c0-5-5-5-5-11a8 8 0 0 1 16 0c0 6-5 6-5 11zM14 28h4M2 12h2m24 0h2M4 3l2 2m20 0 2-2"
+                }
+              />
+            </svg>
             <strong lang="en" dir="ltr">
               {result === "success"
                 ? "Correct! Well done."
