@@ -51,6 +51,24 @@ export async function verify(
   course: string,
   base?: string,
 ): Promise<Manifest> {
+  return verifyManifest(bytes, sig, pin, course, base, false);
+}
+export function verifyPreview(
+  bytes: Uint8Array<ArrayBuffer>,
+  sig: string,
+  pin: string,
+  course: string,
+) {
+  return verifyManifest(bytes, sig, pin, course, undefined, true);
+}
+async function verifyManifest(
+  bytes: Uint8Array<ArrayBuffer>,
+  sig: string,
+  pin: string,
+  course: string,
+  base: string | undefined,
+  preview: boolean,
+): Promise<Manifest> {
   const key = await crypto.subtle.importKey("raw", dec(pin), "Ed25519", false, [
     "verify",
   ]);
@@ -73,12 +91,18 @@ export async function verify(
       m.files.length &&
       new Set(m.files.map((f) => f.path)).size === m.files.length,
   );
+  if (preview)
+    ensure(
+      json(bytes).scope === "public-practice-media-v3" && m.files.length <= 193,
+    );
   let size = 0;
   for (const f of m.files) {
     ensure(
-      /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav|pdf|svg)$/.test(
-        f.path,
-      ) &&
+      ((preview &&
+        /^(?:[a-z0-9_-]+\/)+[a-z0-9_-]+\.(mp3|grayz)$/.test(f.path)) ||
+        /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav|pdf|svg)$/.test(
+          f.path,
+        )) &&
         digest.test(f.sha256) &&
         natural(f.bytes) &&
         natural(f.rightsExpiry) &&
@@ -93,6 +117,7 @@ export async function verify(
         "image/jpeg",
         "text/plain",
         "audio/wav",
+        ...(preview ? ["audio/mpeg", "application/vnd.ema.gray-gzip"] : []),
       ].includes(f.mime),
     );
     const types: Record<string, string> = {
@@ -103,6 +128,9 @@ export async function verify(
       jpg: "image/jpeg",
       txt: "text/plain",
       wav: "audio/wav",
+      ...(preview
+        ? { mp3: "audio/mpeg", grayz: "application/vnd.ema.gray-gzip" }
+        : {}),
     };
     ensure(
       f.mime === types[f.path.split(".").at(-1)!] &&
@@ -110,7 +138,7 @@ export async function verify(
     );
     size += f.bytes;
   }
-  ensure(size <= 8 * 1024 * 1024);
+  ensure(size <= (preview ? 64 : 8) * 1024 * 1024);
   return m;
 }
 export function validate(c: Course, m: Manifest) {

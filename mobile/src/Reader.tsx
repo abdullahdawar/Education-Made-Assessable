@@ -51,6 +51,7 @@ export function Reader({
         </select>
       </label>
       <article key={u.id + lang}>
+        {resources?.(u.id, "", lang)}
         {u.pages.map((p, i) => {
           const locale = language(p.body, lang);
           return (

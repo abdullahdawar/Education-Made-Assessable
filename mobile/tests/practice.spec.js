@@ -98,10 +98,22 @@ test("synthetic invitation-free practice, offline signed import and cold reopen"
       await profile();
       await button("Open profile").click();
       await p.getByText(/Open PDF/).click();
-      await expect(p.locator("iframe")).toHaveAttribute("src", /^blob:/);
-      await expect
-        .poll(() => p.frames().some((f) => f.url().startsWith("blob:")))
-        .toBe(true);
+      if (process.env.EMA_QA_PREVIEW) {
+        await expect(p.getByText("Page 1 of 2", { exact: true })).toBeVisible();
+        const screenshot = () =>
+          p.locator("canvas").evaluate((c) => c.toDataURL());
+        const first = await screenshot();
+        await button("Next page").click();
+        await expect(p.getByText("Page 2 of 2", { exact: true })).toBeVisible();
+        expect((await screenshot()) !== first).toBe(true);
+        await button("Previous page").click();
+        await expect(p.getByText("Page 1 of 2", { exact: true })).toBeVisible();
+      } else {
+        await expect(p.locator("iframe")).toHaveAttribute("src", /^blob:/);
+        await expect
+          .poll(() => p.frames().some((f) => f.url().startsWith("blob:")))
+          .toBe(true);
+      }
       await p.getByText(/Open recording/).click();
       await p.locator("audio").evaluate((a) => a.play());
       await expect
@@ -111,7 +123,7 @@ test("synthetic invitation-free practice, offline signed import and cold reopen"
         .poll(() => p.locator("audio").evaluate((a) => a.ended))
         .toBe(true);
       await p.getByLabel("Lesson language").selectOption("ur");
-      await expect(p.locator("iframe,audio")).toHaveCount(0);
+      await expect(p.locator("iframe,audio,canvas")).toHaveCount(0);
       p.once("dialog", (d) => d.accept());
       await button("Remove Garden lab").click();
       await expect(p.getByText(/Course removed/)).toBeVisible();

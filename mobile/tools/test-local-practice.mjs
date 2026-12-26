@@ -1,3 +1,4 @@
+import { previewFixture } from "../tests/preview-fixture.js";
 import { mediaFixture } from "../tests/media-fixture.js";
 import { readFileSync } from "node:fs";
 // Run from an isolated mobile checkout. Creates ephemeral public test inputs only.
@@ -10,9 +11,18 @@ mkdirSync(root, { recursive: true });
 const path = mkdtempSync(root + "/practice-");
 const key = signer(),
   items = [key.make(), key.make(2)];
-const mediaPath = process.env.EMA_QA_WAV;
+const dir = process.env.EMA_QA_PREVIEW;
+const mediaPath = dir || process.env.EMA_QA_WAV;
 if (mediaPath) {
-  const media = mediaFixture(key, readFileSync(mediaPath));
+  const get = (name) => readFileSync(resolve(dir, name));
+  const media = dir
+    ? previewFixture(
+        key,
+        get("original.pdf"),
+        [get("1.gray"), get("2.gray")],
+        get("spoken.mp3"),
+      )
+    : mediaFixture(key, readFileSync(mediaPath));
   items.push(media);
   writeFileSync(path + "/garden.ema", media.bytes);
   console.log(path);

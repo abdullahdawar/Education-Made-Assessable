@@ -1,3 +1,10 @@
+import {
+  completePages,
+  gray,
+  pixels,
+  previewBinding,
+  speech,
+} from "./preview.ts";
 import { openDB } from "idb";
 import { dec, enc, ensure, hash, random, utf, type Locale } from "./vault.ts";
 import type { Book } from "./reader.ts";
@@ -6,7 +13,11 @@ export type Asset = {
   path: string;
   bytes: number;
   sha256: string;
-  mime: "audio/wav" | "application/pdf";
+  mime: "audio/wav" | "application/pdf" | "audio/mpeg" | typeof gray;
+  binding?: "unit" | "lesson";
+  original?: string;
+  number?: number;
+  count?: number;
   rightsExpiry: number;
   unit: string;
   page: string;
@@ -82,9 +93,15 @@ function association(book: Book, a: Asset) {
 }
 
 async function check(book: Book, a: Asset, data: ArrayBuffer) {
-  const body = association(book, a);
   const b = new Uint8Array(data);
   ensure(b.length === a.bytes && (await hash(b)) === a.sha256);
+  if (a.mime === gray || a.mime === "audio/mpeg") {
+    await previewBinding(book, a);
+    if (a.mime === gray) await pixels(new Blob([data]));
+    else speech(b);
+    return;
+  }
+  const body = association(book, a);
   if (a.mime === "application/pdf") {
     const expected = lessonPDF(body);
     ensure(
@@ -138,13 +155,17 @@ export async function stage(
   assets: Asset[],
   payload: Blob,
   progress?: (n: number) => void,
+  preview = false,
 ) {
   ensure(
     assets.length > 0 &&
-      assets.length <= 12 &&
+      assets.length <= (preview ? 192 : 12) &&
       assets.reduce((n, a) => n + a.bytes, 0) === payload.size,
   );
-  for (const a of assets) association(book, a);
+  if (preview) {
+    for (const a of assets) await previewBinding(book, a);
+    completePages(assets);
+  } else for (const a of assets) association(book, a);
   const m: Media = { assets, key: enc(random(32)), id: enc(random(24)) };
   const key = await aes(m),
     db = await store();

@@ -1,4 +1,5 @@
-import { useState, useEffect } from "react";
+import { pixels } from "./preview.ts";
+import { useRef, useState, useEffect } from "react";
 import { readAsset, type Media, type Asset } from "./practiceMedia.ts";
 import type { Book } from "./reader.ts";
 import type { Locale } from "./vault.ts";
@@ -16,6 +17,16 @@ export function LessonMedia({
   page: string;
   locale: Locale;
 }) {
+  if (!page) {
+    const pages = media.assets
+      .filter(
+        (a) => a.binding === "unit" && a.unit === unit && a.locale === locale,
+      )
+      .sort((a, b) => a.number! - b.number!);
+    return pages.length ? (
+      <Notes book={book} media={media} pages={pages} />
+    ) : null;
+  }
   return (
     <div lang="en" dir="ltr">
       {media.assets
@@ -62,7 +73,7 @@ function Resource({
       if (src) URL.revokeObjectURL(src);
     };
   }, [book, media, asset, open]);
-  const audio = asset.mime === "audio/wav";
+  const audio = asset.mime === "audio/wav" || asset.mime === "audio/mpeg";
   const reset = (bad: boolean) => {
     fail(bad);
     setUrl("");
@@ -110,5 +121,89 @@ function Resource({
           />
         ))}
     </div>
+  );
+}
+
+function Notes({
+  book,
+  media,
+  pages,
+}: {
+  book: Book;
+  media: Media;
+  pages: Asset[];
+}) {
+  const [index, select] = useState(-1),
+    [error, fail] = useState(false),
+    [ready, show] = useState(false);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const item = pages[index];
+  useEffect(() => {
+    if (!item) return;
+    let live = true;
+    readAsset(book, media, item)
+      .then((blob) => pixels(blob))
+      .then((bytes) => {
+        if (!live) return;
+        const ctx = canvas.current!.getContext("2d")!;
+        const image = ctx.createImageData(1024, 1448);
+        for (let i = 0; i < bytes.length; i++) {
+          image.data.fill(bytes[i], i * 4, i * 4 + 3);
+          image.data[i * 4 + 3] = 255;
+        }
+        ctx.putImageData(image, 0, 0);
+        show(true);
+      })
+      .catch(() => {
+        if (live) {
+          fail(true);
+          select(-1);
+        }
+      });
+    return () => {
+      live = false;
+    };
+  }, [book, media, item]);
+  function go(n: number) {
+    show(false);
+    fail(false);
+    select(n);
+  }
+  return (
+    <section lang="en" dir="ltr">
+      <button aria-expanded={!!item} onClick={() => go(item ? -1 : 0)}>
+        {item ? "Close" : error ? "Retry" : "Open"} PDF preview · Unit notes ·{" "}
+        {pages.length} pages
+      </button>
+      {error && (
+        <p role="alert">
+          Page unavailable. Retry or re-add the approved course.
+        </p>
+      )}
+      {item && (
+        <>
+          <p role="status">
+            {ready ? "Page" : "Loading page"} {index + 1} of {pages.length}
+          </p>
+          <button disabled={!index || !ready} onClick={() => go(index - 1)}>
+            Previous page
+          </button>
+          <button
+            disabled={index === pages.length - 1 || !ready}
+            onClick={() => go(index + 1)}
+          >
+            Next page
+          </button>
+          <canvas
+            hidden={!ready}
+            ref={canvas}
+            width={1024}
+            height={1448}
+            style={{ width: "100%", height: "auto" }}
+            aria-label={"Unit notes page " + (index + 1)}
+          />
+        </>
+      )}
+    </section>
   );
 }

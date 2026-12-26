@@ -1,5 +1,5 @@
 import { stage, discard, type Asset, type Media } from "./practiceMedia.ts";
-import { json, verify } from "./packages.ts";
+import { json, verify, verifyPreview } from "./packages.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Vault } from "./vault.ts";
 
@@ -26,16 +26,22 @@ export async function importPractice(
   policy: PracticePolicy,
   progress?: (bytes: number) => void,
 ) {
-  ensure(v.state.localOnly && file.size > 0 && file.size <= 10 * 1024 * 1024);
+  ensure(v.state.localOnly && file.size > 0 && file.size <= 66 * 1024 * 1024);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
-  const framed = String.fromCharCode(...head.slice(0, 4)) === "EMA2";
+  const magic = String.fromCharCode(...head.slice(0, 4)),
+    preview = magic === "EMA3",
+    framed = preview || magic === "EMA2";
+  ensure(preview || file.size <= 10 * 1024 * 1024);
   const end = framed ? 8 + new DataView(head.buffer).getUint32(4) : file.size;
   ensure(end <= maxImport && end <= file.size);
   const pack = json(
     new Uint8Array(await file.slice(framed ? 8 : 0, end).arrayBuffer()),
   );
   fields(pack, "manifest signature course");
-  ensure(typeof pack.manifest === "string" && pack.manifest.length <= 90000);
+  ensure(
+    typeof pack.manifest === "string" &&
+      pack.manifest.length <= (preview ? 262144 : 90000),
+  );
   const raw = unpack(pack.manifest),
     digest = await hash(raw);
   ensure(
@@ -44,12 +50,22 @@ export async function importPractice(
   ensure(unpack(pack.signature).length === 64);
   const { course, scope } = json(raw);
   ensure(
-    scope === (framed ? "public-practice-media-v2" : "public-practice-v1") &&
+    scope ===
+      (preview
+        ? "public-practice-media-v3"
+        : framed
+          ? "public-practice-media-v2"
+          : "public-practice-v1") &&
       /^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$/.test(
         course,
       ),
   );
-  const m = await verify(raw, pack.signature, policy.pin, course);
+  const m = await (preview ? verifyPreview : verify)(
+    raw,
+    pack.signature,
+    policy.pin,
+    course,
+  );
   fields(
     m,
     "schema keyId locale revision course minimumReader files units scope",
@@ -96,7 +112,7 @@ export async function importPractice(
   await checkBook(book);
   const assets = m.files.slice(1) as Asset[];
   const media = framed
-    ? await stage(book, assets, file.slice(end), progress)
+    ? await stage(book, assets, file.slice(end), progress, preview)
     : undefined;
   let previous: Media | undefined;
   try {
