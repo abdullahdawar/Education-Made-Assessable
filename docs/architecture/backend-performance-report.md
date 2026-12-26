@@ -34,3 +34,26 @@ Three users passed 45 measured requests in 2.051 s, nine per route at 4.39 reque
 Keep the local ceiling. Before a separate staging driver is enabled, require an allowlisted private endpoint with verified TLS, isolated disposable tenant and database, synthetic accounts only, resource monitoring and a tested stop switch. Match deployed proxy IP handling, quotas, default 64 handler slots, DB pool and storage. Do not point the local fixture at staging.
 
 Run 100, 200 then 300 distinct learners, three repetitions each after warmup, ten minutes per repetition. Stagger starts, sync every 30 seconds with jitter, preserve cursors, rotate at session expiry and test reconnect separately. Mix cached manifests and cold 256 KiB and 2 MiB synthetic resources. Compare distributed IPs with one shared school IP including login. Honor Retry-After with jitter and bounded retries. Track expected 429 counts, retry delay and eventual completion separately. Record each route's attempts, errors, throughput, p50/p95/p99, DB wait deltas, peak connections, row locks, CPU and memory. Stop immediately for auth, digest, duplicate credit or sequence violations or resource exhaustion. Block escalation at 1% unexpected errors or ordinary API p95 of 500 ms or higher. Require successful recovery from throttling.
+
+### Separate local staged scenario · 26 December
+
+From the backend worktree root, use `GOMAXPROCS=2 EMA_V3_SUSTAINED_USERS=100 EMA_V3_SUSTAINED_ROUNDS=3 nice -n 18 sh backend/internal/v3/verify.sh`. Unset both variables after use if exported. This selects only TestSustainedLocal with an 18-minute timeout. It accepts a single stage (100, 200 or 300), 3–20 rounds, no remote endpoint and no concurrent smoke selection. The 2–10 user smoke limit is unchanged. Recheck headroom and prior stage results before any larger run. Use a dedicated machine for longer or larger runs.
+
+The disposable MySQL wrapper and in-process loopback TLS server use the learner handler, a 24/8 connection pool and default quotas and handler slots. One shared IP starts a login every 100 ms. The advancing fixture clock starts 40 seconds into a minute so this measures a specific quota boundary. Only login and refresh retry 429, at most five retries with Retry-After plus deterministic per-user jitter. Errors or integrity failures cancel the phase. Reported successful request latencies exclude backoff. Throughput uses full phase wall time. Wait and backoff sums overlap between learners. CPU and Darwin peak RSS (bytes) cover the Go test process including client and server, excluding MySQL. RSS is a process high-water mark, not a phase delta.
+
+After all enrollments, spread practice starts over 20 seconds. One third rotate immediately. Each round syncs one learner-specific signed event and reads back its persisted event and receipt via the previous learner-bound cursor. Check the final sequence per learner. Fetch a manifest every third round and a disk-backed 2 MiB signed-package PCM silence sample every tenth round with learner-dependent offsets. Verify the downloaded digest. Think time between rounds is 29–31 seconds. This exercises positive isolation checks, not adversarial cross-account access. It does not model a reverse proxy, real devices, competing workloads, production TLS termination, WAN latency or production storage.
+
+First short local run (output/local/sustained100.log) passed in 105.06 seconds. Enrollment took 23.795 seconds with 40 expected login throttles and 563.66 aggregate seconds of scheduled backoff. All 100 enrolled. Practice took 80.844 seconds. Across both phases 1,064 requests succeeded with zero unexpected failures or pool waits. All 300 event readbacks and final sequences passed. The 30 downloads totaled 60 MiB. Go CPU time was 0.740 s during enrollment and 2.574 s during practice. Peak RSS reached 25,935,872 bytes.
+
+| Route | Successes | Success/s | p50 ms | p95 ms | p99 ms |
+|---|---:|---:|---:|---:|---:|
+| Login | 100 | 4.20 | 4.84 | 6.10 | 11.07 |
+| Register | 100 | 4.20 | 1.75 | 3.18 | 3.34 |
+| Verify | 100 | 4.20 | 2.08 | 3.81 | 4.13 |
+| Rotate | 34 | 0.42 | 3.84 | 6.24 | 6.49 |
+| Sync | 300 | 3.71 | 5.48 | 9.16 | 11.18 |
+| Changes | 300 | 3.71 | 2.01 | 5.73 | 6.99 |
+| Manifest | 100 | 1.24 | 1.63 | 3.16 | 4.55 |
+| WAV | 30 | 0.37 | 6.89 | 13.84 | 15.34 |
+
+The next gate is repeated ten-minute 100-learner testing under production-equivalent private conditions including actual client backoff and database monitoring. The 200 and 300 paths remain unexecuted. No production capacity claim follows from this short run.

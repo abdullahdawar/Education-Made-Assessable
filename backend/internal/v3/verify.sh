@@ -17,6 +17,11 @@ trap 'mysqladmin --no-defaults -uroot -S "$sock" shutdown' EXIT
 mysql --no-defaults -uroot -S "$sock" -e 'CREATE DATABASE ema_v3_backend_test CHARACTER SET utf8mb4 COLLATE utf8mb4_bin'
 cd "$root/backend"
 export EMA_TEST_DB=0 EMA_V2_DISPOSABLE_TEST=0
+if [ -n "${EMA_V3_SUSTAINED_USERS:-}" ]; then
+    test -z "${EMA_V3_PACED_USERS:-}"
+    EMA_V3_TEST=1 go test -timeout 18m -count=1 -v -run '^TestSustainedLocal$' ./internal/v3
+    exit 0
+fi
 if [ -n "${EMA_V3_PACED_USERS:-}" ]; then
     EMA_V3_TEST=1 go test -timeout 90s -count=1 -v -run '^TestPacedSmoke$' ./internal/v3
     exit 0
