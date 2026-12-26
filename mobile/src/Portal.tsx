@@ -1,3 +1,4 @@
+import { Busy, limit } from "./retry.ts";
 import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
 import { language, translate } from "./reader.ts";
 import { Reader } from "./Reader.tsx";
@@ -17,7 +18,54 @@ const subjects = [
   "islamiyat",
   "computer-science",
 ];
+const later =
+  "The school server is busy. Please try later or open a saved profile without an invitation.";
+function useEnrollment() {
+  const [pending, setPending] = useState<{
+    until: number;
+    attempt: number;
+    controller: AbortController;
+  }>();
+  async function run<T>(
+    start: (
+      signal: AbortSignal,
+      report: (until: number, attempt: number) => void,
+    ) => Promise<T>,
+  ) {
+    const controller = new AbortController();
+    try {
+      return await start(controller.signal, (until, attempt) =>
+        setPending(until ? { until, attempt, controller } : undefined),
+      );
+    } finally {
+      setPending(undefined);
+    }
+  }
+  return {
+    run,
+    waiting: pending && (
+      <>
+        <p role="status">
+          Many learners are connecting. Trying again after{" "}
+          {new Date(pending.until).toLocaleTimeString()} ({pending.attempt || 1}{" "}
+          of {limit}). Keep this screen open.
+        </p>
+        <button type="button" onClick={() => pending.controller.abort()}>
+          Cancel waiting
+        </button>
+      </>
+    ),
+  };
+}
+function interruption(e: unknown) {
+  return e instanceof Busy
+    ? later
+    : e instanceof DOMException && e.name === "AbortError"
+      ? "Waiting stopped. You can open a saved profile offline."
+      : undefined;
+}
 export function Portal() {
+  const enrollment = useEnrollment();
   const [profile, set] = useState<Vault>(),
     [notice, say] = useState(""),
     [busy, wait] = useState(false);
@@ -30,6 +78,8 @@ export function Portal() {
         <form
           onSubmit={async (e) => {
             e.preventDefault();
+            if (busy) return;
+            say("");
             wait(true);
             const data = new FormData(e.currentTarget);
             const code = String(data.get("invite")).trim();
@@ -38,12 +88,18 @@ export function Portal() {
                 await vault(
                   String(data.get("alias")),
                   String(data.get("pass")),
-                  code ? () => enroll(code) : undefined,
+                  code
+                    ? () =>
+                        enrollment.run((signal, report) =>
+                          enroll(code, signal, report),
+                        )
+                    : undefined,
                 ),
               );
-            } catch {
+            } catch (e) {
               say(
-                "Unable to open profile. Check your local name and passphrase. New profiles need a fresh invitation and internet access.",
+                interruption(e) ??
+                  "Unable to open profile. Check your local name and passphrase. New profiles need a fresh invitation and internet access.",
               );
             } finally {
               wait(false);
@@ -70,6 +126,7 @@ export function Portal() {
           </label>
           <button disabled={busy}>Open profile</button>
         </form>
+        {enrollment.waiting}
         <p role="status">{notice}</p>
         <small>
           Leave invitation blank to open a saved profile offline. Keep your
@@ -80,6 +137,7 @@ export function Portal() {
   );
 }
 function Library({ v }: { v: Vault }) {
+  const enrollment = useEnrollment();
   const [grade, G] = useState(1),
     [subject, S] = useState(subjects[0]),
     [lang, L] = useState<Locale>(v.state.language ?? "en"),
@@ -153,36 +211,47 @@ function Library({ v }: { v: Vault }) {
       say(done);
     } catch (e) {
       say(
-        e instanceof HTTPError
-          ? "Server response " +
+        interruption(e) ??
+          (e instanceof HTTPError
+            ? "Server response " +
               e.status +
               (e.status === 429
                 ? " · Try again later."
                 : " · Check device authorization.") +
               (e.requestId ? " Reference " + e.requestId : "")
-          : "Operation incomplete. Saved work remains available.",
+            : "Operation incomplete. Saved work remains available."),
       );
     } finally {
       wait(false);
       tick((i) => i + 1);
     }
   }
+  const cooling = state.retry > Date.now();
   useEffect(() => {
     function attempt() {
-      if (navigator.onLine && v.state.session.accessToken && !busy)
+      if (
+        navigator.onLine &&
+        v.state.session.accessToken &&
+        !busy &&
+        !v.state.paused &&
+        v.state.retry <= Date.now()
+      )
         void act(sync, "Synchronized");
     }
-    const delay = Math.max(1000, Math.min(900000, state.retry - Date.now()));
-    const timer =
-      !busy && (pending.length || state.attempts)
-        ? setTimeout(attempt, delay)
+    const timer = cooling
+      ? setTimeout(
+          () => tick((i) => i + 1),
+          Math.max(1, Math.min(86400000, state.retry - Date.now() + 1)),
+        )
+      : !busy && !state.paused && (pending.length || state.attempts)
+        ? setTimeout(attempt, 1000)
         : undefined;
     window.addEventListener("online", attempt);
     return () => {
       clearTimeout(timer);
       window.removeEventListener("online", attempt);
     };
-  }, [busy, state, sync]);
+  }, [busy, state, sync, cooling, state.retry, state.paused]);
   const completed = course ? credits(state, course) : [];
   return (
     <div className={grade === 1 ? "story" : grade >= 4 ? "study" : undefined}>
@@ -327,10 +396,45 @@ function Library({ v }: { v: Vault }) {
           >
             {revision ? "Check for updates" : "Download course"}
           </button>
-          <button disabled={busy} onClick={() => act(sync, "Synchronized")}>
+          <button
+            disabled={busy || cooling}
+            onClick={() => act(sync, "Synchronized")}
+          >
             Sync now
           </button>
-          <p role="status">{busy ? "Working…" : notice}</p>
+          {enrollment.waiting}
+          <p role="status">
+            {busy ? (enrollment.waiting ? "" : "Working…") : notice}
+          </p>
+          {state.attempts > 0 && (
+            <>
+              <p role="status">
+                Your saved work is here.{" "}
+                {state.paused
+                  ? "Automatic sync paused."
+                  : "Waiting to sync when online."}{" "}
+                {cooling &&
+                  "Sync available after " +
+                    new Date(state.retry).toLocaleString()}
+              </p>
+              {!state.paused && (
+                <button
+                  disabled={busy}
+                  onClick={() =>
+                    act(
+                      () =>
+                        v.edit((d) => {
+                          d.paused = true;
+                        }),
+                      "Automatic sync paused. Choose Sync now to resume.",
+                    )
+                  }
+                >
+                  Pause automatic sync
+                </button>
+              )}
+            </>
+          )}
           {state.reviews?.length ? (
             <details>
               <summary>Pending teacher review ({state.reviews.length})</summary>
@@ -398,8 +502,12 @@ function Library({ v }: { v: Vault }) {
               onClick={() =>
                 act(
                   () =>
-                    auth.recover(
-                      prompt("Fresh invitation for the same learner") ?? "",
+                    enrollment.run((signal, report) =>
+                      auth.recover(
+                        prompt("Fresh invitation for the same learner") ?? "",
+                        signal,
+                        report,
+                      ),
                     ),
                   "Reconnected",
                 )

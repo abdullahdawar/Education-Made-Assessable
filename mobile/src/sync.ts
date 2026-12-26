@@ -1,3 +1,4 @@
+import { deadline, Busy, limit } from "./retry.ts";
 import {
   ensure,
   type Course,
@@ -95,6 +96,7 @@ export function merge(
 export function engine(v: Vault, api: API) {
   let running: Promise<void> | undefined;
   async function sync() {
+    if (v.state.retry > Date.now()) throw new Busy();
     try {
       for (;;) {
         const batch = v.state.history
@@ -134,14 +136,15 @@ export function engine(v: Vault, api: API) {
       await v.edit((d) => {
         d.attempts = 0;
         d.retry = 0;
+        delete d.paused;
       });
     } catch (e) {
       await v.edit((d) => {
-        d.retry =
-          Date.now() +
-          (e instanceof HTTPError ? e.retryAfter : 0) +
-          Math.min(900000, 2000 * 2 ** Math.min(d.attempts++, 10)) *
-            (0.5 + Math.random() * 0.5);
+        d.retry = deadline(
+          e instanceof HTTPError ? e.retryAfter : 0,
+          d.attempts++,
+        );
+        if (d.attempts >= limit) d.paused = true;
       });
       throw e;
     }

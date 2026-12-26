@@ -95,6 +95,7 @@ export type State = {
   chunks: Record<string, string>;
   attempts: number;
   retry: number;
+  paused?: boolean;
   positions: Record<string, number>;
 };
 export const utf = (s: string) => new TextEncoder().encode(s);

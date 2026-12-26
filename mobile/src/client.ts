@@ -1,3 +1,12 @@
+import {
+  deadline,
+  retryAfter,
+  remember,
+  waitForSlot,
+  type Waiting,
+  limit,
+  Busy,
+} from "./retry.ts";
 import { Capacitor } from "@capacitor/core";
 import {
   dec,
@@ -16,8 +25,7 @@ export class HTTPError extends Error {
   constructor(status: number, headers?: Headers) {
     super("HTTP " + status);
     this.status = status;
-    this.retryAfter =
-      Math.max(0, Number(headers?.get("Retry-After")) || 0) * 1000;
+    this.retryAfter = retryAfter(headers);
     this.requestId = headers?.get("X-Request-ID") ?? "";
   }
 }
@@ -86,11 +94,13 @@ async function request(
 }
 // AUTH-01. Ordinary requests never carry recovery proof. Only a transport
 // failure followed by a denied retry permits a one-shot recovery attempt.
+class AdmissionThrottle extends HTTPError {}
 async function exchange(
   key: string,
   credential: string,
   devicePublicKey?: string,
   interrupted = false,
+  attempt = 0,
 ): Promise<Session> {
   const path = devicePublicKey ? "sessions" : "sessions/refresh";
   const identity = devicePublicKey
@@ -110,12 +120,20 @@ async function exchange(
     try {
       return await send(normal);
     } catch (e) {
+      if (devicePublicKey && e instanceof HTTPError && e.status === 429) {
+        remember(deadline(e.retryAfter, attempt));
+        throw new AdmissionThrottle(429);
+      }
       if (e instanceof HTTPError) throw e;
     }
   }
   try {
     return await send(normal);
   } catch (e) {
+    if (devicePublicKey && e instanceof HTTPError && e.status === 429) {
+      remember(deadline(e.retryAfter, attempt));
+      throw new Busy();
+    }
     if (!(e instanceof HTTPError) || e.status !== 401) throw e;
   }
   const purpose = devicePublicKey ? "enroll" : "refresh";
@@ -123,9 +141,21 @@ async function exchange(
     key,
     ["ema-v3-recover", purpose, digest].join("\n"),
   );
-  return send({ ...identity, recoveryProof });
+  try {
+    return await send({ ...identity, recoveryProof });
+  } catch (e) {
+    if (devicePublicKey && e instanceof HTTPError && e.status === 429) {
+      remember(deadline(e.retryAfter, attempt));
+      throw new Busy();
+    }
+    throw e;
+  }
 }
-export async function enroll(enrollmentCode: string): Promise<Session> {
+export async function enroll(
+  enrollmentCode: string,
+  signal = new AbortController().signal,
+  report: Waiting = () => {},
+): Promise<Session> {
   const pair = (await crypto.subtle.generateKey("Ed25519", true, [
     "sign",
     "verify",
@@ -136,7 +166,19 @@ export async function enroll(enrollmentCode: string): Promise<Session> {
   const key = enc(
     new Uint8Array(await crypto.subtle.exportKey("pkcs8", pair.privateKey)),
   );
-  const s = await exchange(key, enrollmentCode, publicKey);
+  // Keep one key across pre-admission throttles. Never loop over recovery,
+  // device registration or a signed verification request.
+  let s: Session;
+  for (let attempt = 0; ; attempt++) {
+    await waitForSlot(signal, report, attempt);
+    try {
+      s = await exchange(key, enrollmentCode, publicKey, false, attempt);
+      break;
+    } catch (e) {
+      if (!(e instanceof AdmissionThrottle)) throw e;
+      if (attempt >= limit) throw new Busy();
+    }
+  }
   const { deviceId, challenge } = await (
     await request(
       "devices",
@@ -201,8 +243,8 @@ export function client(v: Vault) {
         s.accessToken = s.refreshToken = s.key = "";
       });
     },
-    async recover(invite: string) {
-      const s = await enroll(invite);
+    async recover(invite: string, signal?: AbortSignal, report?: Waiting) {
+      const s = await enroll(invite, signal, report);
       await v.edit((d) => {
         ensure(d.session.learnerId === s.learnerId);
         delete d.rotating;

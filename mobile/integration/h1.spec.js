@@ -14,6 +14,7 @@ test("Private authenticated reading without official delivery", async ({
   expect(courses).toHaveLength(["4", "5", "6"].includes(courses[0][1]) ? 7 : 6);
   const grade = courses[0][1];
   let ctx, p;
+  const throttle = grade === "1" && process.env.EMA_THROTTLE === "1";
   async function open(offline) {
     ctx = await playwright.chromium.launchPersistentContext(
       info.outputPath("learner"),
@@ -26,12 +27,50 @@ test("Private authenticated reading without official delivery", async ({
     );
     p = await ctx.newPage();
     p.setDefaultTimeout(15000);
+    if (throttle)
+      await p.addInitScript(() => {
+        const real = window.fetch;
+        window.calls = [];
+        window.fetch = async (url, options) => {
+          const path = new URL(url, location.href).pathname;
+          if (["/api/v3/sessions", "/api/v3/changes"].includes(path)) {
+            const records = window.calls.filter((x) => x.path === path);
+            window.calls.push({
+              path,
+              at: Date.now(),
+              nonce: options.headers.get("X-Nonce"),
+            });
+            if (records.length < (path.endsWith("sessions") ? 2 : 1))
+              return new Response(null, {
+                status: 429,
+                headers: { "Retry-After": "2" },
+              });
+          }
+          return real(url, options);
+        };
+      });
     await p.goto("https://127.0.0.1:8493/");
     await p.getByLabel("Local profile name").fill("H1");
     await p.getByLabel(/Passphrase/).fill("synthetic grade one profile");
     if (!offline) await p.getByLabel(/Invitation/).fill(process.env.EMA_INVITE);
     await p.getByText("Open profile", { exact: true }).click();
-    await expect(p.getByText("My courses")).toBeVisible();
+    if (throttle && !offline) {
+      await p.getByText("Cancel waiting", { exact: true }).click();
+      await expect(p.getByText(/Waiting stopped/)).toBeVisible();
+      await p.getByText("Open profile", { exact: true }).click();
+      await expect(p.getByText(/Many learners/)).toBeVisible();
+    }
+    await expect(p.getByText("My courses")).toBeVisible({ timeout: 25000 });
+    if (throttle && !offline) {
+      const calls = await p.evaluate(() => window.calls);
+      expect(calls.length).toBe(3);
+      for (let i = 1; i < 3; i++)
+        expect(calls[i].at - calls[i - 1].at).toBeGreaterThanOrEqual(2000);
+      console.log(
+        "PASS synthetic enrollment cancellation and bounded retry",
+        calls.map((x) => x.at - calls[0].at),
+      );
+    }
     await p
       .getByRole("combobox", { name: "Grade", exact: true })
       .selectOption(grade);
@@ -359,7 +398,26 @@ test("Private authenticated reading without official delivery", async ({
       );
     }
     await ctx.setOffline(false);
-    await p.getByText("Sync now", { exact: true }).click();
+    if (throttle) {
+      const button = p.getByText("Sync now", { exact: true });
+      await expect(button).toBeDisabled();
+      await p.getByText("Pause automatic sync", { exact: true }).click();
+      await expect(p.getByText(/Automatic sync paused/).first()).toBeVisible();
+      await p.evaluate(() => window.dispatchEvent(new Event("online")));
+      await expect(button).toBeEnabled({ timeout: 10000 });
+      expect(await p.evaluate(() => window.calls.length)).toBe(1);
+      await button.click();
+      await expect(p.getByText("Synchronized", { exact: true })).toBeVisible();
+      const calls = await p.evaluate(() => window.calls);
+      expect(calls.length).toBe(2);
+      expect(calls[0].nonce).toBeTruthy();
+      expect(calls[0].nonce).not.toBe(calls[1].nonce);
+      expect(calls[1].at - calls[0].at).toBeGreaterThanOrEqual(2000);
+      console.log(
+        "PASS synthetic changes throttle, pause, fresh proof",
+        calls[1].at - calls[0].at,
+      );
+    } else await p.getByText("Sync now", { exact: true }).click();
     await expect(p.getByText("Synchronized", { exact: true })).toBeVisible();
     for (const course of courses) {
       await select(course);
