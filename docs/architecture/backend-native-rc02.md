@@ -69,9 +69,35 @@ After testing revoke devices and outstanding invitations, close the private rout
 
 ## Independent local restore and operator handoff
 
-**Founder enrollment is blocked on operator integration.** At RC02 b9b1ef5831140f42c6ce9b392630f9b781e42701 and backend c8244e2, the only non-test Go definitions of StaffService and IssueInvitation are in internal/v3/staff.go and provisioning.go. No authenticated operator caller or public issuance route is wired. The direct IssueInvitation helper assumes a trusted caller and is not an authentication mechanism. A founder title, Git access or knowledge of a learner UUID confers no staff authority.
+### Decision · keep founder issuance disabled
 
-The prerequisite is a separately authenticated operator process with an independently provisioned identity mapping. Resolve the verified identity server-side to a nonzero 16-byte v3_staff principal. Require matching v3_membership for the synthetic learner. An educator also needs an explicit v3_assignments row. Only a same-institution institution_admin can revoke. Use an operator-only DB role, one shared rate-limited StaffService, an audited session and private single-use delivery. Do not accept the principal from learner input, log codes, seed a founder as an admin by assumption or expose a learner API shortcut. The owner must authorize that mapping, operator and delivery channel before a real invitation is issued.
+**No existing authenticated staff session can safely authorize an invitation.** Reuse StaffService for authorization once a verified operator identity is available. Keep the invocation private and separate from the learner service. Do not elevate a V2 cookie, V3 device, local app profile, founder title, Git access, database login or possession of a learner UUID. No founder identity or assignment has been established by this review.
+
+Source review at C 69d375a and B 78d6cea (RC02 frozen at b9b1ef5) found only test and verification tooling differences under backend. No credentials, operational memberships or records were inspected.
+
+| Existing path | What it establishes | Why issuance stays closed |
+|---|---|---|
+| [V2 learner cookie](../../backend/cmd/api/v2_learner.go) and [schema](../../backend/cmd/api/migrations/002_learners.sql) | v2Learner resolves a token digest to a numeric learner ID or automatically creates a learner | No authenticated staff subject, institutional binding or mapping to a V3 principal |
+| [V2 command dispatcher](../../backend/cmd/api/v2_cli.go) | Migration, content and narration operations | Database access conveys no verified staff session |
+| [V3 routes](../../backend/internal/v3/handler.go) and [identity](../../backend/internal/v3/identity.go) | An invitation starts learner enrollment. Device proof and tokens authorize learner operations | No staff login, staff session exchange or administrative caller |
+| [V3 staff scope](../../backend/internal/v3/staff.go) and [schema](../../backend/internal/v3/migrations/001_backend.sql) | A nonzero 16-byte principal must match staff and learner institution. Educators also need an assignment | The caller supplies the already verified principal. No implemented issuer/subject binding authenticates that caller. The [direct helper](../../backend/internal/v3/provisioning.go) assumes trusted provisioning |
+
+### Minimum private workflow before issuance
+
+1. The owner identifies the approved operator identity authority, its verification interface, the named operator, test institution, synthetic learner and private delivery channel. An authorized administrator independently confirms the mapping and its revocation process. Never put identity evidence or invitation values in Git.
+2. Prefer a scoped educator for this one learner. Require a preexisting active binding from an immutable verified subject in the approved authority to exactly one v3_staff principal, matching v3_membership and explicit v3_assignments. Keep a separately authorized same-institution administrator available for revocation. Provision the synthetic course grant independently. Issuing a code must never create a role, membership, assignment or course grant.
+3. A private operator process must verify the current session with the authority, including intended service, freshness and revocation, and resolve the principal server-side on each action. Reject missing, ambiguous, stale or unavailable identity evidence. Accept no asserted principal, role or institution from the client. Limit the target to the approved synthetic learner. Use one shared rate-limited StaffService and scoped operator DB credentials. Only StaffService.Invite may perform issuance. No public route, raw SQL shortcut or new authentication scheme.
+4. Deliver the one-time code privately to the authorized tester. Record only a restricted audit reference, time, action and outcome. No tokens, codes, request bodies or raw identities in operational logs. After ambiguous delivery check consumption and device state before replacement. A fresh code does not invalidate an earlier unconsumed code. Wait for expiry or verify invalidation before reissuing.
+
+**Acceptance checklist for the future integration** (pending, synthetic fixtures only)
+
+- [ ] A verified assigned educator can issue for the approved same-institution learner. An authorized same-institution administrator can revoke. The approved course grant remains unchanged.
+- [ ] Reject unauthenticated, expired, revoked, wrong-authority and wrong-service sessions, forged claims, missing or ambiguous bindings and lookup failures before issuance.
+- [ ] Reject non-members, cross-institution targets, unassigned educators, removed assignments and educator revocation attempts. Assert no invitation, grant or device changes on denial.
+- [ ] Enforce rate limits and single consumption under concurrent requests. Reject an expired code at the 15-minute boundary and ordinary replay. Preserve the existing bounded device-key recovery contract.
+- [ ] Confirm private delivery, audit redaction, no public administrative route and no operator action after access withdrawal. Verify the actual authorized device separately.
+
+TestStaffScope and TestIndependentRecovery exercise authorization with supplied synthetic principals. Neither authenticates a human. Stop before founder issuance until the binding and private caller are independently verified.
 
 ### Disposable supervised rehearsal
 
