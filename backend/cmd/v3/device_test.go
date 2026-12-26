@@ -61,26 +61,12 @@ func TestDeviceService(t *testing.T) {
 	if _, err = admin.Exec("CREATE USER 'device_qa'@'localhost' IDENTIFIED BY '" + password + "'"); err != nil {
 		t.Fatal("create test role failed")
 	}
-	for table, rights := range map[string]string{
-		"invites": "SELECT, UPDATE", "learners": "SELECT, UPDATE", "grants": "SELECT", "practice": "SELECT",
-		"devices": "SELECT, INSERT, UPDATE", "events": "SELECT, INSERT", "credit": "INSERT, UPDATE, SELECT (event_id)",
-		"nonces": "INSERT, DELETE", "recovery": "SELECT, INSERT, DELETE",
-	} {
-		_, err = admin.Exec("GRANT " + rights + " ON ema_v3_backend_test.v3_" + table + " TO 'device_qa'@'localhost'")
-		must(err)
-	}
-	pub, key, err := ed25519.GenerateKey(rand.Reader)
-	must(err)
-	raw := base64.RawURLEncoding
-	digest := func(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }
+	grantFixture(t, admin, "ema_v3_backend_test", "'device_qa'@'localhost'")
 	store := t.TempDir()
-	blob := []byte(`{"course":"g1-science","revision":1,"title":"Fixture","units":[{"id":"light","title":"Light","lesson":"Synthetic lamp","challenge":"Tap","target":1,"forms":[{"id":"a","question":"Select A","choices":["A","B"],"correct":"A"},{"id":"b","question":"Select B","choices":["A","B"],"correct":"B"}]}]}`)
-	must(os.WriteFile(filepath.Join(store, digest(blob)), blob, 0600))
-	manifest, err := json.Marshal(v3.Manifest{Schema: 1, Course: course, Revision: 1, Locale: "en", MinimumReader: 1, KeyID: "pilot", Units: []v3.Unit{{ID: "light", Forms: []v3.Form{{ID: "a", Version: 1}, {ID: "b", Version: 1}}}}, Files: []v3.File{{Path: "course.json", Bytes: int64(len(blob)), SHA256: digest(blob), MIME: "application/json", RightsExpiry: time.Now().Add(365 * 24 * time.Hour).Unix()}}})
-	must(err)
+	p := fixturePolicy(t, store)
 	const origin = "capacitor://localhost"
-	p := policy{Origins: []string{origin}, Keys: map[string][]byte{"pilot": pub}, Active: map[string]v3.Approval{course: {FullDigest: digest(manifest), Revision: 1, ReviewID: "synthetic-only", RightsID: "synthetic-only", PublicPracticeOnly: true}}}
-	p.Releases = append(p.Releases, struct{ Manifest, Signature []byte }{manifest, ed25519.Sign(key, manifest)})
+	raw := base64.RawURLEncoding
+	pub := p.Keys["pilot"]
 	file := filepath.Join(t.TempDir(), "policy.json")
 	cursor := make([]byte, 32)
 	_, err = rand.Read(cursor)
@@ -162,4 +148,40 @@ func TestDeviceService(t *testing.T) {
 		t.Fatal("device persistence")
 	}
 	t.Log("TLS health, origin denial, enrollment, wrong-key rejection, policy rollback and consumed invitation replay passed")
+}
+
+func grantFixture(t *testing.T, admin *sql.DB, schema, account string) {
+	for table, rights := range map[string]string{
+		"invites": "SELECT, UPDATE", "learners": "SELECT, UPDATE", "grants": "SELECT", "practice": "SELECT",
+		"devices": "SELECT, INSERT, UPDATE", "events": "SELECT, INSERT", "credit": "INSERT, UPDATE, SELECT (event_id)",
+		"nonces": "INSERT, DELETE", "recovery": "SELECT, INSERT, DELETE",
+	} {
+		_, err := admin.Exec("GRANT " + rights + " ON " + schema + ".v3_" + table + " TO " + account)
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+func fixturePolicy(t *testing.T, store string) policy {
+	const course = "g1-science"
+	must := func(err error) {
+		t.Helper()
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
+	pub, key, err := ed25519.GenerateKey(rand.Reader)
+	must(err)
+
+	digest := func(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }
+
+	blob := []byte(`{"course":"g1-science","revision":1,"title":"Fixture","units":[{"id":"light","title":"Light","lesson":"Synthetic lamp","challenge":"Tap","target":1,"forms":[{"id":"a","question":"Select A","choices":["A","B"],"correct":"A"},{"id":"b","question":"Select B","choices":["A","B"],"correct":"B"}]}]}`)
+	must(os.WriteFile(filepath.Join(store, digest(blob)), blob, 0600))
+	manifest, err := json.Marshal(v3.Manifest{Schema: 1, Course: course, Revision: 1, Locale: "en", MinimumReader: 1, KeyID: "pilot", Units: []v3.Unit{{ID: "light", Forms: []v3.Form{{ID: "a", Version: 1}, {ID: "b", Version: 1}}}}, Files: []v3.File{{Path: "course.json", Bytes: int64(len(blob)), SHA256: digest(blob), MIME: "application/json", RightsExpiry: time.Now().Add(365 * 24 * time.Hour).Unix()}}})
+	must(err)
+	const origin = "capacitor://localhost"
+	p := policy{Origins: []string{origin}, Keys: map[string][]byte{"pilot": pub}, Active: map[string]v3.Approval{course: {FullDigest: digest(manifest), Revision: 1, ReviewID: "synthetic-only", RightsID: "synthetic-only", PublicPracticeOnly: true}}}
+	p.Releases = append(p.Releases, struct{ Manifest, Signature []byte }{manifest, ed25519.Sign(key, manifest)})
+	return p
 }

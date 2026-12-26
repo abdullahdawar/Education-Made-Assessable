@@ -66,3 +66,27 @@ Follow [backup and recovery](backend-backup-recovery.md). Before changes freeze 
 On failure close ingress and fence writes. Restore into a different clean isolated instance, verify authentication before import, replay logs to the approved point and reconcile counts, receipts, nonce and revocation state. Do not reactivate spent invitations or roll back a trusted release floor. Reapply post-snapshot revocations and invalidate uncertain credentials before access. Verify readiness, duplicate replay, old-token denial and a new synthetic event. Roll back only to a compatible trusted binary and policy. Never use the down migration for recovery. Abort cutover on any discrepancy. Measure actual data loss and recovery time before declaring readiness.
 
 After testing revoke devices and outstanding invitations, close the private route, remove QA access and retire temporary secrets under the approved retention plan. Keep the evidence and record any unfinished gates. No deployment, device approval, external backup, domain authorization or release acceptance is implied by this drill.
+
+## Independent local restore and operator handoff
+
+**Founder enrollment is blocked on operator integration.** At RC02 b9b1ef5831140f42c6ce9b392630f9b781e42701 and backend c8244e2, the only non-test Go definitions of StaffService and IssueInvitation are in internal/v3/staff.go and provisioning.go. No authenticated operator caller or public issuance route is wired. The direct IssueInvitation helper assumes a trusted caller and is not an authentication mechanism. A founder title, Git access or knowledge of a learner UUID confers no staff authority.
+
+The prerequisite is a separately authenticated operator process with an independently provisioned identity mapping. Resolve the verified identity server-side to a nonzero 16-byte v3_staff principal. Require matching v3_membership for the synthetic learner. An educator also needs an explicit v3_assignments row. Only a same-institution institution_admin can revoke. Use an operator-only DB role, one shared rate-limited StaffService, an audited session and private single-use delivery. Do not accept the principal from learner input, log codes, seed a founder as an admin by assumption or expose a learner API shortcut. The owner must authorize that mapping, operator and delivery channel before a real invitation is issued.
+
+### Disposable supervised rehearsal
+
+From the backend worktree root with TCP 8393 free, local Go, Python 3, OpenSSL and MySQL tools on PATH, run
+
+```sh
+GOMAXPROCS=2 nice -n 18 sh backend/cmd/v3/recovery-drill.sh
+```
+
+The wrapper takes no target configuration. It creates two fresh data directories and different server UUIDs under a private temporary output directory. Each server bootstraps socket-only, sets its own random administrator password, then binds only 127.0.0.1 on an ephemeral port requiring secure transport. Administration uses local sockets and ignores login paths. Only the source is migrated. The test verifies an empty target, separate runtime passwords, table-scoped service grants, a separate synthetic staff role and a newly generated signed package. The staff principal is synthetic and injected by the test. No operator sign-in occurs.
+
+On macOS the unmodified go build binary exited 1 with the untrusted fixture CA. That status alone is not a diagnosis. The successful run uses a supervised compiled Go test child calling the same main with an ephemeral CA scoped to that child via x509.SetFallbackRoots. It verifies database TLS and serves the normal HTTPS listener on 127.0.0.1:8393. The client verifies its chain and IP SAN. No system trust change, TLS bypass or persistent supervisor installation occurs. Successful stock binary startup under real trusted DNS and deployed supervision remains unverified.
+
+The source child receives SIGTERM before capture. The drill seals a consistent SQL dump, policy and object in one in-memory AES-GCM envelope bound to the source UUID. Tampering must fail authentication before import. The target imports the authenticated dump, rechecks policy and blob SHA-256, provisions a fresh runtime identity and starts a new child. The cursor key stays in the parent process. The restored service must reject a consumed invitation, revoked device and reused signed nonce. It must return the identical changes page including cursor, serve the expected blob, identify the old event as a duplicate, accept the next event and retain the event immutability trigger. The wrapper shuts down both databases and removes their private directories.
+
+Final local evidence in output/local/independent-final.log on macOS with Go 1.27.5 and MySQL 26.7.0 recorded 358.150 ms from authenticated open through readiness and 388.840 ms through reconciliation. One restored event became two after the new write, with sequence 2, one credit and one revoked device. The unknown staff principal was denied. Both instance directories were removed and port 8393 was free after exit. The separate TestDeviceService regression passed in output/local/device-regression.log. No same-instance restore was required.
+
+This is a small same-host snapshot with a preinitialized target. Timing excludes provisioning, source shutdown, backup creation, remote transfer, vault recovery and traffic cutover. It does not establish RTO, RPO, point-in-time log recovery, post-snapshot revocation reconciliation, native acceptance or public readiness. H1 and release gates are unchanged.
