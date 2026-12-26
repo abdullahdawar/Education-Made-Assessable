@@ -64,6 +64,7 @@ export type Release = {
 };
 export type State = {
   schema: 2;
+  localOnly?: true;
   language?: Locale;
   readingPlace?: { course: string; unit: string; page: string };
   bookmarks?: Record<string, string>;
@@ -83,6 +84,7 @@ export type State = {
     string,
     {
       expires?: number;
+      practicePin?: string;
       data: import("./reader.ts").Book;
       digest: string;
       files: Record<string, string>;
@@ -267,7 +269,7 @@ async function unseal(key: CryptoKey, row: Row) {
 export async function vault(
   alias: string,
   password: string,
-  create?: () => Promise<Session>,
+  create?: "practice" | (() => Promise<Session>),
   storage?: Storage,
 ) {
   ensure(alias.trim() && password.length >= 12);
@@ -297,7 +299,18 @@ export async function vault(
     : {
         schema: 2,
         books: {},
-        session: await create!(),
+        ...(create === "practice"
+          ? {
+              localOnly: true as const,
+              session: {
+                learnerId: "",
+                accessToken: "",
+                refreshToken: "",
+                deviceId: "",
+                key: "",
+              },
+            }
+          : { session: await create!() }),
         history: [],
         cursor: "",
         courses: {},
@@ -386,6 +399,7 @@ export async function vault(
     },
     edit,
     async backup(pass: string) {
+      ensure(!state.localOnly);
       ensure(pass.length >= 12);
       const salt = enc(random(16));
       return JSON.stringify(
@@ -396,6 +410,7 @@ export async function vault(
       );
     },
     async restore(pass: string, file: string) {
+      ensure(!state.localOnly);
       const row = JSON.parse(file);
       ensure(row.id === "ema-history" && row.seq === 1);
       const payload = await unseal(await derive(pass, row.salt), row);

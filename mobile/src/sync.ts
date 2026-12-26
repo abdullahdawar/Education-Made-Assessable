@@ -32,6 +32,7 @@ export function submit(
   id: string,
   choice: string,
 ) {
+  ensure(!d.localOnly);
   ensure(
     d.courses[c.course].at(-1)?.data.revision === c.revision &&
       credits(d, c)
@@ -94,6 +95,7 @@ export function merge(
   d.cursor = page.next;
 }
 export function engine(v: Vault, api: API) {
+  ensure(!v.state.localOnly);
   let running: Promise<void> | undefined;
   async function sync() {
     if (v.state.retry > Date.now()) throw new Busy();

@@ -197,6 +197,7 @@ export async function enroll(
   return { ...s, deviceId, key };
 }
 export function client(v: Vault) {
+  ensure(!v.state.localOnly);
   let refreshing: Promise<void> | undefined;
   async function refresh() {
     const { refreshToken, key, learnerId } = v.state.session;

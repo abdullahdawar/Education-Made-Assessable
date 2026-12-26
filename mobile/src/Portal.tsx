@@ -1,3 +1,4 @@
+import { LocalLibrary, available } from "./LocalLibrary.tsx";
 import { Busy, limit } from "./retry.ts";
 import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
 import { language, translate } from "./reader.ts";
@@ -69,12 +70,39 @@ export function Portal() {
   const [profile, set] = useState<Vault>(),
     [notice, say] = useState(""),
     [busy, wait] = useState(false);
-  if (profile) return <Library v={profile} />;
+  const [creating, createLocal] = useState(false);
+  if (profile)
+    return profile.state.localOnly ? (
+      <LocalLibrary v={profile} />
+    ) : (
+      <Library v={profile} />
+    );
   return (
     <main>
       <header>EMA / Offline learning</header>
       <section>
-        <h1>Open a profile</h1>
+        <h1>{creating ? "Create a practice profile" : "Open a profile"}</h1>
+        <button
+          disabled={busy}
+          type="button"
+          onClick={() => {
+            say("");
+            createLocal(!creating);
+          }}
+        >
+          {creating
+            ? "Back to saved or school profiles"
+            : "New practice profile · no invitation"}
+        </button>
+        {creating && (
+          <p>
+            Choose a name and passphrase.{" "}
+            {available
+              ? "You’ll need an approved practice file."
+              : "There are no approved practice files in this build yet."}
+            Work stays on this device without school credit.
+          </p>
+        )}
         <form
           onSubmit={async (e) => {
             e.preventDefault();
@@ -88,18 +116,22 @@ export function Portal() {
                 await vault(
                   String(data.get("alias")),
                   String(data.get("pass")),
-                  code
-                    ? () =>
-                        enrollment.run((signal, report) =>
-                          enroll(code, signal, report),
-                        )
-                    : undefined,
+                  creating
+                    ? "practice"
+                    : code
+                      ? () =>
+                          enrollment.run((signal, report) =>
+                            enroll(code, signal, report),
+                          )
+                      : undefined,
                 ),
               );
             } catch (e) {
               say(
-                interruption(e) ??
-                  "Unable to open profile. Check your local name and passphrase. New profiles need a fresh invitation and internet access.",
+                creating
+                  ? "Could not create this profile. Choose a different name and check device storage."
+                  : (interruption(e) ??
+                      "Unable to open profile. Check your local name and passphrase. New school profiles need a fresh invitation and internet access."),
               );
             } finally {
               wait(false);
@@ -120,17 +152,22 @@ export function Portal() {
               autoComplete="current-password"
             />
           </label>
-          <label>
-            Invitation for a new profile only
-            <input type="password" name="invite" autoComplete="off" />
-          </label>
-          <button disabled={busy}>Open profile</button>
+          {!creating && (
+            <label>
+              Invitation for a new school profile only
+              <input type="password" name="invite" autoComplete="off" />
+            </label>
+          )}
+          <button disabled={busy}>
+            {creating ? "Create profile" : "Open profile"}
+          </button>
         </form>
         {enrollment.waiting}
         <p role="status">{notice}</p>
         <small>
-          Leave invitation blank to open a saved profile offline. Keep your
-          passphrase safe. We cannot reset it.
+          {!creating &&
+            "Leave invitation blank to open a saved profile offline. "}
+          Keep your passphrase safe. We cannot reset it.
         </small>
       </section>
     </main>

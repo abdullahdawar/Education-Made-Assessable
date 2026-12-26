@@ -24,7 +24,7 @@ const digest = /^[a-f0-9]{64}$/;
 const slug = /^[a-z0-9][a-z0-9_-]{0,79}$/;
 const text = (value: unknown) => typeof value === "string" && value.length > 0;
 const natural = (v: number) => Number.isSafeInteger(v) && v > 0;
-function json(bytes: Uint8Array) {
+export function json(bytes: Uint8Array) {
   const raw = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
   // The pilot packer emits compact JSON. Parse twice to catch duplicate keys
   // without treating escaped text or punctuation inside strings as structure.
@@ -282,6 +282,7 @@ export function pcm(bytes: Uint8Array) {
   );
 }
 export async function update(v: Vault, api: API, course: string, pin: string) {
+  ensure(!v.state.localOnly);
   ensure(/^g[1-6]-[a-z-]+$/.test(course));
   const practice = v.state.courses[course]?.at(-1),
     book = v.state.books[course];

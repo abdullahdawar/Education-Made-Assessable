@@ -18,3 +18,9 @@ Evidence stays under ignored output/local/rc-native-04. The full screenshot rend
 ## Phone gate
 
 The wired iPhone was paired and connected. Developer Mode was disabled, developer services unavailable, no valid development signing identity was visible and neither checked project had an assigned team. Account sign-in was not established by these checks. No device install or launch attempted. Owner must enable Developer Mode, restart and confirm, then select the authorized team in the isolated Xcode project's App target. Require owner approval for new certificate, registration or provisioning actions. Confirm bundle ownership before installation. No lesson access, native profile persistence or phone acceptance is claimed.
+
+## Later physical shell check
+
+27 December PKT, superseding the earlier phone gate. The owner enabled Developer Mode, selected the development team and approved signing locally. The completed RC04 device build passed strict deep signature verification, matched the selected team, development authority, embedded profile presence, bundle identifier and all nine frozen payload hashes. The same paired target had no matching app before installation. devicectl confirmed the installed app afterwards. Signed bundle file-list SHA-256 was 9b8109c7e788afa385854162ae00c37b8f02cc27edbfc83df7f58db50984d86c.
+
+The automated launch failed. Following the owner's developer trust confirmation, the owner supplied a screenshot showing the physical iPhone profile form. This establishes shell launch only. No physical learner enrollment, signed import, persistence or course completion was verified. No signed binary, identifiers or provisioning material are included here.

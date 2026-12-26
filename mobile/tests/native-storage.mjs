@@ -110,3 +110,39 @@ test("failed native open is shared in flight, then retried on next profile attem
   await open();
   assert.equal(checks, 2);
 });
+
+test("practice-only signed reader reopens through SQLite without a school session", async (t) => {
+  const { signer } = await import("./practice-fixture.js");
+  const { importPractice } = await import("../src/localPractice.ts");
+  const db = new DatabaseSync(":memory:");
+  t.after(() => db.close());
+  const bridge = bridgeFor(db),
+    s = signer(),
+    item = s.make();
+  const open = async (create) =>
+    vault(
+      "native-practice",
+      "private temporary phrase",
+      create,
+      await openNativeStorage(bridge),
+    );
+  const v = await open("practice");
+  await importPractice(v, new Blob([JSON.stringify(item.pack)]), {
+    pin: s.pin,
+    manifests: [item.digest],
+  });
+  await v.edit((d) => {
+    d.bookmarks = { "g2-science": "leaves" };
+    d.language = "ur";
+  });
+  assert.ok(
+    !db.prepare("SELECT body FROM profiles").get().body.includes("Garden lab"),
+  );
+  const next = await open();
+  assert.equal(next.state.localOnly, true);
+  assert.equal(next.state.books["g2-science"].data.title, "Garden lab");
+  assert.equal(next.state.bookmarks["g2-science"], "leaves");
+  assert.equal(next.state.language, "ur");
+  assert.equal(next.state.session.accessToken, "");
+  assert.deepEqual(next.state.history, []);
+});
