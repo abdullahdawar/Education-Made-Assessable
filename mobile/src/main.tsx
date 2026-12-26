@@ -388,7 +388,8 @@ export function Practice({
 }
 const root = createRoot(document.getElementById("root")!);
 window.speechSynthesis?.getVoices();
-if (new URLSearchParams(location.search).has("demo"))
+// The development fixture has local forms and must never ship in a build.
+if (import.meta.env.DEV && new URLSearchParams(location.search).has("demo"))
   open()
     .then((store) => install(store, pack))
     .then((app) => root.render(<Practice app={app} />))

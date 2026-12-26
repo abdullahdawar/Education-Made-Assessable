@@ -1,0 +1,121 @@
+{
+  "candidate": "EMA-V3-native-RC01",
+  "status": "private verification only; native execution blocked",
+  "sourceA": "9b16d92ed2de26e40e71252b22511e48286ec67d",
+  "appBaseB": "a10ff214233422cfb2002c763bfb3d7483030908",
+  "appGitTree": "1bd8d84e20212e8bec2676c9fc4aef984cb7fa4d",
+  "backendImplementationC": "0d136ef0570a36d6f458a1202b5aa33d8d3f445e",
+  "backendGitTree": "ddb99a2d86f80cd994606442ac18917f8469bfd3",
+  "capacityEvidenceOnly": "b1c9e86e40961f987ab4a242045c3c0c3f3f486e",
+  "sourceChecks": [
+    {
+      "grade": 1,
+      "courses": 6,
+      "units": 63,
+      "lessons": 166,
+      "fixtureSource": "f62db2c3233977f942a57577c87e668310482147",
+      "inventory": "docs/grade-1-stream-b-source-map.json",
+      "gitBlob": "ff880b51dccb628c4e12b8f194b2bac2aab819ce"
+    },
+    {
+      "grade": 2,
+      "courses": 6,
+      "units": 60,
+      "lessons": 142,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-2-content-inventory.json",
+      "gitBlob": "81de7886fe37024ae6e8a18f711f169195ea16ab"
+    },
+    {
+      "grade": 3,
+      "courses": 6,
+      "units": 65,
+      "lessons": 166,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-3-content-inventory.json",
+      "gitBlob": "86ad5de6420c5e53b4cbc850f68b91c88bfbd3f2"
+    },
+    {
+      "grade": 4,
+      "courses": 7,
+      "units": 72,
+      "lessons": 218,
+      "fixtureSource": "48320e3d8f7f00ecdbc53f72da8b4783d4c1806d",
+      "inventory": "docs/grade-4-stream-b-inventory.json",
+      "gitBlob": "18bfc53761abb84aacdb07b63e13ba7a644d5adf"
+    },
+    {
+      "grade": 5,
+      "courses": 7,
+      "units": 61,
+      "lessons": 125,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-5-stream-b-inventory.json",
+      "gitBlob": "93dd161388596e725cd9a7d738a90b1f84843f46"
+    },
+    {
+      "grade": 6,
+      "courses": 7,
+      "units": 58,
+      "lessons": 124,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-6-stream-b-inventory.json",
+      "gitBlob": "2a60f34414297c4db44e641d00e7e22491c0fd97"
+    }
+  ],
+  "inputSHA256": {
+    "mobile/package-lock.json": "468e942939a8d646115bda3f33dbe2aff93ca1c15e0ec64a2f07f6fcec6554ca",
+    "mobile/capacitor.config.json": "f32037b804b5a2c1beea36546ce7731e83c9cbc02d3848f4ddfd1708ecbea794",
+    "mobile/android/gradle/wrapper/gradle-wrapper.jar": "7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172",
+    "mobile/ios/App/CapApp-SPM/Package.swift": "3b3f8fe590f23352d2a33af4aaf8120783b7ad7d9865659a556d963c1658d242",
+    "backend/go.mod": "e2416bb602642a24557bf732d8dd0699a635e76711927b973e47528f75c640d5",
+    "backend/go.sum": "b96190752dcafb2474afd0bc93acf9e7b3c96f3e0b9b550a1d13957c7ecd2f72",
+    "backend/internal/v3/migrations/001_backend.sql": "758b5b8811b77e46ba02e9685dba29bd80d02fc61b5b1103474d32320b2eb348"
+  },
+  "safeExportSHA256": {
+    "lessons.json": "416d17597ce879ee240f21ee7af6b661273380142286ada00c5b69db4d0311f9",
+    "practice.json": "2d950e056d0076d58c016446c644b20e2f6744db3ea57883cb76f773a661a595"
+  },
+  "toolchain": {
+    "node": "24.21.0",
+    "npm": "11.19.0",
+    "go": "1.27.5",
+    "host": "darwin/amd64"
+  },
+  "backendBinarySHA256": "54534cc48d3fe1421e571319936d170175e0432ae4106ee08db0af6d76655d49",
+  "VITE_EMA_ORIGIN": "https://127.0.0.1:8493",
+  "builds": {
+    "final1": {
+      "VITE_EMA_PIN": "54EWOosP_SYjiJc-dNoXfsTLm6ik4HJ_ZOMmvbvSp_s",
+      "scope": "Capacitor QA payload",
+      "sha256": "f552a6a8e835cff93da5a5d6ef46e68ef642b04e9900530ad36aa2ac05cc6399",
+      "files": {
+        "assets/base-DbQhKKEj.js": "c40028dcf8207a95805409dcc6b634c5c8b3a0d86f9bcc0cb419bce665af2764",
+        "assets/index-Bix_nSbJ.js": "21be73b3c00de7bb3c98d7d69b02a315fb02bac6e63b0b21c7933117fca8509d",
+        "assets/index-CRkkKn8q.css": "c46ea5885197ee7bd008dd8afa5b8794149c9a6673c0690584ac63a852e04ccf",
+        "assets/native-D0xgdMbs.js": "47d75e8a03a6db61ba9b5a6ec87defa1cc9759a8cdb49d97e97f3b89618b3bb4",
+        "assets/web-BtMxq27E.js": "7336389ccbd5900bc71a82021d715540862d54a963a6632898de417bb9771e82",
+        "assets/web-COrinP1h.js": "e9a195057b3bfa9be7266294b3a0342dda64cc12afdb8cac1e13c76e2b91de30",
+        "index.html": "bee7c48b8877fa267264b7b3af85ab342c2f4ff9b6df74fa693141954d5689b1",
+        "sw.js": "70dcbfeb3e7eeb61140d880f8969b5637b5d69ca915620c8e26ee650695e7873",
+        "workbox-2fbc6a65.js": "39c2e6ae44c3f29666f6a328b6523bf13a053a1d95c74af8ddea82b1045b0b6e"
+      }
+    },
+    "final6": {
+      "VITE_EMA_PIN": "vL-ymtS3Ps7R-_Jok-gyxlEb8eBcSPXAcKQvKC9E_Lo",
+      "scope": "independent browser regression",
+      "sha256": "bf1e4b446319102a4dd9645876023febbe2c55ff8c3b0d6d450df82ee4742132",
+      "files": {
+        "assets/base-BNHI1S0-.js": "441b83d2f289f03031a67cd1e00a49012409de26f27c585aafcd05129ee94a16",
+        "assets/index-CRkkKn8q.css": "c46ea5885197ee7bd008dd8afa5b8794149c9a6673c0690584ac63a852e04ccf",
+        "assets/index-xyWuUn5Q.js": "db31f6b1e9e60c81aa6e7b020e6ef2622ff4cb69ceff3d0a5eacf25e257e7967",
+        "assets/native-auBw7OXM.js": "33b0999207136f9cc2bb71d7e71ed7782a5c376561c083a0ca5f592c2d11b412",
+        "assets/web-BIzF0RtU.js": "dad92ded63fbbd7fd5714bfb3897fef430404c717c780769f039fc65ae898984",
+        "assets/web-VeywrzWx.js": "25aa334e6ab66a02fb520a000bdb1691348861b613d207819e89e48f0d07f396",
+        "index.html": "f3a5c379f4a46088464fd4e7e764c92eb9b1238813642992c96559141d90a239",
+        "sw.js": "ca9e48c56b8b0722fda5b259d5c338254e96bcf869812350e03a08069d0c3e95",
+        "workbox-2fbc6a65.js": "39c2e6ae44c3f29666f6a328b6523bf13a053a1d95c74af8ddea82b1045b0b6e"
+      }
+    }
+  }
+}
