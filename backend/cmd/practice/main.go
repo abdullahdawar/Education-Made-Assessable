@@ -1,0 +1,364 @@
+// Command practice serves a bounded snapshot of independently reviewed EMA3 files.
+package main
+
+import (
+	"bytes"
+	"crypto/ed25519"
+	"crypto/sha256"
+	"crypto/tls"
+	"encoding/base64"
+	"encoding/binary"
+	"encoding/json"
+	"errors"
+	"fmt"
+	"io"
+	"log"
+	"net/http"
+	"os"
+	"regexp"
+	"strings"
+	"time"
+	"unicode/utf8"
+)
+
+const prefix = "/practice/v1/"
+const horizon = 180 * 86400
+
+var invalid = errors.New("invalid practice release")
+var courseID = regexp.MustCompile(`^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$`)
+var hexDigest = regexp.MustCompile(`^[a-f0-9]{64}$`)
+var mediaPath = regexp.MustCompile(`^([a-z0-9_-]+/)+[a-z0-9_-]+\.(grayz|mp3)$`)
+var singleRange = regexp.MustCompile(`^bytes=([0-9]{1,9}-[0-9]{0,9}|-[0-9]{1,9})$`)
+
+type entry struct {
+	Course   string `json:"course"`
+	Revision int    `json:"revision"`
+	Bytes    int    `json:"bytes"`
+	SHA      string `json:"sha256"`
+	Manifest string `json:"manifestSha256"`
+	Expires  int64  `json:"expires"`
+}
+type approval struct {
+	entry
+	Review string `json:"review"`
+}
+type policy struct {
+	Origins  []string   `json:"origins"`
+	Packages []approval `json:"packages"`
+}
+type file struct {
+	Path, MIME, SHA256, Clearance, Binding, Unit, Page, Locale, Source, Original string
+	Number, Count, Bytes                                                         int
+	RightsExpiry                                                                 int64
+}
+type manifest struct {
+	Schema, MinimumReader, Revision int
+	Scope, KeyID, Course, Locale    string
+	Units                           []struct {
+		ID    string
+		Forms []json.RawMessage
+	}
+	Files []file
+}
+
+func sum(b []byte) string { return fmt.Sprintf("%x", sha256.Sum256(b)) }
+func decode(s string) []byte {
+	b, e := base64.RawURLEncoding.Strict().DecodeString(s)
+	if e != nil || base64.RawURLEncoding.EncodeToString(b) != s {
+		return nil
+	}
+	return b
+}
+
+// Reject duplicate and case-conflicting keys before decoding into Go structs.
+func strict(b []byte, v any) bool {
+	if !utf8.Valid(b) {
+		return false
+	}
+	d := json.NewDecoder(bytes.NewReader(b))
+	var walk func(int) bool
+	walk = func(depth int) bool {
+		if depth > 64 {
+			return false
+		}
+		tok, e := d.Token()
+		if e != nil {
+			return false
+		}
+		delim, ok := tok.(json.Delim)
+		if !ok {
+			return true
+		}
+		seen := map[string]bool{}
+		for d.More() {
+			if delim == '{' {
+				k, e := d.Token()
+				name, ok := k.(string)
+				name = strings.ToLower(name)
+				if !ok || e != nil || seen[name] {
+					return false
+				}
+				seen[name] = true
+			}
+			if !walk(depth + 1) {
+				return false
+			}
+		}
+		_, e = d.Token()
+		return e == nil
+	}
+	if !walk(0) || len(bytes.Trim(b[d.InputOffset():], " \t\r\n")) != 0 {
+		return false
+	}
+	d = json.NewDecoder(bytes.NewReader(b))
+	d.DisallowUnknownFields()
+	return d.Decode(v) == nil
+}
+
+func verify(data []byte, a entry, key ed25519.PublicKey) bool {
+	if len(data) < 8 || len(data) != a.Bytes || sum(data) != a.SHA || string(data[:4]) != "EMA3" {
+		return false
+	}
+	end := 8 + int(binary.BigEndian.Uint32(data[4:8]))
+	if end < 8 || end > 6<<20 || end > len(data) {
+		return false
+	}
+	var pack struct{ Manifest, Signature, Course string }
+	if !strict(data[8:end], &pack) || len(pack.Manifest) > 262144 {
+		return false
+	}
+	raw := decode(pack.Manifest)
+	if sum(raw) != a.Manifest || !ed25519.Verify(key, raw, decode(pack.Signature)) {
+		return false
+	}
+	var m manifest
+	if !strict(raw, &m) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v3" || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > 193 {
+		return false
+	}
+	body := decode(pack.Course)
+	var book struct {
+		Mode, Course, Title string
+		Revision            int
+		Units               []json.RawMessage
+	}
+	if !strict(body, &book) || book.Mode != "reader" || book.Course != a.Course || book.Revision != a.Revision || len(book.Units) != len(m.Units) {
+		return false
+	}
+	units := map[string]bool{}
+	for i, u := range m.Units {
+		var unit struct{ ID string }
+		if units[u.ID] || u.ID == "" || u.Forms == nil || len(u.Forms) != 0 || json.Unmarshal(book.Units[i], &unit) != nil || unit.ID != u.ID {
+			return false
+		}
+		units[u.ID] = true
+	}
+	seen := map[string]bool{}
+	size := len(body)
+	for i, f := range m.Files {
+		if seen[f.Path] || f.Bytes <= 0 || f.RightsExpiry < a.Expires {
+			return false
+		}
+		seen[f.Path] = true
+		if i == 0 {
+			if f.Path != "course.json" || f.MIME != "application/json" || f.Bytes != len(body) || len(body) > 4<<20 || sum(body) != f.SHA256 {
+				return false
+			}
+			continue
+		}
+		if !units[f.Unit] || !hexDigest.MatchString(f.Source) || (f.Locale != "en" && f.Locale != "ps" && f.Locale != "ur") || f.Clearance != "public-practice" || !mediaPath.MatchString(f.Path) || f.Bytes > 2<<20 || f.Bytes > len(data)-end || sum(data[end:end+f.Bytes]) != f.SHA256 {
+			return false
+		}
+		switch f.MIME {
+		case "audio/mpeg":
+			if f.Binding != "lesson" || f.Path != "speech/"+f.Unit+"/"+f.Page+"/"+f.Locale+".mp3" {
+				return false
+			}
+		case "application/vnd.ema.gray-gzip":
+			if f.Number < 1 || f.Number > f.Count || f.Count > 5 || f.Page != "" || !hexDigest.MatchString(f.Original) || f.Binding != "unit" || f.Path != fmt.Sprintf("notes/%s/%s/%d.grayz", f.Unit, f.Locale, f.Number) {
+				return false
+			}
+		default:
+			return false
+		}
+		end += f.Bytes
+		size += f.Bytes
+	}
+	return end == len(data) && size <= 64<<20
+}
+
+type item struct {
+	entry
+	data []byte
+}
+type service struct {
+	origins map[string]bool
+	items   []item
+	now     func() time.Time
+}
+
+func load(dir, pin string) (*service, error) {
+	key := decode(pin)
+	if len(key) != ed25519.PublicKeySize {
+		return nil, invalid
+	}
+	root, e := os.OpenRoot(dir)
+	if e != nil {
+		return nil, invalid
+	}
+	defer root.Close()
+	read := func(name string, limit int) []byte {
+		info, e := root.Lstat(name)
+		if e != nil || !info.Mode().IsRegular() || info.Size() > int64(limit) {
+			return nil
+		}
+		f, e := root.Open(name)
+		if e != nil {
+			return nil
+		}
+		defer f.Close()
+		actual, e := f.Stat()
+		if e != nil || !os.SameFile(info, actual) {
+			return nil
+		}
+		b, e := io.ReadAll(io.LimitReader(f, int64(limit)+1))
+		if e != nil || len(b) > limit {
+			return nil
+		}
+		return b
+	}
+	var p policy
+	if !strict(read("policy.json", 64<<10), &p) || len(p.Packages) == 0 || len(p.Packages) > 36 {
+		return nil, invalid
+	}
+	s := &service{origins: map[string]bool{}, now: time.Now}
+	for _, o := range p.Origins {
+		if o != "capacitor://localhost" && o != "https://localhost" {
+			return nil, invalid
+		}
+		s.origins[o] = true
+	}
+	total := 0
+	seen := map[string]bool{}
+	for _, a := range p.Packages {
+		if !courseID.MatchString(a.Course) || seen[a.Course] || a.Revision < 1 || strings.TrimSpace(a.Review) == "" || !hexDigest.MatchString(a.SHA) || !hexDigest.MatchString(a.Manifest) || a.Bytes < 8 || a.Bytes > 66<<20 || a.Expires <= time.Now().Unix()+horizon {
+			return nil, invalid
+		}
+		seen[a.Course] = true
+		total += a.Bytes
+		if total > 256<<20 {
+			return nil, invalid
+		}
+		data := read(a.SHA+".ema", a.Bytes)
+		if !verify(data, a.entry, key) {
+			return nil, invalid
+		}
+		s.items = append(s.items, item{a.entry, data})
+	}
+	return s, nil
+}
+
+// Keep error responses private even when ServeContent resets entity headers.
+type privateWriter struct{ http.ResponseWriter }
+
+func (w privateWriter) WriteHeader(code int) {
+	if code >= 400 {
+		w.Header().Set("Cache-Control", "no-store")
+		w.Header().Del("Content-Disposition")
+		w.Header().Del("ETag")
+	}
+	w.ResponseWriter.WriteHeader(code)
+}
+func (s *service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
+	h := w.Header()
+	h.Set("Cache-Control", "no-store, no-transform")
+	h.Set("X-Content-Type-Options", "nosniff")
+	h.Set("Vary", "Origin")
+	fail := func(code int) { w.WriteHeader(code) }
+	if r.TLS == nil || r.ContentLength != 0 || len(r.TransferEncoding) > 0 || r.RequestURI != r.URL.Path || r.URL.IsAbs() || len(r.RequestURI) > 100 || r.Header.Values("Cookie") != nil || r.Header.Values("Authorization") != nil {
+		fail(400)
+		return
+	}
+	if o := r.Header.Values("Origin"); len(o) > 0 {
+		if len(o) != 1 || !s.origins[o[0]] {
+			fail(403)
+			return
+		}
+		h.Set("Access-Control-Allow-Origin", o[0])
+		h.Set("Access-Control-Expose-Headers", "ETag, Content-Range, Accept-Ranges, Content-Length, Retry-After")
+	}
+	if r.Method == "OPTIONS" {
+		h.Set("Access-Control-Allow-Methods", "GET, HEAD")
+		h.Set("Access-Control-Allow-Headers", "Range, If-Range, If-None-Match")
+		fail(204)
+		return
+	}
+	if r.Method != "GET" && r.Method != "HEAD" {
+		h.Set("Allow", "GET, HEAD, OPTIONS")
+		fail(405)
+		return
+	}
+	catalog := []entry{}
+	cutoff := s.now().Unix() + horizon
+	for _, i := range s.items {
+		if i.Expires <= cutoff {
+			continue
+		}
+		catalog = append(catalog, i.entry)
+		if r.URL.Path != prefix+i.Course+".ema" {
+			continue
+		}
+		tag := "\"" + i.SHA + "\""
+		if ranges := r.Header.Values("Range"); len(ranges) > 0 {
+			if len(ranges) != 1 || !singleRange.MatchString(ranges[0]) || strings.TrimLeft(strings.TrimPrefix(ranges[0], "bytes=-"), "0") == "" {
+				h.Set("Content-Range", fmt.Sprintf("bytes */%d", i.Bytes))
+				fail(416)
+				return
+			}
+			if match := r.Header.Values("If-Range"); len(match) > 0 && (len(match) != 1 || match[0] != tag) {
+				r.Header.Del("Range")
+			}
+		}
+		h.Set("ETag", tag)
+		h.Set("Content-Type", "application/octet-stream")
+		h.Set("Content-Disposition", `attachment; filename="`+i.Course+`.ema"`)
+		http.ServeContent(privateWriter{w}, r, "", time.Time{}, bytes.NewReader(i.data))
+		return
+	}
+	if r.URL.Path != prefix+"catalog" {
+		fail(404)
+		return
+	}
+	b, _ := json.Marshal(struct {
+		Courses []entry `json:"courses"`
+	}{catalog})
+	h.Set("Content-Type", "application/json")
+	h.Set("Content-Length", fmt.Sprint(len(b)))
+	if r.Method == "GET" {
+		w.Write(b)
+	}
+}
+func bounded(next http.Handler) http.Handler {
+	slots := make(chan struct{}, 16)
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		select {
+		case slots <- struct{}{}:
+			defer func() { <-slots }()
+			next.ServeHTTP(w, r)
+		default:
+			w.Header().Set("Cache-Control", "no-store")
+			w.Header().Set("Retry-After", "5")
+			w.WriteHeader(http.StatusTooManyRequests)
+		}
+	})
+}
+
+func main() {
+	s, e := load(os.Getenv("EMA_PRACTICE_DIR"), os.Getenv("EMA_PRACTICE_PIN"))
+	if e != nil {
+		log.Fatal("practice release rejected")
+	}
+	srv := http.Server{Addr: "127.0.0.1:8494", Handler: bounded(s), MaxHeaderBytes: 8192, ReadHeaderTimeout: 5 * time.Second, ReadTimeout: 10 * time.Second, WriteTimeout: 2 * time.Minute, IdleTimeout: 30 * time.Second, TLSConfig: &tls.Config{MinVersion: tls.VersionTLS12}, ErrorLog: log.New(io.Discard, "", 0)}
+	if srv.ListenAndServeTLS(os.Getenv("EMA_PRACTICE_CERT"), os.Getenv("EMA_PRACTICE_TLS_KEY")) != nil {
+		log.Fatal("practice listener stopped")
+	}
+}
