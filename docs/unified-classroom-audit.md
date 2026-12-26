@@ -43,3 +43,11 @@ bash scripts/unified-classroom.sh refresh-audio
 The local profile configuration, private manifests, generated resources and database stay outside Git. The startup command uses the existing private consolidated assets and database. The desktop launch agents keep the classroom running and refresh narration registration on a three-minute interval. The Grade 6 narration queues wait for the active Grade 5 workers where they share the renderer.
 
 A controlled restart reattached the same MySQL profile and retained 87 test attempts, 1,134 English registrations, 388 Pashto registrations and 16 Urdu registrations. Both server listeners returned on loopback.
+
+## Grade 4 source reconciliation
+
+The tracked source at 6cd020a omitted nine Islamiyat units and one Pakistan Studies unit from the saved unified bundle. Restored both subject files and both Grade 4 inventories byte-for-byte from 48320e3d8f7f00ecdbc53f72da8b4783d4c1806d. The saved unified bundle has 39 courses and 379 units. The live server was offline during this check.
+
+To reproduce, join the Grade 4 rows of the private unified import to curriculum/grade-4-v2 by subject and slug. Compare positions, lessons, objectives and activities. Compare each UTF-8 lesson body and resource file SHA-256 against grade-4-stream-b-inventory.json. All 72 units matched. A disposable Grade 4 import excluding assessments and examinations returned the same ordered slugs from all seven learner course endpoints, including 15 Islamiyat and 11 Pakistan Studies units.
+
+Source presence and internal technical acceptance confer no distribution authority. All seven Grade 4 courses retain pending educator and distribution approval. Native listening, religious wording and qualified recitation review, media rights, assessment controls and the Grade 1 H1 hold remain in force. This check did not approve any signed package or change live records.
