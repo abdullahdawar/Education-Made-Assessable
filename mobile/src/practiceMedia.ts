@@ -14,6 +14,7 @@ export type Asset = {
   bytes: number;
   sha256: string;
   mime: "audio/wav" | "application/pdf" | "audio/mpeg" | typeof gray;
+  voiceId?: string;
   binding?: "unit" | "lesson";
   original?: string;
   number?: number;
@@ -25,7 +26,7 @@ export type Asset = {
   source: string;
   clearance: "public-practice";
 };
-export type Media = { key: string; id: string; assets: Asset[] };
+export type Media = { voices?: true; key: string; id: string; assets: Asset[] };
 const store = () =>
   openDB("ema-practice-media", 1, {
     upgrade(db) {
@@ -92,11 +93,11 @@ function association(book: Book, a: Asset) {
   return page.body[a.locale]!;
 }
 
-async function check(book: Book, a: Asset, data: ArrayBuffer) {
+async function check(book: Book, a: Asset, data: ArrayBuffer, voices = false) {
   const b = new Uint8Array(data);
   ensure(b.length === a.bytes && (await hash(b)) === a.sha256);
   if (a.mime === gray || a.mime === "audio/mpeg") {
-    await previewBinding(book, a);
+    await previewBinding(book, a, voices);
     if (a.mime === gray) await pixels(new Blob([data]));
     else speech(b);
     return;
@@ -162,6 +163,7 @@ export async function stage(
   progress?: (n: number) => void,
   preview = false,
   signal?: AbortSignal,
+  voices = false,
 ) {
   ensure(
     assets.length > 0 &&
@@ -169,10 +171,26 @@ export async function stage(
       assets.reduce((n, a) => n + a.bytes, 0) === payload.size,
   );
   if (preview) {
-    for (const a of assets) await previewBinding(book, a);
+    for (const a of assets) await previewBinding(book, a, voices);
     completePages(assets);
+    if (voices) {
+      const audio = assets.filter((a) => a.mime === "audio/mpeg");
+      // Canonical paths are unique in verifyManifest. Never present identical
+      // bytes as recordings by different speakers.
+      const identities = new Map<string, string>();
+      for (const a of audio) {
+        const prior = identities.get(a.sha256);
+        ensure(!prior || prior === a.voiceId);
+        identities.set(a.sha256, a.voiceId!);
+      }
+    }
   } else for (const a of assets) association(book, a);
-  const m: Media = { assets, key: enc(random(32)), id: enc(random(24)) };
+  const m: Media = {
+    ...(voices ? { voices: true as const } : {}),
+    assets,
+    key: enc(random(32)),
+    id: enc(random(24)),
+  };
   const key = await aes(m),
     db = await store();
   let offset = 0;
@@ -180,7 +198,7 @@ export async function stage(
     for (const a of assets) {
       signal?.throwIfAborted();
       const data = await payload.slice(offset, offset + a.bytes).arrayBuffer();
-      await check(book, a, data);
+      await check(book, a, data, m.voices);
       const iv = random(12),
         id = address(m, a);
       const cipher = await crypto.subtle.encrypt(
@@ -212,7 +230,7 @@ export async function readAsset(book: Book, m: Media, a: Asset) {
       await aes(m),
       row.cipher,
     );
-    await check(book, a, data);
+    await check(book, a, data, m.voices);
     return new Blob([data], { type: a.mime });
   } finally {
     db.close();

@@ -58,8 +58,9 @@ export function verifyPreview(
   sig: string,
   pin: string,
   course: string,
+  voices = false,
 ) {
-  return verifyManifest(bytes, sig, pin, course, undefined, true);
+  return verifyManifest(bytes, sig, pin, course, undefined, true, voices);
 }
 async function verifyManifest(
   bytes: Uint8Array<ArrayBuffer>,
@@ -68,6 +69,7 @@ async function verifyManifest(
   course: string,
   base: string | undefined,
   preview: boolean,
+  voices = false,
 ): Promise<Manifest> {
   const key = await crypto.subtle.importKey("raw", dec(pin), "Ed25519", false, [
     "verify",
@@ -93,7 +95,9 @@ async function verifyManifest(
   );
   if (preview)
     ensure(
-      json(bytes).scope === "public-practice-media-v3" && m.files.length <= 193,
+      json(bytes).scope ===
+        (voices ? "public-practice-media-v4" : "public-practice-media-v3") &&
+        m.files.length <= 193,
     );
   let size = 0;
   for (const f of m.files) {

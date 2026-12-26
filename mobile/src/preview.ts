@@ -1,3 +1,4 @@
+import { voiceName } from "./recordedVoice.ts";
 import { ensure, hash } from "./vault.ts";
 import type { Book } from "./reader.ts";
 import type { Asset } from "./practiceMedia.ts";
@@ -46,12 +47,14 @@ export function speech(b: Uint8Array) {
   }
   ensure(i === b.length && n >= 3 && n <= 25000);
 }
-export async function previewBinding(book: Book, a: Asset) {
+export async function previewBinding(book: Book, a: Asset, voices = false) {
   const unit = book.units.find((u) => u.id === a.unit);
   const audio = a.mime === "audio/mpeg";
   const common =
     "binding bytes clearance locale mime page path rightsExpiry sha256 source unit";
-  const keys = audio ? common : common + " original number count";
+  const keys = audio
+    ? common + (voices ? " voiceId" : "")
+    : common + " original number count";
   ensure(
     Object.keys(a).sort().join(" ") === keys.split(" ").sort().join(" ") &&
       unit &&
@@ -64,6 +67,7 @@ export async function previewBinding(book: Book, a: Asset) {
       a.bytes <= 2097152,
   );
   if (audio) {
+    if (voices) ensure(voiceName(a.locale, a.voiceId));
     const p = unit.pages.find((p) => p.id === a.page);
     ensure(
       a.binding === "lesson" &&
@@ -71,7 +75,13 @@ export async function previewBinding(book: Book, a: Asset) {
         /^[a-z0-9_-]+$/.test(a.page) &&
         p.body[a.locale] &&
         p.hashes[a.locale] === a.source &&
-        a.path === ["speech", a.unit, a.page, a.locale + ".mp3"].join("/"),
+        a.path ===
+          [
+            "speech",
+            a.unit,
+            a.page,
+            (voices ? a.locale + "/" + a.voiceId : a.locale) + ".mp3",
+          ].join("/"),
     );
   } else {
     ensure(

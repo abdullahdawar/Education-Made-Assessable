@@ -9,6 +9,7 @@ export function Reader({
   book,
   lang,
   resources,
+  localPractice = false,
   bookmark,
   mark,
   saved,
@@ -16,6 +17,7 @@ export function Reader({
 }: {
   book: Book;
   lang: Locale;
+  localPractice?: boolean;
   resources?: (unit: string, page: string, locale: Locale) => React.ReactNode;
   bookmark?: string;
   mark?: (unit: string, page: string) => void;
@@ -84,15 +86,17 @@ export function Reader({
               >
                 {translate(p.label, locale)}
               </h2>
-              {!book.course.startsWith("g1-") && (
+              {(localPractice || !book.course.startsWith("g1-")) && (
                 <p style={{ whiteSpace: "pre-wrap" }}>{p.body[locale]}</p>
               )}
-              <Narrator
-                readAlong={book.course.startsWith("g1-")}
-                lesson={p.body[locale]!}
-                lang={locale}
-              />
-              {resources?.(u.id, p.id, locale)}
+              {!localPractice && (
+                <Narrator
+                  readAlong={book.course.startsWith("g1-")}
+                  lesson={p.body[locale]!}
+                  lang={locale}
+                />
+              )}
+              {resources?.(u.id, p.id, localPractice ? lang : locale)}
             </section>
           );
         })}

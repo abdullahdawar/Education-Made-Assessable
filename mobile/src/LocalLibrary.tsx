@@ -184,6 +184,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
         <Reader
           key={current.digest}
           book={book}
+          localPractice
           resources={(unit, page, locale) =>
             current.media && (
               <LessonMedia
@@ -192,6 +193,12 @@ export function LocalLibrary({ v }: { v: Vault }) {
                 unit={unit}
                 page={page}
                 locale={locale}
+                preferred={state.recordedVoice?.[locale]}
+                onVoice={(id) =>
+                  void save((d) => {
+                    (d.recordedVoice ??= {})[locale] = id;
+                  })
+                }
               />
             )
           }

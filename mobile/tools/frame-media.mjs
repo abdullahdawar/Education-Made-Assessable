@@ -3,7 +3,8 @@
 import { createHash } from "node:crypto";
 export function frame(pack, files) {
   const manifest = JSON.parse(Buffer.from(pack.manifest, "base64url"));
-  const preview = manifest.scope === "public-practice-media-v3";
+  const voices = manifest.scope === "public-practice-media-v4";
+  const preview = voices || manifest.scope === "public-practice-media-v3";
   if (
     (!preview && manifest.scope !== "public-practice-media-v2") ||
     files.length !== manifest.files.length - 1 ||
@@ -20,7 +21,7 @@ export function frame(pack, files) {
   }
   const header = Buffer.from(JSON.stringify(pack));
   const prefix = Buffer.alloc(8);
-  prefix.write(preview ? "EMA3" : "EMA2");
+  prefix.write(voices ? "EMA4" : preview ? "EMA3" : "EMA2");
   prefix.writeUInt32BE(header.length, 4);
   return Buffer.concat([prefix, header, ...files]);
 }

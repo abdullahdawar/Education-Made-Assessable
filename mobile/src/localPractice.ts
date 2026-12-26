@@ -30,7 +30,8 @@ export async function importPractice(
   ensure(v.state.localOnly && file.size > 0 && file.size <= 66 * 1024 * 1024);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
   const magic = String.fromCharCode(...head.slice(0, 4)),
-    preview = magic === "EMA3",
+    voices = magic === "EMA4",
+    preview = voices || magic === "EMA3",
     framed = preview || magic === "EMA2";
   ensure(preview || file.size <= 10 * 1024 * 1024);
   const end = framed ? 8 + new DataView(head.buffer).getUint32(4) : file.size;
@@ -52,21 +53,20 @@ export async function importPractice(
   const { course, scope } = json(raw);
   ensure(
     scope ===
-      (preview
-        ? "public-practice-media-v3"
-        : framed
-          ? "public-practice-media-v2"
-          : "public-practice-v1") &&
+      (voices
+        ? "public-practice-media-v4"
+        : preview
+          ? "public-practice-media-v3"
+          : framed
+            ? "public-practice-media-v2"
+            : "public-practice-v1") &&
       /^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$/.test(
         course,
       ),
   );
-  const m = await (preview ? verifyPreview : verify)(
-    raw,
-    pack.signature,
-    policy.pin,
-    course,
-  );
+  const m = preview
+    ? await verifyPreview(raw, pack.signature, policy.pin, course, voices)
+    : await verify(raw, pack.signature, policy.pin, course);
   fields(
     m,
     "schema keyId locale revision course minimumReader files units scope",
@@ -130,6 +130,7 @@ export async function importPractice(
         progress,
         preview,
         transfer?.signal,
+        voices,
       )
     : undefined;
   let previous: Media | undefined;

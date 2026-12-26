@@ -65,6 +65,7 @@ export type Release = {
 export type State = {
   schema: 2;
   localOnly?: true;
+  recordedVoice?: Partial<Record<Locale, string>>;
   transfer?: { slot: string; secret: string };
   removed?: Record<string, { revision: number; digest: string }>;
   language?: Locale;

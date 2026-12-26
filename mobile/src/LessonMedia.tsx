@@ -1,3 +1,4 @@
+import { voiceName } from "./recordedVoice.ts";
 import { pixels } from "./preview.ts";
 import { useRef, useState, useEffect } from "react";
 import { readAsset, type Media, type Asset } from "./practiceMedia.ts";
@@ -10,12 +11,16 @@ export function LessonMedia({
   unit,
   page,
   locale,
+  preferred,
+  onVoice,
 }: {
   book: Book;
   media: Media;
   unit: string;
   page: string;
   locale: Locale;
+  preferred?: string;
+  onVoice: (id: string) => void;
 }) {
   if (!page) {
     const pages = media.assets
@@ -26,6 +31,51 @@ export function LessonMedia({
     return pages.length ? (
       <Notes book={book} media={media} pages={pages} />
     ) : null;
+  }
+  if (media.voices) {
+    const choices = media.assets.filter(
+      (a) =>
+        a.unit === unit &&
+        a.page === page &&
+        a.locale === locale &&
+        a.mime === "audio/mpeg" &&
+        voiceName(locale, a.voiceId),
+    );
+    const chosen = choices.find((a) => a.voiceId === preferred);
+    return (
+      <div lang="en" dir="ltr">
+        {choices.length ? (
+          <label>
+            Recorded voice
+            <select
+              value={chosen?.voiceId ?? ""}
+              onChange={(e) => onVoice(e.target.value)}
+            >
+              <option value="" disabled>
+                {preferred
+                  ? "Saved voice unavailable. Choose a voice"
+                  : "Choose a voice"}
+              </option>
+              {choices.map((a) => (
+                <option key={a.path} value={a.voiceId}>
+                  {voiceName(locale, a.voiceId)}
+                </option>
+              ))}
+            </select>
+          </label>
+        ) : (
+          <p>No recording for this lesson in the selected language.</p>
+        )}
+        {chosen && (
+          <Resource
+            key={chosen.path}
+            book={book}
+            media={media}
+            asset={chosen}
+          />
+        )}
+      </div>
+    );
   }
   return (
     <div lang="en" dir="ltr">
@@ -38,6 +88,14 @@ export function LessonMedia({
         ))}
     </div>
   );
+}
+function resetOnDetach(node: HTMLAudioElement | null) {
+  if (node)
+    return () => {
+      node.pause();
+      node.removeAttribute("src");
+      node.load();
+    };
 }
 function Resource({
   book,
@@ -104,9 +162,26 @@ function Resource({
           <p role="status">Checking file…</p>
         ) : audio ? (
           <audio
+            ref={resetOnDetach}
             key={url}
             style={{ maxWidth: "100%" }}
-            aria-label="Lesson recording"
+            aria-label={
+              asset.voiceId
+                ? "Lesson recording · " + voiceName(asset.locale, asset.voiceId)
+                : "Lesson recording"
+            }
+            onPlay={(event) => {
+              const playing = event.currentTarget;
+              playing
+                .closest("article")
+                ?.querySelectorAll("audio")
+                .forEach((other) => {
+                  if (other !== playing) {
+                    other.pause();
+                    other.currentTime = 0;
+                  }
+                });
+            }}
             controls
             src={url}
             onError={() => reset(true)}
