@@ -47,9 +47,9 @@ func capacityAudio(t *testing.T, db *sql.DB) (Config, string) {
 }
 
 type routeMeasurement struct {
-	latency         []time.Duration
-	errors, limited int
-	delay           time.Duration
+	latency                    []time.Duration
+	errors, limited, recovered int
+	delay                      time.Duration
 }
 type capacityRun struct {
 	ctx    context.Context
@@ -66,6 +66,7 @@ func (r *capacityRun) pause(d time.Duration) bool {
 	}
 }
 func (r *capacityRun) request(c client, path string, in any, out any, jitter int) bool {
+	route, _, _ := strings.Cut(path, "?")
 	for attempt := 0; attempt < 6; attempt++ {
 		req := c.req(path, in).WithContext(r.ctx)
 		start := time.Now()
@@ -75,7 +76,7 @@ func (r *capacityRun) request(c client, path string, in any, out any, jitter int
 		if err == nil {
 			raw, err = io.ReadAll(io.LimitReader(res.Body, 3<<20))
 			res.Body.Close()
-			if res.StatusCode == 429 && (path == "sessions" || path == "sessions/refresh") {
+			if res.StatusCode == 429 && (route == "sessions" || route == "sessions/refresh" || route == "sync" || route == "changes") {
 				wait, _ = strconv.Atoi(res.Header.Get("Retry-After"))
 			}
 		}
@@ -90,7 +91,6 @@ func (r *capacityRun) request(c client, path string, in any, out any, jitter int
 		}
 		delay := time.Duration(wait)*time.Second + time.Duration(100+jitter*37%3000)*time.Millisecond
 		r.mu.Lock()
-		route, _, _ := strings.Cut(path, "?")
 		s := r.routes[route]
 		if s == nil {
 			s = &routeMeasurement{}
@@ -102,6 +102,9 @@ func (r *capacityRun) request(c client, path string, in any, out any, jitter int
 		} else if !ok {
 			s.errors++
 		} else {
+			if attempt > 0 {
+				s.recovered++
+			}
 			s.latency = append(s.latency, elapsed)
 		}
 		r.mu.Unlock()
@@ -152,7 +155,7 @@ func capacityPhase(t *testing.T, db *sql.DB, n int, name string, worker func(*ca
 			}
 			return d[(p*len(d)-1)/100]
 		}
-		t.Logf("%s ok=%d errors=%d throttled=%d backoff_sum=%s rps=%.2f p50=%s p95=%s p99=%s", route, len(d), s.errors, s.limited, s.delay, float64(len(d))/elapsed.Seconds(), pct(50), pct(95), pct(99))
+		t.Logf("%s ok=%d errors=%d throttled=%d recovered_requests=%d backoff_sum=%s rps=%.2f p50=%s p95=%s p99=%s", route, len(d), s.errors, s.limited, s.recovered, s.delay, float64(len(d))/elapsed.Seconds(), pct(50), pct(95), pct(99))
 	}
 	if ctx.Err() != nil {
 		t.Fatal(name, "stopped on request or integrity failure")
@@ -209,10 +212,12 @@ func TestSustainedLocal(t *testing.T) {
 		users[i] = client{t: t, s: s, key: key, Session: Session{LearnerID: learner}}
 	}
 	t.Logf("users=%d rounds=%d", n, rounds)
+	enrollment := make([]time.Duration, n)
 	capacityPhase(t, db, n, "enroll", func(r *capacityRun, i int) bool {
 		if !r.pause(time.Duration(i) * 100 * time.Millisecond) {
 			return false
 		}
+		began := time.Now()
 		c := &users[i]
 		learner := c.LearnerID
 		k := b64.EncodeToString(c.key.Public().(ed25519.PublicKey))
@@ -224,8 +229,12 @@ func TestSustainedLocal(t *testing.T) {
 			return false
 		}
 		c.device = reg["deviceId"]
-		return r.request(*c, "devices/verify", fields{"deviceId": c.device, "signature": c.sign("verify\n" + c.device + "\n" + reg["challenge"])}, nil, i)
+		ok := r.request(*c, "devices/verify", fields{"deviceId": c.device, "signature": c.sign("verify\n" + c.device + "\n" + reg["challenge"])}, nil, i)
+		enrollment[i] = time.Since(began)
+		return ok
 	})
+	sort.Slice(enrollment, func(i, j int) bool { return enrollment[i] < enrollment[j] })
+	t.Logf("individual enrollment including retry p50=%s p95=%s p99=%s max=%s", enrollment[n/2-1], enrollment[n*95/100-1], enrollment[n*99/100-1], enrollment[n-1])
 	capacityPhase(t, db, n, "practice", func(r *capacityRun, i int) bool {
 		if !r.pause(time.Duration(i) * 20 * time.Second / time.Duration(n)) {
 			return false
@@ -275,5 +284,35 @@ func TestSustainedLocal(t *testing.T) {
 		if seq != rounds {
 			t.Fatal("sequence mismatch")
 		}
+	}
+}
+
+func TestCapacityPracticeBackoff(t *testing.T) {
+	for _, path := range []string{"sync", "changes?after=fixture"} {
+		t.Run(strings.Split(path, "?")[0], func(t *testing.T) {
+			var calls int
+			server := httptest.NewTLSServer(http.HandlerFunc(func(w http.ResponseWriter, req *http.Request) {
+				calls++
+				if calls == 1 {
+					throttle(w, 1)
+					return
+				}
+				w.WriteHeader(http.StatusOK)
+			}))
+			defer server.Close()
+			run := capacityRun{ctx: t.Context(), routes: map[string]*routeMeasurement{}}
+			var in any
+			if path == "sync" {
+				in = fields{}
+			}
+			start := time.Now()
+			if !run.request(client{t: t, s: server}, path, in, nil, 0) {
+				t.Fatal("retry failed")
+			}
+			m := run.routes[strings.Split(path, "?")[0]]
+			if m.limited != 1 || m.recovered != 1 || m.errors != 0 || len(m.latency) != 1 || time.Since(start) < time.Second {
+				t.Fatal("incorrect retry accounting")
+			}
+		})
 	}
 }

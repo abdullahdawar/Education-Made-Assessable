@@ -101,3 +101,26 @@ Practice ran 650.125 s at 16.57 successes/s. Across both phases 11,374 requests 
 The Go client and handler together consumed 33.611 CPU seconds with peak RSS 30,646,272 bytes. Disposable MySQL separately reached 336,080 KiB sampled RSS and 31.55 CPU seconds including startup by the last process sample. SQL monitoring showed four peak connections and zero row-lock waits through the last sample at 4,274 events. All 53 host samples reported full CPU speed and no thermal warnings. Direct temperatures were unavailable. The socket and PID file were gone after exit.
 
 Loopback TLS and paced synthetic accounts do not establish production capacity. Private staging, native client backoff, repeated runs and the 300-user stage remain unverified.
+
+### 26 December · 300 learners over ten minutes, local only
+
+Run `GOMAXPROCS=2 EMA_V3_SUSTAINED_USERS=300 EMA_V3_SUSTAINED_ROUNDS=22 nice -n 18 sh backend/internal/v3/verify.sh`. Evidence under output/local/pace300.Jr1Wwf includes run.log, db.log and host.log. The harness now also retries sync and changes on valid HTTP 429 Retry-After with the same five-retry ceiling, fresh request signatures and unchanged event IDs. TestCapacityPracticeBackoff passed both simulated loopback cases. Production quotas and application code are unchanged.
+
+All 300 learners enrolled over 203.504 seconds. A total of 225 login requests recovered after 495 throttled attempts, with 22,428.026 seconds of scheduled waits summed across clients. From first login attempt through device verification, excluding initial stagger but including retries, individual p50 was 55.284 s, p95 194.956 s, p99 195.769 s and maximum 196.586 s. Shared-school startup is a launch risk. Successful HTTP timings below exclude retries and backoff.
+
+| Route | Successes | Success/s | p95 ms | p99 ms |
+|---|---:|---:|---:|---:|
+| Login | 300 | 1.47 | 5.12 | 14.61 |
+| Register | 300 | 1.47 | 2.16 | 5.42 |
+| Verify | 300 | 1.47 | 2.48 | 3.37 |
+| Rotate | 100 | 0.15 | 4.20 | 9.47 |
+| Sync | 6,600 | 10.15 | 6.42 | 16.63 |
+| Changes | 6,600 | 10.15 | 2.76 | 5.25 |
+| Manifest | 2,200 | 3.38 | 2.22 | 3.33 |
+| WAV | 660 | 1.02 | 8.39 | 19.30 |
+
+Practice took 650.167 s at 24.86 successful requests/s. Across both phases 17,060 requests succeeded, with zero unexpected errors or pool waits. All 6,600 learner-specific event and receipt readbacks matched, every final sequence was 22 and all 660 audio digests matched (1,320 MiB). No practice route returned 429. At one cycle per 30 seconds, 300 learners nominally consume all 600 requests per minute for each of sync and changes. Fixed-minute boundaries and partial windows affect this observation. Extra activity or timing variation could trigger throttling.
+
+The Go client and handler shared 47.113 CPU seconds and peak RSS 28,332,032 bytes. Separate disposable MySQL reached 342,840 KiB sampled RSS and 43.46 CPU seconds by the last process sample including startup. SQL samples through 6,465 events showed four peak connections and zero row-lock waits. All 57 host samples reported 100% CPU speed and no thermal warnings. Direct temperatures were unavailable. Socket and PID file removal confirmed shutdown.
+
+One paced local run met the ordinary API latency, unexpected error and exercised integrity criteria. It provides no guarantee of production capacity or native client retry behavior. Repeat in private staging with real client backoff, school network conditions, proxy and deployment storage before release.
