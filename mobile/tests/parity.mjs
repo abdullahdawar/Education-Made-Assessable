@@ -254,3 +254,36 @@ test("six tiles and four picks stay local to reader practice", async () => {
     assert.throws(() => checkReaderRound({ ...r, ...change }, "en"));
   }
 });
+
+test("five picks require a specific Grade 2 Urdu reader slot", async () => {
+  const { checkReaderRound } = await import("../src/rounds.ts");
+  const text = { ur: "سبق" };
+  const sample = {
+    id: "round-5",
+    prompt: text,
+    hint: text,
+    explain: text,
+    tiles: Array(6).fill(text),
+    take: 5,
+    solution: [0, 1, 0, 3, 5],
+  };
+  const validate = (round, unit = "urdu2-joining") =>
+    checkReaderRound(round, "ur", "g2-urdu", unit);
+  validate(sample);
+  const seven = { ...sample, tiles: Array(7).fill(text) };
+  validate(seven, "urdu2-punctuation");
+  validate({ ...seven, id: "round-7" });
+  assert.throws(() => checkRound(sample, "ur"));
+  assert.throws(() => checkRound(seven, "ur"));
+  assert.throws(() => checkReaderRound(sample, "ur", "g3-urdu", "urdu2-joining"));
+  assert.throws(() => validate(sample, "urdu2-punctuation"));
+  assert.throws(() => validate(seven));
+  for (const change of [
+    { grid: {} },
+    { id: "round-6" },
+    { solution: [0, 1, 0, 3, 6] },
+    { take: 6, solution: [0, 1, 0, 3, 5, 2] },
+  ]) {
+    assert.throws(() => validate({ ...sample, ...change }));
+  }
+});

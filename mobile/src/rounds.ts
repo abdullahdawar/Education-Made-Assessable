@@ -38,23 +38,37 @@ export function checkRound(r: Round, required: Locale = "en") {
 }
 
 // Local reader tiles compare one sequence directly. Never enumerate or submit it.
-export function checkReaderRound(r: Round, required: Locale) {
+export function checkReaderRound(
+  r: Round,
+  required: Locale,
+  course?: string,
+  unit?: string,
+) {
   ensure(!r.grid);
+  if (r.take === 5) {
+    const six = unit === "urdu2-joining" && r.id === "round-5";
+    const seven =
+      (unit === "urdu2-joining" && r.id === "round-7") ||
+      (unit === "urdu2-punctuation" && r.id === "round-5");
+    ensure(course === "g2-urdu" && required === "ur" && (six || seven));
+    ensure(r.tiles.length === (six ? 6 : 7));
+    checkTiles(r, required, 5, 7);
+    return;
+  }
   checkTiles(r, required);
   ensure(
-    r.tiles.length ** r.take <= 256 ||
-      (r.tiles.length === 6 && r.take === 4),
+    r.tiles.length ** r.take <= 256 || (r.tiles.length === 6 && r.take === 4),
   );
 }
 
-function checkTiles(r: Round, required: Locale) {
+function checkTiles(r: Round, required: Locale, maxPicks = 4, maxTiles = 6) {
   ensure(
     /^[a-z0-9_-]{1,80}$/.test(r.id) &&
       Number.isInteger(r.take) &&
       r.take >= 1 &&
-      r.take <= 4 &&
+      r.take <= maxPicks &&
       r.tiles.length >= 2 &&
-      r.tiles.length <= 6,
+      r.tiles.length <= maxTiles,
   );
   for (const field of [r.prompt, r.explain, r.hint, ...r.tiles]) {
     ensure(

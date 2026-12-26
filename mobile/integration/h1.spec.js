@@ -146,8 +146,16 @@ test("Private authenticated reading without official delivery", async ({
               );
             }
             const extended = r.tiles.length === 6 && r.take === 4;
-            if (n === 0 || extended) await play(true);
+            if (r.take === 5) {
+              const tiles = game.locator("[data-tile]");
+              await expect(tiles).toHaveCount(r.tiles.length);
+              await tiles.first().click();
+              await game.getByText("Undo", { exact: true }).click();
+            }
+            if (n === 0 || extended || r.take === 5) await play(true);
             await play(false);
+            if (r.take === 5)
+              console.log("PASS local-five", course, u.id, r.id);
             if (extended) console.log("PASS local-four", course, u.id, r.id);
           }
           if (locale)

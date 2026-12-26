@@ -1,3 +1,28 @@
+# Stage 3c · Grade 2 five-pick checkpoint
+
+Baseline c51461b. The private Urdu reader and Grade 2 converter admit exactly these five-pick configurations. Each passed tile count, Undo, incorrect feedback and successful retry through the signed offline reader.
+
+| Unit | Round | Tiles |
+| --- | --- | ---: |
+| urdu2-joining | round-5 | 6 |
+| urdu2-joining | round-7 | 7 |
+| urdu2-punctuation | round-5 | 7 |
+
+The first sequence reuses a tile. The renderer compares five indices directly and never enumerates combinations. This verifies ordered tile selection only. The submission validator still requires at most four picks, six tiles and 256 combinations. No official progression, credit, media admission or hold changes.
+
+Preserved TestPilot passed in 46.20 s (Chrome case 33.8 s). Reconciled all 60 offline unit counts and six signed updates against the [original Grade 2 ledger](grade2-reader-evidence.json) plus the seven four-pick and three five-pick log entries. All ten original selection-limit gaps are covered locally. Grade 2 now has 182 of 420 rounds (84 English, 70 Urdu, 28 Pakistan Studies), bringing staged coverage to 1,880. Still held or unsupported are 98 illustration-dependent, 91 specialized Mathematics and 49 religious rounds. Stop here.
+
+Use the same Grade 2 resource variables documented below. The original browser run and 16-test log were preserved. On resume the local evidence check, lint, all 16 mobile tests and diff checks passed again. Negative cases cover submitted rounds, mismatched grade and unit, grids, invalid picks and incorrect tile counts.
+
+```sh
+bash backend/integration/verify.sh >output/local/int/g2-five.log 2>&1
+grep '^PASS local-five ' output/local/int/g2-five.log
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/g2-five-resume.log 2>&1)
+git diff --check
+```
+
+Earlier evidence follows.
+
 # Stage 3c · Grade 2 local practice increment
 
 Baseline 205833f. The pinned Grade 2 source and [prior per-unit evidence](grade2-reader-evidence.json) are unchanged. Apply the following seven additional local passes to the original 172. Each was previously counted under selectionLimit. Browser checks exercised wrong feedback, retry and correct feedback on every added sequence.

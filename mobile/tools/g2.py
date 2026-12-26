@@ -38,7 +38,12 @@ def practice(unit, languages, grade=None):
             answer = [r["answer"]] if isinstance(r["answer"],str) else r["answer"]
             take = len(answer)
             local_four = grade == 2 and len(order) == 6 and take == 4
-            if (len(order) ** take > 256 and not local_four) or take > 4 or len(order) > 6:
+            local_five = (grade == 2 and unit["subject"] == "urdu" and take == 5 and
+                          (unit["slug"], r["id"], len(order)) in {
+                              ("urdu2-joining", "round-5", 6),
+                              ("urdu2-joining", "round-7", 7),
+                              ("urdu2-punctuation", "round-5", 7)})
+            if not (local_four or local_five) and (take > 4 or len(order) > 6 or len(order) ** take > 256):
                 held["selectionLimit"] += 1
                 continue
             check(len(set(order)) == len(order), unit["slug"])
