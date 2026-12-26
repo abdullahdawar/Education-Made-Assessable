@@ -22,7 +22,7 @@ The failing control used the RC02 adapter extracted behind an injectable bridge.
 
 ## Checks completed
 
-From mobile, node --experimental-strip-types --test tests/native-storage.mjs passed 3/3 after the failing control. npm test passed 26/26 in a fresh staged archive. node_modules/.bin/oxlint src tests integration passed in the tracked worktree. The ignored archive was skipped by lint. plutil -lint ios/App/App/Info.plist ios/App/App.xcodeproj/project.pbxproj passed. npm ci --offline --no-audit --no-fund reproduced the inspected native plugin sources. npm run build matched the clean rebuild. node_modules/.bin/cap sync ios and android copied all nine files identically. node_modules/.bin/playwright test tests/offline.spec.js --workers=1 passed 2/2. Source inventory pins and Go binary digest matched RC02. Logs are under ignored output/local/rc-native-03. No repeated grade runs or native execution.
+From mobile, node --experimental-strip-types --test tests/native-storage.mjs passed 3/3 after the failing control. npm test passed 26/26 in a fresh staged archive. node_modules/.bin/oxlint src tests integration passed in the tracked worktree. The ignored archive was skipped by lint. plutil -lint ios/App/App/Info.plist ios/App/App.xcodeproj/project.pbxproj passed. npm ci --offline --no-audit --no-fund reproduced the inspected native plugin sources. npm run build matched the clean rebuild. node_modules/.bin/cap sync ios and android copied all nine files identically. node_modules/.bin/playwright test tests/offline.spec.js --workers=1 passed 2/2. Source inventory pins and Go binary digest matched RC02. Logs are under ignored output/local/rc-native-03. The initial preflight did not execute native code. See the subsequent signed browser check below.
 
 ## First authorized run
 
@@ -56,3 +56,18 @@ shasum -a 256 android/app/build/outputs/apk/debug/app-debug.apk
 | 3 | Enable airplane mode and explicitly disable Wi-Fi. Force-close, reopen with invitation blank, repeat after reboot and OS unlock. Verify local reading and practice, saved state and interrupted-write recovery. |
 | 4 | Check English, Pashto and Urdu bodies and direction. Record actual local voice availability, playback and unavailable behavior offline. No guaranteed Pashto voice or recorded playback. |
 | 5 | Reconnect, exercise cancellation, 429 delay, fresh proof, duplicate-safe synthetic recovery and signed update with bookmark retention. Keep official forms and credit absent. Verify backup/transfer isolation using disposable profiles only. |
+
+## Follow-up · 26 December 2026
+
+Verified commit 67d476b67372adc6c9bcc91b092ac33771a846d5, both tree IDs, pinned input and safe export hashes and all nine archived QA payload files. Separate ephemeral public pins were built for each synthetic browser run. The archived QA payload was left intact.
+
+| Browser run | Units | Lessons | Local rounds | Signed updates | TestPilot |
+|---|---:|---:|---:|---:|---:|
+| Grade 1 | 63 | 166 | 221 | 6 | 71.38 s |
+| Grade 6 | 58 | 124 | 350 | 7 | 40.36 s |
+
+Both production Chrome runs entered Portal, enrolled online, installed signed courses, read offline, locked, closed and reopened the disposable profile offline, retained last-unit selections, reconnected and verified revision 4. Grade 1 also restored the saved section after restart and update. Reduced motion, feedback and targeted axe checks passed. The isolated backend asserted zero official events, practice definitions and credit. These runs used IndexedDB and did not execute the native SQLite fix.
+
+Ran nice -n 10 bash backend/integration/verify.sh sequentially with EMA_UX=polish, VITE_EMA_ORIGIN=https://127.0.0.1:8493, RAYON_NUM_THREADS=1, UV_THREADPOOL_SIZE=2 and GOMAXPROCS=2. Grade 1 used EMA_H1_HANDOFF. Grade 6 used EMA_G6_ASSETS and EMA_G6_REVIEW only for fixture selection. See [private input paths](native-rc01.md). Logs and individual file checksums remain under output/local/rc-native-03/signed-smoke.
+
+Xcode 26.5 (17F42) appeared during the session with iPhoneOS26.5.sdk and iPhoneSimulator26.5.sdk. This supersedes the earlier installation status. The first Grade 6 attempt stopped before browser launch when Git reported the new Xcode license was pending. The browser rerun used the previously installed standalone Command Line Tools via process-local DEVELOPER_DIR=/Library/Developer/CommandLineTools. With DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer, xcodebuild -version succeeded but xcodebuild -checkFirstLaunchStatus returned 69. No license acceptance, runtime installation, simulator run, signing or native build. Owner must open Xcode, review the license and finish first launch. Recheck status and available runtimes before choosing a build destination.
