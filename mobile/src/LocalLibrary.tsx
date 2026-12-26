@@ -1,6 +1,7 @@
+import { LessonMedia } from "./LessonMedia.tsx";
 import { useEffect, useState } from "react";
 import { Reader } from "./Reader.tsx";
-import { approved, importPractice } from "./localPractice.ts";
+import { approved, importPractice, removePractice } from "./localPractice.ts";
 import { type Locale, type Vault } from "./vault.ts";
 
 const policy = {
@@ -81,7 +82,9 @@ export function LocalLibrary({ v }: { v: Vault }) {
                   setBusy(true);
                   say("Checking the practice file…");
                   try {
-                    const course = await importPractice(v, f, policy);
+                    const course = await importPractice(v, f, policy, (n) =>
+                      say(n + " media bytes checked and staged…"),
+                    );
                     choose(course);
                     say("Practice saved on this device.");
                   } catch {
@@ -97,6 +100,33 @@ export function LocalLibrary({ v }: { v: Vault }) {
           ) : (
             <p>No approved practice packages are available in this build.</p>
           )}
+          {Object.entries(state.books).map(([course, item]) => (
+            <button
+              disabled={busy}
+              key={course}
+              onClick={async () => {
+                if (
+                  !confirm(
+                    "Remove this course and its files from this profile?",
+                  )
+                )
+                  return;
+                setBusy(true);
+                try {
+                  await removePractice(v, course, item.digest);
+                  say("Course removed from this profile.");
+                } catch {
+                  say(
+                    "Could not remove this course. Reopen the profile and try again.",
+                  );
+                } finally {
+                  setBusy(false);
+                }
+              }}
+            >
+              Remove {books.includes(item) ? item.data.title : course}
+            </button>
+          ))}
           <p role="status">{notice}</p>
           {Object.keys(state.books).length > books.length && (
             <p>Some courses are expired or no longer approved.</p>
@@ -140,6 +170,17 @@ export function LocalLibrary({ v }: { v: Vault }) {
         <Reader
           key={current.digest}
           book={book}
+          resources={(unit, page, locale) =>
+            current.media && (
+              <LessonMedia
+                book={book}
+                media={current.media}
+                unit={unit}
+                page={page}
+                locale={locale}
+              />
+            )
+          }
           lang={lang}
           bookmark={state.bookmarks?.[book.course]}
           save={(unit) =>

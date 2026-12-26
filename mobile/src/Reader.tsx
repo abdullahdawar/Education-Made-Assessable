@@ -8,6 +8,7 @@ import type { Locale } from "./vault.ts";
 export function Reader({
   book,
   lang,
+  resources,
   bookmark,
   mark,
   saved,
@@ -15,6 +16,7 @@ export function Reader({
 }: {
   book: Book;
   lang: Locale;
+  resources?: (unit: string, page: string, locale: Locale) => React.ReactNode;
   bookmark?: string;
   mark?: (unit: string, page: string) => void;
   saved?: { unit: string; page: string };
@@ -89,6 +91,7 @@ export function Reader({
                 lesson={p.body[locale]!}
                 lang={locale}
               />
+              {resources?.(u.id, p.id, locale)}
             </section>
           );
         })}

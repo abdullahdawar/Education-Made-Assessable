@@ -1,3 +1,4 @@
+import { stage, discard, type Asset, type Media } from "./practiceMedia.ts";
 import { json, verify } from "./packages.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Vault } from "./vault.ts";
@@ -23,9 +24,16 @@ export async function importPractice(
   v: Vault,
   file: Blob,
   policy: PracticePolicy,
+  progress?: (bytes: number) => void,
 ) {
-  ensure(v.state.localOnly && file.size > 0 && file.size <= maxImport);
-  const pack = json(new Uint8Array(await file.arrayBuffer()));
+  ensure(v.state.localOnly && file.size > 0 && file.size <= 10 * 1024 * 1024);
+  const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
+  const framed = String.fromCharCode(...head.slice(0, 4)) === "EMA2";
+  const end = framed ? 8 + new DataView(head.buffer).getUint32(4) : file.size;
+  ensure(end <= maxImport && end <= file.size);
+  const pack = json(
+    new Uint8Array(await file.slice(framed ? 8 : 0, end).arrayBuffer()),
+  );
   fields(pack, "manifest signature course");
   ensure(typeof pack.manifest === "string" && pack.manifest.length <= 90000);
   const raw = unpack(pack.manifest),
@@ -36,7 +44,7 @@ export async function importPractice(
   ensure(unpack(pack.signature).length === 64);
   const { course, scope } = json(raw);
   ensure(
-    scope === "public-practice-v1" &&
+    scope === (framed ? "public-practice-media-v2" : "public-practice-v1") &&
       /^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$/.test(
         course,
       ),
@@ -49,7 +57,7 @@ export async function importPractice(
   const f = m.files[0];
   fields(f, "path sha256 mime bytes rightsExpiry");
   ensure(
-    m.files.length === 1 &&
+    (framed ? m.files.length > 1 : m.files.length === 1) &&
       f.path === "course.json" &&
       f.mime === "application/json",
   );
@@ -86,15 +94,51 @@ export async function importPractice(
     }
   }
   await checkBook(book);
-  await v.edit((d) => {
-    ensure(d.localOnly && m.revision > (d.books[course]?.data.revision ?? 0));
-    d.books[course] = {
-      practicePin: policy.pin,
-      data: book,
-      digest,
-      expires: f.rightsExpiry,
-      files: {},
-    };
-  });
+  const assets = m.files.slice(1) as Asset[];
+  const media = framed
+    ? await stage(book, assets, file.slice(end), progress)
+    : undefined;
+  let previous: Media | undefined;
+  try {
+    await v.edit((d) => {
+      const old = d.books[course],
+        removed = d.removed?.[course];
+      ensure(
+        d.localOnly &&
+          m.revision > (old?.data.revision ?? 0) &&
+          (!removed ||
+            m.revision > removed.revision ||
+            (m.revision === removed.revision && digest === removed.digest)),
+      );
+      previous = old?.media;
+      delete d.removed?.[course];
+      d.books[course] = {
+        practicePin: policy.pin,
+        data: book,
+        digest,
+        expires: Math.min(...m.files.map((item) => item.rightsExpiry)),
+        files: {},
+        ...(media ? { media } : {}),
+      };
+    });
+  } catch (error) {
+    await discard(media).catch(() => {});
+    throw error;
+  }
+  // The encrypted vault pointer commits last. Old ciphertext has no usable key.
+  await discard(previous).catch(() => {});
   return course;
+}
+
+export async function removePractice(v: Vault, course: string, digest: string) {
+  let old: Media | undefined;
+  await v.edit((d) => {
+    const item = d.books[course];
+    ensure(d.localOnly && item?.digest === digest);
+    old = item.media;
+    (d.removed ??= {})[course] = { revision: item.data.revision, digest };
+    delete d.books[course];
+    delete d.bookmarks?.[course];
+  });
+  await discard(old).catch(() => {});
 }

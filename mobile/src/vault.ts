@@ -65,6 +65,7 @@ export type Release = {
 export type State = {
   schema: 2;
   localOnly?: true;
+  removed?: Record<string, { revision: number; digest: string }>;
   language?: Locale;
   readingPlace?: { course: string; unit: string; page: string };
   bookmarks?: Record<string, string>;
@@ -85,6 +86,7 @@ export type State = {
     {
       expires?: number;
       practicePin?: string;
+      media?: import("./practiceMedia.ts").Media;
       data: import("./reader.ts").Book;
       digest: string;
       files: Record<string, string>;

@@ -80,6 +80,44 @@ test("synthetic invitation-free practice, offline signed import and cold reopen"
     await add(one);
     await expect(p.getByText(/Could not add/)).toBeVisible();
     await expect(p.getByText("Garden leaves")).toBeVisible();
+    if (process.env.EMA_QA_MEDIA) {
+      await p
+        .getByLabel("Add a signed practice file")
+        .setInputFiles(process.env.EMA_QA_MEDIA);
+      await expect(p.getByText(/Practice saved/)).toBeVisible();
+      await expect(p.getByText(/Open recording/)).toHaveCount(0);
+      await p.getByLabel("Lesson language").selectOption("en");
+      await p
+        .getByRole("combobox", { name: "Unit", exact: true })
+        .selectOption("0");
+      await expect(p.getByText(/Open recording/)).toBeVisible();
+      await button("Lock").click();
+      await expect(button("Open profile")).toBeVisible();
+      await ctx.close();
+      await open(true);
+      await profile();
+      await button("Open profile").click();
+      await p.getByText(/Open PDF/).click();
+      await expect(p.locator("iframe")).toHaveAttribute("src", /^blob:/);
+      await expect
+        .poll(() => p.frames().some((f) => f.url().startsWith("blob:")))
+        .toBe(true);
+      await p.getByText(/Open recording/).click();
+      await p.locator("audio").evaluate((a) => a.play());
+      await expect
+        .poll(() => p.locator("audio").evaluate((a) => a.currentTime))
+        .toBeGreaterThan(0);
+      await expect
+        .poll(() => p.locator("audio").evaluate((a) => a.ended))
+        .toBe(true);
+      await p.getByLabel("Lesson language").selectOption("ur");
+      await expect(p.locator("iframe,audio")).toHaveCount(0);
+      p.once("dialog", (d) => d.accept());
+      await button("Remove Garden lab").click();
+      await expect(p.getByText(/Course removed/)).toBeVisible();
+      await add(two);
+      await expect(p.getByText(/Could not add/)).toBeVisible();
+    }
     await ctx.setOffline(false);
     await p.evaluate(() => window.dispatchEvent(new Event("online")));
     await expect
