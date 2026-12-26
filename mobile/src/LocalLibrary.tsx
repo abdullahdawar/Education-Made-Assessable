@@ -1,3 +1,4 @@
+import { Downloads } from "./Downloads.tsx";
 import { LessonMedia } from "./LessonMedia.tsx";
 import { useEffect, useState } from "react";
 import { Reader } from "./Reader.tsx";
@@ -68,6 +69,19 @@ export function LocalLibrary({ v }: { v: Vault }) {
             Use your passphrase to reopen this profile. No school sync or
             official credit.
           </p>
+          {available && (
+            <Downloads
+              v={v}
+              policy={policy}
+              busy={busy}
+              setBusy={setBusy}
+              installed={(course) => {
+                choose(course);
+                say("");
+                tick((n) => n + 1);
+              }}
+            />
+          )}
           {available ? (
             <label>
               Add a signed practice file

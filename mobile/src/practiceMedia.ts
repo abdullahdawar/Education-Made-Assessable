@@ -150,12 +150,18 @@ export async function discard(m?: Media) {
   }
 }
 
+export interface ByteSource {
+  size: number;
+  arrayBuffer(): Promise<ArrayBuffer>;
+  slice(start: number, end?: number): ByteSource;
+}
 export async function stage(
   book: Book,
   assets: Asset[],
-  payload: Blob,
+  payload: ByteSource,
   progress?: (n: number) => void,
   preview = false,
+  signal?: AbortSignal,
 ) {
   ensure(
     assets.length > 0 &&
@@ -172,6 +178,7 @@ export async function stage(
   let offset = 0;
   try {
     for (const a of assets) {
+      signal?.throwIfAborted();
       const data = await payload.slice(offset, offset + a.bytes).arrayBuffer();
       await check(book, a, data);
       const iv = random(12),

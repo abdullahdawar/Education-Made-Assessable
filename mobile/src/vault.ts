@@ -65,6 +65,7 @@ export type Release = {
 export type State = {
   schema: 2;
   localOnly?: true;
+  transfer?: { slot: string; secret: string };
   removed?: Record<string, { revision: number; digest: string }>;
   language?: Locale;
   readingPlace?: { course: string; unit: string; page: string };

@@ -22,9 +22,10 @@ function unpack(s: string) {
 }
 export async function importPractice(
   v: Vault,
-  file: Blob,
+  file: import("./practiceMedia.ts").ByteSource,
   policy: PracticePolicy,
   progress?: (bytes: number) => void,
+  transfer?: { offer: import("./download.ts").Offer; signal: AbortSignal },
 ) {
   ensure(v.state.localOnly && file.size > 0 && file.size <= 66 * 1024 * 1024);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
@@ -70,6 +71,16 @@ export async function importPractice(
     m,
     "schema keyId locale revision course minimumReader files units scope",
   );
+  if (transfer) {
+    const a = transfer.offer;
+    ensure(
+      preview &&
+        digest === a.manifestSha256 &&
+        course === a.course &&
+        m.revision === a.revision &&
+        m.files.every((f) => f.rightsExpiry >= a.expires),
+    );
+  }
   const f = m.files[0];
   fields(f, "path sha256 mime bytes rightsExpiry");
   ensure(
@@ -112,11 +123,21 @@ export async function importPractice(
   await checkBook(book);
   const assets = m.files.slice(1) as Asset[];
   const media = framed
-    ? await stage(book, assets, file.slice(end), progress, preview)
+    ? await stage(
+        book,
+        assets,
+        file.slice(end),
+        progress,
+        preview,
+        transfer?.signal,
+      )
     : undefined;
   let previous: Media | undefined;
   try {
     await v.edit((d) => {
+      transfer?.signal.throwIfAborted();
+      if (transfer)
+        ensure(transfer.offer.expires > Date.now() / 1000 + 180 * 86400);
       const old = d.books[course],
         removed = d.removed?.[course];
       ensure(
