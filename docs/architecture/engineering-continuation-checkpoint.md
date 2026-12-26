@@ -1,3 +1,30 @@
+# Grade 1 · Local voice read-along
+
+Integration baseline c3364d2. A's 6cd020a timing contract informed exact half-open UTF-16 offsets. This path consumes browser events on the exact signed lesson text. It neither reads recorded timing metadata nor generates cues. Only an installed voice matching the displayed body language can play. Grade 1 highlights use a CSS Custom Highlight range over the single original text node. This preserves selection, punctuation, direction and screen-reader text without a live announcement per word or animation.
+
+An event must name a word, supply integer UTF-16 start and positive length, match a complete word with grapheme-safe edges and advance within the current utterance. Invalid or out-of-order events clear the range. No interpolated start, duration or end. A mark lasts until the next event or control change, so silence between words cannot be distinguished. Missing segmentation, highlighting APIs or usable boundaries leave text plain. A missing voice displays an unavailable message. Playback errors, cancellation and unmount clear the active range. A paused reader waits for a new event on resume.
+
+## Private verification
+
+The optional real browser case uses the Grade 1 safe handoff in a disposable signed learner profile. English Unit 2 was opened offline. The test observes trusted browser callbacks while forwarding the native speak call unchanged. It records event names, offsets, reported elapsed values and performance.now() receipt times without lesson text. Screenshots are local only in output/local/int/speech-word.png, speech-paused.png and speech-unavailable.png. Native speech output was not acoustically measured or assessed for pronunciation. No media, timing track, assessment, credit, H1 or other admission changes.
+
+Chrome 159.0.8154.113 on this Mac reported 41 local English voices and no local Pashto or Urdu voice. Daniel (en-GB) and Samantha (en-US) emitted genuine word boundaries. A complete Daniel pass lasted 9,090 ms from browser start to end using the monotonic receipt clock. The first four boundaries arrived at +43, +332, +865 and +1,153 ms for offsets [0,4), [5,14), [15,19) and [20,22). 25 of 29 word events matched exactly. Four included punctuation at indexes 38, 50, 81 and 146 and were intentionally skipped. These are observations for one run only. Never use these values as playback cues.
+
+Real browser coverage includes listening, pause and resume events, replay, stop, voice change, lesson change, language change, missing Pashto voice, natural end and offline cold reopen. An initial rapid cancellation run failed to resume highlighting after a language switch. The controller now clears residual pending or speaking state before starting. The final test covers both an active switch and cancellation during startup. Pashto and Urdu word playback remain unverified. Synthetic tests separately cover UTF-16, combining marks, RTL, invalid spans, missing capability, errors, changed source, pause and stale callbacks.
+
+Final signed TestPilot passed in 98.10 s. All six downloads and signed updates, 63 offline units, 328 language bodies, 221 local rounds in two languages (442 executions), cold restart and empty-outbox reconnect passed with zero official definitions, events or credit. Mobile build, lint, all 20 mobile tests including four synthetic speech tests, two export checks, V3 Go unit tests, integration vet and diff checks passed. No native device or recorded alignment claim. Stop at this checkpoint.
+
+Run from ema-int with the safe export and local projection-23 retained. The opt-in browser test requires these Mac voices and Chrome with native boundary and highlight support. Leave other batch variables unset.
+
+```sh
+export EMA_H1_HANDOFF="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade1-stream-b && pwd)"
+EMA_SPEECH_TEST=1 bash backend/integration/verify.sh >output/local/int/speech.log 2>&1
+python3 -B mobile/tools/test_h1_export.py -v
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/speech-unit.log 2>&1)
+(cd backend && go test -count=1 ./internal/v3 && go vet ./integration)
+git diff --check
+```
+
 # Stage 4a · Grade 1 reading journey
 
 Baseline fdb503e. Private V3 browser work only. The Learning World reference at 74fa0cd informed the cream palette, dark indigo, illustrated subjects and original inline reading panda. No V2 merge, remote assets, additional dependency or curriculum changes.

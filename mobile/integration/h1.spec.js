@@ -1,3 +1,4 @@
+import { realSpeech } from "./readAlong.js";
 import AxeBuilder from "@axe-core/playwright";
 import { runProgram } from "../src/programGrid.ts";
 import { test, expect } from "@playwright/test";
@@ -51,6 +52,26 @@ test("Private authenticated reading without official delivery", async ({
       await expect(p.getByText(/Installed revision 3/)).toBeVisible();
     }
     await ctx.setOffline(true);
+    if (process.env.EMA_SPEECH_TEST === "1" && grade === "1") {
+      await select("g1-english");
+      try {
+        await realSpeech(p, dir, unit);
+      } catch (error) {
+        console.log(
+          "Speech diagnostics",
+          await p.evaluate(() =>
+            JSON.stringify({
+              events: window.eventsForTest,
+              speaking: speechSynthesis.speaking,
+              pending: speechSynthesis.pending,
+              paused: speechSynthesis.paused,
+              status: document.querySelector("article small")?.textContent,
+            }),
+          ),
+        );
+        throw error;
+      }
+    }
     const phase = process.env.EMA_UX;
     if (phase === "after" && grade === "1") {
       await select("g1-english");
@@ -291,6 +312,10 @@ test("Private authenticated reading without official delivery", async ({
     await expect(p.getByLabel("Local profile name")).toBeVisible();
     await ctx.close();
     await open(true);
+    if (process.env.EMA_SPEECH_TEST === "1")
+      expect(await p.evaluate(() => CSS.highlights.has("ema-word"))).toBe(
+        false,
+      );
     for (const course of courses) {
       await select(course);
       await expect(unit()).toHaveValue(

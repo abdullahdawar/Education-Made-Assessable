@@ -81,8 +81,14 @@ export function Reader({
               >
                 {translate(p.label, locale)}
               </h2>
-              <p style={{ whiteSpace: "pre-wrap" }}>{p.body[locale]}</p>
-              <Narrator lesson={p.body[locale]!} lang={locale} />
+              {!book.course.startsWith("g1-") && (
+                <p style={{ whiteSpace: "pre-wrap" }}>{p.body[locale]}</p>
+              )}
+              <Narrator
+                readAlong={book.course.startsWith("g1-")}
+                lesson={p.body[locale]!}
+                lang={locale}
+              />
             </section>
           );
         })}

@@ -485,3 +485,9 @@ main + main {
     transform: translateY(-2px);
   }
 }
+
+.story .reader ::highlight(ema-word) {
+  color: #252047;
+  background-color: #ffe28a;
+  text-decoration: underline solid #775000;
+}
