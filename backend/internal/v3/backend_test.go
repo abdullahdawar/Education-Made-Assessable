@@ -47,6 +47,10 @@ const courseID = "g1-mathematics"
 var lesson = []byte("Count the five stars.")
 
 func fixtureConfig(t *testing.T, db *sql.DB) Config {
+	return signedFixture(t, db, lesson)
+}
+
+func signedFixture(t *testing.T, db *sql.DB, lesson []byte) Config {
 	pub, key, err := ed25519.GenerateKey(rand.Reader)
 	check(t, err)
 	now := time.Unix(1800000000, 0)

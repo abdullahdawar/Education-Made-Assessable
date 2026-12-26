@@ -27,6 +27,9 @@ func practiceFixture(t *testing.T, db *sql.DB, n int) ([]client, *time.Time) {
 	now := cfg.Now()
 	cfg.Now = func() time.Time { return now }
 	cfg.Limits = map[string]int{"POST /api/v3/sessions": 300, "POST /api/v3/devices": 300, "POST /api/v3/devices/verify": 300}
+	return practiceUsers(t, db, n, cfg), &now
+}
+func practiceUsers(t *testing.T, db *sql.DB, n int, cfg Config) []client {
 	h, e := NewHandler(cfg)
 	check(t, e)
 	s := httptest.NewTLSServer(h)
@@ -42,7 +45,7 @@ func practiceFixture(t *testing.T, db *sql.DB, n int) ([]client, *time.Time) {
 		check(t, e)
 		users[i] = onboard(t, s, db, id)
 	}
-	return users, &now
+	return users
 }
 func reconnect(c client) client {
 	c.Session = parse[Session](c.t, c.call("sessions/refresh", fields{"refreshToken": c.RefreshToken, "proof": c.sign("refresh\n" + hash([]byte(c.RefreshToken)))}, 200))
