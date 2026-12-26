@@ -1,3 +1,4 @@
+import AxeBuilder from "@axe-core/playwright";
 import { runProgram } from "../src/programGrid.ts";
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -35,9 +36,11 @@ test("Private authenticated reading without official delivery", async ({
       .selectOption(grade);
   }
   const select = (course) =>
-    p
-      .getByRole("combobox", { name: "Subject", exact: true })
-      .selectOption(course.slice(3));
+    grade === "1"
+      ? p.locator(`[data-subject="${course.slice(3)}"]`).click()
+      : p
+          .getByRole("combobox", { name: "Subject", exact: true })
+          .selectOption(course.slice(3));
   const unit = () => p.getByRole("combobox", { name: "Unit", exact: true });
   try {
     await open(false);
@@ -48,6 +51,112 @@ test("Private authenticated reading without official delivery", async ({
       await expect(p.getByText(/Installed revision 3/)).toBeVisible();
     }
     await ctx.setOffline(true);
+    const phase = process.env.EMA_UX;
+    if (phase === "after" && grade === "1") {
+      await select("g1-english");
+      await unit().selectOption("1");
+      await expect(p.locator("article section h2").first()).toContainText(
+        "Sound teams",
+      );
+      const capture = async (target, name) => {
+        for (const [width, height] of [
+          [390, 844],
+          [768, 1024],
+          [1280, 900],
+        ]) {
+          await p.setViewportSize({ width, height });
+          await p.emulateMedia({ reducedMotion: "reduce" });
+          await target.evaluate((el) => el.scrollIntoView({ block: "start" }));
+          await p.mouse.move(1, 1);
+          expect(
+            await p.evaluate(() => document.documentElement.scrollWidth),
+          ).toBeLessThanOrEqual(width);
+          await p.screenshot({
+            path: join(
+              dir,
+              "..",
+              "ux-" + phase + "-" + name + "-" + width + ".png",
+            ),
+          });
+        }
+      };
+      {
+        await p.setViewportSize({ width: 390, height: 844 });
+        await p.emulateMedia({ reducedMotion: "reduce" });
+        await expect(p.locator("[data-resume]")).toHaveCount(0);
+        await expect(p.locator("[data-subject]")).toHaveCount(6);
+        for (const [locale, label] of [
+          ["ps", "انګلیسي"],
+          ["ur", "انگریزی"],
+          ["en", "English"],
+        ]) {
+          await p.getByLabel("Lesson language").selectOption(locale);
+          await expect(p.locator("[data-subject=english]")).toHaveText(label);
+          await expect(p.locator(".storyShelf")).toHaveAttribute(
+            "dir",
+            locale === "en" ? "ltr" : "rtl",
+          );
+          await expect(unit()).toHaveValue("1");
+        }
+        await p.locator('[data-mark="1"]').press("Enter");
+        await expect(p.locator("[data-resume]")).toBeVisible();
+        await expect(p.locator(".storyBanner h2")).toHaveText(
+          "English reading and worked example",
+        );
+        await unit().selectOption("2");
+        await p.getByText("Lock", { exact: true }).click();
+        await expect(p.getByLabel("Local profile name")).toBeVisible();
+        await ctx.close();
+        await open(true);
+        await p.locator("[data-resume]").press("Enter");
+        await expect(unit()).toHaveValue("1");
+        await expect(p.locator("#reading-1")).toBeFocused();
+        await expect(p.locator("#reading-1")).toHaveText(
+          "English reading and worked example",
+        );
+        await p.locator("#reading-1").blur();
+        console.log("PASS saved section after offline restart");
+      }
+      for (const width of [390, 1280]) {
+        await p.setViewportSize({ width, height: 900 });
+        const audit = await new AxeBuilder({ page: p })
+          .withTags(["wcag2a", "wcag2aa"])
+          .analyze();
+        expect(
+          audit.violations.map((v) => [v.id, v.nodes.map((n) => n.target)]),
+        ).toEqual([]);
+        console.log("PASS axe", width);
+      }
+      await capture(p.locator("body"), "library");
+      await capture(p.locator("article section").first(), "reading");
+      await capture(p.locator(".activities"), "activity");
+      {
+        const game = p.locator(".activities");
+        const example = JSON.parse(readFileSync(join(dir, "g1-english.json")))
+          .units[1].practice[0];
+        for (const pick of example.solution)
+          await game
+            .locator("[data-tile]")
+            .nth((pick + 1) % example.tiles.length)
+            .press("Enter");
+        await expect(
+          game.getByText("Check activity", { exact: true }),
+        ).toBeFocused();
+        await p.keyboard.press("Enter");
+        await expect(game.locator("[data-tile]").first()).toBeFocused();
+        await expect(game.getByRole("status")).toContainText("Try again");
+        await capture(game, "feedback");
+        for (const pick of example.solution)
+          await game.locator("[data-tile]").nth(pick).press("Enter");
+        await expect(
+          game.getByText("Check activity", { exact: true }),
+        ).toBeFocused();
+        await p.keyboard.press("Enter");
+        await expect(game.getByRole("status")).toContainText("Correct!");
+        await capture(game, "success");
+      }
+      await p.evaluate(() => window.scrollTo(0, 0));
+    }
     for (const course of courses) {
       await select(course);
       const book = JSON.parse(readFileSync(join(dir, course + ".json")));
@@ -201,6 +310,16 @@ test("Private authenticated reading without official delivery", async ({
         String(rows.filter((x) => x.course === course).length - 1),
       );
       console.log("PASS updated", course);
+    }
+    if (phase === "after" && grade === "1") {
+      await p.getByLabel("Lesson language").selectOption("en");
+      await p.locator("[data-resume]").press("Enter");
+      await expect(unit()).toHaveValue("1");
+      await expect(p.locator("#reading-1")).toBeFocused();
+      await expect(p.locator("#reading-1")).toHaveText(
+        "English reading and worked example",
+      );
+      console.log("PASS saved section after signed update");
     }
   } finally {
     await ctx?.close();

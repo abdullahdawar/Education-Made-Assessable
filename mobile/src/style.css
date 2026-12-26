@@ -196,3 +196,292 @@ main + main {
   font: inherit;
   margin: 0.5rem 0;
 }
+
+/* Grade 1 reader and library */
+.story {
+  --ink: #24254f;
+  --sky: #423e90;
+  background: #fffaed;
+  color: var(--ink);
+  min-height: 100vh;
+  font-family: ui-rounded, "Avenir Next", system-ui, sans-serif;
+}
+.story .library {
+  padding-bottom: 22px;
+}
+.story .library header {
+  align-items: center;
+  margin-bottom: 10px;
+}
+.story .library header span {
+  font-size: 17px;
+}
+.story .library > section {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+.story :is(button, select, .openBook, summary) {
+  min-height: 48px;
+  box-sizing: border-box;
+}
+.story :is(button, select, a, summary, [tabindex]):focus-visible {
+  outline: 3px solid #2059be;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px white;
+}
+.story .storyBanner {
+  background:
+    radial-gradient(circle at 77% 25%, #6556b8, transparent 45%), #333279;
+  color: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 24px 37% 24px 24px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.storyBanner > span {
+  font-size: 15px;
+  color: #ffedaa;
+  font-weight: 700;
+}
+.storyBanner h2 {
+  margin: 6px 0;
+  font-size: clamp(23px, 4vw, 31px);
+}
+.storyBanner button {
+  background: #ffe078;
+  color: #2e2457;
+  margin: 10px 0 0;
+  font-size: 17px;
+}
+.friend {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 37%;
+  max-height: 100%;
+  z-index: -1;
+}
+.story .library h1 {
+  margin: 22px 0 0;
+  font-size: 28px;
+  letter-spacing: -0.6px;
+}
+.story .filters {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+}
+.story .filters label {
+  font-size: 15px;
+  font-weight: 650;
+  flex: 1;
+}
+.story .filters label:first-child {
+  max-width: 128px;
+}
+.story .filters select {
+  width: 100%;
+  margin-top: 4px;
+  font-size: 17px;
+  border-color: #aaa7bf;
+  color: var(--ink);
+}
+.storyShelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 8px 0 18px;
+}
+.storyShelf button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  padding: 14px 5px;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 750;
+  border-radius: 20px;
+  background: #ffe0c4;
+  color: #702f23;
+  border: 3px solid transparent;
+  box-shadow: 0 3px 0 #32295324;
+  line-height: 1.25;
+}
+.storyShelf button:nth-child(2) {
+  background: #dddcff;
+  color: #373179;
+}
+.storyShelf button:nth-child(3) {
+  background: #c4f2e3;
+  color: #16564f;
+}
+.storyShelf button:nth-child(4) {
+  background: #ffdae6;
+  color: #742750;
+}
+.storyShelf button:nth-child(5) {
+  background: #d7ecff;
+  color: #214b77;
+}
+.storyShelf button:nth-child(6) {
+  background: #fff0aa;
+  color: #68480d;
+}
+.storyShelf button[aria-pressed="true"] {
+  border-color: #373179;
+  box-shadow: 0 3px 0 #373179;
+}
+.storyShelf button[aria-pressed="true"]::after {
+  content: "✓";
+  position: absolute;
+  inset-inline-end: 7px;
+  top: 6px;
+  border-radius: 50%;
+  width: 23px;
+  line-height: 23px;
+  background: #373179;
+  color: white;
+}
+.storyShelf button:enabled:hover {
+  background: #373179;
+  color: white;
+}
+.story .openBook {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: var(--sky);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 16px;
+}
+.story .installInfo,
+.story .library details,
+.story .library [role="status"] {
+  font-size: 15px;
+}
+.story .library summary {
+  margin: 0;
+  padding: 12px 0;
+}
+.story .reader {
+  padding-top: 10px;
+}
+.story .reader article section,
+.story .practiceCard {
+  border: 1px solid #e2d9c8;
+  box-shadow: 0 5px 0 #e9dfc8;
+  scroll-margin-top: 12px;
+}
+.story .reader article section > p {
+  font-size: 20px;
+  line-height: 1.8;
+  max-width: 60ch;
+}
+.story .reader h2 {
+  scroll-margin-top: 96px;
+  color: #373179;
+}
+.story .reader select {
+  width: 100%;
+  margin-top: 5px;
+}
+.story .reader article section > div:not(.pageTools) {
+  color: #153c40;
+}
+.story .pageTools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 15px;
+}
+.story .pageTools button {
+  background: #fff0b6;
+  color: #63420d;
+}
+.story .pageTools button:hover {
+  background: #604188;
+  color: white;
+}
+.story .practiceCard {
+  background: #eeebff;
+  padding: clamp(16px, 4vw, 30px);
+  border-radius: 24px;
+}
+.story .practiceCard > p {
+  margin: 0;
+  font-weight: 700;
+}
+.story .tiles > p:first-child {
+  font-size: 21px;
+  font-weight: 650;
+}
+.story .practiceCard [data-tile] {
+  border: 2px solid #786fa9;
+  background: white;
+  color: #312764;
+  box-shadow: 0 3px 0 #786fa9;
+  min-width: 56px;
+}
+.story .practiceCard [data-tile]:hover:enabled {
+  background: #35316d;
+  color: white;
+}
+.story .practiceCard .tiles button:last-child {
+  background: #413778;
+  color: white;
+}
+.story .practiceCard [role="status"]:not(:empty) {
+  padding: 14px;
+  border-radius: 16px;
+  background: #fff1c8;
+  color: #68420e;
+}
+.story .practiceCard [data-feedback="success"] {
+  background: #c8f5e4 !important;
+  color: #12483e !important;
+}
+@media (max-width: 550px) {
+  .storyShelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .storyShelf button {
+    font-size: 16px;
+    padding: 10px 3px;
+  }
+  .storyShelf svg {
+    width: 32px;
+    height: 32px;
+  }
+  .story .storyBanner {
+    padding: 17px 36% 17px 16px;
+  }
+  .storyBanner button {
+    font-size: 16px;
+    padding: 10px;
+  }
+  .story .library {
+    padding-top: calc(8px + env(safe-area-inset-top));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .storyShelf button {
+    transition: transform 0.15s;
+  }
+  .storyShelf button:hover {
+    transform: translateY(-2px);
+  }
+}

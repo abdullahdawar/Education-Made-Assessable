@@ -1,3 +1,5 @@
+import { BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
+import { language, translate } from "./reader.ts";
 import { Reader } from "./Reader.tsx";
 import { useEffect, useMemo, useState } from "react";
 import { vault, type Vault, type Locale } from "./vault.ts";
@@ -91,8 +93,10 @@ function Library({ v }: { v: Vault }) {
     r = state.courses[id]?.at(-1),
     reading = state.books[id],
     revision = Math.max(r?.data.revision ?? 0, reading?.data.revision ?? 0);
+  const place = grade === 1 ? state.readingPlace : undefined;
+  const saved = place && state.books[place.course];
   const expiry = Math.min(
-    ...[reading?.expires, r?.expires].filter(
+    ...[reading?.expires, r?.expires, saved?.expires].filter(
       (x): x is number => x !== undefined && x > Date.now() / 1000,
     ),
   );
@@ -125,6 +129,22 @@ function Library({ v }: { v: Vault }) {
     reading && (!reading.expires || reading.expires > Date.now() / 1000)
       ? reading.data
       : undefined;
+  const [jump, setJump] = useState(0);
+  const [target, setTarget] = useState<number>();
+  const savedUnit =
+    saved && (!saved.expires || saved.expires > Date.now() / 1000)
+      ? saved.data.units.find((u) => u.id === place?.unit)
+      : undefined;
+  const savedIndex =
+    savedUnit?.pages.findIndex((p) => p.id === place?.page) ?? -1;
+  const savedPage = savedUnit?.pages[savedIndex];
+  useEffect(() => {
+    if (target === undefined) return;
+    const title = document.getElementById("reading-" + target);
+    title?.focus({ preventScroll: true });
+    title?.scrollIntoView({ block: "start" });
+    setTarget(undefined);
+  }, [target]);
   const pending = state.history.filter((h) => h.status === "pending");
   async function act(fn: () => Promise<void>, done: string) {
     wait(true);
@@ -165,56 +185,109 @@ function Library({ v }: { v: Vault }) {
   }, [busy, state, sync]);
   const completed = course ? credits(state, course) : [];
   return (
-    <div>
-      <main>
+    <div className={grade === 1 ? "story" : undefined}>
+      <main className="library">
         <header>
-          EMA / My library{" "}
+          <span>EMA / My library</span>
           <button onClick={() => location.reload()}>Lock</button>
         </header>
         <section>
+          {grade === 1 && (
+            <div className="storyBanner">
+              <BookFriend />
+              {savedPage && place ? (
+                <>
+                  <span>
+                    Keep reading ·{" "}
+                    <bdi lang={lang}>
+                      {subjectName(place.course.slice(3), lang)}
+                    </bdi>
+                  </span>
+                  <h2 lang={language(savedPage.label, lang)} dir="auto">
+                    {translate(savedPage.label, lang)}
+                  </h2>
+                  <button
+                    data-resume
+                    onClick={() => {
+                      S(place.course.slice(3));
+                      setJump((j) => j + 1);
+                      setTarget(savedIndex);
+                    }}
+                  >
+                    Continue reading <span aria-hidden="true">→</span>
+                  </button>
+                </>
+              ) : (
+                <>
+                  <span>Grade 1</span>
+                  <h2>What shall we explore today?</h2>
+                </>
+              )}
+            </div>
+          )}
           <h1>My courses</h1>
-          <label>
-            Grade{" "}
-            <select
-              value={grade}
-              onChange={(e) => {
-                G(Number(e.target.value));
-                S(subjects[0]);
-              }}
-            >
-              {[1, 2, 3, 4, 5, 6].map((g) => (
-                <option key={g}>{g}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Subject{" "}
-            <select value={subject} onChange={(e) => S(e.target.value)}>
-              {subjects.slice(0, grade < 4 ? 6 : 7).map((s) => (
-                <option key={s}>{s}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Lesson language{" "}
-            <select
-              value={lang}
-              onChange={(e) => {
-                const value = e.target.value as Locale;
-                L(value);
-                void v
-                  .edit((d) => {
-                    d.language = value;
-                  })
-                  .catch(() => say("Language could not be saved."));
-              }}
-            >
-              <option value="en">English</option>
-              <option value="ps">پښتو</option>
-              <option value="ur">اردو</option>
-            </select>
-          </label>
-          <p>
+          <div className="filters">
+            <label>
+              Grade{" "}
+              <select
+                value={grade}
+                onChange={(e) => {
+                  G(Number(e.target.value));
+                  S(subjects[0]);
+                }}
+              >
+                {[1, 2, 3, 4, 5, 6].map((g) => (
+                  <option key={g}>{g}</option>
+                ))}
+              </select>
+            </label>
+            {grade !== 1 && (
+              <label>
+                Subject{" "}
+                <select value={subject} onChange={(e) => S(e.target.value)}>
+                  {subjects.slice(0, grade < 4 ? 6 : 7).map((s) => (
+                    <option key={s} value={s} lang={lang}>
+                      {subjectName(s, lang)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+            <label>
+              Lesson language{" "}
+              <select
+                value={lang}
+                onChange={(e) => {
+                  const value = e.target.value as Locale;
+                  L(value);
+                  void v
+                    .edit((d) => {
+                      d.language = value;
+                    })
+                    .catch(() => say("Language could not be saved."));
+                }}
+              >
+                <option value="en">English</option>
+                <option value="ps">پښتو</option>
+                <option value="ur">اردو</option>
+              </select>
+            </label>
+          </div>
+          {grade === 1 && (
+            <StoryShelf
+              subjects={subjects.slice(0, 6)}
+              selected={subject}
+              lang={lang}
+              choose={S}
+            />
+          )}
+          {grade === 1 && book && (
+            <a className="openBook" href="#reader">
+              Open <bdi lang={lang}>{subjectName(subject, lang)}</bdi>{" "}
+              <span aria-hidden="true">↓</span>
+            </a>
+          )}
+          <p className="installInfo">
             {revision ? "Installed revision " + revision : "Not installed"} ·{" "}
             {pending.length} pending ·{" "}
             {
@@ -336,9 +409,22 @@ function Library({ v }: { v: Vault }) {
       </main>
       {book && (
         <Reader
-          key={book.course + book.revision}
+          key={book.course + book.revision + "-" + jump}
           book={book}
-          bookmark={state.bookmarks?.[id]}
+          bookmark={target !== undefined ? place?.unit : state.bookmarks?.[id]}
+          saved={place?.course === id ? place : undefined}
+          mark={
+            grade === 1
+              ? (unit, page) =>
+                  void v
+                    .edit((d) => {
+                      d.readingPlace = { course: id, unit, page };
+                      (d.bookmarks ??= {})[id] = unit;
+                    })
+                    .then(() => tick((i) => i + 1))
+                    .catch(() => say("Bookmark could not be saved."))
+              : undefined
+          }
           save={(unit) =>
             void v
               .edit((d) => {

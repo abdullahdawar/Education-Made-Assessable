@@ -9,11 +9,15 @@ export function Reader({
   book,
   lang,
   bookmark,
+  mark,
+  saved,
   save,
 }: {
   book: Book;
   lang: Locale;
   bookmark?: string;
+  mark?: (unit: string, page: string) => void;
+  saved?: { unit: string; page: string };
   save?: (id: string) => void;
 }) {
   const [index, select] = useState(() =>
@@ -24,7 +28,7 @@ export function Reader({
   );
   const u = book.units[index];
   return (
-    <main>
+    <main className="reader" id="reader" tabIndex={-1}>
       <h1>{book.title}</h1>
       <p>Reading and activities · no assessment credit</p>
       <label>
@@ -45,7 +49,7 @@ export function Reader({
         </select>
       </label>
       <article key={u.id + lang}>
-        {u.pages.map((p) => {
+        {u.pages.map((p, i) => {
           const locale = language(p.body, lang);
           return (
             <section
@@ -53,7 +57,30 @@ export function Reader({
               lang={locale}
               dir={locale === "en" ? "ltr" : "rtl"}
             >
-              <h2>{translate(p.label, locale)}</h2>
+              {mark && (
+                <div className="pageTools" lang="en" dir="ltr">
+                  <span>
+                    Lesson {i + 1} of {u.pages.length}
+                  </span>
+                  <button
+                    aria-describedby={"reading-" + i}
+                    data-mark={i}
+                    onClick={() => mark(u.id, p.id)}
+                  >
+                    {saved?.unit === u.id && saved.page === p.id
+                      ? "✓ Place saved"
+                      : "Save my place"}
+                  </button>
+                </div>
+              )}
+              <h2
+                id={"reading-" + i}
+                tabIndex={-1}
+                lang={language(p.label, locale)}
+                dir={language(p.label, locale) === "en" ? "ltr" : "rtl"}
+              >
+                {translate(p.label, locale)}
+              </h2>
               <p style={{ whiteSpace: "pre-wrap" }}>{p.body[locale]}</p>
               <Narrator lesson={p.body[locale]!} lang={locale} />
             </section>
@@ -137,8 +164,12 @@ function ReaderPractice({
 }) {
   const [done, set] = useState<number[]>([]);
   return (
-    <div lang={lang} dir={lang === "en" ? "ltr" : "rtl"}>
-      <p>
+    <div
+      className="practiceCard"
+      lang={lang}
+      dir={lang === "en" ? "ltr" : "rtl"}
+    >
+      <p lang="en" dir="ltr">
         Practice only · {done.length}/{rounds.length}
       </p>
       <Activities

@@ -1,3 +1,32 @@
+# Stage 4a · Grade 1 reading journey
+
+Baseline fdb503e. Private V3 browser work only. The Learning World reference at 74fa0cd informed the cream palette, dark indigo, illustrated subjects and original inline reading panda. No V2 merge, remote assets, additional dependency or curriculum changes.
+
+The six Grade 1 subject buttons use text and a selection tick in addition to colour. The lesson language selects English, Pashto or Urdu subject labels. English controls remain in the interface. The labels need independent language review. Motion is limited to hover on devices without a reduced-motion preference.
+
+In English Unit 2, save the second lesson (English reading and worked example), switch to another unit, lock, then reopen offline. Continue reading focuses the saved heading. The optional encrypted profile field readingPlace stores course, unit and page IDs. It is independent of the existing per-course unit bookmark. The card resolves IDs against an installed, unexpired book. A missing page or expired book hides the card. Reading and practice never grant completion through this action.
+
+## Evidence
+
+The private screenshot gallery is output/local/int/ux-gallery.html. The 24 local PNGs use ux-{before,after}-{library,reading,activity}-{390,768,1280}.png plus after-only feedback and success states. The verified sizes are 390 × 844, 768 × 1024 and 1280 × 900. Images stay in ignored local storage and contain only the disposable learner path. Baseline captures preceded the UI changes. The retained after test checks horizontal overflow, keyboard save and return, focus, language switching, keyboard retry and success, plus saved-section navigation after the signed revision change.
+
+Signed baseline TestPilot passed in 68.87 s. The final signed run passed in 75.21 s, including axe WCAG 2 A and AA tag checks on the resumed English screen at widths 390 and 1280 with no reported violations. This is not a full accessibility review. The private loopback harness used disposable Chrome profiles and socket-only ema_v3_backend_test. All six Grade 1 downloads and updates, 63 offline units, 328 localized bodies, 221 local rounds in two languages (442 executions), cold restart and empty-outbox reconnect passed. Zero official definitions, events or credit. Build, 16 mobile regression tests, two export exclusion checks, lint, V3 Go unit tests, integration vet and diff checks passed.
+
+The H1 guard remains unchanged. Only the approved-for-testing export boundary was used for the signed run. No held Counting forms, new resource admissions or official progression. The separate legacy reference pilot was not run. The reader uses installed local speech synthesis where available. Playback, native devices, recordings, linguistic quality, classroom acceptance and release readiness are unverified. The Grade 2 and wider parity gaps below remain open. Stop after this journey.
+
+## Reproduction
+
+From ema-int with other batch variables unset, retain the local projection-23 labels and the pinned private safe exports. The before capture used EMA_UX=before with initial instrumentation against fdb503e. The current test only generates after captures.
+
+```sh
+export EMA_H1_HANDOFF="$(cd ../../grade-6-v2/Education-Made-Assessable/output/local/grade1-stream-b && pwd)"
+EMA_UX=after bash backend/integration/verify.sh >output/local/int/ux-audit.log 2>&1
+python3 -B mobile/tools/test_h1_export.py -v
+(cd mobile && node_modules/.bin/oxlint src tests integration && npm test >../output/local/int/ux-unit.log 2>&1)
+(cd backend && go test -count=1 ./internal/v3 && go vet ./integration)
+git diff --check
+```
+
 # Stage 3c · Grade 2 five-pick checkpoint
 
 Baseline c51461b. The private Urdu reader and Grade 2 converter admit exactly these five-pick configurations. Each passed tile count, Undo, incorrect feedback and successful retry through the signed offline reader.

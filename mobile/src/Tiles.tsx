@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { translate } from "./reader.ts";
 import { position, response, type Round } from "./rounds.ts";
 import type { Locale } from "./vault.ts";
@@ -17,7 +17,9 @@ export function Tiles({
   finish?: () => void;
 }) {
   const [picked, set] = useState<number[]>([]);
-  const [result, report] = useState("");
+  const [result, report] = useState<"success" | "retry" | "">("");
+  const check = useRef<HTMLButtonElement>(null);
+  const first = useRef<HTMLButtonElement>(null);
   const g = r.grid;
   const tr = (value: Round["prompt"]) => translate(value, lang);
   const complete = picked.length === r.take;
@@ -51,10 +53,13 @@ export function Tiles({
       {r.tiles.map((tile, i) => (
         <button
           type="button"
+          ref={i === 0 ? first : undefined}
           data-tile={i}
           key={i}
           disabled={busy || complete}
-          onClick={() => {
+          onClick={(event) => {
+            if (!submit && !event.detail && picked.length + 1 === r.take)
+              requestAnimationFrame(() => check.current?.focus());
             report("");
             set([...picked, i]);
           }}
@@ -64,6 +69,7 @@ export function Tiles({
       ))}
       <div>
         <button
+          lang="en"
           disabled={busy || !picked.length}
           onClick={() => {
             set(picked.slice(0, -1));
@@ -73,17 +79,17 @@ export function Tiles({
           Undo
         </button>
         <button
+          lang="en"
+          ref={check}
           disabled={busy || !complete}
-          onClick={async () => {
+          onClick={async (event) => {
             const value = response(r, picked);
             if (submit) await submit(value);
             else {
+              if (!event.detail)
+                requestAnimationFrame(() => first.current?.focus());
               if (value === response(r, r.solution)) finish?.();
-              report(
-                value === response(r, r.solution)
-                  ? "Correct! " + tr(r.explain)
-                  : "Try again · " + tr(r.hint),
-              );
+              report(value === response(r, r.solution) ? "success" : "retry");
             }
             set([]);
           }}
@@ -91,7 +97,20 @@ export function Tiles({
           {submit ? "Save answer" : "Check activity"}
         </button>
       </div>
-      <p role="status">{result}</p>
+      <p role="status" aria-atomic="true" data-feedback={result}>
+        {result && (
+          <>
+            <strong lang="en" dir="ltr">
+              {result === "success"
+                ? "Correct! Well done."
+                : "Try again. Here’s a hint."}
+            </strong>{" "}
+            <bdi lang={lang}>
+              {tr(result === "success" ? r.explain : r.hint)}
+            </bdi>
+          </>
+        )}
+      </p>
     </div>
   );
 }
@@ -114,7 +133,7 @@ export function Activities({
   );
   return (
     <div className="activities">
-      <label>
+      <label lang="en">
         Activity{" "}
         <select value={index} onChange={(e) => set(Number(e.target.value))}>
           {rounds.map((r, i) => (
@@ -132,7 +151,10 @@ export function Activities({
         finish={() => finish(index)}
       />
       {done.includes(index) && index + 1 < rounds.length && (
-        <button onClick={() => set(index + 1)}>
+        <button
+          lang={lang === "ps" ? "ps" : "en"}
+          onClick={() => set(index + 1)}
+        >
           {lang === "ps" ? "بل تمرین" : "Next activity"}
         </button>
       )}

@@ -65,6 +65,7 @@ export type Release = {
 export type State = {
   schema: 2;
   language?: Locale;
+  readingPlace?: { course: string; unit: string; page: string };
   bookmarks?: Record<string, string>;
   reviews?: {
     id: string;

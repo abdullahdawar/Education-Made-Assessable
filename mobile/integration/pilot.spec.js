@@ -234,6 +234,7 @@ test("enroll, install, restart, refresh, retry, update and reconcile", async ({
       await p
         .getByRole("combobox", { name: "Grade", exact: true })
         .selectOption(String(grade));
+      if (grade === 1) return p.locator(`[data-subject="${subject}"]`).click();
       await p
         .getByRole("combobox", { name: "Subject", exact: true })
         .selectOption(subject);
