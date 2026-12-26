@@ -1,0 +1,105 @@
+{
+  "candidate": "EMA-V3-native-RC03",
+  "status": "private verification only; native execution blocked",
+  "sourceA": "9b16d92ed2de26e40e71252b22511e48286ec67d",
+  "appBaseB": "b9b1ef5831140f42c6ce9b392630f9b781e42701",
+  "appGitTree": "ee802053342830ea8f975bbc11a7ab752df2cc6b",
+  "backendImplementationC": "0d136ef0570a36d6f458a1202b5aa33d8d3f445e",
+  "backendGitTree": "ddb99a2d86f80cd994606442ac18917f8469bfd3",
+  "capacityEvidenceOnly": "b1c9e86e40961f987ab4a242045c3c0c3f3f486e",
+  "sourceChecks": [
+    {
+      "grade": 1,
+      "courses": 6,
+      "units": 63,
+      "lessons": 166,
+      "fixtureSource": "f62db2c3233977f942a57577c87e668310482147",
+      "inventory": "docs/grade-1-stream-b-source-map.json",
+      "gitBlob": "ff880b51dccb628c4e12b8f194b2bac2aab819ce"
+    },
+    {
+      "grade": 2,
+      "courses": 6,
+      "units": 60,
+      "lessons": 142,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-2-content-inventory.json",
+      "gitBlob": "81de7886fe37024ae6e8a18f711f169195ea16ab"
+    },
+    {
+      "grade": 3,
+      "courses": 6,
+      "units": 65,
+      "lessons": 166,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-3-content-inventory.json",
+      "gitBlob": "86ad5de6420c5e53b4cbc850f68b91c88bfbd3f2"
+    },
+    {
+      "grade": 4,
+      "courses": 7,
+      "units": 72,
+      "lessons": 218,
+      "fixtureSource": "48320e3d8f7f00ecdbc53f72da8b4783d4c1806d",
+      "inventory": "docs/grade-4-stream-b-inventory.json",
+      "gitBlob": "18bfc53761abb84aacdb07b63e13ba7a644d5adf"
+    },
+    {
+      "grade": 5,
+      "courses": 7,
+      "units": 61,
+      "lessons": 125,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-5-stream-b-inventory.json",
+      "gitBlob": "93dd161388596e725cd9a7d738a90b1f84843f46"
+    },
+    {
+      "grade": 6,
+      "courses": 7,
+      "units": 58,
+      "lessons": 124,
+      "fixtureSource": "1491217e481a1239138780c8d6b1340ea762a627",
+      "inventory": "docs/grade-6-stream-b-inventory.json",
+      "gitBlob": "2a60f34414297c4db44e641d00e7e22491c0fd97"
+    }
+  ],
+  "inputSHA256": {
+    "mobile/package-lock.json": "468e942939a8d646115bda3f33dbe2aff93ca1c15e0ec64a2f07f6fcec6554ca",
+    "mobile/capacitor.config.json": "f32037b804b5a2c1beea36546ce7731e83c9cbc02d3848f4ddfd1708ecbea794",
+    "mobile/android/gradle/wrapper/gradle-wrapper.jar": "7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172",
+    "mobile/ios/App/CapApp-SPM/Package.swift": "3b3f8fe590f23352d2a33af4aaf8120783b7ad7d9865659a556d963c1658d242",
+    "backend/go.mod": "e2416bb602642a24557bf732d8dd0699a635e76711927b973e47528f75c640d5",
+    "backend/go.sum": "b96190752dcafb2474afd0bc93acf9e7b3c96f3e0b9b550a1d13957c7ecd2f72",
+    "backend/internal/v3/migrations/001_backend.sql": "758b5b8811b77e46ba02e9685dba29bd80d02fc61b5b1103474d32320b2eb348"
+  },
+  "safeExportSHA256": {
+    "lessons.json": "416d17597ce879ee240f21ee7af6b661273380142286ada00c5b69db4d0311f9",
+    "practice.json": "2d950e056d0076d58c016446c644b20e2f6744db3ea57883cb76f773a661a595"
+  },
+  "toolchain": {
+    "node": "24.21.0",
+    "npm": "11.19.0",
+    "go": "1.27.5",
+    "host": "darwin/amd64"
+  },
+  "backendBinarySHA256": "54534cc48d3fe1421e571319936d170175e0432ae4106ee08db0af6d76655d49",
+  "VITE_EMA_ORIGIN": "https://127.0.0.1:8493",
+  "builds": {
+    "final1": {
+      "VITE_EMA_PIN": "d7zv01MZEFpRBjvSMJMQ2H_NdI6_fIEB24vx0basBh8",
+      "scope": "Capacitor QA payload",
+      "sha256": "9441a262de7e607820c21e7f42cd42c56e0e1d0fdedbd97e67844b5554420b4a",
+      "files": {
+        "assets/base-BouXMyPB.js": "9d46b5327b180957b39de0ab8c12a49505520ce2edf39da0a66c356da48667a8",
+        "assets/index-CRkkKn8q.css": "c46ea5885197ee7bd008dd8afa5b8794149c9a6673c0690584ac63a852e04ccf",
+        "assets/index-CvwCWnid.js": "92daa6758eac87cedf97dfae2b463b3824c0ef800f928393d4cbe3b259f6aa73",
+        "assets/native-DxEsYFXT.js": "cf0f99fb8492bb517ddb364e9cdaf103926ec7f776847b60714b1931ff762a9d",
+        "assets/web-BsvAZTBP.js": "51e9c8396462b9aaf1bc71e97a2833cef3f8b2a74b843a78c56369fe669b49fd",
+        "assets/web-C1b15OC5.js": "928a7a89ad1b620e575bb07ab1bcb1dbc8eacadc567bb42b2f9010a28b815e4d",
+        "index.html": "79ba2a20ddda98580a9824bf03e40cb3071f7b386ceb31efe46b31778caeae3a",
+        "sw.js": "1fd7a04b0493608ce915ec5773c410a1f3b5b79a63fb4fe1ad43ee11201fc699",
+        "workbox-2fbc6a65.js": "39c2e6ae44c3f29666f6a328b6523bf13a053a1d95c74af8ddea82b1045b0b6e"
+      }
+    }
+  }
+}

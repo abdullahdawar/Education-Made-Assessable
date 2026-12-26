@@ -172,7 +172,21 @@ async function connect(): Promise<Storage> {
       },
     };
   }
-  const manager = new SQLiteConnection(CapacitorSQLite);
+  return openNativeStorage(CapacitorSQLite).catch((error) => {
+    // A failed native open must not poison every later profile attempt.
+    connection = undefined;
+    throw error;
+  });
+}
+
+export async function openNativeStorage(
+  bridge: typeof CapacitorSQLite,
+): Promise<Storage> {
+  const manager = new SQLiteConnection(bridge);
+  // Lock reloads JS while the native plugin can retain the old handle.
+  // This single-WebView app owns the plugin. Reconcile once per JS lifetime
+  // before opening the sole database. An empty registry normally returns false.
+  await manager.checkConnectionsConsistency();
   const db = await manager.createConnection(
     "ema_integrated",
     false,
