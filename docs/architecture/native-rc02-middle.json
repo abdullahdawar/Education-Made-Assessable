@@ -1,0 +1,414 @@
+{
+  "candidate": "b9b1ef5831140f42c6ce9b392630f9b781e42701",
+  "canonical": "9b16d92ed2de26e40e71252b22511e48286ec67d",
+  "grades": [
+    {
+      "grade": 2,
+      "testPilotSeconds": 46.01,
+      "auditSHA256": "35cbc7f944a13fff9604f29256d2591de67b25434ef4f9d8c8218f6ed6041061",
+      "counts": {
+        "units": 60,
+        "lessons": 142,
+        "tiles": 182,
+        "programs": 0,
+        "resources": 844,
+        "specialized": 91,
+        "en": 122,
+        "ps": 98,
+        "illustrationRequired": 98,
+        "ur": 20,
+        "religiousReview": 49
+      },
+      "omittedBodies": [
+        {
+          "course": "g2-islamiyat",
+          "unit": "quran-reading-expressions",
+          "lesson": "practice",
+          "locale": "ar"
+        },
+        {
+          "course": "g2-islamiyat",
+          "unit": "hadith-dua-parents",
+          "lesson": "model",
+          "locale": "ar"
+        }
+      ],
+      "courses": [
+        {
+          "course": "g2-mathematics",
+          "revision3SHA256": "0e8cc49cdeecccfc04c0a7437516eaa632c97b581319002438f16fe2502a4e1a",
+          "units": 13,
+          "lessons": 38,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 221,
+          "specialized": 91,
+          "en": 38,
+          "ps": 38
+        },
+        {
+          "course": "g2-english",
+          "revision3SHA256": "3b7e43ccb59985c76cb490a415db2d25468edbb08761a09f897ba74f25f9f20a",
+          "units": 12,
+          "lessons": 24,
+          "tiles": 84,
+          "programs": 0,
+          "resources": 108,
+          "en": 24
+        },
+        {
+          "course": "g2-science",
+          "revision3SHA256": "33f6cdc91d7f0c76e327a9208a5a736e62b0632db3f6bc4eec4d01646f69f6e8",
+          "units": 10,
+          "lessons": 30,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 170,
+          "illustrationRequired": 70,
+          "en": 30,
+          "ps": 30
+        },
+        {
+          "course": "g2-urdu",
+          "revision3SHA256": "8245b9492e75c8fcf69c74eb2bb1a256b35256a63d88126a8777d780cff99b52",
+          "units": 10,
+          "lessons": 20,
+          "tiles": 70,
+          "programs": 0,
+          "resources": 90,
+          "ur": 20
+        },
+        {
+          "course": "g2-islamiyat",
+          "revision3SHA256": "6ff284e267496ecec21c879902b5d9b1a2d0ba471d38776df71695a1e52bc1a5",
+          "units": 7,
+          "lessons": 14,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 119,
+          "religiousReview": 49,
+          "en": 14,
+          "ps": 14
+        },
+        {
+          "course": "g2-pakistan-studies",
+          "revision3SHA256": "ec6a4a4df7c7e96658bd342c04f206ed5e8aa5a71893366fb910c07edb62660a",
+          "units": 8,
+          "lessons": 16,
+          "tiles": 28,
+          "programs": 0,
+          "resources": 136,
+          "illustrationRequired": 28,
+          "en": 16,
+          "ps": 16
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "testPilotSeconds": 67.94,
+      "auditSHA256": "a314a54b092ae421c186c6e3cfd8f8da9c7f564cbb60947790cd2fef0bea0334",
+      "counts": {
+        "units": 65,
+        "lessons": 166,
+        "tiles": 378,
+        "programs": 0,
+        "resources": 929,
+        "en": 137,
+        "religiousReview": 77,
+        "ps": 101,
+        "ur": 29
+      },
+      "omittedBodies": [],
+      "courses": [
+        {
+          "course": "g3-english",
+          "revision3SHA256": "1a1fff4ba05fb22fdb74598e99398c1aa7cafcaf58943346227a1f0cb289c820",
+          "units": 12,
+          "lessons": 36,
+          "tiles": 84,
+          "programs": 0,
+          "resources": 108,
+          "en": 36
+        },
+        {
+          "course": "g3-islamiyat",
+          "revision3SHA256": "d04099ff22cf02a77b92af5e70775c8a10c5adbace2b77e4d1a578398210dfcb",
+          "units": 11,
+          "lessons": 25,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 187,
+          "religiousReview": 77,
+          "en": 25,
+          "ps": 25
+        },
+        {
+          "course": "g3-mathematics",
+          "revision3SHA256": "1d4c6638e35f44adb3e1365111258d195cc33b24f79b7d749972c29f2962f7f6",
+          "units": 12,
+          "lessons": 35,
+          "tiles": 84,
+          "programs": 0,
+          "resources": 204,
+          "en": 35,
+          "ps": 35
+        },
+        {
+          "course": "g3-pakistan-studies",
+          "revision3SHA256": "6698b5fa16b278b91406f76e005b4ebeba8798dfb7a407b7cd86093004620788",
+          "units": 8,
+          "lessons": 17,
+          "tiles": 56,
+          "programs": 0,
+          "resources": 136,
+          "en": 17,
+          "ps": 17
+        },
+        {
+          "course": "g3-science",
+          "revision3SHA256": "a52b76c4cfc1f57c4afcbf2064660f14b13148648f62dbe8de465fc1d808ae92",
+          "units": 12,
+          "lessons": 24,
+          "tiles": 84,
+          "programs": 0,
+          "resources": 204,
+          "en": 24,
+          "ps": 24
+        },
+        {
+          "course": "g3-urdu",
+          "revision3SHA256": "0b377e4d9caef372527e7033cb6cc214ed1dce535df102b5d8df02408ad4adfa",
+          "units": 10,
+          "lessons": 29,
+          "tiles": 70,
+          "programs": 0,
+          "resources": 90,
+          "ur": 29
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "testPilotSeconds": 52.64,
+      "auditSHA256": "6a855e3220d6da7891430f861c58417f75d65af3c0af17fc7317d48094bd7c76",
+      "counts": {
+        "units": 72,
+        "lessons": 218,
+        "tiles": 385,
+        "programs": 14,
+        "resources": 1048,
+        "en": 179,
+        "ps": 152,
+        "religiousReview": 105,
+        "ur": 39
+      },
+      "omittedBodies": [
+        {
+          "course": "g4-islamiyat",
+          "unit": "five-appendix-hadith",
+          "lesson": "honesty-and-speech",
+          "locale": "ar"
+        },
+        {
+          "course": "g4-islamiyat",
+          "unit": "five-appendix-hadith",
+          "lesson": "kinship-and-character",
+          "locale": "ar"
+        },
+        {
+          "course": "g4-islamiyat",
+          "unit": "five-appendix-hadith",
+          "lesson": "neighbour-safety",
+          "locale": "ar"
+        }
+      ],
+      "courses": [
+        {
+          "course": "g4-computer-science",
+          "revision3SHA256": "41b07793f042cdb6c7139258f1c615b53fce6cf24d9ec8f98ee1d40a0114dc6a",
+          "units": 4,
+          "lessons": 12,
+          "tiles": 14,
+          "programs": 14,
+          "resources": 68,
+          "en": 12,
+          "ps": 12
+        },
+        {
+          "course": "g4-english",
+          "revision3SHA256": "0f2410496f810b1df625ad2925fd3a04fcf975113f70d648c96248e66a2d43f3",
+          "units": 9,
+          "lessons": 27,
+          "tiles": 63,
+          "programs": 0,
+          "resources": 81,
+          "en": 27
+        },
+        {
+          "course": "g4-islamiyat",
+          "revision3SHA256": "897cff4546da0982e0baaf3832f4b0066b3ad14f83a23e6394442d7eed9fbc79",
+          "units": 15,
+          "lessons": 43,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 255,
+          "religiousReview": 105,
+          "en": 43,
+          "ps": 43
+        },
+        {
+          "course": "g4-mathematics",
+          "revision3SHA256": "63baedbf93938d61e8cdd614075702e8168a20e5b1404bfe4bc269d84f767d9c",
+          "units": 10,
+          "lessons": 31,
+          "tiles": 70,
+          "programs": 0,
+          "resources": 170,
+          "en": 31,
+          "ps": 31
+        },
+        {
+          "course": "g4-pakistan-studies",
+          "revision3SHA256": "3dc96e193e227fae4b82a89f44c55c1da5c793341839eb2df2fdd5e6490f7e3a",
+          "units": 11,
+          "lessons": 36,
+          "tiles": 77,
+          "programs": 0,
+          "resources": 187,
+          "en": 36,
+          "ps": 36
+        },
+        {
+          "course": "g4-science",
+          "revision3SHA256": "bb26a9a605453085491a13f96ea986a38fb65d08036bdffb88e06c8ac018fd13",
+          "units": 10,
+          "lessons": 30,
+          "tiles": 70,
+          "programs": 0,
+          "resources": 170,
+          "en": 30,
+          "ps": 30
+        },
+        {
+          "course": "g4-urdu",
+          "revision3SHA256": "eee7616f01a65e341f3335692aeafc4d4d9c702249eae492bc4cc7cc600d0dc1",
+          "units": 13,
+          "lessons": 39,
+          "tiles": 91,
+          "programs": 0,
+          "resources": 117,
+          "ur": 39
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "testPilotSeconds": 53.38,
+      "auditSHA256": "cb807e453e7e1c9f25a2e79aaf81a7742afce77a7a098316d151937b97a6ca2a",
+      "counts": {
+        "units": 61,
+        "lessons": 125,
+        "tiles": 350,
+        "programs": 0,
+        "resources": 917,
+        "en": 111,
+        "ps": 94,
+        "religiousReview": 77,
+        "ur": 14
+      },
+      "omittedBodies": [
+        {
+          "course": "g5-islamiyat",
+          "unit": "appendix-hadith-and-practice",
+          "lesson": "worked-example",
+          "locale": "ar"
+        },
+        {
+          "course": "g5-islamiyat",
+          "unit": "appendix-hadith-and-practice",
+          "lesson": "apply-and-review",
+          "locale": "ar"
+        }
+      ],
+      "courses": [
+        {
+          "course": "g5-computer-science",
+          "revision3SHA256": "1c1ba361ec29fab7a690f638f902091f02389dcbb9d1ba5b6b11d527f4d460c3",
+          "units": 5,
+          "lessons": 10,
+          "tiles": 35,
+          "programs": 0,
+          "resources": 85,
+          "en": 10,
+          "ps": 10
+        },
+        {
+          "course": "g5-english",
+          "revision3SHA256": "bf6b3aacff75b57a3db7b20b36147c9d7217c001bace22b4ced3054da3f71dd1",
+          "units": 8,
+          "lessons": 17,
+          "tiles": 56,
+          "programs": 0,
+          "resources": 72,
+          "en": 17
+        },
+        {
+          "course": "g5-islamiyat",
+          "revision3SHA256": "ceba3a967d38331ed8acb7d6a00237f82b9d116e170702b1e794a7e10bc75b0a",
+          "units": 11,
+          "lessons": 22,
+          "tiles": 0,
+          "programs": 0,
+          "resources": 187,
+          "religiousReview": 77,
+          "en": 22,
+          "ps": 22
+        },
+        {
+          "course": "g5-mathematics",
+          "revision3SHA256": "0a0a61a863a2c05e1eaf697f4778c68d630c6d3c56df886d1f9b6879a20310a6",
+          "units": 11,
+          "lessons": 23,
+          "tiles": 77,
+          "programs": 0,
+          "resources": 187,
+          "en": 23,
+          "ps": 23
+        },
+        {
+          "course": "g5-pakistan-studies",
+          "revision3SHA256": "fd4ec6329e031c1d421e78a526f27dd848f23b1e63ff862e45181eff97846a67",
+          "units": 9,
+          "lessons": 18,
+          "tiles": 63,
+          "programs": 0,
+          "resources": 153,
+          "en": 18,
+          "ps": 18
+        },
+        {
+          "course": "g5-science",
+          "revision3SHA256": "fe758132c40cb320cd311a35d654062e490ba36aec69905cfb90b7284bde08d9",
+          "units": 10,
+          "lessons": 21,
+          "tiles": 70,
+          "programs": 0,
+          "resources": 170,
+          "en": 21,
+          "ps": 21
+        },
+        {
+          "course": "g5-urdu",
+          "revision3SHA256": "efaaf14c1f9d0b3d08c31a5114899eb8d5725efcf4b2ae296e71e0b02b396701",
+          "units": 7,
+          "lessons": 14,
+          "tiles": 49,
+          "programs": 0,
+          "resources": 63,
+          "ur": 14
+        }
+      ]
+    }
+  ]
+}
