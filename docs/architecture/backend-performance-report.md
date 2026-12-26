@@ -37,7 +37,7 @@ Run 100, 200 then 300 distinct learners, three repetitions each after warmup, te
 
 ### Separate local staged scenario · 26 December
 
-From the backend worktree root, use `GOMAXPROCS=2 EMA_V3_SUSTAINED_USERS=100 EMA_V3_SUSTAINED_ROUNDS=3 nice -n 18 sh backend/internal/v3/verify.sh`. Unset both variables after use if exported. This selects only TestSustainedLocal with an 18-minute timeout. It accepts a single stage (100, 200 or 300), 3–20 rounds, no remote endpoint and no concurrent smoke selection. The 2–10 user smoke limit is unchanged. Recheck headroom and prior stage results before any larger run. Use a dedicated machine for longer or larger runs.
+From the backend worktree root, use `GOMAXPROCS=2 EMA_V3_SUSTAINED_USERS=100 EMA_V3_SUSTAINED_ROUNDS=3 nice -n 18 sh backend/internal/v3/verify.sh`. Unset both variables after use if exported. This selects only TestSustainedLocal with an 18-minute timeout. It accepts a single stage (100, 200 or 300), 3–22 rounds, no remote endpoint and no concurrent smoke selection. The 2–10 user smoke limit is unchanged. Recheck headroom and prior stage results before any larger run. Use a dedicated machine for longer or larger runs.
 
 The disposable MySQL wrapper and in-process loopback TLS server use the learner handler, a 24/8 connection pool and default quotas and handler slots. One shared IP starts a login every 100 ms. The advancing fixture clock starts 40 seconds into a minute so this measures a specific quota boundary. Only login and refresh retry 429, at most five retries with Retry-After plus deterministic per-user jitter. Errors or integrity failures cancel the phase. Reported successful request latencies exclude backoff. Throughput uses full phase wall time. Wait and backoff sums overlap between learners. CPU and Darwin peak RSS (bytes) cover the Go test process including client and server, excluding MySQL. RSS is a process high-water mark, not a phase delta.
 
@@ -57,3 +57,24 @@ First short local run (output/local/sustained100.log) passed in 105.06 seconds. 
 | WAV | 30 | 0.37 | 6.89 | 13.84 | 15.34 |
 
 The next gate is repeated ten-minute 100-learner testing under production-equivalent private conditions including actual client backoff and database monitoring. The 200 and 300 paths remain unexecuted. No production capacity claim follows from this short run.
+
+### 26 December · 100 learners over ten minutes, local only
+
+Run the staged command above with EMA_V3_SUSTAINED_ROUNDS=22. The former 20-round ceiling allowed only 19 pauses. Each learner now completes 21 pauses totaling 630 seconds plus requests. With database access disabled, 23 was rejected and 22 reached the socket opt-in guard. No quota or service changes. Local evidence under output/local/tenmin.0pumEl includes run.log, host.log and samples.log.
+
+One run passed in 674.27 s with 23.799 s enrollment and 650.046 s practice. The 100 accounts completed 5,688 successful requests and recovered from 40 additional expected login throttles (563.66 s combined scheduled backoff). Zero unexpected errors or pool waits. Each learner reached sequence 22. All 2,200 learner-specific event and receipt readbacks and 220 WAV digests (440 MiB) matched.
+
+| Route | Successes | Success/s | p50 ms | p95 ms | p99 ms |
+|---|---:|---:|---:|---:|---:|
+| Login | 100 | 4.20 | 3.78 | 6.16 | 7.27 |
+| Register | 100 | 4.20 | 1.54 | 3.00 | 3.15 |
+| Verify | 100 | 4.20 | 2.03 | 4.01 | 4.55 |
+| Rotate | 34 | 0.05 | 3.71 | 6.29 | 6.45 |
+| Sync | 2,200 | 3.38 | 5.35 | 8.80 | 11.96 |
+| Changes | 2,200 | 3.38 | 2.04 | 4.03 | 6.63 |
+| Manifest | 734 | 1.13 | 1.64 | 3.11 | 5.15 |
+| WAV | 220 | 0.34 | 6.46 | 11.02 | 12.75 |
+
+The Go client and handler shared one process (18.681 CPU seconds combined across phases, 27,242,496 bytes peak RSS). Disposable MySQL separately reached 316,804 KiB sampled RSS and 20.44 CPU seconds by the last process sample including startup. The last SQL sample at 1,994 events showed four maximum connections and zero InnoDB row-lock waits. Monitoring queries used the same disposable socket. CPU speed limit stayed at 100% in 45 samples. Thermal warnings were absent, direct temperature readings unavailable. Server socket and PID file were gone after exit.
+
+This is one paced local observation with about 8.29 successful practice requests/s. Repeat under private production-equivalent conditions before escalation. No larger stage ran.

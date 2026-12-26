@@ -171,8 +171,8 @@ func TestSustainedLocal(t *testing.T) {
 	rounds := 3
 	if v := os.Getenv("EMA_V3_SUSTAINED_ROUNDS"); v != "" {
 		rounds, _ = strconv.Atoi(v)
-		if rounds < 3 || rounds > 20 {
-			t.Fatal("3-20 rounds")
+		if rounds < 3 || rounds > 22 {
+			t.Fatal("3-22 rounds")
 		}
 	}
 	db := isolated(t)
