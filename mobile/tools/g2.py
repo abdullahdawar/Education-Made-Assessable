@@ -20,7 +20,12 @@ def check(ok, context):
         raise ValueError(context)
 
 
-def practice(unit, languages, grade=None):
+def practice(unit, languages, grade=None, *, reviewed_picture=None):
+    # Opt in only after independently mapping a reviewed Grade 2 Science raster.
+    # Existing callers continue withholding resource-dependent rounds.
+    if reviewed_picture is not None:
+        check(grade == 2 and unit["subject"] == "science" and isinstance(reviewed_picture, str)
+              and reviewed_picture.strip(), "unsupported picture mapping")
     rounds, held = [], Counter()
     for activity in unit["activities"]:
         if activity["type"] == "specialized":
@@ -30,7 +35,9 @@ def practice(unit, languages, grade=None):
             if unit["subject"] == "islamiyat":
                 held["religiousReview"] += 1
                 continue
-            if r.get("resourceId"):
+            if reviewed_picture is not None:
+                check(r.get("resourceId") == reviewed_picture, "picture mismatch")
+            elif r.get("resourceId"):
                 held["illustrationRequired"] += 1
                 continue
             options = r["choices"]
@@ -55,6 +62,8 @@ def practice(unit, languages, grade=None):
             check(all(set(languages) <= set(x) for x in labels + fields), unit["slug"])
             rounds.append(dict(id=r["id"], prompt=fields[0], hint=fields[1], explain=fields[2],
                                tiles=labels, take=take, solution=solution))
+            if reviewed_picture is not None:
+                rounds[-1]["resourceId"] = reviewed_picture
     check(len(rounds)+sum(held.values()) == 7, unit["slug"])
     return rounds, held
 

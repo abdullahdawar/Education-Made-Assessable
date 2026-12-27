@@ -13,7 +13,8 @@ export type Book = {
     label: Local;
     pages: { id: string; label: Local; body: Local; hashes: Local }[];
     programs: Exercise[];
-    practice?: Round[];
+    practice?: (Round & { resourceId?: string })[];
+    study?: import("./study.ts").Study;
   }[];
 };
 export function language(values: Local, preferred: Locale): Locale {

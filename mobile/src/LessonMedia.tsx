@@ -28,9 +28,22 @@ export function LessonMedia({
         (a) => a.binding === "unit" && a.unit === unit && a.locale === locale,
       )
       .sort((a, b) => a.number! - b.number!);
-    return pages.length ? (
-      <Notes book={book} media={media} pages={pages} />
-    ) : null;
+    const worksheets = book.units
+      .find((u) => u.id === unit)
+      ?.study?.worksheets.filter((w) => w.locale === locale);
+    return (
+      <>
+        {pages.length > 0 && <Notes book={book} media={media} pages={pages} />}
+        {!!worksheets?.length && (
+          <Worksheets
+            book={book}
+            media={media}
+            unit={unit}
+            items={worksheets}
+          />
+        )}
+      </>
+    );
   }
   if (media.voices) {
     const choices = media.assets.filter(
@@ -199,14 +212,60 @@ function Resource({
   );
 }
 
+function Worksheets({
+  book,
+  media,
+  unit,
+  items,
+}: {
+  book: Book;
+  media: Media;
+  unit: string;
+  items: import("./study.ts").Study["worksheets"];
+}) {
+  const [id, select] = useState(items[0].id);
+  const current = items.find((w) => w.id === id)!;
+  const pages = media.assets
+    .filter(
+      (a) =>
+        a.binding === "worksheet" &&
+        a.unit === unit &&
+        a.locale === current.locale &&
+        a.resourceId === id,
+    )
+    .sort((a, b) => a.number! - b.number!);
+  const label = "Worksheet " + id.slice(-1);
+  return (
+    <div lang="en" dir="ltr">
+      <label>
+        Study worksheet
+        <select value={id} onChange={(e) => select(e.target.value)}>
+          {items.map((w) => (
+            <option key={w.id} value={w.id}>
+              Worksheet {w.id.slice(-1)}
+            </option>
+          ))}
+        </select>
+      </label>
+      {pages.length === current.count ? (
+        <Notes key={id} book={book} media={media} pages={pages} label={label} />
+      ) : (
+        <p role="alert">Worksheet unavailable.</p>
+      )}
+    </div>
+  );
+}
+
 function Notes({
   book,
   media,
   pages,
+  label = "Unit notes",
 }: {
   book: Book;
   media: Media;
   pages: Asset[];
+  label?: string;
 }) {
   const [index, select] = useState(-1),
     [error, fail] = useState(false),
@@ -247,7 +306,7 @@ function Notes({
   return (
     <section lang="en" dir="ltr">
       <button aria-expanded={!!item} onClick={() => go(item ? -1 : 0)}>
-        {item ? "Close" : error ? "Retry" : "Open"} PDF preview · Unit notes ·{" "}
+        {item ? "Close" : error ? "Retry" : "Open"} PDF preview · {label} ·{" "}
         {pages.length} pages
       </button>
       {error && (
@@ -275,7 +334,7 @@ function Notes({
             width={1024}
             height={1448}
             style={{ width: "100%", height: "auto" }}
-            aria-label={"Unit notes page " + (index + 1)}
+            aria-label={label + " page " + (index + 1)}
           />
         </>
       )}

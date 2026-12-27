@@ -1,15 +1,20 @@
 // Offline macOS packer. Only process reviewed inputs in an isolated workspace.
-// swift tools/preview-pages.swift <PDF or --synthetic> <empty output directory>
+// swift tools/preview-pages.swift <PDF or --synthetic or --worksheet> <empty output directory>
 import AppKit
 
 
 let dir = URL(fileURLWithPath: CommandLine.arguments[2])
 let input = CommandLine.arguments[1]
-let url = input == "--synthetic" ? dir.appendingPathComponent("original.pdf") : URL(fileURLWithPath: input)
-if input == "--synthetic" {
+let sample = input == "--synthetic" || input == "--worksheet"
+let url = sample ? dir.appendingPathComponent("original.pdf") : URL(fileURLWithPath: input)
+if sample {
     var box = CGRect(x:0,y:0,width:512,height:724)
     let pdf = CGContext(url as CFURL, mediaBox:&box,nil)!
-    for text in ["1   Garden — seeds 🌱\n\nLook at the seeds.\n\nپودا", "2   Garden — leaves\n\nLook at the leaves.\n\nپتے"] {
+    let study = ["Garden worksheet 1\n\nDraw a flower.\nAdd a stem and leaves.",
+                 "Garden worksheet 2\n\nFind the sun.\nDraw its shape.",
+                 "Garden worksheet 3\n\nDraw two leaves.\nColour them green."]
+    let notes = ["1   Garden — seeds 🌱\n\nLook at the seeds.\n\nپودا", "2   Garden — leaves\n\nLook at the leaves.\n\nپتے"]
+    for text in (input == "--worksheet" ? study : notes) {
         pdf.beginPDFPage(nil)
         NSGraphicsContext.saveGraphicsState()
         NSGraphicsContext.current = NSGraphicsContext(cgContext:pdf, flipped:false)

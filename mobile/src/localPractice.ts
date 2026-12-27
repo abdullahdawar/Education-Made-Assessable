@@ -31,7 +31,8 @@ export async function importPractice(
   ensure(v.state.localOnly && file.size > 0 && file.size <= maxTransport);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
   const magic = String.fromCharCode(...head.slice(0, 4)),
-    voices = magic === "EMA4",
+    study = magic === "EMA5",
+    voices = study || magic === "EMA4",
     preview = voices || magic === "EMA3",
     framed = preview || magic === "EMA2";
   ensure(preview || file.size <= 10 * 1024 * 1024);
@@ -43,7 +44,7 @@ export async function importPractice(
   fields(pack, "manifest signature course");
   ensure(
     typeof pack.manifest === "string" &&
-      pack.manifest.length <= (preview ? 262144 : 90000),
+      pack.manifest.length <= (study ? 393216 : preview ? 262144 : 90000),
   );
   const raw = unpack(pack.manifest),
     digest = await hash(raw);
@@ -54,16 +55,25 @@ export async function importPractice(
   const { course, scope } = json(raw);
   ensure(
     scope ===
-      (voices
-        ? "public-practice-media-v4"
-        : preview
-          ? "public-practice-media-v3"
-          : framed
-            ? "public-practice-media-v2"
-            : "public-practice-v1") && reviewable(course),
+      (study
+        ? "public-practice-media-v5"
+        : voices
+          ? "public-practice-media-v4"
+          : preview
+            ? "public-practice-media-v3"
+            : framed
+              ? "public-practice-media-v2"
+              : "public-practice-v1") && reviewable(course),
   );
   const m = preview
-    ? await verifyPreview(raw, pack.signature, policy.pin, course, voices)
+    ? await verifyPreview(
+        raw,
+        pack.signature,
+        policy.pin,
+        course,
+        voices,
+        study,
+      )
     : await verify(raw, pack.signature, policy.pin, course);
   fields(
     m,
@@ -99,7 +109,7 @@ export async function importPractice(
     const unit = m.units[i];
     fields(unit, "id forms");
     ensure(unit.id === u.id && Array.isArray(unit.forms) && !unit.forms.length);
-    fields(u, "id label pages programs practice");
+    fields(u, "id label pages programs practice" + (study ? " study" : ""));
     ensure(
       Array.isArray(u.programs) &&
         !u.programs.length &&
@@ -110,7 +120,11 @@ export async function importPractice(
       ensure(Object.keys(p.hashes).length === Object.keys(p.body).length);
     }
     for (const r of u.practice ?? []) {
-      fields(r, "id prompt tiles take solution hint explain");
+      fields(
+        r,
+        "id prompt tiles take solution hint explain" +
+          (study ? " resourceId" : ""),
+      );
       ensure(
         Array.isArray(r.tiles) &&
           Array.isArray(r.solution) &&
@@ -129,6 +143,7 @@ export async function importPractice(
         preview,
         transfer?.signal,
         voices,
+        study ? f.sha256 : undefined,
       )
     : undefined;
   let previous: Media | undefined;

@@ -187,6 +187,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
           key={current.digest}
           book={book}
           localPractice
+          studyMedia={current.media}
           resources={(unit, page, locale) =>
             current.media && (
               <LessonMedia

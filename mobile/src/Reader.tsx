@@ -1,3 +1,4 @@
+import { StudyPicture } from "./StudyPicture.tsx";
 import { Activities } from "./Tiles.tsx";
 import { useState } from "react";
 import { type Book, type Exercise, language, translate } from "./reader.ts";
@@ -10,6 +11,7 @@ export function Reader({
   lang,
   resources,
   localPractice = false,
+  studyMedia,
   bookmark,
   mark,
   saved,
@@ -18,6 +20,7 @@ export function Reader({
   book: Book;
   lang: Locale;
   localPractice?: boolean;
+  studyMedia?: import("./practiceMedia.ts").Media;
   resources?: (unit: string, page: string, locale: Locale) => React.ReactNode;
   bookmark?: string;
   mark?: (unit: string, page: string) => void;
@@ -31,6 +34,12 @@ export function Reader({
     ),
   );
   const u = book.units[index];
+  const activityLang = u.practice?.length
+    ? language(u.practice[0].prompt, lang)
+    : lang;
+  const practice = !!u.practice?.length && (
+    <ReaderPractice key={u.id} rounds={u.practice} lang={activityLang} />
+  );
   return (
     <main className="reader" id="reader" tabIndex={-1}>
       <h1>{book.title}</h1>
@@ -100,12 +109,17 @@ export function Reader({
             </section>
           );
         })}
-        {!!u.practice?.length && (
-          <ReaderPractice
-            key={u.id}
-            rounds={u.practice}
-            lang={language(u.practice[0].prompt, lang)}
-          />
+        {u.study ? (
+          <StudyPicture
+            book={book}
+            unit={u}
+            media={studyMedia}
+            lang={activityLang}
+          >
+            {practice}
+          </StudyPicture>
+        ) : (
+          practice
         )}
         {u.programs.map((r) => (
           <Robot key={r.id} exercise={r} lang={lang} />

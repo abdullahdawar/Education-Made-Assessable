@@ -1,3 +1,4 @@
+import { rgb, checkStudy, checkStudyFile } from "./study.ts";
 import {
   completePages,
   gray,
@@ -13,9 +14,11 @@ export type Asset = {
   path: string;
   bytes: number;
   sha256: string;
-  mime: "audio/wav" | "application/pdf" | "audio/mpeg" | typeof gray;
+  mime:
+    "audio/wav" | "application/pdf" | "audio/mpeg" | typeof gray | typeof rgb;
   voiceId?: string;
-  binding?: "unit" | "lesson";
+  resourceId?: string;
+  binding?: "unit" | "lesson" | "activity" | "worksheet";
   original?: string;
   number?: number;
   count?: number;
@@ -26,7 +29,13 @@ export type Asset = {
   source: string;
   clearance: "public-practice";
 };
-export type Media = { voices?: true; key: string; id: string; assets: Asset[] };
+export type Media = {
+  studySource?: string;
+  voices?: true;
+  key: string;
+  id: string;
+  assets: Asset[];
+};
 const store = () =>
   openDB("ema-practice-media", 1, {
     upgrade(db) {
@@ -93,9 +102,20 @@ function association(book: Book, a: Asset) {
   return page.body[a.locale]!;
 }
 
-async function check(book: Book, a: Asset, data: ArrayBuffer, voices = false) {
+async function check(
+  book: Book,
+  a: Asset,
+  data: ArrayBuffer,
+  voices = false,
+  studySource?: string,
+) {
   const b = new Uint8Array(data);
   ensure(b.length === a.bytes && (await hash(b)) === a.sha256);
+  if (studySource && (a.binding === "activity" || a.binding === "worksheet")) {
+    checkStudyFile(book, a, studySource);
+    await pixels(new Blob([data]), a.mime === rgb);
+    return;
+  }
   if (a.mime === gray || a.mime === "audio/mpeg") {
     await previewBinding(book, a, voices);
     if (a.mime === gray) await pixels(new Blob([data]));
@@ -164,14 +184,23 @@ export async function stage(
   preview = false,
   signal?: AbortSignal,
   voices = false,
+  studySource?: string,
 ) {
   ensure(
     assets.length > 0 &&
-      assets.length <= (preview ? 192 : 12) &&
+      assets.length <= (studySource ? 384 : preview ? 192 : 12) &&
       assets.reduce((n, a) => n + a.bytes, 0) === payload.size,
   );
   if (preview) {
-    for (const a of assets) await previewBinding(book, a, voices);
+    if (studySource) checkStudy(book, assets, studySource);
+    for (const a of assets) {
+      if (
+        studySource &&
+        (a.binding === "activity" || a.binding === "worksheet")
+      )
+        continue;
+      await previewBinding(book, a, voices);
+    }
     completePages(assets);
     if (voices) {
       const audio = assets.filter((a) => a.mime === "audio/mpeg");
@@ -186,6 +215,7 @@ export async function stage(
     }
   } else for (const a of assets) association(book, a);
   const m: Media = {
+    ...(studySource ? { studySource } : {}),
     ...(voices ? { voices: true as const } : {}),
     assets,
     key: enc(random(32)),
@@ -198,7 +228,7 @@ export async function stage(
     for (const a of assets) {
       signal?.throwIfAborted();
       const data = await payload.slice(offset, offset + a.bytes).arrayBuffer();
-      await check(book, a, data, m.voices);
+      await check(book, a, data, m.voices, m.studySource);
       const iv = random(12),
         id = address(m, a);
       const cipher = await crypto.subtle.encrypt(
@@ -230,7 +260,7 @@ export async function readAsset(book: Book, m: Media, a: Asset) {
       await aes(m),
       row.cipher,
     );
-    await check(book, a, data, m.voices);
+    await check(book, a, data, m.voices, m.studySource);
     return new Blob([data], { type: a.mime });
   } finally {
     db.close();

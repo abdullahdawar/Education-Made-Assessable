@@ -59,8 +59,18 @@ export function verifyPreview(
   pin: string,
   course: string,
   voices = false,
+  study = false,
 ) {
-  return verifyManifest(bytes, sig, pin, course, undefined, true, voices);
+  return verifyManifest(
+    bytes,
+    sig,
+    pin,
+    course,
+    undefined,
+    true,
+    voices,
+    study,
+  );
 }
 async function verifyManifest(
   bytes: Uint8Array<ArrayBuffer>,
@@ -70,6 +80,7 @@ async function verifyManifest(
   base: string | undefined,
   preview: boolean,
   voices = false,
+  study = false,
 ): Promise<Manifest> {
   const key = await crypto.subtle.importKey("raw", dec(pin), "Ed25519", false, [
     "verify",
@@ -96,14 +107,19 @@ async function verifyManifest(
   if (preview)
     ensure(
       json(bytes).scope ===
-        (voices ? "public-practice-media-v4" : "public-practice-media-v3") &&
-        m.files.length <= 193,
+        (study
+          ? "public-practice-media-v5"
+          : voices
+            ? "public-practice-media-v4"
+            : "public-practice-media-v3") &&
+        m.files.length <= (study ? 385 : 193),
     );
   let size = 0;
   for (const f of m.files) {
     ensure(
-      ((preview &&
-        /^(?:[a-z0-9_-]+\/)+[a-z0-9_-]+\.(mp3|grayz)$/.test(f.path)) ||
+      ((study && /^pictures\/[a-z0-9_-]+\/[a-z0-9_-]+\.rgbz$/.test(f.path)) ||
+        (preview &&
+          /^(?:[a-z0-9_-]+\/)+[a-z0-9_-]+\.(mp3|grayz)$/.test(f.path)) ||
         /^[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\.(json|png|jpg|txt|wav|pdf|svg)$/.test(
           f.path,
         )) &&
@@ -121,6 +137,7 @@ async function verifyManifest(
         "image/jpeg",
         "text/plain",
         "audio/wav",
+        ...(study ? ["application/vnd.ema.rgb-gzip"] : []),
         ...(preview ? ["audio/mpeg", "application/vnd.ema.gray-gzip"] : []),
       ].includes(f.mime),
     );
@@ -132,6 +149,7 @@ async function verifyManifest(
       jpg: "image/jpeg",
       txt: "text/plain",
       wav: "audio/wav",
+      ...(study ? { rgbz: "application/vnd.ema.rgb-gzip" } : {}),
       ...(preview
         ? { mp3: "audio/mpeg", grayz: "application/vnd.ema.gray-gzip" }
         : {}),

@@ -4,12 +4,12 @@ import type { Book } from "./reader.ts";
 import type { Asset } from "./practiceMedia.ts";
 
 export const gray = "application/vnd.ema.gray-gzip";
-export async function pixels(data: Blob) {
+export async function pixels(data: Blob, color = false) {
   const stream = data
     .stream()
     .pipeThrough(new DecompressionStream("gzip"))
     .getReader();
-  const out = new Uint8Array(1024 * 1448);
+  const out = new Uint8Array(color ? 768 * 432 * 3 : 1024 * 1448);
   let pos = 0;
   try {
     for (;;) {
@@ -105,9 +105,9 @@ export async function previewBinding(book: Book, a: Asset, voices = false) {
   }
 }
 export function completePages(assets: Asset[]) {
-  for (const a of assets.filter((a) => a.mime === gray)) {
+  for (const a of assets.filter((a) => a.binding === "unit")) {
     const group = assets.filter(
-      (b) => b.unit === a.unit && b.locale === a.locale && b.mime === gray,
+      (b) => b.unit === a.unit && b.locale === a.locale && b.binding === "unit",
     );
     ensure(
       group.length === a.count &&
