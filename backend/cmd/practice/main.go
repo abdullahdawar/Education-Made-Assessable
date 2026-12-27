@@ -233,15 +233,17 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 
 type item struct {
 	entry
-	data []byte
+	data snapshot
 }
 type service struct {
+	disk    *os.File
 	origins map[string]bool
 	items   []item
 	now     func() time.Time
 }
 
-func load(dir, pin string) (*service, error) {
+func load(dir, pin string) (*service, error) { return loadCatalog(dir, pin, courseID.MatchString) }
+func loadCatalog(dir, pin string, allowed func(string) bool) (*service, error) {
 	key := decode(pin)
 	if len(key) != ed25519.PublicKeySize {
 		return nil, invalid
@@ -265,14 +267,21 @@ func load(dir, pin string) (*service, error) {
 		if e != nil || !os.SameFile(info, actual) {
 			return nil
 		}
-		b, e := io.ReadAll(io.LimitReader(f, int64(limit)+1))
-		if e != nil || len(b) > limit {
+		if actual.Size() != info.Size() {
+			return nil
+		}
+		b := make([]byte, actual.Size())
+		if _, e = io.ReadFull(f, b); e != nil {
+			return nil
+		}
+		var extra [1]byte
+		if _, e = f.Read(extra[:]); e != io.EOF {
 			return nil
 		}
 		return b
 	}
 	var p policy
-	if !strict(read("policy.json", 64<<10), &p) || len(p.Packages) == 0 || len(p.Packages) > 36 {
+	if !strict(read("policy.json", 64<<10), &p) || len(p.Packages) == 0 || len(p.Packages) > 39 {
 		return nil, invalid
 	}
 	s := &service{origins: map[string]bool{}, now: time.Now}
@@ -282,23 +291,47 @@ func load(dir, pin string) (*service, error) {
 		}
 		s.origins[o] = true
 	}
-	total := 0
+	disk, e := os.CreateTemp("", "ema-practice-*")
+	if e != nil {
+		return nil, invalid
+	}
+	// Unlink before writing. No served pathname survives, including after a crash.
+	if os.Remove(disk.Name()) != nil {
+		disk.Close()
+		return nil, invalid
+	}
+	s.disk = disk
+	committed := false
+	defer func() {
+		if !committed {
+			disk.Close()
+		}
+	}()
+	var total int64
 	seen := map[string]bool{}
 	for _, a := range p.Packages {
-		if !courseID.MatchString(a.Course) || seen[a.Course] || a.Revision < 1 || strings.TrimSpace(a.Review) == "" || !hexDigest.MatchString(a.SHA) || !hexDigest.MatchString(a.Manifest) || a.Bytes < 8 || a.Bytes > 66<<20 || a.Expires <= time.Now().Unix()+horizon {
+		if !allowed(a.Course) || seen[a.Course] || a.Revision < 1 || strings.TrimSpace(a.Review) == "" || !hexDigest.MatchString(a.SHA) || !hexDigest.MatchString(a.Manifest) || a.Bytes < 8 || a.Bytes > 66<<20 || a.Expires <= time.Now().Unix()+horizon {
 			return nil, invalid
 		}
 		seen[a.Course] = true
-		total += a.Bytes
-		if total > 256<<20 {
+		total += int64(a.Bytes)
+		if total > 3<<30 {
 			return nil, invalid
 		}
 		data := read(a.SHA+".ema", a.Bytes)
 		if !verify(data, a.entry, key) {
 			return nil, invalid
 		}
-		s.items = append(s.items, item{a.entry, data})
+		snap, err := freeze(disk, data)
+		if err != nil {
+			return nil, invalid
+		}
+		s.items = append(s.items, item{a.entry, snap})
 	}
+	if disk.Sync() != nil {
+		return nil, invalid
+	}
+	committed = true
 	return s, nil
 }
 
@@ -366,7 +399,11 @@ func (s *service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		h.Set("ETag", tag)
 		h.Set("Content-Type", "application/octet-stream")
 		h.Set("Content-Disposition", `attachment; filename="`+i.Course+`.ema"`)
-		http.ServeContent(privateWriter{w}, r, "", time.Time{}, bytes.NewReader(i.data))
+		reader := &checkedReader{snapshot: i.data}
+		http.ServeContent(privateWriter{w}, r, "", time.Time{}, io.NewSectionReader(reader, 0, int64(i.Bytes)))
+		if reader.failed {
+			panic(http.ErrAbortHandler)
+		}
 		return
 	}
 	if r.URL.Path != prefix+"catalog" {

@@ -57,9 +57,11 @@ const scope = "public-practice-media-v3"
 
 func TestAdmission(t *testing.T) {
 	dir, pin, p, b := fixture(t, scope)
-	if _, e := load(dir, pin); e != nil {
+	s, e := load(dir, pin)
+	if e != nil {
 		t.Fatal(e)
 	}
+	defer s.disk.Close()
 	for _, tc := range []string{"no approvals", "wrong pin", "length", "expired", "review", "manifest", "changed", "resigned digest", "foreign", "symlink", "trailer", "wildcard"} {
 		t.Run(tc, func(t *testing.T) {
 			d := t.TempDir()
@@ -119,6 +121,7 @@ func TestDelivery(t *testing.T) {
 	if e != nil {
 		t.Fatal(e)
 	}
+	defer s.disk.Close()
 	now := time.Now()
 	s.now = func() time.Time { return now }
 	srv := httptest.NewTLSServer(s)
