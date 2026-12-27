@@ -2,8 +2,27 @@
 // Content review, key custody and digest approval stay outside this encoder.
 import { createHash } from "node:crypto";
 export function frame(pack, files) {
+  return encode(pack, files, false);
+}
+// Only frames an already signed private envelope. Never rewrite public metadata.
+export function frameFounder(pack, files) {
+  return encode(pack, files, true);
+}
+function encode(pack, files, founder) {
   const manifest = JSON.parse(Buffer.from(pack.manifest, "base64url"));
-  const study = manifest.scope === "public-practice-media-v5";
+  if (
+    founder &&
+    !(
+      manifest.keyId === "founder-ios-v1" &&
+      manifest.course === "g2-science" &&
+      /^founder-ios-g2-science-v5\/[0-9a-f]{64}\/[1-9][0-9]{9}$/.test(
+        manifest.scope,
+      ) &&
+      manifest.files.slice(1).every((a) => a.clearance === "founder-device")
+    )
+  )
+    throw Error("Private frame");
+  const study = founder || manifest.scope === "public-practice-media-v5";
   const voices = study || manifest.scope === "public-practice-media-v4";
   const preview = voices || manifest.scope === "public-practice-media-v3";
   if (

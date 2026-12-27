@@ -1,3 +1,4 @@
+import { studyScope, founder } from "./founder.ts";
 import { checkRound, checkForm } from "./rounds.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
@@ -94,7 +95,7 @@ async function verifyManifest(
     m.course === course &&
       m.schema === 1 &&
       m.minimumReader === 1 &&
-      m.keyId === "pilot" &&
+      m.keyId === (founder ? "founder-ios-v1" : "pilot") &&
       text(m.locale) &&
       natural(m.revision) &&
       (!("baseDigest" in m) || (base && m.baseDigest === base)),
@@ -108,7 +109,7 @@ async function verifyManifest(
     ensure(
       json(bytes).scope ===
         (study
-          ? "public-practice-media-v5"
+          ? studyScope
           : voices
             ? "public-practice-media-v4"
             : "public-practice-media-v3") &&

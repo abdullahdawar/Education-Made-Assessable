@@ -1,4 +1,5 @@
 /// <reference types="vite/client" />
+import { founder, until } from "./founder.ts";
 import { Activities, Tiles } from "./Tiles.tsx";
 import { translate } from "./reader.ts";
 import { Quantity } from "./Quantity.tsx";
@@ -389,7 +390,29 @@ export function Practice({
 const root = createRoot(document.getElementById("root")!);
 window.speechSynthesis?.getVoices();
 // The development fixture has local forms and must never ship in a build.
-if (import.meta.env.DEV && new URLSearchParams(location.search).has("demo"))
+if (founder || import.meta.env.MODE === "founder-bootstrap") {
+  const bootstrap = import.meta.env.MODE === "founder-bootstrap";
+  import("./founderDevice.ts")
+    .then((m) => m.authorizeDevice(bootstrap))
+    .then((id) => {
+      if (bootstrap) {
+        root.render(<p>Founder device commitment only · {id}</p>);
+        return;
+      }
+      function expire() {
+        if (Date.now() >= until * 1000)
+          root.render(<p>Private test expired.</p>);
+      }
+      window.addEventListener("pageshow", expire);
+      document.addEventListener("visibilitychange", expire);
+      window.setTimeout(expire, Math.max(0, until * 1000 - Date.now() + 1));
+      root.render(<Portal />);
+    })
+    .catch(() => root.render(<p>Private test unavailable on this device.</p>));
+} else if (
+  import.meta.env.DEV &&
+  new URLSearchParams(location.search).has("demo")
+)
   open()
     .then((store) => install(store, pack))
     .then((app) => root.render(<Practice app={app} />))
@@ -403,6 +426,8 @@ if (import.meta.env.DEV && new URLSearchParams(location.search).has("demo"))
     );
 else root.render(<Portal />);
 if (
+  !founder &&
+  import.meta.env.MODE !== "founder-bootstrap" &&
   !Capacitor.isNativePlatform() &&
   "serviceWorker" in navigator &&
   import.meta.env.PROD

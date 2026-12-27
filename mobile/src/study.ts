@@ -1,3 +1,4 @@
+import { clearance } from "./founder.ts";
 import type { Book } from "./reader.ts";
 import type { Asset } from "./practiceMedia.ts";
 import { gray } from "./preview.ts";
@@ -85,7 +86,7 @@ export function checkStudyFile(book: Book, a: Asset, source: string) {
   const u = book.units.find((u) => u.id === a.unit);
   ensure(
     u?.study &&
-      a.clearance === "public-practice" &&
+      a.clearance === clearance &&
       a.source === source &&
       digest(source) &&
       a.rightsExpiry > Date.now() / 1000 &&

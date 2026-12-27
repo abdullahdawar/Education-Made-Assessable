@@ -1,3 +1,4 @@
+import { studyScope } from "./founder.ts";
 import { checkAnimalOrder, checkReaderRound, type Round } from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
@@ -84,7 +85,7 @@ export async function checkBook(book: Book, scope?: string) {
         ensure(!round.grid);
         local(round.prompt);
         const ordered =
-          scope === "public-practice-media-v5" &&
+          scope === studyScope &&
           book.course === "g2-science" &&
           u.id === "animal-features" &&
           round.id === "round-5";

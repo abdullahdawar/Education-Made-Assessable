@@ -1,3 +1,4 @@
+import { clearance } from "./founder.ts";
 import { voiceName } from "./recordedVoice.ts";
 import { ensure, hash } from "./vault.ts";
 import type { Book } from "./reader.ts";
@@ -62,7 +63,7 @@ export async function previewBinding(book: Book, a: Asset, voices = false) {
       /^[a-z0-9_-]+$/.test(a.unit) &&
       typeof a.locale === "string" &&
       ["en", "ur", "ps"].includes(a.locale) &&
-      a.clearance === "public-practice" &&
+      a.clearance === clearance &&
       a.rightsExpiry > Date.now() / 1000 &&
       a.bytes <= 2097152,
   );

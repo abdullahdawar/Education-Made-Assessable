@@ -1,3 +1,4 @@
+import { founder } from "./founder.ts";
 import { LocalLibrary, available } from "./LocalLibrary.tsx";
 import { Busy, limit } from "./retry.ts";
 import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
@@ -74,12 +75,18 @@ export function Portal() {
   if (profile)
     return profile.state.localOnly ? (
       <LocalLibrary v={profile} />
+    ) : founder ? (
+      <p>Only local practice profiles are supported.</p>
     ) : (
       <Library v={profile} />
     );
   return (
     <main>
-      <header>EMA / Offline learning</header>
+      <header>
+        {founder
+          ? "Founder test · Grade 2 Science · Files only"
+          : "EMA / Offline learning"}
+      </header>
       <section>
         <h1>{creating ? "Create a practice profile" : "Open a profile"}</h1>
         <button
@@ -91,15 +98,19 @@ export function Portal() {
           }}
         >
           {creating
-            ? "Back to saved or school profiles"
+            ? founder
+              ? "Back to saved profiles"
+              : "Back to saved or school profiles"
             : "New practice profile · no invitation"}
         </button>
         {creating && (
           <p>
             Choose a name and passphrase.{" "}
-            {available
-              ? "You’ll need an approved practice file."
-              : "There are no approved practice files in this build yet."}
+            {founder
+              ? "Use the private Grade 2 Science test file only. "
+              : available
+                ? "You’ll need an approved practice file."
+                : "There are no approved practice files in this build yet."}
             Work stays on this device without school credit.
           </p>
         )}
@@ -110,7 +121,7 @@ export function Portal() {
             say("");
             wait(true);
             const data = new FormData(e.currentTarget);
-            const code = String(data.get("invite")).trim();
+            const code = founder ? "" : String(data.get("invite") ?? "").trim();
             try {
               set(
                 await vault(
@@ -131,7 +142,9 @@ export function Portal() {
                 creating
                   ? "Could not create this profile. Choose a different name and check device storage."
                   : (interruption(e) ??
-                      "Unable to open profile. Check your local name and passphrase. New school profiles need a fresh invitation and internet access."),
+                      (founder
+                        ? "Unable to open this local profile."
+                        : "Unable to open profile. Check your local name and passphrase. New school profiles need a fresh invitation and internet access.")),
               );
             } finally {
               wait(false);
@@ -152,7 +165,7 @@ export function Portal() {
               autoComplete="current-password"
             />
           </label>
-          {!creating && (
+          {!creating && !founder && (
             <label>
               Invitation for a new school profile only
               <input type="password" name="invite" autoComplete="off" />
@@ -166,6 +179,7 @@ export function Portal() {
         <p role="status">{notice}</p>
         <small>
           {!creating &&
+            !founder &&
             "Leave invitation blank to open a saved profile offline. "}
           Keep your passphrase safe. We cannot reset it.
         </small>

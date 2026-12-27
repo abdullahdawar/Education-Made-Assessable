@@ -1,3 +1,4 @@
+import { founder, privatePolicy } from "./founder.ts";
 import { Capacitor } from "@capacitor/core";
 import { reviewable } from "./courseRegistry.ts";
 import { Downloads } from "./Downloads.tsx";
@@ -7,7 +8,7 @@ import { Reader } from "./Reader.tsx";
 import { approved, importPractice, removePractice } from "./localPractice.ts";
 import { type Locale, type Vault } from "./vault.ts";
 
-const policy = {
+const policy = privatePolicy ?? {
   pin: import.meta.env.VITE_EMA_PRACTICE_PIN ?? "",
   manifests: (import.meta.env.VITE_EMA_PRACTICE_MANIFESTS ?? "")
     .split(",")
@@ -72,7 +73,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
             Use your passphrase to reopen this profile. No school sync or
             official credit.
           </p>
-          {available && (
+          {available && !founder && (
             <Downloads
               v={v}
               policy={policy}

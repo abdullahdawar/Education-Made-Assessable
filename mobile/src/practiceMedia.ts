@@ -27,7 +27,7 @@ export type Asset = {
   page: string;
   locale: Locale;
   source: string;
-  clearance: "public-practice";
+  clearance: "public-practice" | "founder-device";
 };
 export type Media = {
   studySource?: string;

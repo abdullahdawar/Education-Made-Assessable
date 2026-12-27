@@ -1,3 +1,11 @@
+import {
+  studyScope,
+  founder,
+  courseHash,
+  checkCoverage,
+  privatePolicy,
+  until,
+} from "./founder.ts";
 import { maxTransport, reviewable } from "./courseRegistry.ts";
 import { stage, discard, type Asset, type Media } from "./practiceMedia.ts";
 import { json, verify, verifyPreview } from "./packages.ts";
@@ -35,6 +43,15 @@ export async function importPractice(
     voices = study || magic === "EMA4",
     preview = voices || magic === "EMA3",
     framed = preview || magic === "EMA2";
+  if (founder) {
+    ensure(
+      policy === privatePolicy &&
+        study &&
+        !transfer &&
+        until > Date.now() / 1000,
+    );
+    await (await import("./founderDevice.ts")).authorizeDevice(false);
+  }
   ensure(preview || file.size <= 10 * 1024 * 1024);
   const end = framed ? 8 + new DataView(head.buffer).getUint32(4) : file.size;
   ensure(end <= maxImport && end <= file.size);
@@ -56,7 +73,7 @@ export async function importPractice(
   ensure(
     scope ===
       (study
-        ? "public-practice-media-v5"
+        ? studyScope
         : voices
           ? "public-practice-media-v4"
           : preview
@@ -134,6 +151,10 @@ export async function importPractice(
   }
   await checkBook(book, scope);
   const assets = m.files.slice(1) as Asset[];
+  if (founder) {
+    ensure(f.sha256 === courseHash);
+    checkCoverage(book, assets);
+  }
   const media = framed
     ? await stage(
         book,
@@ -155,7 +176,8 @@ export async function importPractice(
       const old = d.books[course],
         removed = d.removed?.[course];
       ensure(
-        d.localOnly &&
+        until > Date.now() / 1000 &&
+          d.localOnly &&
           m.revision > (old?.data.revision ?? 0) &&
           (!removed ||
             m.revision > removed.revision ||
@@ -167,7 +189,7 @@ export async function importPractice(
         practicePin: policy.pin,
         data: book,
         digest,
-        expires: Math.min(...m.files.map((item) => item.rightsExpiry)),
+        expires: Math.min(until, ...m.files.map((item) => item.rightsExpiry)),
         files: {},
         ...(media ? { media } : {}),
       };
