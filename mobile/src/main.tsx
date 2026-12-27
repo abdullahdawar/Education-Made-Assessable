@@ -411,6 +411,19 @@ if (founder || import.meta.env.MODE === "founder-bootstrap") {
       window.addEventListener("pageshow", expire);
       document.addEventListener("visibilitychange", expire);
       window.setTimeout(expire, Math.max(0, until * 1000 - Date.now() + 1));
+      if (
+        import.meta.env.MODE === "founder-batch" &&
+        import.meta.env.VITE_FOUNDER_RESET_BUNDLE
+      ) {
+        return import("./FounderReset.tsx").then(({ FounderReset }) => {
+          if (Date.now() < until * 1000)
+            root.render(
+              <FounderReset>
+                <Portal />
+              </FounderReset>,
+            );
+        });
+      }
       root.render(<Portal />);
     })
     .catch(() =>

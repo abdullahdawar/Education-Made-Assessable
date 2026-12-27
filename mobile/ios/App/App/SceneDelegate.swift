@@ -35,9 +35,22 @@ import WebKit
 
 // Development-only, read-only inbox. Never expose Documents (contains SQLite).
 private final class CourseInbox: NSObject, WKScriptMessageHandlerWithReply {
+    #if EMA_FOUNDER_RESET
+    private static let launch = UUID().uuidString
+    #endif
+
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
                                replyHandler: @escaping (Any?, String?) -> Void) {
         let origin = message.frameInfo.securityOrigin
+        #if EMA_FOUNDER_RESET
+        // No storage access. Prove the debug target and a real process restart.
+        if message.frameInfo.isMainFrame, origin.protocol == "capacitor",
+           origin.host == "localhost", message.body as? String == "founder-reset-target",
+           let bundle = Bundle.main.bundleIdentifier {
+            replyHandler(["bundle": bundle, "launch": Self.launch], nil)
+            return
+        }
+        #endif
         guard message.frameInfo.isMainFrame, origin.protocol == "capacitor", origin.host == "localhost",
               let args = message.body as? [String: Any], let course = args["course"] as? String,
               course.range(of: #"^(g[1-6]-(english|mathematics|science|urdu|pakistan-studies)|g[4-6]-computer-science)\z"#,
