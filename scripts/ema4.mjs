@@ -7,6 +7,10 @@ import {gzipSync} from 'node:zlib'
 import assert from 'node:assert/strict'
 const [mobile,mode,dir]=process.argv.slice(2)
 const base=pathToFileURL(resolve(mobile)+'/').href
+const registryBytes=readFileSync(resolve(mobile,'src/courseRegistry.json'))
+assert.equal(createHash('sha256').update(registryBytes).digest('hex'),'05d2d16bc95c1965b82738b88452420d044de06141dc2e95efa5e24db2229164')
+const registry=JSON.parse(registryBytes)
+const reviewable=id=>typeof id==='string'&&Object.hasOwn(registry,id)&&registry[id]==='review-required'
 const {frame}=await import(base+'tools/frame-media.mjs')
 const {checkBook}=await import(base+'src/reader.ts')
 const B=await import(base+'src/preview.ts')
@@ -21,7 +25,7 @@ function verifyPin(key,data,sig){
   assert(verify(null,data,pub,sig))
 }
 async function prepare(book,items,expiry){
-  assert.match(book.course,/^g[1-6]-(english|science|mathematics|computer-science|pakistan-studies|urdu)$/)
+  assert(reviewable(book.course),'Unknown or withheld course')
   assert(Number.isSafeInteger(book.revision)&&book.revision>0)
   assert(Number.isSafeInteger(expiry)&&expiry>Date.now()/1000+180*86400)
   assert.deepEqual(Object.keys(book).sort(),['course','mode','revision','title','units'])
@@ -32,7 +36,8 @@ async function prepare(book,items,expiry){
   const media=[],evidence=[],voices=new Map()
   let size=course.length
   for(const u of book.units){
-    assert.deepEqual(Object.keys(u).sort(),['id','label','pages','programs'])
+    assert.deepEqual(Object.keys(u).sort(),u.practice?['id','label','pages','practice','programs']:['id','label','pages','programs'])
+    for(const r of u.practice??[]) assert.deepEqual(Object.keys(r).sort(),['explain','hint','id','prompt','solution','take','tiles'])
     assert.deepEqual(u.programs,[])
     for(const p of u.pages){
       assert.deepEqual(Object.keys(p).sort(),['body','hashes','id','label'])
@@ -95,7 +100,10 @@ if(mode==='synthetic'){
   const sound=Buffer.alloc(3*192)
   for(let i=0;i<sound.length;i+=192) sound.set([255,243,132,192],i)
   const items=[{unit:'garden',page:'seed',locale:'en',voiceId:'bella',provenance:'synthetic frames only',original:sound,data:sound}]
-  const p=await prepare(book,items,Math.floor(Date.now()/1000)+365*86400)
+  const expiry=Math.floor(Date.now()/1000)+365*86400
+  for(const course of ['g2-islamiyat','g2-computer-science','g2-sciences','G2-science','g2-science\n','__proto__'])
+    await assert.rejects(prepare({...book,course},items,expiry),/Unknown or withheld/)
+  const p=await prepare(book,items,expiry)
   const signerPin=pin(signer.publicKey)
   const ledger=json({reviewers:['fixture A','fixture B'],rights:'synthetic only',authority:'fixture signer',signerPin,expiry:p.expiry,scope:'public-practice-media-v4',decision:'approved',manifest:sha(p.raw),evidence:p.evidence})
   const approval=sign(null,ledger,reviewer.privateKey),sig=sign(null,p.raw,signer.privateKey)
