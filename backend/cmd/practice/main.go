@@ -1,4 +1,4 @@
-// Command practice serves a bounded snapshot of independently reviewed EMA3 through EMA5 files.
+// Command practice serves a bounded snapshot of independently reviewed EMA3 through EMA6 files.
 package main
 
 import (
@@ -120,15 +120,22 @@ func decodeFields(b []byte, v any, study bool) bool {
 	return d.Decode(v) == nil
 }
 
-func verify(data []byte, a entry, key ed25519.PublicKey) bool {
+func verify(data []byte, a entry, key ed25519.PublicKey, public6 bool) bool {
 	if len(data) < 8 || len(data) != a.Bytes || sum(data) != a.SHA {
 		return false
 	}
 	version := string(data[:4])
-	study := version == "EMA5"
+	if (version == "EMA6") != public6 {
+		return false
+	}
+	study := version == "EMA5" || public6
+	keyID, maxUnits := "pilot", 10
+	if public6 {
+		keyID, maxUnits = "public-practice-v6", 13
+	}
 	maxManifest, maxFiles := 262144, 193
 	if study {
-		if a.Course != "g2-science" {
+		if !public6 && a.Course != "g2-science" {
 			return false
 		}
 		maxManifest, maxFiles = 393216, 385
@@ -149,7 +156,7 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		return false
 	}
 	var m manifest
-	if !decodeFields(raw, &m, study) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v"+version[3:] || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > maxFiles || study && len(m.Units) > 10 {
+	if !decodeFields(raw, &m, study) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != keyID || m.Scope != "public-practice-media-v"+version[3:] || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > maxFiles || study && len(m.Units) > maxUnits {
 		return false
 	}
 	body := decode(pack.Course)
@@ -173,7 +180,7 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 			return false
 		}
 		if study {
-			if !expected.declare(book.Units[i], courseDigest) {
+			if !expected.declare(book.Units[i], courseDigest, a.Course) {
 				return false
 			}
 		} else {
@@ -295,6 +302,24 @@ type service struct {
 
 func load(dir, pin string) (*service, error) { return loadCatalog(dir, pin, reviewable) }
 func loadCatalog(dir, pin string, allowed func(string) bool) (*service, error) {
+	return loadSnapshot(dir, pin, allowed, "")
+}
+
+// Public delivery requires an independently pinned exact release policy.
+// Its digest is supplied by the supervisor, never read from the object store.
+func configured(dir, legacyPin, publicPin, policyHash string) (*service, error) {
+	if publicPin == "" && policyHash == "" {
+		return load(dir, legacyPin)
+	}
+	if legacyPin != "" || !hexDigest.MatchString(policyHash) {
+		return nil, invalid
+	}
+	return loadSnapshot(dir, publicPin, func(id string) bool {
+		return reviewable(id) && id != "g1-mathematics"
+	}, policyHash)
+}
+func loadSnapshot(dir, pin string, allowed func(string) bool, policyHash string) (*service, error) {
+	public6 := policyHash != ""
 	key := decode(pin)
 	if len(key) != ed25519.PublicKeySize {
 		return nil, invalid
@@ -332,7 +357,11 @@ func loadCatalog(dir, pin string, allowed func(string) bool) (*service, error) {
 		return b
 	}
 	var p policy
-	if !strict(read("policy.json", 64<<10), &p) || len(p.Packages) == 0 || len(p.Packages) > 39 {
+	policyBytes := read("policy.json", 64<<10)
+	if public6 && sum(policyBytes) != policyHash {
+		return nil, invalid
+	}
+	if !strict(policyBytes, &p) || public6 && len(p.Origins) == 0 || len(p.Packages) == 0 || len(p.Packages) > 39 {
 		return nil, invalid
 	}
 	s := &service{origins: map[string]bool{}, now: time.Now}
@@ -370,7 +399,7 @@ func loadCatalog(dir, pin string, allowed func(string) bool) (*service, error) {
 			return nil, invalid
 		}
 		data := read(a.SHA+".ema", a.Bytes)
-		if !verify(data, a.entry, key) {
+		if !verify(data, a.entry, key, public6) {
 			return nil, invalid
 		}
 		snap, err := freeze(disk, data)
@@ -494,7 +523,7 @@ func bounded(next *service) http.Handler {
 }
 
 func main() {
-	s, e := load(os.Getenv("EMA_PRACTICE_DIR"), os.Getenv("EMA_PRACTICE_PIN"))
+	s, e := configured(os.Getenv("EMA_PRACTICE_DIR"), os.Getenv("EMA_PRACTICE_PIN"), os.Getenv("EMA_PUBLIC6_PIN"), os.Getenv("EMA_PUBLIC6_POLICY_SHA256"))
 	if e != nil {
 		log.Fatal("practice release rejected")
 	}

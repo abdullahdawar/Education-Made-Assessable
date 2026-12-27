@@ -1,4 +1,4 @@
-# Private EMA3 through EMA5 transport · C to B
+# Private EMA3 through EMA6 transport · C to B
 
 B source 1bb52dec769cf0c5913b7c5187711ee56430fa56, mobile/src/localPractice.ts, packages.ts, preview.ts and tools/frame-media.mjs. A review cf7178df6ebf2dc5a7b20eccb8ce4aeec9bf8972 supplies inventory only. **No course, recording, key or release approval ships here.** The service has no learner database, invitations, account, credit, upload or staff routes. See the EMA5 checkpoint below for the current B registry and download limits.
 
@@ -56,3 +56,29 @@ From backend run `GOMAXPROCS=2 EMA_LARGE_SNAPSHOT=1 go test -count=1 -v -run '^T
 The pinned B study contract pairs EMA5 with public-practice-media-v5 and g2-science. Require 1–10 unique units, empty forms and programs, and 1–7 illustrated local rounds per unit. Only EMA5 increases the encoded manifest ceiling to 393216 characters and media count to 384. All byte ceilings, independent approval, signing, expiry, EMA4 voice restrictions and range behavior remain. The server validates the declared activity and worksheet set against exact course.json bytes, lesson associations, original and derivative hashes, locale, page numbering and path. It checks bounded single-stream gzip expansion to 995328 RGB or 1482752 gray bytes. No SVG or PDF delivery. Structural checks cannot certify the visible content or rights. No grants, credit or school routes are involved.
 
 Run `sh cmd/practice/check-ema3.sh ema5` from backend with the pinned B Git object available locally. The compiled loopback test uses B's synthetic study fixture and framing with 10 pictures, 350 worksheet pages and 24 note pages. All 889,903 bytes matched after resume. The 385-media case and 22 other negative fixtures failed admission. EMA4, EMA3, Go race tests, vet and the 39-slot 736,239,933-byte synthetic snapshot regression passed. Evidence in output/local/ema5.log. No real package, signer, recording, phone acceptance or release clearance is implied.
+
+## EMA6 · separate public-practice contract for Stream B
+
+Reviewed B 51f4d38d2b64c662b9ad6ca562a62adcc86351e5 and its Android preflight. **No public courses are approved or hosted.** The staged ordinary shell has no configured offers. The current B reader cannot import EMA6. Keep the existing EMA5 Grade 2 Science reader and route stable.
+
+### Isolated admission
+
+Use a separate supervised process and store for the new release, still on loopback TLS 127.0.0.1:8494. Do not run both profiles on the same socket. Keep the existing EMA_PRACTICE_DIR, EMA_PRACTICE_CERT and EMA_PRACTICE_TLS_KEY path settings. Leave EMA_PRACTICE_PIN unset. Set both:
+
+- EMA_PUBLIC6_PIN — the raw Ed25519 public key encoded as 43 unpadded base64url characters. Require a new independently controlled public-practice signing identity. Never reuse a school, private session or fixture key. The service cannot establish custodial provenance.
+- EMA_PUBLIC6_POLICY_SHA256 — lowercase SHA-256 of the exact policy.json bytes, including whitespace. Provision this independently of the store from the approved release record. Never derive it at startup from the directory being served.
+
+Both settings absent leaves legacy mode unchanged. Partial or mixed settings fail. EMA6 mode admits only EMA6. Use the policy shape above with nonempty exact WebView origins and one explicitly reviewed entry per course. An invalid entry stops the entire release. The embedded registry is a ceiling. Exclude all withheld subjects, unknown IDs and all g1-mathematics under H1. No automatic approval from registry membership. Keep other disputed rows, derivatives and recordings out pending independent review.
+
+The external policy pin blocks replay of a previous package directory under current configuration. Replacing both the configuration and directory with an old pair defeats this protection. Maintain a protected monotonic release ledger outside the host. Never lower per-course revisions on rollback. Fence the old listener before withdrawal.
+
+### Wire and reader changes
+
+1. Keep the existing catalog and single-range endpoints and six offer fields. B must choose a dedicated trusted HTTPS origin and an independently build-pinned map of approved course, revision, full-file hash, manifest hash, length and expiry, plus the dedicated public key. Match every field before requesting bytes. Never take a key, redirect target or release floor from the catalog. Enforce the local installed and removed revision floors.
+2. Use ASCII EMA6 followed by the existing big-endian envelope length and manifest/signature/course envelope. Verify exact signed bytes, schema 1, minimumReader 1, keyId public-practice-v6 and scope public-practice-media-v6. Require exact course and revision agreement across offer, manifest and course.json. Verify approval and all payloads again on the device before a single encrypted activation. Retain the previous version on failure.
+3. Reuse the strict EMA5 illustrated study schema and limits with 1–13 units. Every unit needs pages, a matching illustration, 1–7 bounded tile rounds with explanations and a worksheet array (possibly empty). Keep en or en plus ps activity labels, original and derivative digest bindings, empty programs and forms, and the existing voice rules. The special four-of-five ordered slot remains exclusive to g2-science Animal Features. No private batch holes, alternate schemas, Urdu-only activity exceptions, generic narration, official assessments, school credits or unlocks. Courses outside this subset stay withheld until separately qualified.
+4. Keep transfers independent of learner identity. Send no cookies, bearer tokens, profile IDs, invitation codes, query parameters, referrers or analytics. Show download size and progress, allow cancellation and offline removal, and keep temporary bytes private. The host still sees network addresses and course paths. Before any external service, review proxy/CDN logs, retention, child privacy, rights, audience and store disclosures with the operator. Enforce TLS verification, ingress quotas and log minimization. The 16-handler cap is concurrency control only. Respect 429 Retry-After and avoid automatic bulk downloads.
+
+### Evidence and limits
+
+From backend run `go test -race -count=1 ./cmd/practice`, `go vet ./cmd/practice` and `sh cmd/practice/check-ema3.sh ema6`. The compiled service used synthetic garden data generated from B's pinned test helpers with a C-only EMA6 encoder and ephemeral test key. The six Grade 1–6 Science fixtures each resumed exactly over trusted loopback HTTPS. The runner rejected 27 startup cases including mixed profiles, missing pin, replayed policy, scope, cross-course and revision mismatch, malformed signature, media substitution, altered bytes, withheld subjects, H1, empty catalog and missing review. Route and origin checks passed. Go tests exercised the 17th concurrent request and legacy regressions passed for EMA3/4/5. See output/local/public6.log. No native app, real learning material, Play artifact, external hosting or production capacity was tested.

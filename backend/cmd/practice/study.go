@@ -76,7 +76,7 @@ const rgb = "application/vnd.ema.rgb-gzip"
 // Each expected descriptor is consumed once, irrespective of incoming file order.
 type resources map[string]file
 
-func (expected resources) declare(raw []byte, source string) bool {
+func (expected resources) declare(raw []byte, source, course string) bool {
 	var u studyUnit
 	if !strict(raw, &u) || !studyID(u.ID) || !u.Label.valid(4<<20, nil) || u.Programs == nil || len(u.Programs) > 0 || len(u.Pages) == 0 || len(u.Practice) < 1 || len(u.Practice) > 7 {
 		return false
@@ -104,10 +104,10 @@ func (expected resources) declare(raw []byte, source string) bool {
 		if !studyID(r.ID) || rounds[r.ID] || r.ResourceID != pic.ID || n < 2 || n > 6 || r.Take < 1 || r.Take > 4 || len(r.Solution) != r.Take {
 			return false
 		}
-		// declare is reached only for signed public EMA5 g2-science.
+		// Keep this ordered exception exclusive to Grade 2 Science.
 		// This slot requires the ordered shape even when a smaller shape
 		// would pass the general reader bounds.
-		if u.ID == "animal-features" && r.ID == "round-5" {
+		if course == "g2-science" && u.ID == "animal-features" && r.ID == "round-5" {
 			if n != 5 || r.Take != 4 || len(u.Practice) != 7 || pic.ID != "review-illustration" {
 				return false
 			}

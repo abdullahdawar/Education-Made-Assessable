@@ -13,7 +13,7 @@ cleanup(){
 }
 trap cleanup EXIT
 trap 'exit 1' INT TERM
-unset EMA_TEST_VOICE_FIXTURE EMA_TEST_STUDY
+unset EMA_TEST_VOICE_FIXTURE EMA_TEST_STUDY EMA_PUBLIC6_PIN EMA_PUBLIC6_POLICY_SHA256 EMA_PRACTICE_PIN
 case "${1:-ema3}" in
 ema3)
     go build -o "$d/serve" .
@@ -36,6 +36,13 @@ ema5)
     export EMA_TEST_STUDY=1
     set --
     ;;
+ema6)
+    go build -o "$d/serve" .
+    rev=51f4d38d2b64c662b9ad6ca562a62adcc86351e5
+    fixture=study
+    cp public-fixture.mjs "$d/"
+    set --
+    ;;
 *) exit 2 ;;
 esac
 mkdir "$d/tests" "$d/tools" "$d/store"
@@ -49,6 +56,10 @@ if test "$fixture" = study; then
 fi
 cd "$d"
 printf '{"type":"module"}' > package.json
+if test -f public-fixture.mjs; then
+    node public-fixture.mjs
+    export EMA_PUBLIC6_PIN="$(cat pin)" EMA_PUBLIC6_POLICY_SHA256="$(cat lock)"
+else
 node --input-type=module <<'JS'
 import {signer} from './tests/practice-fixture.js'
 import {mkdirSync} from 'node:fs'
@@ -165,7 +176,9 @@ if(process.env.EMA_TEST_STUDY==="1"){
  save("store",previewFixture(s,"sample",[Buffer.alloc(1024*1448),Buffer.alloc(1024*1448)],first))
 }
 JS
-if test "$fixture" = study; then
+export EMA_PRACTICE_PIN="$(cat pin)"
+fi
+if test -n "${EMA_TEST_STUDY:-}"; then
     EMA_PRACTICE_DIR="$d/store" EMA_PRACTICE_PIN="$(cat pin)" ./admission -test.run='^TestStudyFixtures$' -test.v
 fi
 cat > config <<'CONF'
@@ -180,7 +193,7 @@ subjectAltName=IP:127.0.0.1
 basicConstraints=critical,CA:TRUE
 CONF
 openssl req -x509 -newkey rsa:2048 -nodes -days 1 -config config -keyout key -out cert 2>tls.log
-EMA_PRACTICE_DIR="$d/store" EMA_PRACTICE_PIN="$(cat pin)" EMA_PRACTICE_CERT="$d/cert" EMA_PRACTICE_TLS_KEY="$d/key" ./serve "$@" &
+EMA_PRACTICE_DIR="$d/store" EMA_PRACTICE_CERT="$d/cert" EMA_PRACTICE_TLS_KEY="$d/key" ./serve "$@" &
 pid=$!
 node --input-type=module <<'JS'
 import {readFileSync as read} from "node:fs"
@@ -200,12 +213,20 @@ for(let i=0;i<30;i++){
 }
 const [response,body]=result
 assert.equal(response.statusCode,200)
-const {review,...expected}=JSON.parse(read("store/policy.json")).packages[0]
-assert.deepEqual(JSON.parse(body),{courses:[expected]})
+const courses=JSON.parse(read("store/policy.json")).packages.map(({review,...entry})=>entry)
+assert.deepEqual(JSON.parse(body),{courses})
+if(process.env.EMA_PUBLIC6_PIN){
+ assert.equal(courses.length,6)
+ assert.equal((await request("g1-mathematics.ema"))[0].statusCode,404)
+ assert.equal((await request("catalog",{Origin:"https://unknown.invalid"}))[0].statusCode,403)
+ assert.equal((await request("catalog",{Origin:"https://localhost"}))[0].headers["access-control-allow-origin"],"https://localhost")
+}
+for(const expected of courses){
 const [part,a]=await request(expected.course+".ema",{Range:"bytes=0-255"})
 const [rest,b]=await request(expected.course+".ema",{Range:"bytes=256-","If-Range":part.headers.etag})
 assert.equal(part.statusCode,206)
 assert.equal(rest.statusCode,206)
 assert.equal(Buffer.concat([a,b]).equals(read("store/"+expected.sha256+".ema")),true)
-console.log("PASS B revision",expected.revision,"synthetic media, pinned TLS, catalog and exact resumed bytes",expected.bytes)
+console.log("PASS",expected.course,"revision",expected.revision,"synthetic media, pinned TLS, catalog and exact resumed bytes",expected.bytes)
+}
 JS
