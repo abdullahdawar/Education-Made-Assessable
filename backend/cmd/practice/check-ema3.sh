@@ -13,7 +13,7 @@ cleanup(){
 }
 trap cleanup EXIT
 trap 'exit 1' INT TERM
-unset EMA_TEST_VOICE_FIXTURE
+unset EMA_TEST_VOICE_FIXTURE EMA_TEST_STUDY
 case "${1:-ema3}" in
 ema3)
     go build -o "$d/serve" .
@@ -27,6 +27,14 @@ ema4)
     fixture=voice
     export EMA_TEST_VOICE_FIXTURE=1
     set -- -test.run='^TestVoiceFixtureServer$' -test.v
+    ;;
+ema5)
+    go build -o "$d/serve" .
+    go test -c -o "$d/admission" .
+    rev=9b1cebd286e48c6262b30e0fee57fe498d0a291e
+    fixture=study
+    export EMA_TEST_STUDY=1
+    set --
     ;;
 *) exit 2 ;;
 esac
@@ -55,7 +63,50 @@ write(dir+"/policy.json",JSON.stringify({origins:["capacitor://localhost"],packa
 }]}))
 }
 const first=Buffer.concat([frame,frame,frame])
-if(process.env.EMA_TEST_VOICE_FIXTURE==="1"){
+if(process.env.EMA_TEST_STUDY==="1"){
+ const {studyFixture}=await import("./tests/study-fixture.js")
+ const {gzipSync}=await import("node:zlib")
+ const opts={original:"synthetic",pages:[Buffer.alloc(1024*1448),Buffer.alloc(1024*1448,10)]}
+ const edge=n=>studyFixture(s,{...opts,units:10,worksheets:7,pages:Array(5).fill(opts.pages[0]),mutate:(book,d,f)=>{
+   const hash=b=>createHash("sha256").update(b).digest("hex")
+   for(const u of book.units){
+     const count=Math.min(n,5)
+     const source=hash(JSON.stringify(u.pages.map(p=>[p.id,p.hashes.en])))
+     for(let number=1;number<=count;number++){
+       d.push({binding:"unit",unit:u.id,locale:"en",page:"",source,original:hash(opts.original),count,number,path:"notes/"+u.id+"/en/"+number+".grayz",mime:"application/vnd.ema.gray-gzip"})
+       f.push(gzipSync(opts.pages[0]))
+     }
+     n-=count
+   }
+ }})
+ save("store",edge(24))
+ save("store/negative/over-limit",edge(25))
+ for(const [name,mutate] of Object.entries({
+ missing:(b,d,f)=>{d.pop();f.pop()},
+ duplicate:(b,d,f)=>{d.push(d[0]);f.push(f[0])},
+ mismatch:(b,d)=>d[1].page="unknown",
+ source:(b,d)=>d[0].source="0".repeat(64),
+ original:(b,d)=>d[1].original="1".repeat(64),
+ held:(b,d)=>d[0].clearance="held",
+ expiry:(b,d)=>d[0].rightsExpiry=1,
+ mapping:b=>b.units[0].practice[0].resourceId="unknown",
+ langs:b=>b.units[0].study.illustration.alt.ps="test",
+ forms:(b,d,f,m)=>m.units[0].forms.push({id:"x"}),
+ wrongCourse:(b,d,f,m)=>m.course=b.course="g3-science",
+ legacy:(b,d,f,m)=>m.scope="public-practice-media-v4",
+ pdf:(b,d)=>d[1].mime="application/pdf",
+ svg:(b,d)=>d[0].mime="image/svg+xml",
+ raw:(b,d,f)=>f[0]=Buffer.from("<svg/>"),
+ short:(b,d,f)=>f[1]=gzipSync(Buffer.alloc(1024)),
+ long:(b,d,f)=>f[0]=gzipSync(Buffer.alloc(768*432*3+1)),
+ trailing:(b,d,f)=>f[0]=Buffer.concat([f[0],Buffer.from([1])]),
+ extra:(b,d)=>d[1].voiceId=null,
+ voice:(b,d,f)=>{const page=b.units[0].pages[0];d.push({binding:"lesson",unit:"garden-1",page:"read",voiceId:"qa-one",locale:"en",source:page.hashes.en,path:"speech/garden-1/read/en/qa-one.mp3",mime:"audio/mpeg"});f.push(first)}
+ })) save("store/negative/"+name,studyFixture(s,{...opts,mutate}))
+ const bad=studyFixture(s,opts);bad.bytes[bad.bytes.length-1]^=1
+ save("store/negative/tamper",bad)
+ save("store/negative/units",studyFixture(s,{...opts,units:11}))
+}else if(process.env.EMA_TEST_VOICE_FIXTURE==="1"){
  const {voiceFixture}=await import("./tests/voice-fixture.js")
  const files=[first,Buffer.concat([first,frame])]
  save("store",voiceFixture(s,files))
@@ -82,6 +133,9 @@ if(process.env.EMA_TEST_VOICE_FIXTURE==="1"){
  save("store",previewFixture(s,"sample",[Buffer.alloc(1024*1448),Buffer.alloc(1024*1448)],first))
 }
 JS
+if test "$fixture" = study; then
+    EMA_PRACTICE_DIR="$d/store" EMA_PRACTICE_PIN="$(cat pin)" ./admission -test.run='^TestStudyFixtures$' -test.v
+fi
 cat > config <<'CONF'
 [req]
 distinguished_name=dn
@@ -121,5 +175,5 @@ const [rest,b]=await request(expected.course+".ema",{Range:"bytes=256-","If-Rang
 assert.equal(part.statusCode,206)
 assert.equal(rest.statusCode,206)
 assert.equal(Buffer.concat([a,b]).equals(read("store/"+expected.sha256+".ema")),true)
-console.log("PASS B revision",expected.revision,"structural frames, pinned TLS, catalog and exact resumed bytes",expected.bytes)
+console.log("PASS B revision",expected.revision,"synthetic media, pinned TLS, catalog and exact resumed bytes",expected.bytes)
 JS

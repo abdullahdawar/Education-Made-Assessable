@@ -1,4 +1,4 @@
-// Command practice serves a bounded snapshot of independently reviewed EMA3 and EMA4 files.
+// Command practice serves a bounded snapshot of independently reviewed EMA3 through EMA5 files.
 package main
 
 import (
@@ -25,7 +25,6 @@ const prefix = "/practice/v1/"
 const horizon = 180 * 86400
 
 var invalid = errors.New("invalid practice release")
-var courseID = regexp.MustCompile(`^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$`)
 var hexDigest = regexp.MustCompile(`^[a-f0-9]{64}$`)
 var mediaPath = regexp.MustCompile(`^([a-z0-9_-]+/)+[a-z0-9_-]+\.(grayz|mp3)$`)
 var singleRange = regexp.MustCompile(`^bytes=([0-9]{1,9}-[0-9]{0,9}|-[0-9]{1,9})$`)
@@ -47,6 +46,7 @@ type policy struct {
 	Packages []approval `json:"packages"`
 }
 type file struct {
+	ResourceID                                                                   string
 	VoiceID                                                                      string `json:"voiceId"`
 	Path, MIME, SHA256, Clearance, Binding, Unit, Page, Locale, Source, Original string
 	Number, Count, Bytes                                                         int
@@ -72,7 +72,8 @@ func decode(s string) []byte {
 }
 
 // Reject duplicate and case-conflicting keys before decoding into Go structs.
-func strict(b []byte, v any) bool {
+func strict(b []byte, v any) bool { return decodeFields(b, v, false) }
+func decodeFields(b []byte, v any, study bool) bool {
 	if !utf8.Valid(b) {
 		return false
 	}
@@ -95,6 +96,9 @@ func strict(b []byte, v any) bool {
 			if delim == '{' {
 				k, e := d.Token()
 				name, ok := k.(string)
+				if study && !studyKeys[name] {
+					return false
+				}
 				name = strings.ToLower(name)
 				if !ok || e != nil || seen[name] {
 					return false
@@ -121,16 +125,23 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		return false
 	}
 	version := string(data[:4])
-	if version != "EMA3" && version != "EMA4" {
+	study := version == "EMA5"
+	maxManifest, maxFiles := 262144, 193
+	if study {
+		if a.Course != "g2-science" {
+			return false
+		}
+		maxManifest, maxFiles = 393216, 385
+	} else if version != "EMA3" && version != "EMA4" {
 		return false
 	}
-	v4 := version == "EMA4"
+	voicesEnabled := study || version == "EMA4"
 	end := 8 + int(binary.BigEndian.Uint32(data[4:8]))
 	if end < 8 || end > 6<<20 || end > len(data) {
 		return false
 	}
 	var pack struct{ Manifest, Signature, Course string }
-	if !strict(data[8:end], &pack) || len(pack.Manifest) > 262144 {
+	if !decodeFields(data[8:end], &pack, study) || len(pack.Manifest) > maxManifest {
 		return false
 	}
 	raw := decode(pack.Manifest)
@@ -138,7 +149,7 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		return false
 	}
 	var m manifest
-	if !strict(raw, &m) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v"+version[3:] || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > 193 {
+	if !decodeFields(raw, &m, study) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v"+version[3:] || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > maxFiles || study && len(m.Units) > 10 {
 		return false
 	}
 	body := decode(pack.Course)
@@ -147,20 +158,36 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		Revision            int
 		Units               []json.RawMessage
 	}
-	if !strict(body, &book) || book.Mode != "reader" || book.Course != a.Course || book.Revision != a.Revision || len(book.Units) != len(m.Units) {
+	if !decodeFields(body, &book, study) || study && book.Title == "" || book.Mode != "reader" || book.Course != a.Course || book.Revision != a.Revision || len(book.Units) != len(m.Units) {
 		return false
 	}
 	units := map[string]readerUnit{}
+	expected := resources{}
+	courseDigest := sum(body)
+	if len(body) > 4<<20 {
+		return false
+	}
 	for i, u := range m.Units {
 		var unit readerUnit
 		if units[u.ID].ID != "" || u.ID == "" || u.Forms == nil || len(u.Forms) != 0 || json.Unmarshal(book.Units[i], &unit) != nil || unit.ID != u.ID {
 			return false
+		}
+		if study {
+			if !expected.declare(book.Units[i], courseDigest) {
+				return false
+			}
+		} else {
+			var legacy map[string]json.RawMessage
+			if json.Unmarshal(book.Units[i], &legacy) != nil || legacy["study"] != nil {
+				return false
+			}
 		}
 		units[u.ID] = unit
 	}
 	seen := map[string]bool{}
 	size := len(body)
 	voices := map[string]string{}
+	notes := map[string]noteSet{}
 	for i, descriptor := range m.Files {
 		var f file
 		var fields map[string]json.RawMessage
@@ -170,8 +197,13 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		keys := "path bytes sha256 mime rightsExpiry"
 		if i > 0 {
 			keys += " binding clearance locale page source unit"
-			if f.MIME == "audio/mpeg" {
-				if v4 {
+			if study && (f.Binding == "activity" || f.Binding == "worksheet") {
+				keys = "binding bytes clearance mime original path resourceId rightsExpiry sha256 source unit"
+				if f.Binding == "worksheet" {
+					keys += " count locale number page"
+				}
+			} else if f.MIME == "audio/mpeg" {
+				if voicesEnabled {
 					keys += " voiceId"
 				}
 			} else {
@@ -199,13 +231,24 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 			}
 			continue
 		}
-		if units[f.Unit].ID == "" || !hexDigest.MatchString(f.Source) || (f.Locale != "en" && f.Locale != "ps" && f.Locale != "ur") || f.Clearance != "public-practice" || !mediaPath.MatchString(f.Path) || f.Bytes > 2<<20 || f.Bytes > len(data)-end || sum(data[end:end+f.Bytes]) != f.SHA256 {
+		if units[f.Unit].ID == "" || !hexDigest.MatchString(f.Source) || f.Clearance != "public-practice" || f.Bytes > 2<<20 || f.Bytes > len(data)-end || sum(data[end:end+f.Bytes]) != f.SHA256 {
+			return false
+		}
+		if study && (f.Binding == "activity" || f.Binding == "worksheet") {
+			if !expected.consume(f, data[end:end+f.Bytes]) {
+				return false
+			}
+			end += f.Bytes
+			size += f.Bytes
+			continue
+		}
+		if !mediaPath.MatchString(f.Path) || (f.Locale != "en" && f.Locale != "ps" && f.Locale != "ur") {
 			return false
 		}
 		switch f.MIME {
 		case "audio/mpeg":
 			path := "speech/" + f.Unit + "/" + f.Page + "/" + f.Locale
-			if v4 {
+			if voicesEnabled {
 				if !voiceAllowed(f.Locale, f.VoiceID) || !sourceMatches(units[f.Unit], f) || !validFrames(data[end:end+f.Bytes]) {
 					return false
 				}
@@ -218,7 +261,10 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 			if f.Binding != "lesson" || f.Path != path+".mp3" {
 				return false
 			}
-		case "application/vnd.ema.gray-gzip":
+		case gray:
+			if study && !checkNote(notes, units[f.Unit], f, data[end:end+f.Bytes]) {
+				return false
+			}
 			if f.Number < 1 || f.Number > f.Count || f.Count > 5 || f.Page != "" || !hexDigest.MatchString(f.Original) || f.Binding != "unit" || f.Path != fmt.Sprintf("notes/%s/%s/%d.grayz", f.Unit, f.Locale, f.Number) {
 				return false
 			}
@@ -228,7 +274,12 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		end += f.Bytes
 		size += f.Bytes
 	}
-	return end == len(data) && size <= 64<<20
+	for _, group := range notes {
+		if group.received != group.count {
+			return false
+		}
+	}
+	return len(expected) == 0 && end == len(data) && size <= 64<<20
 }
 
 type item struct {
@@ -242,7 +293,7 @@ type service struct {
 	now     func() time.Time
 }
 
-func load(dir, pin string) (*service, error) { return loadCatalog(dir, pin, courseID.MatchString) }
+func load(dir, pin string) (*service, error) { return loadCatalog(dir, pin, reviewable) }
 func loadCatalog(dir, pin string, allowed func(string) bool) (*service, error) {
 	key := decode(pin)
 	if len(key) != ed25519.PublicKeySize {
