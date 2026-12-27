@@ -135,3 +135,35 @@ export function studyFixture(
   });
   return { ...item, bytes: frame(item.pack, files) };
 }
+
+// Synthetic-only QA. No source labels, solution or artwork from the curriculum.
+export function orderedFixture(key, settings, change = () => {}) {
+  return studyFixture(key, {
+    ...settings,
+    mutate(book, assets, files, m) {
+      const u = book.units[0],
+        old = u.id;
+      u.id = m.units[0].id = "animal-features";
+      u.label.en = "Synthetic garden";
+      u.study.illustration.id = "review-illustration";
+      for (const r of u.practice) r.resourceId = u.study.illustration.id;
+      for (const a of assets) {
+        a.unit = u.id;
+        a.path = a.path.replace("/" + old + "/", "/" + u.id + "/");
+        if (a.binding === "activity") {
+          a.resourceId = u.study.illustration.id;
+          a.path = "pictures/" + u.id + "/" + a.resourceId + ".rgbz";
+        }
+      }
+      Object.assign(u.practice[4], {
+        prompt: { en: "Pick these in order: sun, petal, stem, leaf." },
+        tiles: ["Leaf", "Stem", "Cloud", "Sun", "Petal"].map((en) => ({ en })),
+        take: 4,
+        solution: [3, 4, 1, 0],
+        hint: { en: "Start with the sun." },
+        explain: { en: "Sun, petal, stem, leaf." },
+      });
+      change(book, assets, files, m);
+    },
+  });
+}

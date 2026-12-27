@@ -1,4 +1,4 @@
-import { checkReaderRound, type Round } from "./rounds.ts";
+import { checkAnimalOrder, checkReaderRound, type Round } from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
 type Local = Partial<Record<Locale, string>>;
@@ -66,7 +66,7 @@ export function bounds(g: ProgramGrid) {
       ),
   );
 }
-export async function checkBook(book: Book) {
+export async function checkBook(book: Book, scope?: string) {
   ensure(
     book.mode === "reader" &&
       book.units.length &&
@@ -83,8 +83,23 @@ export async function checkBook(book: Book) {
       for (const round of u.practice) {
         ensure(!round.grid);
         local(round.prompt);
-        for (const lang of Object.keys(u.practice[0].prompt) as Locale[])
-          checkReaderRound(round, lang, book.course, u.id);
+        const ordered =
+          scope === "public-practice-media-v5" &&
+          book.course === "g2-science" &&
+          u.id === "animal-features" &&
+          round.id === "round-5";
+        if (ordered) {
+          ensure(
+            u.practice.length === 7 &&
+              u.practice.every((row, i) => row.id === "round-" + (i + 1)) &&
+              u.study?.illustration.id === "review-illustration" &&
+              round.resourceId === u.study.illustration.id,
+          );
+        }
+        for (const lang of Object.keys(u.practice[0].prompt) as Locale[]) {
+          if (ordered) checkAnimalOrder(round, lang);
+          else checkReaderRound(round, lang, book.course, u.id);
+        }
       }
     }
     ensure(u.pages.length);

@@ -1,3 +1,4 @@
+import { Capacitor } from "@capacitor/core";
 import { reviewable } from "./courseRegistry.ts";
 import { Downloads } from "./Downloads.tsx";
 import { LessonMedia } from "./LessonMedia.tsx";
@@ -89,7 +90,10 @@ export function LocalLibrary({ v }: { v: Vault }) {
               Add a signed practice file
               <input
                 type="file"
-                accept=".ema,.json"
+                // Let Files pick an unregistered .ema type. Admission checks the bytes.
+                accept={
+                  Capacitor.getPlatform() === "ios" ? undefined : ".ema,.json"
+                }
                 disabled={busy}
                 onChange={async (e) => {
                   const f = e.currentTarget.files?.[0];

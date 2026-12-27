@@ -61,6 +61,19 @@ export function checkReaderRound(
   );
 }
 
+// EMA5 alone can call this after establishing the exact signed study slot.
+// This compares four indices in Tiles and never builds a graded choice set.
+export function checkAnimalOrder(r: Round, lang: Locale) {
+  ensure(
+    !r.grid &&
+      (lang === "en" || lang === "ps") &&
+      r.id === "round-5" &&
+      r.take === 4 &&
+      r.tiles.length === 5,
+  );
+  checkTiles(r, lang);
+}
+
 function checkTiles(r: Round, required: Locale, maxPicks = 4, maxTiles = 6) {
   ensure(
     /^[a-z0-9_-]{1,80}$/.test(r.id) &&

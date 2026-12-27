@@ -44,13 +44,20 @@ def practice(unit, languages, grade=None, *, reviewed_picture=None):
             order = [c["id"] for c in options]
             answer = [r["answer"]] if isinstance(r["answer"],str) else r["answer"]
             take = len(answer)
+            animal_slot = (reviewed_picture is not None and unit["slug"] == "animal-features"
+                           and r["id"] == "round-5")
+            if animal_slot:
+                check(reviewed_picture == "review-illustration" and
+                      activity.get("id") == "animal-feature-evidence" and
+                      [row["id"] for row in activity["rounds"]] == [f"round-{n}" for n in range(1, 8)] and
+                      (len(order), take) == (5, 4), "invalid Animal Features slot")
             local_four = grade == 2 and len(order) == 6 and take == 4
             local_five = (grade == 2 and unit["subject"] == "urdu" and take == 5 and
                           (unit["slug"], r["id"], len(order)) in {
                               ("urdu2-joining", "round-5", 6),
                               ("urdu2-joining", "round-7", 7),
                               ("urdu2-punctuation", "round-5", 7)})
-            if not (local_four or local_five) and (take > 4 or len(order) > 6 or len(order) ** take > 256):
+            if not (animal_slot or local_four or local_five) and (take > 4 or len(order) > 6 or len(order) ** take > 256):
                 held["selectionLimit"] += 1
                 continue
             check(len(set(order)) == len(order), unit["slug"])

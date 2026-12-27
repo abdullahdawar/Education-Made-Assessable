@@ -19,3 +19,23 @@ for subject, grade, picture in [("science", 2, "wrong"), ("science", 3, "plant")
         continue
     raise AssertionError("wrong source mapping accepted")
 print("PASS 7 held by default, 7 projected with exact resource, 3 invalid mappings denied")
+
+# Source-side identity check. The picture, distractor and order survive conversion.
+for row in rounds:
+    row["resourceId"] = "review-illustration"
+rounds[4].update(choices=[dict(id=c, label={"en": c}) for c in "ABCDE"],
+                 answer=list("DEBA"))
+activity = dict(id="animal-feature-evidence", type="tiles", rounds=rounds)
+unit = dict(subject="science", slug="animal-features", activities=[activity])
+projected, held = practice(unit, ["en"], 2, reviewed_picture="review-illustration")
+assert not held and len(projected) == 7
+assert projected[4]["solution"] == [3, 4, 1, 0]
+assert [tile["en"] for tile in projected[4]["tiles"]] == list("ABCDE")
+activity["id"] = "unrelated"
+try:
+    practice(unit, ["en"], 2, reviewed_picture="review-illustration")
+except ValueError:
+    pass
+else:
+    raise AssertionError("unrelated source activity admitted")
+print("PASS exact EMA5 ordered projection and wrong activity rejection")

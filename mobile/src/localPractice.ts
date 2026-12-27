@@ -132,7 +132,7 @@ export async function importPractice(
       );
     }
   }
-  await checkBook(book);
+  await checkBook(book, scope);
   const assets = m.files.slice(1) as Asset[];
   const media = framed
     ? await stage(
