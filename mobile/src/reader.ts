@@ -1,5 +1,10 @@
 import { batch, studyScope } from "./founder.ts";
-import { checkAnimalOrder, checkReaderRound, type Round } from "./rounds.ts";
+import {
+  checkAnimalOrder,
+  checkReaderRound,
+  checkPlainWithoutExplanation,
+  type ReaderRound as Round,
+} from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
 type Local = Partial<Record<Locale, string>>;
@@ -14,7 +19,11 @@ export type Book = {
     label: Local;
     pages: { id: string; label: Local; body: Local; hashes: Local }[];
     programs: Exercise[];
-    practice?: (Round & { resourceId?: string })[];
+    practice?: (Round & {
+      resourceId?: string;
+      activity?: string;
+      source?: string;
+    })[];
     study?: import("./study.ts").Study;
   }[];
 };
@@ -99,7 +108,15 @@ export async function checkBook(book: Book, scope?: string) {
         }
         for (const lang of Object.keys(u.practice[0].prompt) as Locale[]) {
           if (ordered) checkAnimalOrder(round, lang);
-          else checkReaderRound(round, lang, book.course, u.id);
+          else if (
+            batch &&
+            scope === studyScope &&
+            book.course !== "g2-science" &&
+            !("resourceId" in round) &&
+            !("explain" in round)
+          ) {
+            checkPlainWithoutExplanation(round, lang);
+          } else checkReaderRound(round, lang, book.course, u.id);
         }
       }
     }

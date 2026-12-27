@@ -143,7 +143,8 @@ export async function importPractice(
       fields(
         r,
         "id prompt tiles take solution hint explain" +
-          (study ? " resourceId" : ""),
+          (study ? " resourceId" : "") +
+          (batch && course !== "g2-science" ? " activity source" : ""),
       );
       ensure(
         Array.isArray(r.tiles) &&

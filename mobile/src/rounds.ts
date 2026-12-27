@@ -1,15 +1,16 @@
 import { ensure, type Locale } from "./vault.ts";
 type Text = Partial<Record<Locale, string>>;
-export type Round = {
+export type ReaderRound = {
   id: string;
   prompt: Text;
   tiles: Text[];
   take: number;
   solution: number[];
   hint: Text;
-  explain: Text;
+  explain?: Text;
   grid?: { start: number; goal: number; blocked: number; moves: string[] };
 };
+export type Round = ReaderRound & { explain: Text };
 export function position(g: NonNullable<Round["grid"]>, picked: number[]) {
   let cell = g.start;
   for (const i of picked) {
@@ -25,7 +26,7 @@ export function position(g: NonNullable<Round["grid"]>, picked: number[]) {
   }
   return cell;
 }
-export function response(r: Round, picks: number[]) {
+export function response(r: ReaderRound, picks: number[]) {
   ensure(
     picks.length === r.take &&
       picks.every((i) => Number.isInteger(i) && i >= 0 && i < r.tiles.length),
@@ -39,7 +40,7 @@ export function checkRound(r: Round, required: Locale = "en") {
 
 // Local reader tiles compare one sequence directly. Never enumerate or submit it.
 export function checkReaderRound(
-  r: Round,
+  r: ReaderRound,
   required: Locale,
   course?: string,
   unit?: string,
@@ -63,7 +64,7 @@ export function checkReaderRound(
 
 // EMA5 alone can call this after establishing the exact signed study slot.
 // This compares four indices in Tiles and never builds a graded choice set.
-export function checkAnimalOrder(r: Round, lang: Locale) {
+export function checkAnimalOrder(r: ReaderRound, lang: Locale) {
   ensure(
     !r.grid &&
       (lang === "en" || lang === "ps") &&
@@ -74,7 +75,21 @@ export function checkAnimalOrder(r: Round, lang: Locale) {
   checkTiles(r, lang);
 }
 
-function checkTiles(r: Round, required: Locale, maxPicks = 4, maxTiles = 6) {
+// Called only from the device-bound batch reader. Never used by checkRound.
+export function checkPlainWithoutExplanation(r: ReaderRound, lang: Locale) {
+  ensure(!r.grid && !("explain" in r) && !("resourceId" in r));
+  checkTiles(r, lang, 4, 6, true);
+  ensure(
+    r.tiles.length ** r.take <= 256 || (r.tiles.length === 6 && r.take === 4),
+  );
+}
+function checkTiles(
+  r: ReaderRound,
+  required: Locale,
+  maxPicks = 4,
+  maxTiles = 6,
+  plain = false,
+) {
   ensure(
     /^[a-z0-9_-]{1,80}$/.test(r.id) &&
       Number.isInteger(r.take) &&
@@ -83,9 +98,15 @@ function checkTiles(r: Round, required: Locale, maxPicks = 4, maxTiles = 6) {
       r.tiles.length >= 2 &&
       r.tiles.length <= maxTiles,
   );
-  for (const field of [r.prompt, r.explain, r.hint, ...r.tiles]) {
+  for (const field of [
+    r.prompt,
+    ...(plain ? [] : [r.explain]),
+    r.hint,
+    ...r.tiles,
+  ]) {
     ensure(
-      field[required] &&
+      field &&
+        field[required] &&
         Object.entries(field).every(
           ([k, s]) =>
             ["en", "ps", "ur"].includes(k) &&

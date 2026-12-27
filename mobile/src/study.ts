@@ -42,7 +42,7 @@ export function checkStudy(book: Book, assets: Asset[], source: string) {
       ensure(!u.study && !u.practice);
       continue;
     }
-    ensure(u.study && (reading ? !u.practice : u.practice?.length));
+    ensure(u.study && (reading || u.practice?.length));
     keys(u.study, "illustration worksheets");
     const { illustration: pic, worksheets } = u.study;
     keys(pic, "alt id original");
@@ -57,9 +57,37 @@ export function checkStudy(book: Book, assets: Asset[], source: string) {
     for (const alt of Object.values(pic.alt))
       ensure(typeof alt === "string" && alt.trim() && alt.length <= 512);
     for (const r of u.practice ?? []) {
-      ensure(r.resourceId === pic.id);
-      for (const field of [r.prompt, ...r.tiles, r.hint, r.explain])
-        ensure(Object.keys(field).sort().join(" ") === langs);
+      const fields = [r.prompt, ...r.tiles, r.hint];
+      if (r.explain) fields.push(r.explain);
+      if (reading) {
+        ensure(slug(r.activity) && digest(r.source));
+        const pictured = "resourceId" in r;
+        ensure(pictured === "resourceId" in u.practice![0]);
+        if (pictured)
+          ensure(
+            book.course === "g2-pakistan-studies" &&
+              r.resourceId === pic.id &&
+              r.explain,
+          );
+        const expected = book.course.endsWith("-english")
+          ? "en"
+          : book.course.endsWith("-urdu")
+            ? "ur"
+            : "en ps";
+        ensure(
+          u.pages.length &&
+            u.pages.every(
+              (p) => Object.keys(p.body).sort().join(" ") === expected,
+            ),
+        );
+        for (const field of fields)
+          ensure(Object.keys(field).sort().join(" ") === expected);
+        if (pictured) ensure(langs === expected);
+      } else {
+        ensure(r.resourceId === pic.id && r.explain);
+        for (const field of fields)
+          ensure(Object.keys(field).sort().join(" ") === langs);
+      }
     }
     expected.add("pictures/" + u.id + "/" + pic.id + ".rgbz");
     const seen = new Set<string>();

@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { translate } from "./reader.ts";
-import { position, response, type Round } from "./rounds.ts";
+import { position, response, type ReaderRound as Round } from "./rounds.ts";
 import type { Locale } from "./vault.ts";
 
 export function Tiles({
@@ -122,12 +122,16 @@ export function Tiles({
             </svg>
             <strong lang="en" dir="ltr">
               {result === "success"
-                ? "Correct! Well done."
+                ? r.explain
+                  ? "Correct! Well done."
+                  : "Correct!"
                 : "Try again. Here’s a hint."}
             </strong>{" "}
-            <bdi lang={lang}>
-              {tr(result === "success" ? r.explain : r.hint)}
-            </bdi>
+            {result === "retry" ? (
+              <bdi lang={lang}>{tr(r.hint)}</bdi>
+            ) : (
+              r.explain && <bdi lang={lang}>{tr(r.explain)}</bdi>
+            )}
           </>
         )}
       </p>

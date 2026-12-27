@@ -41,6 +41,7 @@ export function Reader({
     : batch && u.study
       ? language(u.study.illustration.alt, lang)
       : lang;
+  const plain = batch && !!u.practice?.length && !u.practice[0].resourceId;
   const practice = !!u.practice?.length && (
     <ReaderPractice key={u.id} rounds={u.practice} lang={activityLang} />
   );
@@ -137,13 +138,16 @@ export function Reader({
             book={book}
             unit={u}
             media={studyMedia}
-            lang={activityLang}
+            lang={
+              plain ? language(u.study.illustration.alt, lang) : activityLang
+            }
           >
-            {practice}
+            {plain ? null : practice}
           </StudyPicture>
         ) : (
           practice
         )}
+        {plain && practice}
         {u.programs.map((r) => (
           <Robot key={r.id} exercise={r} lang={lang} />
         ))}
@@ -210,7 +214,7 @@ function ReaderPractice({
   rounds,
   lang,
 }: {
-  rounds: import("./rounds.ts").Round[];
+  rounds: import("./rounds.ts").ReaderRound[];
   lang: Locale;
 }) {
   const [done, set] = useState<number[]>([]);

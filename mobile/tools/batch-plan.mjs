@@ -1,4 +1,5 @@
 // Read-only independent recomputation. Never emits a signer, payload or key.
+import { readPractice, attachPractice } from "./batch-practice.mjs";
 import { readFileSync, realpathSync } from "node:fs";
 import { resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -11,7 +12,7 @@ import { speech, pixels, completePages } from "../src/preview.ts";
 const sha = (b) => createHash("sha256").update(b).digest("hex"),
   bytes = (o) => Buffer.from(JSON.stringify(o));
 const gray = "application/vnd.ema.gray-gzip";
-export function project(book, plan) {
+export function project(book, plan, review) {
   assert.equal(book.course, plan.course);
   assert.deepEqual(
     book.units.map((u) => u.id),
@@ -49,6 +50,7 @@ export function project(book, plan) {
         })),
     };
   }
+  attachPractice(book, review);
 }
 export function describe(
   book,
@@ -236,6 +238,7 @@ export async function inspect(dir, session) {
       Buffer.from(result.outputFiles[0].contents).toString("base64")
   );
   const entries = [];
+  const review = readPractice(dir);
   assert.deepEqual(
     Object.keys(JSON.parse(readFileSync(resolve(dir, "verified.json")))).sort(),
     candidates,
@@ -251,7 +254,7 @@ export async function inspect(dir, session) {
           ).book
         : JSON.parse(readFileSync(resolve(folder, "reading.json")));
     assert.equal(book.course, course);
-    project(book, plan);
+    project(book, plan, review);
     const { entry, assets, scope, sizes } = describe(
       book,
       plan,
@@ -301,7 +304,7 @@ if (
     device: "0".repeat(64),
     attestation: "0".repeat(64),
     until: Math.floor(Date.now() / 1000) + 3600,
-    rightsExpiry: Math.floor(Date.now() / 1000) + 31536000,
+    rightsExpiry: Math.floor(Date.now() / 1000) + 3600,
   });
 }
 
@@ -320,9 +323,7 @@ export async function recompute(dir, session) {
   );
   assert(typeof pin === "string" && /^[A-Za-z0-9_-]{43}$/.test(pin));
   assert(Number.isSafeInteger(until) && until > now && until <= now + 604800);
-  assert(
-    Number.isSafeInteger(rightsExpiry) && rightsExpiry > now + 180 * 86400,
-  );
+  assert(Number.isSafeInteger(rightsExpiry) && rightsExpiry >= until);
   const entries = await inspect(dir, session);
   const raw = bytes({ version: 1, device, until, pin, attestation, entries });
   assert(raw.length <= 32768);

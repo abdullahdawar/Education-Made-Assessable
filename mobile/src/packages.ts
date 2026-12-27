@@ -1,4 +1,4 @@
-import { batch, studyScope, founder } from "./founder.ts";
+import { batch, studyScope, founder, until } from "./founder.ts";
 import { checkRound, checkForm } from "./rounds.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
@@ -128,7 +128,11 @@ async function verifyManifest(
         digest.test(f.sha256) &&
         natural(f.bytes) &&
         natural(f.rightsExpiry) &&
-        f.rightsExpiry >= Date.now() / 1000 + 180 * 86400,
+        (founder && preview && study
+          ? until > Date.now() / 1000 &&
+            until <= Date.now() / 1000 + 604800 &&
+            f.rightsExpiry >= until
+          : f.rightsExpiry >= Date.now() / 1000 + 180 * 86400),
     );
     ensure(
       [

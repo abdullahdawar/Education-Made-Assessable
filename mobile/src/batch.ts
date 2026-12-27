@@ -138,6 +138,9 @@ export function evidence(book: Book, assets: Asset[]) {
   for (const u of book.units) {
     for (const pos of holes(book.course, u.id))
       gaps.push([u.id, String(pos), "ur", "text"]);
+    if (book.course !== "g2-science")
+      for (const r of u.practice ?? [])
+        source.push([u.id, r.activity, r.id, r.source, r.resourceId ?? null]);
     for (const p of u.pages) {
       source.push([u.id, p.id, p.hashes]);
       for (const [locale, ids] of [
@@ -173,8 +176,6 @@ export async function checkEntry(
   const ev = evidence(book, assets);
   for (const k of ["source", "assets", "voices", "gaps"] as const)
     ensure((await hash(JSON.stringify(ev[k]))) === entry[k]);
-  if (book.course !== "g2-science")
-    ensure(book.units.every((u) => !("practice" in u)));
   if (book.course === "g1-urdu")
     ensure(
       book.units.length === 12 &&
