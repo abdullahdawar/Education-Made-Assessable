@@ -1,0 +1,229 @@
+.offlineShelf {
+  --paper: #fffaed;
+  --accent: #373179;
+  overflow-wrap: anywhere;
+}
+.offlineShelf.study {
+  --paper: #eff6fb;
+  --accent: #1a3959;
+}
+.offlineShelf .shelfTop {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 16px;
+  margin: 0;
+  background: var(--paper);
+  padding: calc(env(safe-area-inset-top, 0px) + 4px)
+    max(12px, env(safe-area-inset-right)) 6px
+    max(12px, env(safe-area-inset-left));
+  border-bottom: 1px solid #182e501e;
+}
+.shelfTop span {
+  background: #d9f6e5;
+  color: #13583f;
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+.shelfTop button {
+  margin: 0;
+  font-size: 16px;
+  background: white;
+  color: var(--accent);
+  box-shadow: 0 2px 4px #1a23531f;
+}
+.offlineShelf .shelfTop :first-child {
+  margin-right: auto;
+}
+.offlineShelf .shelfPanel.library {
+  padding-block: 12px;
+}
+.offlineShelf .library .studyLink {
+  margin-top: 0;
+}
+.offlineShelf .library h2 {
+  font-size: 21px;
+}
+.offlineShelf #shelf h2 {
+  margin: 6px 0;
+  font-size: clamp(23px, 5vw, 31px);
+}
+.offlineShelf #shelf bdi {
+  display: block;
+  line-height: 1.45;
+}
+.offlineShelf #shelf button {
+  margin-top: 10px;
+  align-self: start;
+}
+.gradeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.gradeRow button {
+  flex: 1;
+  min-width: 44px;
+  max-width: 75px;
+  margin: 0;
+  background: white;
+  color: var(--accent);
+  box-shadow: 0 3px 0 #2025501a;
+  padding: 8px;
+}
+.gradeRow button[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.offlineShelf .storage summary {
+  color: var(--accent);
+  font-weight: 700;
+  display: list-item;
+  padding: 12px;
+  text-decoration: none;
+  border-radius: 14px;
+  background: #eceafb;
+}
+.offlineShelf .storage button {
+  font-size: 16px;
+}
+.offlineShelf .storage button:not(:first-of-type) {
+  background: #fff0e8;
+  color: #813718;
+}
+.offlineShelf .reader {
+  padding-top: 0;
+  scroll-margin-top: calc(85px + env(safe-area-inset-top));
+}
+.offlineShelf .reader h1 {
+  font-size: 27px;
+  margin: 0;
+}
+.offlineShelf .reader h1 + p {
+  margin: 5px 0 14px;
+  font-size: 15px;
+}
+.offlineShelf .reader article {
+  margin-top: 20px;
+}
+.offlineShelf .reader section {
+  margin-block: 12px 20px;
+}
+.offlineShelf .reader section > small {
+  color: var(--accent);
+  font-weight: 750;
+  letter-spacing: 0.03em;
+}
+.offlineShelf select {
+  width: 100%;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--accent);
+  border: 1px solid #a5acca;
+  background: white;
+  border-radius: 14px;
+  min-height: 48px;
+}
+.offlineShelf .languagePick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  margin: 0;
+}
+.offlineShelf .languagePick select {
+  width: auto;
+  flex: 1;
+}
+.offlineShelf audio {
+  width: 100%;
+  margin-top: 10px;
+}
+.offlineShelf .voices {
+  border-top: 2px dashed #e3deee;
+  padding: 14px 0 8px;
+}
+.offlineShelf .voices small {
+  margin: 4px 0 8px;
+}
+.offlineShelf .reader button[aria-expanded] {
+  width: 100%;
+  margin-inline: 0;
+  background: var(--accent);
+  color: white;
+}
+.offlineShelf :focus {
+  scroll-margin-top: calc(85px + env(safe-area-inset-top));
+}
+.welcome.story {
+  min-height: 100dvh;
+  box-sizing: border-box;
+}
+.welcome .storyBanner {
+  margin-bottom: 24px;
+}
+.welcome h1 {
+  font-size: 25px;
+}
+.welcome input,
+.welcome button {
+  width: 100%;
+  margin-inline: 0;
+}
+.welcome form button {
+  color: white;
+  background: #373179;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .offlineShelf .storyShelf,
+  .welcome .storyBanner {
+    animation: openLesson 0.28s ease-out;
+  }
+  .offlineShelf button {
+    transition:
+      background-color 0.18s,
+      transform 0.18s;
+  }
+  .offlineShelf button:active {
+    transform: scale(0.96);
+  }
+  .offlineShelf .friend,
+  .welcome .friend {
+    animation: peek 0.6s ease-out;
+    transform-origin: bottom;
+  }
+  @keyframes peek {
+    from {
+      transform: translateY(15%) rotate(-6deg);
+    }
+    to {
+      transform: none;
+    }
+  }
+}
+.offlineShelf .managePanel p:empty {
+  display: none;
+}
+.offlineShelf .reader:focus {
+  outline: none;
+  box-shadow: none;
+}
+.offlineShelf .reader article > p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.offlineShelf .reader section > p[style] {
+  white-space: pre-wrap;
+  max-width: 59ch;
+  line-height: 1.8;
+}
+.offlineShelf .reader [dir="rtl"] p {
+  line-height: 2;
+}
+.offlineShelf .storage input {
+  width: 100%;
+}

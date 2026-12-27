@@ -81,15 +81,22 @@ export function Portal() {
       <Library v={profile} />
     );
   return (
-    <main>
+    <main className={batch ? "story welcome" : undefined}>
       <header>
         {founder
           ? batch
-            ? "Founder test · Offline Files"
+            ? "EMA · Private offline practice"
             : "Founder test · Grade 2 Science · Files only"
           : "EMA / Offline learning"}
       </header>
       <section>
+        {batch && (
+          <div className="storyBanner">
+            <BookFriend />
+            <span>My library</span>
+            <h2>Ready to explore?</h2>
+          </div>
+        )}
         <h1>{creating ? "Create a practice profile" : "Open a profile"}</h1>
         <button
           disabled={busy}

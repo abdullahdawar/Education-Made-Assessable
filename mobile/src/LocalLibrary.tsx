@@ -1,3 +1,8 @@
+import { StoryShelf, BookFriend, Horizon, subjectName } from "./StoryShelf.tsx";
+import { translate, language } from "./reader.ts";
+import "./shelf.css";
+const label = (id: string) =>
+  "Grade " + id[1] + " · " + subjectName(id.slice(3), "en");
 import { inbox, courseFile } from "./courseInbox.ts";
 import { batch, founder, privatePolicy, loadIndex } from "./founder.ts";
 import { Capacitor } from "@capacitor/core";
@@ -25,6 +30,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
     [notice, say] = useState(""),
     [busy, setBusy] = useState(false),
     [, tick] = useState(0);
+  const [manage, showManage] = useState(!Object.keys(v.state.books).length);
+  const [grade, setGrade] = useState("");
   const stop = useRef(false);
   const [copying, copy] = useState(false);
   const bridge =
@@ -46,13 +53,14 @@ export function LocalLibrary({ v }: { v: Vault }) {
           continue;
         const file = await courseFile(bridge, current);
         if (!file) continue;
-        say("Checking " + current + "…");
+        say("Checking " + label(current) + "…");
         await importPractice(v, file, policy, (n) =>
-          say(current + " · " + n + " media bytes checked"),
+          say(label(current) + " · " + n + " media bytes checked"),
         );
         saved++;
         tick((n) => n + 1);
       }
+      if (!stop.current && saved) showManage(false);
       const total = entries.filter(
         (e) =>
           v.state.books[e.course]?.digest === e.manifest &&
@@ -70,7 +78,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
     } catch {
       say(
         "Stopped at " +
-          (current || "session check") +
+          (current ? label(current) : "session check") +
           ". Check the transfer and storage, then retry. Saved courses are kept.",
       );
     } finally {
@@ -117,114 +125,242 @@ export function LocalLibrary({ v }: { v: Vault }) {
       .catch(() => say("Could not save on this device."));
   const lang =
     state.language ?? (batch && book?.course.endsWith("-urdu") ? "ur" : "en");
+  const grades = [...new Set(books.map((b) => b.data.course[1]))].sort();
+  const active = grades.includes(grade) ? grade : grades[0];
+  const shelf = books.map((b) => b.data).filter((b) => b.course[1] === active);
+  const resume = shelf.find((b) =>
+    b.units.some((u) => u.id === state.bookmarks?.[b.course]),
+  );
+  const unit = resume?.units.find(
+    (u) => u.id === state.bookmarks?.[resume.course],
+  );
+  const reading = batch && selected && selected === book?.course;
+  const open = (course: string) => {
+    say("");
+    choose(course);
+    requestAnimationFrame(() => {
+      window.scrollTo(0, 0);
+      document
+        .getElementById(course ? "reader" : "shelf")
+        ?.focus({ preventScroll: true });
+    });
+  };
+  const older = Number(active) >= 4;
   return (
-    <>
-      <main>
-        <header>
-          My practice<button onClick={() => location.reload()}>Lock</button>
-        </header>
-        <section>
-          <h1>Practice on this device</h1>
-          <p>
-            Use your passphrase to reopen this profile. No school sync or
-            official credit.
-          </p>
-          {available && !founder && (
-            <Downloads
-              v={v}
-              policy={policy}
-              busy={busy}
-              setBusy={setBusy}
-              installed={(course) => {
-                choose(course);
-                say("");
-                tick((n) => n + 1);
-              }}
-            />
-          )}
-          {bridge &&
-            (copying ? (
-              <button
-                onClick={() => {
-                  stop.current = true;
-                  say("Stopping after this course…");
-                }}
-              >
-                Stop after this course
-              </button>
-            ) : (
-              <button disabled={busy} onClick={importUSB}>
-                Import USB courses
-              </button>
-            ))}
-          {available ? (
-            <label>
-              Add a signed practice file
-              <input
-                type="file"
-                // Let Files pick an unregistered .ema type. Admission checks the bytes.
-                accept={
-                  Capacitor.getPlatform() === "ios" ? undefined : ".ema,.json"
-                }
-                disabled={busy}
-                onChange={async (e) => {
-                  const f = e.currentTarget.files?.[0];
-                  e.currentTarget.value = "";
-                  if (!f || busy) return;
-                  setBusy(true);
-                  say("Checking the practice file…");
-                  try {
-                    const course = await importPractice(v, f, policy, (n) =>
-                      say(n + " media bytes checked and staged…"),
-                    );
-                    choose(course);
-                    say("Practice saved on this device.");
-                  } catch {
-                    say(
-                      "Could not add this file. Use an approved, newer practice file and check free space.",
-                    );
-                  } finally {
-                    setBusy(false);
-                  }
-                }}
-              />
-            </label>
+    <div
+      className={
+        batch ? "offlineShelf " + (older ? "study" : "story") : undefined
+      }
+    >
+      {batch && (
+        <header className="shelfTop">
+          {reading ? (
+            <button onClick={() => open("")}>‹ Library</button>
           ) : (
-            <p>No approved practice packages are available in this build.</p>
+            <strong>EMA · My library</strong>
           )}
-          {Object.entries(state.books).map(([course, item]) => (
-            <button
-              disabled={busy}
-              key={course}
-              onClick={async () => {
-                if (
-                  !confirm(
-                    "Remove this course and its files from this profile?",
-                  )
-                )
-                  return;
-                setBusy(true);
-                try {
-                  await removePractice(v, course, item.digest);
-                  say("Course removed from this profile.");
-                } catch {
-                  say(
-                    "Could not remove this course. Reopen the profile and try again.",
-                  );
-                } finally {
-                  setBusy(false);
-                }
+          <span>✓ Offline</span>
+          <button onClick={() => location.reload()}>Lock</button>
+        </header>
+      )}
+      <main className={batch ? "library shelfPanel" : undefined}>
+        {batch ? (
+          <>
+            {!reading && !busy && books.length > 0 && (
+              <>
+                <div
+                  id="shelf"
+                  tabIndex={-1}
+                  className={older ? "studyLink" : "storyBanner"}
+                >
+                  {older ? <Horizon /> : <BookFriend />}
+                  <span>
+                    Grade {active} · {shelf.length}{" "}
+                    {shelf.length === 1 ? "subject" : "subjects"}
+                  </span>
+                  {resume && unit ? (
+                    <>
+                      <h2>{subjectName(resume.course.slice(3), "en")}</h2>
+                      <bdi lang={language(unit.label, lang)}>
+                        {translate(unit.label, lang)}
+                      </bdi>
+                      <button onClick={() => open(resume.course)}>
+                        Continue reading →
+                      </button>
+                    </>
+                  ) : (
+                    <h2>What will you explore today?</h2>
+                  )}
+                </div>
+                <h2>My grade</h2>
+                <div
+                  className="gradeRow"
+                  role="group"
+                  aria-label="Choose a grade"
+                >
+                  {grades.map((g) => (
+                    <button
+                      key={g}
+                      aria-label={"Grade " + g}
+                      aria-pressed={active === g}
+                      onClick={() => setGrade(g)}
+                    >
+                      {g}
+                    </button>
+                  ))}
+                </div>
+                <h2>Subjects</h2>
+                <StoryShelf
+                  key={active}
+                  selected=""
+                  lang={state.language ?? "en"}
+                  subjects={shelf.map((b) => b.course.slice(3)).sort()}
+                  choose={(id) => open("g" + active + "-" + id)}
+                />
+              </>
+            )}
+          </>
+        ) : (
+          <header>
+            My practice<button onClick={() => location.reload()}>Lock</button>
+          </header>
+        )}
+        {!reading && (
+          <section className={batch ? "managePanel" : undefined}>
+            {batch ? (
+              <h2>
+                {books.length
+                  ? books.length + " saved offline"
+                  : "Add your courses"}
+              </h2>
+            ) : (
+              <h1>Practice on this device</h1>
+            )}
+            {batch && <p role="status">{notice}</p>}
+            <details
+              className="storage"
+              open={!batch || manage || !Object.keys(state.books).length}
+              onToggle={(e) => {
+                if (batch) showManage(e.currentTarget.open);
               }}
             >
-              Remove {books.includes(item) ? item.data.title : course}
-            </button>
-          ))}
-          <p role="status">{notice}</p>
-          {Object.keys(state.books).length > books.length && (
-            <p>Some courses are expired or no longer approved.</p>
-          )}
-          {book && (
-            <>
+              <summary style={batch ? undefined : { display: "none" }}>
+                Manage courses &amp; storage
+              </summary>
+              <p>
+                Use your passphrase to reopen this profile. No school sync or
+                official credit.
+              </p>
+              {available && !founder && (
+                <Downloads
+                  v={v}
+                  policy={policy}
+                  busy={busy}
+                  setBusy={setBusy}
+                  installed={(course) => {
+                    choose(course);
+                    say("");
+                    tick((n) => n + 1);
+                  }}
+                />
+              )}
+              {bridge &&
+                (copying ? (
+                  <button
+                    onClick={() => {
+                      stop.current = true;
+                      say("Stopping after this course…");
+                    }}
+                  >
+                    Stop after this course
+                  </button>
+                ) : (
+                  <button disabled={busy} onClick={importUSB}>
+                    Import USB courses
+                  </button>
+                ))}
+              {available ? (
+                <label>
+                  Add a signed practice file
+                  <input
+                    type="file"
+                    // Let Files pick an unregistered .ema type. Admission checks the bytes.
+                    accept={
+                      Capacitor.getPlatform() === "ios"
+                        ? undefined
+                        : ".ema,.json"
+                    }
+                    disabled={busy}
+                    onChange={async (e) => {
+                      const f = e.currentTarget.files?.[0];
+                      e.currentTarget.value = "";
+                      if (!f || busy) return;
+                      setBusy(true);
+                      say("Checking the practice file…");
+                      try {
+                        const course = await importPractice(v, f, policy, (n) =>
+                          say(n + " media bytes checked and staged…"),
+                        );
+                        if (!batch) choose(course);
+                        say("Practice saved on this device.");
+                      } catch {
+                        say(
+                          "Could not add this file. Use an approved, newer practice file and check free space.",
+                        );
+                      } finally {
+                        setBusy(false);
+                      }
+                    }}
+                  />
+                </label>
+              ) : (
+                <p>
+                  No approved practice packages are available in this build.
+                </p>
+              )}
+              {Object.entries(state.books).map(([course, item]) => (
+                <button
+                  disabled={busy}
+                  key={course}
+                  onClick={async () => {
+                    if (
+                      !confirm(
+                        "Remove this course and its files from this profile?",
+                      )
+                    )
+                      return;
+                    setBusy(true);
+                    try {
+                      await removePractice(v, course, item.digest);
+                      say("Course removed from this profile.");
+                    } catch {
+                      say(
+                        "Could not remove this course. Reopen the profile and try again.",
+                      );
+                    } finally {
+                      setBusy(false);
+                    }
+                  }}
+                >
+                  Remove{" "}
+                  {batch
+                    ? label(course)
+                    : books.includes(item)
+                      ? item.data.title
+                      : course}
+                </button>
+              ))}
+            </details>
+            {!batch && <p role="status">{notice}</p>}
+            {Object.keys(state.books).length > books.length && (
+              <p>Some courses are expired or no longer approved.</p>
+            )}
+          </section>
+        )}
+        {reading && notice && <p role="status">{notice}</p>}
+        {book && (!batch || reading) && (
+          <>
+            {!batch && (
               <label>
                 Course
                 <select
@@ -238,27 +374,27 @@ export function LocalLibrary({ v }: { v: Vault }) {
                   ))}
                 </select>
               </label>
-              <label>
-                Lesson language
-                <select
-                  value={lang}
-                  onChange={(e) => {
-                    const language = e.target.value as Locale;
-                    void save((d) => {
-                      d.language = language;
-                    });
-                  }}
-                >
-                  <option value="en">English</option>
-                  <option value="ps">پښتو</option>
-                  <option value="ur">اردو</option>
-                </select>
-              </label>
-            </>
-          )}
-        </section>
+            )}
+            <label className="languagePick">
+              Lesson language
+              <select
+                value={lang}
+                onChange={(e) => {
+                  const language = e.target.value as Locale;
+                  void save((d) => {
+                    d.language = language;
+                  });
+                }}
+              >
+                <option value="en">English</option>
+                <option value="ps">پښتو</option>
+                <option value="ur">اردو</option>
+              </select>
+            </label>
+          </>
+        )}
       </main>
-      {book && (
+      {book && (!batch || reading) && (
         <Reader
           key={current.digest}
           book={book}
@@ -290,6 +426,6 @@ export function LocalLibrary({ v }: { v: Vault }) {
           }
         />
       )}
-    </>
+    </div>
   );
 }

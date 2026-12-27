@@ -22,6 +22,8 @@ export const subjectName = (id: string, lang: Locale) =>
 
 function Sketch({ subject }: { subject: string }) {
   const paths: Record<string, string> = {
+    "computer-science":
+      "M4 7h40v27H4zM24 34v7M14 42h20M19 15l-6 6 6 6M29 15l6 6-6 6",
     mathematics:
       "M5 12h14M12 5v14M28 12h14M6 29l12 12M18 29 6 41M28 31h14M28 38h14",
     english:

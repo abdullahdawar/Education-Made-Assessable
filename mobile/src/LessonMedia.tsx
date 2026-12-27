@@ -63,29 +63,51 @@ export function LessonMedia({
           (locale === "en" ? ["adam", "bella"] : ["omnivoice-peshawari"])
             .filter((id) => !choices.some((a) => a.voiceId === id))
             .map((id) => (
-              <p key={id}>
+              <small key={id}>
                 {voiceName(locale, id)} recording unavailable for this lesson.
-              </p>
+              </small>
             ))}
         {choices.length ? (
-          <label>
-            Recorded voice
-            <select
-              value={chosen?.voiceId ?? ""}
-              onChange={(e) => onVoice(e.target.value)}
-            >
-              <option value="" disabled>
-                {preferred
-                  ? "Saved voice unavailable. Choose a voice"
-                  : "Choose a voice"}
-              </option>
+          batch ? (
+            <div className="voices" role="group" aria-label="Recorded voice">
+              <strong>Listen to this lesson</strong>
+              <small>
+                {chosen
+                  ? "Selected · " + voiceName(locale, chosen.voiceId!)
+                  : preferred
+                    ? "Saved voice unavailable. Choose another recording."
+                    : "Choose a recorded voice"}
+              </small>
               {choices.map((a) => (
-                <option key={a.path} value={a.voiceId}>
-                  {voiceName(locale, a.voiceId)}
-                </option>
+                <button
+                  key={a.path}
+                  aria-pressed={chosen === a}
+                  onClick={() => onVoice(a.voiceId!)}
+                >
+                  {voiceName(locale, a.voiceId!)}
+                </button>
               ))}
-            </select>
-          </label>
+            </div>
+          ) : (
+            <label>
+              Recorded voice
+              <select
+                value={chosen?.voiceId ?? ""}
+                onChange={(e) => onVoice(e.target.value)}
+              >
+                <option value="" disabled>
+                  {preferred
+                    ? "Saved voice unavailable. Choose a voice"
+                    : "Choose a voice"}
+                </option>
+                {choices.map((a) => (
+                  <option key={a.path} value={a.voiceId}>
+                    {voiceName(locale, a.voiceId)}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )
         ) : batch ? (
           locale === "ur" ? (
             <p>No Urdu recording is included.</p>
@@ -177,7 +199,8 @@ function Resource({
         }}
       >
         {open ? "Close" : error ? "Retry" : "Open"}{" "}
-        {audio ? "recording" : "PDF"} · {asset.bytes} bytes
+        {audio ? "recording" : "PDF"} ·{" "}
+        {batch ? Math.ceil(asset.bytes / 1024) + " KB" : asset.bytes + " bytes"}
       </button>
       {error && (
         <p role="alert">
@@ -321,7 +344,7 @@ function Notes({
     <section lang="en" dir="ltr">
       <button aria-expanded={!!item} onClick={() => go(item ? -1 : 0)}>
         {item ? "Close" : error ? "Retry" : "Open"} PDF preview · {label} ·{" "}
-        {pages.length} pages
+        {pages.length} {pages.length === 1 ? "page" : "pages"}
       </button>
       {error && (
         <p role="alert">

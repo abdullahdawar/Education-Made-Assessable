@@ -1,3 +1,4 @@
+import { subjectName } from "./StoryShelf.tsx";
 import { batch } from "./founder.ts";
 import { holes } from "./batch.ts";
 import { StudyPicture } from "./StudyPicture.tsx";
@@ -47,8 +48,19 @@ export function Reader({
   );
   return (
     <main className="reader" id="reader" tabIndex={-1}>
-      <h1>{book.title}</h1>
-      <p>Reading and activities · no assessment credit</p>
+      <h1>
+        {batch
+          ? "Grade " +
+            book.course[1] +
+            " · " +
+            subjectName(book.course.slice(3), "en")
+          : book.title}
+      </h1>
+      <p>
+        {batch
+          ? "Offline practice · no official credit"
+          : "Reading and activities · no assessment credit"}
+      </p>
       <label>
         Unit{" "}
         <select
@@ -74,7 +86,7 @@ export function Reader({
             </p>
           ))}
         {batch && !u.practice?.length && (
-          <p>Activities unavailable in this test.</p>
+          <p>No practice activities for this unit.</p>
         )}
         {resources?.(u.id, "", lang)}
         {u.pages.map((p, i) => {
@@ -94,6 +106,11 @@ export function Reader({
                       ? "English"
                       : "Pashto"}
                 </p>
+              )}
+              {batch && (
+                <small lang="en" dir="ltr">
+                  Lesson {i + 1} of {u.pages.length}
+                </small>
               )}
               {mark && (
                 <div className="pageTools" lang="en" dir="ltr">
