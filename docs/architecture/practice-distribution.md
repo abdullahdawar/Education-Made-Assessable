@@ -1,4 +1,4 @@
-# Private EMA3 transport · C to B
+# Private EMA3 and EMA4 transport · C to B
 
 B source 1bb52dec769cf0c5913b7c5187711ee56430fa56, mobile/src/localPractice.ts, packages.ts, preview.ts and tools/frame-media.mjs. A review cf7178df6ebf2dc5a7b20eccb8ce4aeec9bf8972 supplies inventory only. **No course, recording, key or release approval ships here.** The service has no learner database, invitations, account, credit, upload or staff routes. The pinned app still imports files only.
 
@@ -22,7 +22,7 @@ Policy shape below is intentionally invalid until populated with reviewed values
 ]}
 ```
 
-Use positive revision and exact transport length. Set expires to the earliest signed rights expiry or an earlier conservative date, in Unix seconds. Admission requires more than 180 days remaining. Entries disappear at that threshold even without restart. Any invalid entry, absent approval or empty policy prevents startup. Policy 64 KiB maximum, 36 distinct courses, 256 MiB aggregate verified snapshot, 66 MiB per transport. Budget additional startup memory. EMA3 contains magic, big-endian uint32 envelope length, UTF-8 JSON with base64url manifest, signature and course, then contiguous assets. The service verifies Ed25519 over exact manifest bytes, scope public-practice-media-v3, keyId pilot, empty forms, reader identity, ordered file sizes and hashes. B retains full semantic, source binding, decoding and encrypted activation checks.
+Use positive revision and exact transport length. Set expires to the earliest signed rights expiry or an earlier conservative date, in Unix seconds. Admission requires more than 180 days remaining. Entries disappear at that threshold even without restart. Any invalid entry, absent approval or empty policy prevents startup. Policy 64 KiB maximum, 36 distinct courses, 256 MiB aggregate verified snapshot, 66 MiB per transport. Budget additional startup memory. EMA3 contains magic, big-endian uint32 envelope length, UTF-8 JSON with base64url manifest, signature and course, then contiguous assets. The service verifies Ed25519 over exact manifest bytes, scope public-practice-media-v3 for EMA3 or public-practice-media-v4 for EMA4, keyId pilot, empty forms, reader identity, ordered file sizes and hashes. B retains full semantic, source binding, decoding and encrypted activation checks.
 
 ## B downloader contract
 
@@ -34,3 +34,9 @@ Use positive revision and exact transport length. Set expires to the earliest si
 ## Reproduction
 
 From backend run `go test -race -count=1 ./cmd/practice`, `go vet ./cmd/practice` and `sh cmd/practice/check-ema3.sh`. The last command requires the pinned B Git object, Node and OpenSSL. It extracts three fixture scripts into temporary ignored output and uses a scoped test certificate. The compiled loopback server returned the exact 7,258-byte synthetic two-page fixture with structural audio frames after two range requests. Go tests also cover interrupted reads, stale validators, denied origins, corrupt bytes, wrong signer and scope, expiry, symlink and range rejection. No real voice, native playback, device network, release signing or hosting was tested.
+
+## EMA4 voice compatibility
+
+B f325cc3bef90eac67f2c380993dae9bef4666870 keeps the same catalog, pins, revision floor and range protocol. For EMA4 only, each audio descriptor requires voiceId and speech/{unit}/{page}/{locale}/{voiceId}.mp3. English admits bella or adam and Pashto admits omnivoice-peshawari. No Urdu narration or fallback voice. Check exact lesson body and source digest, canonical unique paths, distinct bytes across voices and structural tag-free mono 24 kHz frames. Reject voiceId on EMA3 and non-audio files, including null. A signed voice ID cannot authenticate the speaker. Require independent recording provenance and clearance before release.
+
+From backend run sh cmd/practice/check-ema3.sh ema4 for the isolated compiled test server. Only this test process substitutes English qa-one and qa-two for the production set. The standard binary has no QA switch. The synthetic revision 5 fixture uses structural frame buffers without speech. It passed exact resumed transfer (4,405 bytes), with 15 negative cases rejected. The original EMA3 revision 4 check still passed (7,258 bytes). Evidence is in output/local/practice-ema4.log. No playback or speaker verification was performed.

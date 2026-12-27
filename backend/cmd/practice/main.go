@@ -1,4 +1,4 @@
-// Command practice serves a bounded snapshot of independently reviewed EMA3 files.
+// Command practice serves a bounded snapshot of independently reviewed EMA3 and EMA4 files.
 package main
 
 import (
@@ -47,6 +47,7 @@ type policy struct {
 	Packages []approval `json:"packages"`
 }
 type file struct {
+	VoiceID                                                                      string `json:"voiceId"`
 	Path, MIME, SHA256, Clearance, Binding, Unit, Page, Locale, Source, Original string
 	Number, Count, Bytes                                                         int
 	RightsExpiry                                                                 int64
@@ -58,7 +59,7 @@ type manifest struct {
 		ID    string
 		Forms []json.RawMessage
 	}
-	Files []file
+	Files []json.RawMessage
 }
 
 func sum(b []byte) string { return fmt.Sprintf("%x", sha256.Sum256(b)) }
@@ -116,9 +117,14 @@ func strict(b []byte, v any) bool {
 }
 
 func verify(data []byte, a entry, key ed25519.PublicKey) bool {
-	if len(data) < 8 || len(data) != a.Bytes || sum(data) != a.SHA || string(data[:4]) != "EMA3" {
+	if len(data) < 8 || len(data) != a.Bytes || sum(data) != a.SHA {
 		return false
 	}
+	version := string(data[:4])
+	if version != "EMA3" && version != "EMA4" {
+		return false
+	}
+	v4 := version == "EMA4"
 	end := 8 + int(binary.BigEndian.Uint32(data[4:8]))
 	if end < 8 || end > 6<<20 || end > len(data) {
 		return false
@@ -132,7 +138,7 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 		return false
 	}
 	var m manifest
-	if !strict(raw, &m) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v3" || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > 193 {
+	if !strict(raw, &m) || m.Schema != 1 || m.MinimumReader != 1 || m.KeyID != "pilot" || m.Scope != "public-practice-media-v"+version[3:] || m.Course != a.Course || m.Revision != a.Revision || m.Locale == "" || len(m.Units) == 0 || len(m.Files) < 2 || len(m.Files) > 193 {
 		return false
 	}
 	body := decode(pack.Course)
@@ -144,17 +150,45 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 	if !strict(body, &book) || book.Mode != "reader" || book.Course != a.Course || book.Revision != a.Revision || len(book.Units) != len(m.Units) {
 		return false
 	}
-	units := map[string]bool{}
+	units := map[string]readerUnit{}
 	for i, u := range m.Units {
-		var unit struct{ ID string }
-		if units[u.ID] || u.ID == "" || u.Forms == nil || len(u.Forms) != 0 || json.Unmarshal(book.Units[i], &unit) != nil || unit.ID != u.ID {
+		var unit readerUnit
+		if units[u.ID].ID != "" || u.ID == "" || u.Forms == nil || len(u.Forms) != 0 || json.Unmarshal(book.Units[i], &unit) != nil || unit.ID != u.ID {
 			return false
 		}
-		units[u.ID] = true
+		units[u.ID] = unit
 	}
 	seen := map[string]bool{}
 	size := len(body)
-	for i, f := range m.Files {
+	voices := map[string]string{}
+	for i, descriptor := range m.Files {
+		var f file
+		var fields map[string]json.RawMessage
+		if json.Unmarshal(descriptor, &fields) != nil || json.Unmarshal(descriptor, &f) != nil {
+			return false
+		}
+		keys := "path bytes sha256 mime rightsExpiry"
+		if i > 0 {
+			keys += " binding clearance locale page source unit"
+			if f.MIME == "audio/mpeg" {
+				if v4 {
+					keys += " voiceId"
+				}
+			} else {
+				keys += " original number count"
+			}
+		}
+		for _, k := range strings.Fields(keys) {
+			v, ok := fields[k]
+			if !ok || string(v) == "null" {
+				return false
+			}
+			delete(fields, k)
+		}
+		if len(fields) != 0 {
+			return false
+		}
+
 		if seen[f.Path] || f.Bytes <= 0 || f.RightsExpiry < a.Expires {
 			return false
 		}
@@ -165,12 +199,23 @@ func verify(data []byte, a entry, key ed25519.PublicKey) bool {
 			}
 			continue
 		}
-		if !units[f.Unit] || !hexDigest.MatchString(f.Source) || (f.Locale != "en" && f.Locale != "ps" && f.Locale != "ur") || f.Clearance != "public-practice" || !mediaPath.MatchString(f.Path) || f.Bytes > 2<<20 || f.Bytes > len(data)-end || sum(data[end:end+f.Bytes]) != f.SHA256 {
+		if units[f.Unit].ID == "" || !hexDigest.MatchString(f.Source) || (f.Locale != "en" && f.Locale != "ps" && f.Locale != "ur") || f.Clearance != "public-practice" || !mediaPath.MatchString(f.Path) || f.Bytes > 2<<20 || f.Bytes > len(data)-end || sum(data[end:end+f.Bytes]) != f.SHA256 {
 			return false
 		}
 		switch f.MIME {
 		case "audio/mpeg":
-			if f.Binding != "lesson" || f.Path != "speech/"+f.Unit+"/"+f.Page+"/"+f.Locale+".mp3" {
+			path := "speech/" + f.Unit + "/" + f.Page + "/" + f.Locale
+			if v4 {
+				if !voiceAllowed(f.Locale, f.VoiceID) || !sourceMatches(units[f.Unit], f) || !validFrames(data[end:end+f.Bytes]) {
+					return false
+				}
+				if old, ok := voices[f.SHA256]; ok && old != f.VoiceID {
+					return false
+				}
+				voices[f.SHA256] = f.VoiceID
+				path += "/" + f.VoiceID
+			}
+			if f.Binding != "lesson" || f.Path != path+".mp3" {
 				return false
 			}
 		case "application/vnd.ema.gray-gzip":
@@ -337,7 +382,17 @@ func (s *service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		w.Write(b)
 	}
 }
-func bounded(next http.Handler) http.Handler {
+func (next *service) busy(w http.ResponseWriter, r *http.Request) {
+	w.Header().Set("Cache-Control", "no-store")
+	w.Header().Set("Vary", "Origin")
+	if o := r.Header.Values("Origin"); len(o) == 1 && next.origins[o[0]] {
+		w.Header().Set("Access-Control-Allow-Origin", o[0])
+		w.Header().Set("Access-Control-Expose-Headers", "Retry-After")
+	}
+	w.Header().Set("Retry-After", "5")
+	w.WriteHeader(http.StatusTooManyRequests)
+}
+func bounded(next *service) http.Handler {
 	slots := make(chan struct{}, 16)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		select {
@@ -345,9 +400,7 @@ func bounded(next http.Handler) http.Handler {
 			defer func() { <-slots }()
 			next.ServeHTTP(w, r)
 		default:
-			w.Header().Set("Cache-Control", "no-store")
-			w.Header().Set("Retry-After", "5")
-			w.WriteHeader(http.StatusTooManyRequests)
+			next.busy(w, r)
 		}
 	})
 }
