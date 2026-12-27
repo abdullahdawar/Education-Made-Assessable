@@ -14,6 +14,9 @@ const bytes=value=>Buffer.from(JSON.stringify(value))
 const read=(...names)=>readFileSync(resolve(base,...names))
 const save=(name,b)=>writeFileSync(resolve(out,name),b,{flag:'wx',mode:0o600})
 const {project,describe,recompute,inspect}=await import(pathToFileURL(resolve(mobile,'tools/batch-plan.mjs')))
+const {readPractice}=await import(pathToFileURL(resolve(mobile,'tools/batch-practice.mjs')))
+const review=readPractice(base)
+assert.equal(sha(read('practice-review.json')),'0cd18e20bca390da2142712b53bc944c636dfa33432779e6d0eea9436b47a7eb')
 const {candidates,evidence}=await import(pathToFileURL(resolve(mobile,'src/batch.ts')))
 assert.equal(candidates.length,33)
 assert.deepEqual(Object.keys(JSON.parse(read('verified.json'))).sort(),candidates)
@@ -25,20 +28,22 @@ if(mode==='template'){
   session={device:'!'.repeat(64),pin:'!'.repeat(43),attestation:'!'.repeat(64),until:-999999999,rightsExpiry:-999999999}
 }else{
   const approval=JSON.parse(readFileSync(authorization))
-  assert(approval.physical===true && approval.scope==='founder-batch-v1' && approval.record?.trim())
+  assert(approval.target==='physical'&&approval.physical===true||approval.target==='simulator'&&approval.physical===false)
+  assert(approval.scope==='founder-batch-v1' && approval.record?.trim())
   assert.deepEqual(approval.courses,candidates)
   const {device,pin,until,rightsExpiry}=approval
-  assert.equal(device,process.env.EMA_PHYSICAL_COMMITMENT)
+  assert.equal(device,process.env[approval.physical?'EMA_PHYSICAL_COMMITMENT':'EMA_SIMULATOR_COMMITMENT'])
+  if(!approval.physical) assert(until<=Date.now()/1000+3600)
   assert.equal(pin,process.env.EMA_SESSION_PUBLIC_PIN)
   assert.equal(approval.evidenceDigest,sha(readFileSync(approval.evidencePath)))
   assert.equal(approval.evidenceDigest,process.env.EMA_AUTHORIZED_EVIDENCE_SHA256)
   assert(Number.isSafeInteger(approval.authorizedUntil)&&approval.authorizedUntil>=until)
   assert(Number.isSafeInteger(approval.authorizedRightsExpiry)&&approval.authorizedRightsExpiry>=rightsExpiry)
-  assert(Number.isSafeInteger(rightsExpiry)&&rightsExpiry>Date.now()/1000+180*86400,'Insufficient rights term')
+  assert(Number.isSafeInteger(rightsExpiry)&&rightsExpiry===until&&until>Date.now()/1000&&until<=Date.now()/1000+604800,'Insufficient rights term')
   session={device,pin,until,rightsExpiry,attestation:approval.evidenceDigest}
 }
 const entries=[],drafts=[],sources=[]
-const totals={assets:0,voiceGaps:0,textGaps:0,media:0,raw:0,frames:0}
+const totals={assets:0,voiceGaps:0,textGaps:0,media:0,raw:0,frames:0,rounds:0,practiceUnits:0,practiceCourses:0}
 const inventory=JSON.parse(read('../unified-classroom/narration-inventory.json'))
 const units=JSON.parse(read('../unified-classroom/import.json')).units
 const originals=new Map(inventory.tracks.map(t=>[t.audioHash,t]))
@@ -52,12 +57,17 @@ for(const course of candidates){
   const input=read(course,'plan.json')
   const plan=JSON.parse(input)
   const book=course==='g2-science'?JSON.parse(read('../ema5-g2-science/draft.json')).book:JSON.parse(read(course,'reading.json'))
-  project(book,plan)
+  project(book,plan,review)
   const {entry,body,raw,assets,sizes}=describe(book,plan,sha(input),session)
   assert.equal(entry.book,sha(body))
   assert.equal(entry.manifest,sha(raw))
   assert.equal(assets.length,plan.media.length)
   const ev=evidence(book,assets)
+  const practice=book.units.filter(u=>u.practice?.length)
+  totals.practiceCourses+=Number(practice.length>0)
+  totals.practiceUnits+=practice.length
+  totals.rounds+=practice.reduce((n,u)=>n+u.practice.length,0)
+  const rounds=practice.flatMap(u=>u.practice.map(r=>[u.id,r.id,sha(bytes(r))]))
   for(const gap of ev.gaps) totals[gap[3]==='text'?'textGaps':'voiceGaps']++
   const seen=new Set()
   for(const [i,a] of assets.entries()){
@@ -92,8 +102,11 @@ for(const course of candidates){
   totals.raw+=sizes.raw
   entries.push(entry)
   drafts.push({course,body,raw})
-  sources.push({course,sizes,...ev,orderedMedia:plan.media.map(x=>x.file)})
+  sources.push({course,sizes,rounds,...ev,orderedMedia:plan.media.map(x=>x.file)})
 }
+assert.equal(totals.rounds,1862)
+assert.equal(totals.practiceUnits,276)
+assert.equal(totals.practiceCourses,30)
 assert.equal(totals.assets,6230)
 assert.equal(totals.textGaps,19)
 assert.equal(totals.voiceGaps,86)
@@ -108,8 +121,8 @@ if(mode==='finalize'){
 }else{
   // Width-only validation in memory, never retained as a proposal or used for signing.
   const now=Math.floor(Date.now()/1000)
-  const checked=await inspect(base,{device:'0'.repeat(64),attestation:'0'.repeat(64),until:now+3600,rightsExpiry:now+31536000})
-  assert.equal(totals.frames,542386382)
+  const checked=await inspect(base,{device:'0'.repeat(64),attestation:'0'.repeat(64),until:now+3600,rightsExpiry:now+3600})
+  assert.equal(totals.frames,543696919)
   assert.deepEqual(checked.map(({manifest,assets,voices,...rest})=>rest),entries.map(({manifest,assets,voices,...rest})=>rest))
 }
 process.umask(0o077)
