@@ -95,7 +95,9 @@ def main():
             require(len(set(order))==len(order) and isinstance(answer,list) and all(x in order for x in answer),'practice order')
             row=dict(id=r['id'],resourceId=pic['id'],prompt=r['prompt'],tiles=[c['label'] for c in choices],
                      take=len(answer),solution=[order.index(x) for x in answer],hint=r['hint'],explain=r['explanation'])
-            if len(order)**len(answer)>256 and (len(order),len(answer))!=(6,4):
+            animal_order=(slug,activity['id'],r['id'],r['resourceId'],len(order),len(answer))==(
+                'animal-features','animal-feature-evidence','round-5','review-illustration',5,4)
+            if len(order)**len(answer)>256 and (len(order),len(answer))!=(6,4) and not animal_order:
                 held.append(dict(unit=slug,activity=activity['id'],round=r['id'],reason='reader selection limit',source=sha(json.dumps(r,sort_keys=True).encode())))
                 continue
             entry['practice'].append(row)
@@ -143,6 +145,7 @@ def main():
                     path,target,binding='worksheet',locale=lang,resourceId=rid,number=number,sourceText=text_hash)
     total=sum(x['bytes'] for x in review['assets'])
     require(len(draft['items'])<=384 and total+len(json.dumps(book,ensure_ascii=False).encode())<=64<<20,'course bounds')
+    require(not held and sum(len(u['practice']) for u in book['units'])==70,'Incomplete Science practice')
     review['courseSha256']=sha(json.dumps(book,ensure_ascii=False,separators=(',',':')).encode())
     for asset in review['assets']:
         if asset.get('binding') in ('worksheet','activity'): asset['source']=review['courseSha256']

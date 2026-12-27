@@ -34,7 +34,7 @@ async function prepare(book,items,expiry){
   const scope='public-practice-media-v'+(study?5:4)
   if(study) assert(book.course==='g2-science' && book.units.every(u=>u.study&&u.practice?.length))
   assert(typeof book.title==='string'&&book.title.trim())
-  await checkBook(book)
+  await checkBook(book,scope)
   const course=json(book)
   assert(course.length<=4<<20 && items.length>0 && items.length<=(study?384:192))
   const files=[{path:'course.json',mime:'application/json',bytes:course.length,sha256:sha(course),rightsExpiry:expiry}]
@@ -197,6 +197,30 @@ if(mode==='synthetic'||mode==='synthetic5'){
     const transport=header+rawBytes-p.course.length
     assert(header<=6<<20 && transport<=66<<20)
     console.log('Unsigned review only',p.media.length,'assets',rawBytes,'raw bytes',transport,'projected transport bytes',envelope.manifest.length,'manifest characters')
+    if(process.env.EMA_FOUNDER_AUDIT==='1'){
+      assert(p.scope.endsWith('v5') && input.book.course==='g2-science')
+      const review=JSON.parse(read('review.json'))
+      assert.equal(review.courseSha256,sha(p.course))
+      assert.equal(review.rounds,70)
+      assert.deepEqual(review.gaps,[['animal-features','investigate','ps']])
+      assert.equal(review.assets.length,p.evidence.length)
+      for(const [i,a] of p.evidence.entries()){
+        const r=review.assets[i]
+        assert.equal(a.original,r.original)
+        assert.equal(a.derivative,r.derivative)
+        assert.equal(a.voiceId,r.voiceId)
+      }
+      const qa=generateKeyPairSync('ed25519')
+      const audit=json({purpose:'founder-review-evidence-only',course:input.book.course,
+        reader:'bec2e224e74d61aa7f110f018c0530fa6c4590dc',courseSha256:sha(p.course),
+        reviewSha256:sha(read('review.json')),assetCount:p.media.length,missing:review.gaps,
+        attestation:JSON.parse(read('owner-attestation.json')),pin:pin(qa.publicKey)})
+      const signature=sign(null,audit,qa.privateKey)
+      verifyPin(pin(qa.publicKey),audit,signature)
+      save('founder-audit.json',audit)
+      save('founder-audit.sig',signature)
+      console.log('Evidence only',sha(audit),pin(qa.publicKey))
+    }
   }else if(mode==='prepare'){
     save('manifest.bin',p.raw)
     save('review.json',json({manifest:sha(p.raw),expiry:p.expiry,evidence:p.evidence}))
