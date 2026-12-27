@@ -101,7 +101,22 @@ func (expected resources) declare(raw []byte, source string) bool {
 	rounds := map[string]bool{}
 	for _, r := range u.Practice {
 		n := len(r.Tiles)
-		if !studyID(r.ID) || rounds[r.ID] || r.ResourceID != pic.ID || n < 2 || n > 6 || r.Take < 1 || r.Take > 4 || len(r.Solution) != r.Take || n == 5 && r.Take == 4 {
+		if !studyID(r.ID) || rounds[r.ID] || r.ResourceID != pic.ID || n < 2 || n > 6 || r.Take < 1 || r.Take > 4 || len(r.Solution) != r.Take {
+			return false
+		}
+		// declare is reached only for signed public EMA5 g2-science.
+		// This slot requires the ordered shape even when a smaller shape
+		// would pass the general reader bounds.
+		if u.ID == "animal-features" && r.ID == "round-5" {
+			if n != 5 || r.Take != 4 || len(u.Practice) != 7 || pic.ID != "review-illustration" {
+				return false
+			}
+			for i, row := range u.Practice {
+				if row.ID != fmt.Sprintf("round-%d", i+1) {
+					return false
+				}
+			}
+		} else if n == 5 && r.Take == 4 {
 			return false
 		}
 		rounds[r.ID] = true

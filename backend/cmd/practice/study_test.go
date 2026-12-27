@@ -33,8 +33,14 @@ func TestStudyFixtures(t *testing.T) {
 	}
 	root := os.Getenv("EMA_PRACTICE_DIR")
 	pin := os.Getenv("EMA_PRACTICE_PIN")
+	ordered, err := load(filepath.Join(root, "ordered"), pin)
+	if err != nil {
+		t.Fatal("signed Animal Features ordered fixture rejected", err)
+	}
+	ordered.disk.Close()
+	t.Log("signed EMA5 Animal Features ordered fixture accepted")
 	cases, e := os.ReadDir(filepath.Join(root, "negative"))
-	if e != nil || len(cases) < 15 {
+	if e != nil || len(cases) < 36 {
 		t.Fatal("missing fixtures")
 	}
 	for _, c := range cases {

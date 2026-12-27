@@ -31,7 +31,7 @@ ema4)
 ema5)
     go build -o "$d/serve" .
     go test -c -o "$d/admission" .
-    rev=9b1cebd286e48c6262b30e0fee57fe498d0a291e
+    rev=84d2e6bbb1e38b6b9980dc6665ed42aebce913c9
     fixture=study
     export EMA_TEST_STUDY=1
     set --
@@ -42,6 +42,11 @@ mkdir "$d/tests" "$d/tools" "$d/store"
 for name in tests/practice-fixture.js tests/$fixture-fixture.js tools/frame-media.mjs; do
     git show "$rev:mobile/$name" > "$d/$name"
 done
+if test "$fixture" = study; then
+    mkdir "$d/src"
+    git show "$rev:mobile/src/courseRegistry.json" > "$d/src/courseRegistry.json"
+    cmp courseRegistry.json "$d/src/courseRegistry.json"
+fi
 cd "$d"
 printf '{"type":"module"}' > package.json
 node --input-type=module <<'JS'
@@ -64,9 +69,36 @@ write(dir+"/policy.json",JSON.stringify({origins:["capacitor://localhost"],packa
 }
 const first=Buffer.concat([frame,frame,frame])
 if(process.env.EMA_TEST_STUDY==="1"){
- const {studyFixture}=await import("./tests/study-fixture.js")
+ const {studyFixture,orderedFixture}=await import("./tests/study-fixture.js")
  const {gzipSync}=await import("node:zlib")
  const opts={original:"synthetic",pages:[Buffer.alloc(1024*1448),Buffer.alloc(1024*1448,10)]}
+ const ordered=mutate=>orderedFixture(s,{...opts,worksheets:0},mutate)
+ save("store/ordered",ordered())
+ for(const [name,change] of Object.entries({
+   sixth:r=>r.tiles.push({en:"Six"}),
+   shorter:r=>{r.take=3;r.solution.pop()},
+   fifth:r=>{r.take=5;r.solution.push(2)},
+   outside:r=>r.solution[0]=5,
+   swapped:(_,u)=>u.practice.reverse(),
+   missingRound:(_,u)=>u.practice.pop(),
+   otherSlot:r=>r.id="other",
+   wrongResource:r=>r.resourceId="other",
+   wrongPicture:(_,u,a)=>{
+     u.study.illustration.id=a[0].resourceId="other"
+     a[0].path="pictures/animal-features/other.rgbz"
+     for(const row of u.practice) row.resourceId="other"
+   },
+   otherUnit:(_,u,a,m)=>{
+     u.id=m.units[0].id=a[0].unit="other"
+     a[0].path="pictures/other/review-illustration.rgbz"
+   },
+   founderKey:(_,u,a,m)=>m.keyId="founder-ios-v1",
+   privateClearance:(_,u,a)=>a[0].clearance="founder-device",
+   official:(_,u,a,m)=>m.units[0].forms.push({id:"official"})
+ })) save("store/negative/ordered-"+name,ordered((b,a,f,m)=>{
+   const u=b.units[0]
+   change(u.practice[4],u,a,m)
+ }))
  const edge=n=>studyFixture(s,{...opts,units:10,worksheets:7,pages:Array(5).fill(opts.pages[0]),mutate:(book,d,f)=>{
    const hash=b=>createHash("sha256").update(b).digest("hex")
    for(const u of book.units){
