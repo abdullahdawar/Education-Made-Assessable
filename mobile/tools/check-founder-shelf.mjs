@@ -22,12 +22,10 @@ const { outputFiles } = await build({
     contents: `
 import {createRoot} from "react-dom/client";
 import {LocalLibrary} from "./src/LocalLibrary";
-import {BookFriend} from "./src/StoryShelf";
 import {loadIndex} from "./src/founder";
 import "./src/style.css";
 const root=createRoot(document.getElementById('root'));
-if(location.hash==="#icon")root.render(<BookFriend/>);
-else loadIndex().then(({entries,pin,until})=>{
+loadIndex().then(({entries,pin,until})=>{
 const books=Object.fromEntries(entries.map(e=>[e.course,{practicePin:pin,digest:e.manifest,expires:until,data:{course:e.course,units:[{id:"test",label:{en:"Test unit"},pages:[],programs:[]}]}}]));
 root.render(<LocalLibrary v={{state:{books}}}/>)
 })`,
@@ -62,12 +60,7 @@ try {
   }
   const out = process.argv[2];
   if (out) {
-    await render("icon#icon");
-    await page.addStyleTag({
-      content:
-        "body{background:linear-gradient(140deg,#4946a0,#262460)}.friend{width:100%;height:auto}",
-    });
-    await page.locator(".friend").waitFor();
+    await page.goto(new URL("./founder-icon.svg", import.meta.url).href);
     await page.screenshot({ path: resolve(out, "AppIcon-512@2x.png") });
   }
   await render("library");
