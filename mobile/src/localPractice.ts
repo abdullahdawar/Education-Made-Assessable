@@ -34,7 +34,7 @@ function unpack(s: string) {
 }
 export async function importPractice(
   v: Vault,
-  file: import("./practiceMedia.ts").ByteSource,
+  file: import("./practiceMedia.ts").ByteSource & { expectedCourse?: string },
   policy: PracticePolicy,
   progress?: (bytes: number) => void,
   transfer?: { offer: import("./download.ts").Offer; signal: AbortSignal },
@@ -73,6 +73,8 @@ export async function importPractice(
   );
   ensure(unpack(pack.signature).length === 64);
   const { course, scope } = json(raw);
+  if (file.expectedCourse !== undefined)
+    ensure(batch && course === file.expectedCourse);
   ensure(
     scope ===
       (study

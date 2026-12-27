@@ -1,9 +1,10 @@
-import { batch, founder, privatePolicy } from "./founder.ts";
+import { inbox, courseFile } from "./courseInbox.ts";
+import { batch, founder, privatePolicy, loadIndex } from "./founder.ts";
 import { Capacitor } from "@capacitor/core";
 import { reviewable } from "./courseRegistry.ts";
 import { Downloads } from "./Downloads.tsx";
 import { LessonMedia } from "./LessonMedia.tsx";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { Reader } from "./Reader.tsx";
 import { approved, importPractice, removePractice } from "./localPractice.ts";
 import { type Locale, type Vault } from "./vault.ts";
@@ -24,6 +25,59 @@ export function LocalLibrary({ v }: { v: Vault }) {
     [notice, say] = useState(""),
     [busy, setBusy] = useState(false),
     [, tick] = useState(0);
+  const stop = useRef(false);
+  const [copying, copy] = useState(false);
+  const bridge =
+    batch && Capacitor.getPlatform() === "ios" ? inbox() : undefined;
+  async function importUSB() {
+    if (!bridge || busy || !batch) return;
+    stop.current = false;
+    copy(true);
+    setBusy(true);
+    let current = "",
+      saved = 0;
+    try {
+      const { entries } = await loadIndex();
+      for (const e of entries) {
+        if (stop.current) break;
+        current = e.course;
+        const old = v.state.books[current];
+        if (old?.digest === e.manifest && old.practicePin === policy.pin)
+          continue;
+        const file = await courseFile(bridge, current);
+        if (!file) continue;
+        say("Checking " + current + "…");
+        await importPractice(v, file, policy, (n) =>
+          say(current + " · " + n + " media bytes checked"),
+        );
+        saved++;
+        tick((n) => n + 1);
+      }
+      const total = entries.filter(
+        (e) =>
+          v.state.books[e.course]?.digest === e.manifest &&
+          v.state.books[e.course]?.practicePin === policy.pin,
+      ).length;
+      say(
+        (stop.current ? "Stopped. " : "") +
+          saved +
+          " added · " +
+          total +
+          " of " +
+          entries.length +
+          " saved on this device.",
+      );
+    } catch {
+      say(
+        "Stopped at " +
+          (current || "session check") +
+          ". Check the transfer and storage, then retry. Saved courses are kept.",
+      );
+    } finally {
+      copy(false);
+      setBusy(false);
+    }
+  }
   const state = v.state;
   const books = Object.values(state.books).filter(
     (b) =>
@@ -88,6 +142,21 @@ export function LocalLibrary({ v }: { v: Vault }) {
               }}
             />
           )}
+          {bridge &&
+            (copying ? (
+              <button
+                onClick={() => {
+                  stop.current = true;
+                  say("Stopping after this course…");
+                }}
+              >
+                Stop after this course
+              </button>
+            ) : (
+              <button disabled={busy} onClick={importUSB}>
+                Import USB courses
+              </button>
+            ))}
           {available ? (
             <label>
               Add a signed practice file
