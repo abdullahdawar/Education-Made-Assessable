@@ -185,6 +185,7 @@ export async function stage(
   signal?: AbortSignal,
   voices = false,
   studySource?: string,
+  public6 = false,
 ) {
   ensure(
     assets.length > 0 &&
@@ -192,7 +193,7 @@ export async function stage(
       assets.reduce((n, a) => n + a.bytes, 0) === payload.size,
   );
   if (preview) {
-    if (studySource) checkStudy(book, assets, studySource);
+    if (studySource) checkStudy(book, assets, studySource, public6);
     for (const a of assets) {
       if (
         studySource &&

@@ -61,6 +61,7 @@ export function verifyPreview(
   course: string,
   voices = false,
   study = false,
+  public6 = false,
 ) {
   return verifyManifest(
     bytes,
@@ -71,6 +72,7 @@ export function verifyPreview(
     true,
     voices,
     study,
+    public6,
   );
 }
 async function verifyManifest(
@@ -82,7 +84,9 @@ async function verifyManifest(
   preview: boolean,
   voices = false,
   study = false,
+  public6 = false,
 ): Promise<Manifest> {
+  ensure(!public6 || (!founder && preview && voices && study));
   const key = await crypto.subtle.importKey("raw", dec(pin), "Ed25519", false, [
     "verify",
   ]);
@@ -96,7 +100,13 @@ async function verifyManifest(
       m.schema === 1 &&
       m.minimumReader === 1 &&
       m.keyId ===
-        (batch ? "founder-batch-v1" : founder ? "founder-ios-v1" : "pilot") &&
+        (public6
+          ? "public-practice-v6"
+          : batch
+            ? "founder-batch-v1"
+            : founder
+              ? "founder-ios-v1"
+              : "pilot") &&
       text(m.locale) &&
       natural(m.revision) &&
       (!("baseDigest" in m) || (base && m.baseDigest === base)),
@@ -109,11 +119,13 @@ async function verifyManifest(
   if (preview)
     ensure(
       json(bytes).scope ===
-        (study
-          ? studyScope
-          : voices
-            ? "public-practice-media-v4"
-            : "public-practice-media-v3") &&
+        (public6
+          ? "public-practice-media-v6"
+          : study
+            ? studyScope
+            : voices
+              ? "public-practice-media-v4"
+              : "public-practice-media-v3") &&
         m.files.length <= (study ? 385 : 193),
     );
   let size = 0;

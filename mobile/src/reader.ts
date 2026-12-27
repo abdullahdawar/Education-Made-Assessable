@@ -94,7 +94,8 @@ export async function checkBook(book: Book, scope?: string) {
         ensure(!round.grid);
         local(round.prompt);
         const ordered =
-          scope === studyScope &&
+          (scope === studyScope ||
+            (!batch && scope === "public-practice-media-v6")) &&
           book.course === "g2-science" &&
           u.id === "animal-features" &&
           round.id === "round-5";

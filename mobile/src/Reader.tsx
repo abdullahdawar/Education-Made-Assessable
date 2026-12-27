@@ -14,6 +14,7 @@ export function Reader({
   lang,
   resources,
   localPractice = false,
+  showSubject = batch,
   studyMedia,
   bookmark,
   mark,
@@ -23,6 +24,7 @@ export function Reader({
   book: Book;
   lang: Locale;
   localPractice?: boolean;
+  showSubject?: boolean;
   studyMedia?: import("./practiceMedia.ts").Media;
   resources?: (unit: string, page: string, locale: Locale) => React.ReactNode;
   bookmark?: string;
@@ -49,7 +51,7 @@ export function Reader({
   return (
     <main className="reader" id="reader" tabIndex={-1}>
       <h1>
-        {batch
+        {showSubject
           ? "Grade " +
             book.course[1] +
             " · " +
@@ -57,7 +59,7 @@ export function Reader({
           : book.title}
       </h1>
       <p>
-        {batch
+        {showSubject
           ? "Offline practice · no official credit"
           : "Reading and activities · no assessment credit"}
       </p>
@@ -97,7 +99,7 @@ export function Reader({
               lang={locale}
               dir={locale === "en" ? "ltr" : "rtl"}
             >
-              {batch && locale !== lang && (
+              {showSubject && locale !== lang && (
                 <p lang="en" dir="ltr">
                   Selected language unavailable · showing{" "}
                   {locale === "ur"
@@ -107,7 +109,7 @@ export function Reader({
                       : "Pashto"}
                 </p>
               )}
-              {batch && (
+              {showSubject && (
                 <small lang="en" dir="ltr">
                   Lesson {i + 1} of {u.pages.length}
                 </small>

@@ -1,3 +1,6 @@
+import { sha256 } from "@noble/hashes/sha2.js";
+import { bytesToHex } from "@noble/hashes/utils.js";
+import { matches, type Public6 } from "./public6.ts";
 import { checkEntry } from "./batch.ts";
 import {
   batch,
@@ -16,7 +19,11 @@ import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Vault } from "./vault.ts";
 
 // Only complete, explicitly approved public readers. No API or school signer.
-export type PracticePolicy = { pin: string; manifests: string[] };
+export type PracticePolicy = {
+  pin: string;
+  manifests: string[];
+  public6?: Public6;
+};
 export const maxImport = 6 * 1024 * 1024;
 export function approved(policy: PracticePolicy, digest: string) {
   return (
@@ -42,10 +49,29 @@ export async function importPractice(
   ensure(v.state.localOnly && file.size > 0 && file.size <= maxTransport);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
   const magic = String.fromCharCode(...head.slice(0, 4)),
-    study = magic === "EMA5",
+    public6 = magic === "EMA6",
+    study = public6 || magic === "EMA5",
     voices = study || magic === "EMA4",
     preview = voices || magic === "EMA3",
     framed = preview || magic === "EMA2";
+  ensure(public6 === !!policy.public6);
+  if (policy.public6) {
+    ensure(
+      !founder &&
+        transfer &&
+        matches(policy.public6, transfer.offer) &&
+        transfer.offer.bytes === file.size &&
+        transfer.offer.expires > Date.now() / 1000 + 180 * 86400,
+    );
+    // Recheck the staged source at admission, even for non-network callers.
+    const digest = sha256.create();
+    for (let start = 0; start < file.size; start += 1048576) {
+      transfer.signal.throwIfAborted();
+      const part = file.slice(start, Math.min(file.size, start + 1048576));
+      digest.update(new Uint8Array(await part.arrayBuffer()));
+    }
+    ensure(bytesToHex(digest.digest()) === transfer.offer.sha256);
+  }
   if (founder) {
     ensure(
       policy === privatePolicy &&
@@ -77,15 +103,17 @@ export async function importPractice(
     ensure(batch && course === file.expectedCourse);
   ensure(
     scope ===
-      (study
-        ? studyScope
-        : voices
-          ? "public-practice-media-v4"
-          : preview
-            ? "public-practice-media-v3"
-            : framed
-              ? "public-practice-media-v2"
-              : "public-practice-v1") && reviewable(course),
+      (public6
+        ? "public-practice-media-v6"
+        : study
+          ? studyScope
+          : voices
+            ? "public-practice-media-v4"
+            : preview
+              ? "public-practice-media-v3"
+              : framed
+                ? "public-practice-media-v2"
+                : "public-practice-v1") && reviewable(course),
   );
   const m = preview
     ? await verifyPreview(
@@ -95,6 +123,7 @@ export async function importPractice(
         course,
         voices,
         study,
+        public6,
       )
     : await verify(raw, pack.signature, policy.pin, course);
   fields(
@@ -121,6 +150,14 @@ export async function importPractice(
   const bytes = unpack(pack.course);
   ensure(bytes.length === f.bytes && (await hash(bytes)) === f.sha256);
   const book: Book = json(bytes);
+  if (public6)
+    ensure(
+      Array.isArray(book.units) &&
+        Array.isArray(m.units) &&
+        Array.isArray(m.files) &&
+        typeof book.title === "string" &&
+        book.title.length > 0,
+    );
   fields(book, "mode course title revision units");
   ensure(
     book.course === course &&
@@ -133,7 +170,8 @@ export async function importPractice(
     ensure(unit.id === u.id && Array.isArray(unit.forms) && !unit.forms.length);
     fields(u, "id label pages programs practice" + (study ? " study" : ""));
     ensure(
-      Array.isArray(u.programs) &&
+      (!public6 || (Array.isArray(u.pages) && Array.isArray(u.practice))) &&
+        Array.isArray(u.programs) &&
         !u.programs.length &&
         (!("practice" in u) || Array.isArray(u.practice)),
     );
@@ -181,6 +219,7 @@ export async function importPractice(
         transfer?.signal,
         voices,
         study ? f.sha256 : undefined,
+        public6,
       )
     : undefined;
   let previous: Media | undefined;
@@ -197,7 +236,9 @@ export async function importPractice(
           m.revision > (old?.data.revision ?? 0) &&
           (!removed ||
             m.revision > removed.revision ||
-            (m.revision === removed.revision && digest === removed.digest)),
+            (!public6 &&
+              m.revision === removed.revision &&
+              digest === removed.digest)),
       );
       previous = old?.media;
       delete d.removed?.[course];
@@ -205,7 +246,11 @@ export async function importPractice(
         practicePin: policy.pin,
         data: book,
         digest,
-        expires: Math.min(until, ...m.files.map((item) => item.rightsExpiry)),
+        expires: Math.min(
+          until,
+          public6 ? transfer!.offer.expires : Infinity,
+          ...m.files.map((item) => item.rightsExpiry),
+        ),
         files: {},
         ...(media ? { media } : {}),
       };

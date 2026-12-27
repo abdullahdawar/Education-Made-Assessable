@@ -9,7 +9,6 @@ import {
 import type { PracticePolicy } from "./localPractice.ts";
 import type { Vault } from "./vault.ts";
 
-const origin = import.meta.env.VITE_EMA_PRACTICE_ORIGIN ?? "";
 export function Downloads({
   v,
   policy,
@@ -23,6 +22,8 @@ export function Downloads({
   setBusy: (b: boolean) => void;
   installed: (course: string) => void;
 }) {
+  const origin =
+    policy.public6?.origin ?? import.meta.env.VITE_EMA_PRACTICE_ORIGIN ?? "";
   const [courses, setCourses] = useState<Offer[]>([]),
     [message, say] = useState(""),
     [active, setActive] = useState("");

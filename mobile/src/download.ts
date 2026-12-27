@@ -1,10 +1,4 @@
-import {
-  canonical,
-  reviewable,
-  maxCourses,
-  maxTransport,
-  maxCatalogBytes,
-} from "./courseRegistry.ts";
+import { reviewable, maxCourses, maxCatalogBytes } from "./courseRegistry.ts";
 import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
 import { openDB } from "idb";
@@ -17,53 +11,25 @@ import { json } from "./packages.ts";
 import { deadline, limit, retryAfter } from "./retry.ts";
 import { dec, enc, ensure, random, utf, type Vault } from "./vault.ts";
 
-export type Offer = {
-  course: string;
-  revision: number;
-  expires: number;
-  sha256: string;
-  manifestSha256: string;
-  bytes: number;
-};
+import { originOK, valid, matches, type Offer } from "./public6.ts";
+export { originOK, type Offer } from "./public6.ts";
 type Report = (message: string) => void;
 const MiB = 1048576,
-  chunk = MiB,
-  hex = /^[a-f0-9]{64}$/;
-export function originOK(origin: string) {
-  try {
-    return origin.startsWith("https://") && new URL(origin).origin === origin;
-  } catch {
-    return false;
-  }
-}
-function valid(a: Offer) {
-  ensure(
-    Object.keys(a).sort().join(" ") ===
-      "bytes course expires manifestSha256 revision sha256" &&
-      canonical(a.course) &&
-      typeof a.sha256 === "string" &&
-      hex.test(a.sha256) &&
-      typeof a.manifestSha256 === "string" &&
-      hex.test(a.manifestSha256) &&
-      Number.isSafeInteger(a.revision) &&
-      a.revision > 0 &&
-      Number.isSafeInteger(a.expires) &&
-      Number.isSafeInteger(a.bytes) &&
-      a.bytes >= 8 &&
-      a.bytes <= maxTransport,
-  );
-}
+  chunk = MiB;
 export function eligible(v: Vault, p: PracticePolicy, a: Offer) {
   const removed = v.state.removed?.[a.course];
   return (
     v.state.localOnly &&
     reviewable(a.course) &&
+    (!p.public6 || matches(p.public6, a)) &&
     approved(p, a.manifestSha256) &&
     a.expires > Date.now() / 1000 + 180 * 86400 &&
     a.revision > (v.state.books[a.course]?.data.revision ?? 0) &&
     (!removed ||
       a.revision > removed.revision ||
-      (a.revision === removed.revision && removed.digest === a.manifestSha256))
+      (!p.public6 &&
+        a.revision === removed.revision &&
+        removed.digest === a.manifestSha256))
   );
 }
 class Invalid extends Error {}
@@ -167,7 +133,7 @@ export async function catalog(
   signal: AbortSignal,
   report: Report,
 ) {
-  ensure(v.state.localOnly);
+  ensure(v.state.localOnly && (!p.public6 || p.public6.origin === origin));
   const data = await transport(origin, signal, report)(
     "catalog",
     "GET",
@@ -191,7 +157,10 @@ export async function catalog(
       Array.isArray(list) &&
       list.length <= maxCourses,
   );
-  for (const a of list) valid(a);
+  for (const a of list) {
+    valid(a);
+    if (p.public6) ensure(matches(p.public6, a));
+  }
   ensure(
     new Set(list.map((a) => a.course)).size === list.length &&
       list.reduce((s, a) => s + a.bytes, 0) <= maxCatalogBytes,
@@ -225,7 +194,7 @@ export async function download(
   report: Report,
 ) {
   valid(a);
-  ensure(eligible(v, p, a));
+  ensure(eligible(v, p, a) && (!p.public6 || p.public6.origin === origin));
   const request = transport(origin, signal, report),
     tag = '"' + a.sha256 + '"',
     path = a.course + ".ema";

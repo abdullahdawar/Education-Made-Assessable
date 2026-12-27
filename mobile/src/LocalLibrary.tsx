@@ -1,3 +1,4 @@
+import { configure6 } from "./public6.ts";
 import { StoryShelf, BookFriend, Horizon, subjectName } from "./StoryShelf.tsx";
 import { translate, language } from "./reader.ts";
 import "./shelf.css";
@@ -14,12 +15,30 @@ import { Reader } from "./Reader.tsx";
 import { approved, importPractice, removePractice } from "./localPractice.ts";
 import { type Locale, type Vault } from "./vault.ts";
 
-const policy = privatePolicy ?? {
-  pin: import.meta.env.VITE_EMA_PRACTICE_PIN ?? "",
-  manifests: (import.meta.env.VITE_EMA_PRACTICE_MANIFESTS ?? "")
-    .split(",")
-    .filter((s: string) => /^[a-f0-9]{64}$/.test(s)),
-};
+const config = founder
+  ? undefined
+  : configure6(
+      import.meta.env.VITE_EMA_PUBLIC6_ORIGIN,
+      import.meta.env.VITE_EMA_PUBLIC6_PIN,
+      import.meta.env.VITE_EMA_PUBLIC6_OFFERS,
+      import.meta.env.VITE_EMA_PIN,
+      !!(
+        import.meta.env.VITE_EMA_PRACTICE_ORIGIN ||
+        import.meta.env.VITE_EMA_PRACTICE_PIN ||
+        import.meta.env.VITE_EMA_PRACTICE_MANIFESTS ||
+        import.meta.env.VITE_FOUNDER_PIN
+      ),
+    );
+const public6 = config?.public6;
+export const hasCatalog6 = !!public6;
+const dashboard = batch || !!public6;
+const policy = privatePolicy ??
+  config ?? {
+    pin: import.meta.env.VITE_EMA_PRACTICE_PIN ?? "",
+    manifests: (import.meta.env.VITE_EMA_PRACTICE_MANIFESTS ?? "")
+      .split(",")
+      .filter((s: string) => /^[a-f0-9]{64}$/.test(s)),
+  };
 export const available =
   batch ||
   (policy.pin !== import.meta.env.VITE_EMA_PIN &&
@@ -93,6 +112,10 @@ export function LocalLibrary({ v }: { v: Vault }) {
       reviewable(b.data.course) &&
       b.practicePin === policy.pin &&
       approved(policy, b.digest) &&
+      (!public6 ||
+        (public6.offers.get(b.data.course)?.manifestSha256 === b.digest &&
+          public6.offers.get(b.data.course)?.revision === b.data.revision &&
+          public6.offers.get(b.data.course)?.expires === b.expires)) &&
       b.expires! > Date.now() / 1000,
   );
   const current = books.find((b) => b.data.course === selected) ?? books[0];
@@ -124,7 +147,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
       .then(() => tick((n) => n + 1))
       .catch(() => say("Could not save on this device."));
   const lang =
-    state.language ?? (batch && book?.course.endsWith("-urdu") ? "ur" : "en");
+    state.language ??
+    (dashboard && book?.course.endsWith("-urdu") ? "ur" : "en");
   const grades = [...new Set(books.map((b) => b.data.course[1]))].sort();
   const active = grades.includes(grade) ? grade : grades[0];
   const shelf = books.map((b) => b.data).filter((b) => b.course[1] === active);
@@ -134,7 +158,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
   const unit = resume?.units.find(
     (u) => u.id === state.bookmarks?.[resume.course],
   );
-  const reading = batch && selected && selected === book?.course;
+  const reading = dashboard && selected && selected === book?.course;
   const open = (course: string) => {
     say("");
     choose(course);
@@ -149,10 +173,10 @@ export function LocalLibrary({ v }: { v: Vault }) {
   return (
     <div
       className={
-        batch ? "offlineShelf " + (older ? "study" : "story") : undefined
+        dashboard ? "offlineShelf " + (older ? "study" : "story") : undefined
       }
     >
-      {batch && (
+      {dashboard && (
         <header className="shelfTop">
           {reading ? (
             <button onClick={() => open("")}>‹ Library</button>
@@ -165,8 +189,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
           </button>
         </header>
       )}
-      <main className={batch ? "library shelfPanel" : undefined}>
-        {batch ? (
+      <main className={dashboard ? "library shelfPanel" : undefined}>
+        {dashboard ? (
           <>
             {!reading && !busy && books.length > 0 && (
               <>
@@ -228,8 +252,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
           </header>
         )}
         {!reading && (
-          <section className={batch ? "managePanel" : undefined}>
-            {batch ? (
+          <section className={dashboard ? "managePanel" : undefined}>
+            {dashboard ? (
               <h2>
                 {books.length
                   ? books.length + " saved offline"
@@ -238,16 +262,18 @@ export function LocalLibrary({ v }: { v: Vault }) {
             ) : (
               <h1>Practice on this device</h1>
             )}
-            {batch && <p role="status">{notice}</p>}
+            {dashboard && <p role="status">{notice}</p>}
             <details
               className="storage"
-              open={!batch || manage || !Object.keys(state.books).length}
+              open={!dashboard || manage || !Object.keys(state.books).length}
               onToggle={(e) => {
-                if (batch) showManage(e.currentTarget.open);
+                if (dashboard) showManage(e.currentTarget.open);
               }}
             >
-              <summary style={batch ? undefined : { display: "none" }}>
-                Manage courses &amp; storage
+              <summary style={dashboard ? undefined : { display: "none" }}>
+                {public6
+                  ? "Download & manage courses"
+                  : "Manage courses & storage"}
               </summary>
               <p>
                 Use your passphrase to reopen this profile. No school sync or
@@ -260,7 +286,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
                   busy={busy}
                   setBusy={setBusy}
                   installed={(course) => {
-                    choose(course);
+                    if (public6) setGrade(course[1]);
+                    else choose(course);
                     say("");
                     tick((n) => n + 1);
                   }}
@@ -281,7 +308,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
                     Import USB courses
                   </button>
                 ))}
-              {available ? (
+              {public6 ? null : available ? (
                 <label>
                   Add a signed practice file
                   <input
@@ -303,7 +330,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
                         const course = await importPractice(v, f, policy, (n) =>
                           say(n + " media bytes checked and staged…"),
                         );
-                        if (!batch) choose(course);
+                        if (!dashboard) choose(course);
                         say("Practice saved on this device.");
                       } catch {
                         say(
@@ -327,7 +354,9 @@ export function LocalLibrary({ v }: { v: Vault }) {
                   onClick={async () => {
                     if (
                       !confirm(
-                        "Remove this course and its files from this profile?",
+                        public6
+                          ? "Remove this course? Only a newer approved revision can be downloaded again."
+                          : "Remove this course and its files from this profile?",
                       )
                     )
                       return;
@@ -345,7 +374,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
                   }}
                 >
                   Remove{" "}
-                  {batch
+                  {dashboard
                     ? label(course)
                     : books.includes(item)
                       ? item.data.title
@@ -353,16 +382,16 @@ export function LocalLibrary({ v }: { v: Vault }) {
                 </button>
               ))}
             </details>
-            {!batch && <p role="status">{notice}</p>}
+            {!dashboard && <p role="status">{notice}</p>}
             {Object.keys(state.books).length > books.length && (
               <p>Some courses are expired or no longer approved.</p>
             )}
           </section>
         )}
         {reading && notice && <p role="status">{notice}</p>}
-        {book && (!batch || reading) && (
+        {book && (!dashboard || reading) && (
           <>
-            {!batch && (
+            {!dashboard && (
               <label>
                 Course
                 <select
@@ -396,11 +425,12 @@ export function LocalLibrary({ v }: { v: Vault }) {
           </>
         )}
       </main>
-      {book && (!batch || reading) && (
+      {book && (!dashboard || reading) && (
         <Reader
           key={current.digest}
           book={book}
           localPractice
+          showSubject={dashboard}
           studyMedia={current.media}
           resources={(unit, page, locale) =>
             current.media && (

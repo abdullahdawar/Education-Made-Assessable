@@ -28,16 +28,34 @@ const digest = (s: unknown) =>
 function keys(obj: object, names: string) {
   ensure(obj && Object.keys(obj).sort().join(" ") === names);
 }
-export function checkStudy(book: Book, assets: Asset[], source: string) {
+export function checkStudy(
+  book: Book,
+  assets: Asset[],
+  source: string,
+  public6 = false,
+) {
   const reading = batch && book.course !== "g2-science";
   ensure(
-    reading
-      ? reviewable(book.course) && book.units.length <= 13
-      : book.course === "g2-science" && book.units.length <= 10,
+    public6
+      ? !batch &&
+          reviewable(book.course) &&
+          book.course !== "g1-mathematics" &&
+          book.units.length >= 1 &&
+          book.units.length <= 13
+      : reading
+        ? reviewable(book.course) && book.units.length <= 13
+        : book.course === "g2-science" && book.units.length <= 10,
   );
   const expected = new Set<string>();
   for (const u of book.units) {
     ensure(slug(u.id));
+    if (public6)
+      ensure(
+        u.pages.length &&
+          u.pages.every((p) => slug(p.id)) &&
+          u.practice?.length &&
+          u.practice.length <= 7,
+      );
     if (reading && holes(book.course, u.id).length) {
       ensure(!u.study && !u.practice);
       continue;

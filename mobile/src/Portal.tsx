@@ -1,5 +1,5 @@
 import { batch, founder } from "./founder.ts";
-import { LocalLibrary, available } from "./LocalLibrary.tsx";
+import { LocalLibrary, available, hasCatalog6 } from "./LocalLibrary.tsx";
 import { Busy, limit } from "./retry.ts";
 import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
 import { language, translate } from "./reader.ts";
@@ -119,9 +119,11 @@ export function Portal() {
               ? batch
                 ? "Use only the private files for this device. "
                 : "Use the private Grade 2 Science test file only. "
-              : available
-                ? "You’ll need an approved practice file."
-                : "There are no approved practice files in this build yet."}
+              : hasCatalog6
+                ? "Download approved courses when online, then open them offline. "
+                : available
+                  ? "You’ll need an approved practice file."
+                  : "There are no approved practice files in this build yet."}
             Work stays on this device without school credit.
           </p>
         )}
