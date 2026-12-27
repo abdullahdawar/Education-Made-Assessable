@@ -396,19 +396,26 @@ if (founder || import.meta.env.MODE === "founder-bootstrap") {
     .then((m) => m.authorizeDevice(bootstrap))
     .then((id) => {
       if (bootstrap) {
-        root.render(<p>Founder device commitment only · {id}</p>);
+        root.render(
+          <main>
+            Founder device commitment only{" "}
+            <p style={{ overflowWrap: "anywhere" }}>{id}</p>
+          </main>,
+        );
         return;
       }
       function expire() {
         if (Date.now() >= until * 1000)
-          root.render(<p>Private test expired.</p>);
+          root.render(<main>Private test expired.</main>);
       }
       window.addEventListener("pageshow", expire);
       document.addEventListener("visibilitychange", expire);
       window.setTimeout(expire, Math.max(0, until * 1000 - Date.now() + 1));
       root.render(<Portal />);
     })
-    .catch(() => root.render(<p>Private test unavailable on this device.</p>));
+    .catch(() =>
+      root.render(<main>Private test unavailable on this device.</main>),
+    );
 } else if (
   import.meta.env.DEV &&
   new URLSearchParams(location.search).has("demo")

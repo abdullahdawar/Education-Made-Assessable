@@ -1,4 +1,4 @@
-import { studyScope } from "./founder.ts";
+import { batch, studyScope } from "./founder.ts";
 import { checkAnimalOrder, checkReaderRound, type Round } from "./rounds.ts";
 import { ensure, hash, type Locale } from "./vault.ts";
 import type { ProgramGrid } from "./programGrid.ts";
@@ -103,7 +103,7 @@ export async function checkBook(book: Book, scope?: string) {
         }
       }
     }
-    ensure(u.pages.length);
+    ensure(u.pages.length || (batch && book.course === "g1-urdu" && !u.study));
     for (const p of u.pages) {
       local(p.body);
       local(p.label);

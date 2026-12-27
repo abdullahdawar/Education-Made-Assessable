@@ -47,6 +47,7 @@ export function studyFixture(
     units = 1,
     worksheets = 1,
     revision = 6,
+    encode = frame,
     mutate = () => {},
   },
 ) {
@@ -133,7 +134,7 @@ export function studyFixture(
       }),
     );
   });
-  return { ...item, bytes: frame(item.pack, files) };
+  return { ...item, bytes: encode(item.pack, files) };
 }
 
 // Synthetic-only QA. No source labels, solution or artwork from the curriculum.

@@ -1,3 +1,5 @@
+import { batch } from "./founder.ts";
+import { holes } from "./batch.ts";
 import { StudyPicture } from "./StudyPicture.tsx";
 import { Activities } from "./Tiles.tsx";
 import { useState } from "react";
@@ -36,7 +38,9 @@ export function Reader({
   const u = book.units[index];
   const activityLang = u.practice?.length
     ? language(u.practice[0].prompt, lang)
-    : lang;
+    : batch && u.study
+      ? language(u.study.illustration.alt, lang)
+      : lang;
   const practice = !!u.practice?.length && (
     <ReaderPractice key={u.id} rounds={u.practice} lang={activityLang} />
   );
@@ -62,6 +66,15 @@ export function Reader({
         </select>
       </label>
       <article key={u.id + lang}>
+        {batch &&
+          holes(book.course, u.id).map((pos) => (
+            <p key={pos}>
+              Urdu lesson {pos + 1} unavailable · missing verified text
+            </p>
+          ))}
+        {batch && !u.practice?.length && (
+          <p>Activities unavailable in this test.</p>
+        )}
         {resources?.(u.id, "", lang)}
         {u.pages.map((p, i) => {
           const locale = language(p.body, lang);
@@ -71,6 +84,16 @@ export function Reader({
               lang={locale}
               dir={locale === "en" ? "ltr" : "rtl"}
             >
+              {batch && locale !== lang && (
+                <p lang="en" dir="ltr">
+                  Selected language unavailable · showing{" "}
+                  {locale === "ur"
+                    ? "Urdu"
+                    : locale === "en"
+                      ? "English"
+                      : "Pashto"}
+                </p>
+              )}
               {mark && (
                 <div className="pageTools" lang="en" dir="ltr">
                   <span>

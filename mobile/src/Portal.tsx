@@ -1,4 +1,4 @@
-import { founder } from "./founder.ts";
+import { batch, founder } from "./founder.ts";
 import { LocalLibrary, available } from "./LocalLibrary.tsx";
 import { Busy, limit } from "./retry.ts";
 import { Horizon, BookFriend, StoryShelf, subjectName } from "./StoryShelf.tsx";
@@ -84,7 +84,9 @@ export function Portal() {
     <main>
       <header>
         {founder
-          ? "Founder test · Grade 2 Science · Files only"
+          ? batch
+            ? "Founder test · Offline Files"
+            : "Founder test · Grade 2 Science · Files only"
           : "EMA / Offline learning"}
       </header>
       <section>
@@ -107,7 +109,9 @@ export function Portal() {
           <p>
             Choose a name and passphrase.{" "}
             {founder
-              ? "Use the private Grade 2 Science test file only. "
+              ? batch
+                ? "Use only the private files for this device. "
+                : "Use the private Grade 2 Science test file only. "
               : available
                 ? "You’ll need an approved practice file."
                 : "There are no approved practice files in this build yet."}

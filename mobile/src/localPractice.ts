@@ -1,4 +1,7 @@
+import { checkEntry } from "./batch.ts";
 import {
+  batch,
+  loadIndex,
   studyScope,
   founder,
   courseHash,
@@ -151,7 +154,17 @@ export async function importPractice(
   }
   await checkBook(book, scope);
   const assets = m.files.slice(1) as Asset[];
-  if (founder) {
+  if (batch) {
+    const index = await loadIndex();
+    await checkEntry(
+      index.entries.find((e) => e.course === course),
+      book,
+      assets,
+      digest,
+      f.sha256,
+    );
+  }
+  if (founder && (!batch || course === "g2-science")) {
     ensure(f.sha256 === courseHash);
     checkCoverage(book, assets);
   }

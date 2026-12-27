@@ -1,4 +1,4 @@
-import { founder, privatePolicy } from "./founder.ts";
+import { batch, founder, privatePolicy } from "./founder.ts";
 import { Capacitor } from "@capacitor/core";
 import { reviewable } from "./courseRegistry.ts";
 import { Downloads } from "./Downloads.tsx";
@@ -15,8 +15,9 @@ const policy = privatePolicy ?? {
     .filter((s: string) => /^[a-f0-9]{64}$/.test(s)),
 };
 export const available =
-  policy.pin !== import.meta.env.VITE_EMA_PIN &&
-  policy.manifests.some((d: string) => approved(policy, d));
+  batch ||
+  (policy.pin !== import.meta.env.VITE_EMA_PIN &&
+    policy.manifests.some((d: string) => approved(policy, d)));
 
 export function LocalLibrary({ v }: { v: Vault }) {
   const [selected, choose] = useState(""),
@@ -60,7 +61,8 @@ export function LocalLibrary({ v }: { v: Vault }) {
       .edit(fn)
       .then(() => tick((n) => n + 1))
       .catch(() => say("Could not save on this device."));
-  const lang = state.language ?? "en";
+  const lang =
+    state.language ?? (batch && book?.course.endsWith("-urdu") ? "ur" : "en");
   return (
     <>
       <main>

@@ -1,9 +1,11 @@
+import { verifyIndex } from "./batch.ts";
 import { ensure } from "./vault.ts";
 import type { Book } from "./reader.ts";
 import type { Asset } from "./practiceMedia.ts";
 
 // Selected only at build time. A file or URL cannot enable private QA.
-export const founder = import.meta.env?.MODE === "founder-ios";
+export const batch = import.meta.env?.MODE === "founder-batch";
+export const founder = batch || import.meta.env?.MODE === "founder-ios";
 export const courseHash =
   "2bc34e2bba7d7174cc4e112bc4235e288386fe7f840fc6c77eb08765a8ba0cd4";
 const missing =
@@ -12,17 +14,38 @@ export const device = founder ? import.meta.env.VITE_FOUNDER_DEVICE : "";
 export const until = founder
   ? Number(import.meta.env.VITE_FOUNDER_UNTIL)
   : Infinity;
-export const studyScope = founder
-  ? "founder-ios-g2-science-v5/" + device + "/" + until
-  : "public-practice-media-v5";
+const attestation = batch ? import.meta.env.VITE_FOUNDER_ATTESTATION : "";
+export const studyScope = batch
+  ? "founder-batch-v1/" + device + "/" + until + "/" + attestation
+  : founder
+    ? "founder-ios-g2-science-v5/" + device + "/" + until
+    : "public-practice-media-v5";
 export const clearance = founder ? "founder-device" : "public-practice";
 export const privatePolicy = founder
   ? {
       pin: import.meta.env.VITE_FOUNDER_PIN ?? "",
-      manifests: [import.meta.env.VITE_FOUNDER_MANIFEST ?? ""],
+      manifests: batch
+        ? ([] as string[])
+        : [import.meta.env.VITE_FOUNDER_MANIFEST ?? ""],
     }
   : undefined;
 
+export async function loadIndex() {
+  ensure(batch && privatePolicy);
+  const index = await verifyIndex(
+    import.meta.env.VITE_FOUNDER_INDEX,
+    import.meta.env.VITE_FOUNDER_SIGNATURE,
+    {
+      device,
+      until,
+      attestation,
+      pin: privatePolicy.pin,
+      digest: import.meta.env.VITE_FOUNDER_DIGEST,
+    },
+  );
+  privatePolicy.manifests = index.entries.map((e) => e.manifest);
+  return index;
+}
 export function checkTarget(expected: string, actual: string, expires: number) {
   ensure(
     /^[a-f0-9]{64}$/.test(expected) &&

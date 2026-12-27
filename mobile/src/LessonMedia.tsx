@@ -1,3 +1,4 @@
+import { batch } from "./founder.ts";
 import { voiceName } from "./recordedVoice.ts";
 import { pixels } from "./preview.ts";
 import { useRef, useState, useEffect } from "react";
@@ -57,6 +58,15 @@ export function LessonMedia({
     const chosen = choices.find((a) => a.voiceId === preferred);
     return (
       <div lang="en" dir="ltr">
+        {batch &&
+          locale !== "ur" &&
+          (locale === "en" ? ["adam", "bella"] : ["omnivoice-peshawari"])
+            .filter((id) => !choices.some((a) => a.voiceId === id))
+            .map((id) => (
+              <p key={id}>
+                {voiceName(locale, id)} recording unavailable for this lesson.
+              </p>
+            ))}
         {choices.length ? (
           <label>
             Recorded voice
@@ -76,6 +86,10 @@ export function LessonMedia({
               ))}
             </select>
           </label>
+        ) : batch ? (
+          locale === "ur" ? (
+            <p>No Urdu recording is included.</p>
+          ) : null
         ) : (
           <p>No recording for this lesson in the selected language.</p>
         )}

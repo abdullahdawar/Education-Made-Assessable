@@ -1,4 +1,6 @@
-import { clearance } from "./founder.ts";
+import { holes } from "./batch.ts";
+import { reviewable } from "./courseRegistry.ts";
+import { batch, clearance } from "./founder.ts";
 import type { Book } from "./reader.ts";
 import type { Asset } from "./practiceMedia.ts";
 import { gray } from "./preview.ts";
@@ -27,10 +29,20 @@ function keys(obj: object, names: string) {
   ensure(obj && Object.keys(obj).sort().join(" ") === names);
 }
 export function checkStudy(book: Book, assets: Asset[], source: string) {
-  ensure(book.course === "g2-science" && book.units.length <= 10);
+  const reading = batch && book.course !== "g2-science";
+  ensure(
+    reading
+      ? reviewable(book.course) && book.units.length <= 13
+      : book.course === "g2-science" && book.units.length <= 10,
+  );
   const expected = new Set<string>();
   for (const u of book.units) {
-    ensure(slug(u.id) && u.study && u.practice?.length);
+    ensure(slug(u.id));
+    if (reading && holes(book.course, u.id).length) {
+      ensure(!u.study && !u.practice);
+      continue;
+    }
+    ensure(u.study && (reading ? !u.practice : u.practice?.length));
     keys(u.study, "illustration worksheets");
     const { illustration: pic, worksheets } = u.study;
     keys(pic, "alt id original");
@@ -41,10 +53,10 @@ export function checkStudy(book: Book, assets: Asset[], source: string) {
         worksheets.length <= 14,
     );
     const langs = Object.keys(pic.alt).sort().join(" ");
-    ensure(langs === "en" || langs === "en ps");
+    ensure(langs === "en" || langs === "en ps" || (reading && langs === "ur"));
     for (const alt of Object.values(pic.alt))
       ensure(typeof alt === "string" && alt.trim() && alt.length <= 512);
-    for (const r of u.practice) {
+    for (const r of u.practice ?? []) {
       ensure(r.resourceId === pic.id);
       for (const field of [r.prompt, ...r.tiles, r.hint, r.explain])
         ensure(Object.keys(field).sort().join(" ") === langs);
@@ -56,7 +68,9 @@ export function checkStudy(book: Book, assets: Asset[], source: string) {
       ensure(
         /^homework-[1-7]$/.test(w.id) &&
           typeof w.id === "string" &&
-          (w.locale === "en" || w.locale === "ps") &&
+          (w.locale === "en" ||
+            w.locale === "ps" ||
+            (reading && w.locale === "ur")) &&
           digest(w.original) &&
           Number.isInteger(w.count) &&
           w.count >= 1 &&

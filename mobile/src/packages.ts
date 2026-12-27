@@ -1,4 +1,4 @@
-import { studyScope, founder } from "./founder.ts";
+import { batch, studyScope, founder } from "./founder.ts";
 import { checkRound, checkForm } from "./rounds.ts";
 import { checkBook, type Book } from "./reader.ts";
 import { dec, enc, ensure, hash, type Course, type Vault } from "./vault.ts";
@@ -95,7 +95,8 @@ async function verifyManifest(
     m.course === course &&
       m.schema === 1 &&
       m.minimumReader === 1 &&
-      m.keyId === (founder ? "founder-ios-v1" : "pilot") &&
+      m.keyId ===
+        (batch ? "founder-batch-v1" : founder ? "founder-ios-v1" : "pilot") &&
       text(m.locale) &&
       natural(m.revision) &&
       (!("baseDigest" in m) || (base && m.baseDigest === base)),

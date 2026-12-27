@@ -4,7 +4,14 @@ import {
   KeychainAccess,
 } from "@aparajita/capacitor-secure-storage";
 import { ensure, hash, enc, random } from "./vault.ts";
-import { checkTarget, device, until, privatePolicy } from "./founder.ts";
+import {
+  batch,
+  loadIndex,
+  checkTarget,
+  device,
+  until,
+  privatePolicy,
+} from "./founder.ts";
 
 // Bootstrap displays only a commitment. Never create a replacement on import.
 export async function authorizeDevice(bootstrap: boolean) {
@@ -32,6 +39,7 @@ export async function authorizeDevice(bootstrap: boolean) {
   const commitment = await hash("ema-founder-ios-v1/" + key);
   if (!bootstrap) {
     checkTarget(device, commitment, until);
+    if (batch) await loadIndex();
     ensure(
       privatePolicy &&
         /^[a-f0-9]{64}$/.test(privatePolicy.manifests[0]) &&
