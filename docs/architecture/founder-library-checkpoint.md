@@ -2,9 +2,9 @@
 
 ## Physical transfer before the interface update
 
-The isolated development app used the same team and bundle as its bootstrap. The approved index matched the separate snapshot. Signature, course and file checks passed on all 33 frames and 6,230 media records. The wired copy took 14 seconds. All 543,696,919 bytes matched by per-file SHA-256 on read-back. The signed app launched. Its tree digest was 5a62decc930d4e6a99b2b790a82422a46d82b4bf7ecb26ec472c65e153898488. The owner reported successful airplane-mode use. This establishes sample usability only.
+The isolated development app used the same team and bundle as its bootstrap. The approved index matched the separate snapshot. Signature, course and file checks passed on all 33 frames and 6,230 media records. The wired copy took 14 seconds. All 543,696,919 bytes matched by per-file SHA-256 on read-back. The signed app launched. Its tree digest was 5a62decc930d4e6a99b2b790a82422a46d82b4bf7ecb26ec472c65e153898488. The owner reported successful airplane-mode use. The owner’s 18:04 screenshot confirmed 33 added and 33 of 33 saved. The count establishes course import. It does not verify every recording or activity on the phone.
 
-The inbox reports staged files. Only the unlocked app compares installed manifests and pins. Before cleanup require the screen showing **33 of 33 saved on this device**. A second Import USB courses in the same profile skips exact matches. Do not extract SQLite, Keychain, learner data or credentials. Until confirmation preserve the private staging copies. After confirmation use step 6 of [the USB procedure](founder-usb.md) exclusively on this session's dedicated inbox. Preserve the encrypted library and public build configuration. The ephemeral signing process ended. The QA deadline remains 31 December 23:59 PKT.
+The coordinator verified cleanup of the dedicated iPhone inbox with no remaining staged files. The Mac recovery copy passed signature and per-file comparison against the original signed build. After matching the approved index, detached signature, commitment and frame digests, the disposable Mac snapshot, staged packages and two sets of temporary course bodies and manifests were removed. The signed recovery app, protected evidence and public session configuration were retained. No profile or phone database was copied. The ephemeral signing process ended. The QA deadline remains 31 December 23:59 PKT.
 
 ## Native interface candidate
 
@@ -28,3 +28,15 @@ All 52 unit tests passed. Production build, lint and diff checks passed. The 390
 ## Next device step
 
 Build from the clean candidate in a separate copy of the pinned physical project with its existing founder-batch public configuration, empty public and school origins, unchanged USB flag, application identifier, development team and Keychain access. Verify the signed payload against a clean dist with no test driver or embedded course data. Install over the existing app only after coordinating with the owner. Never uninstall or bootstrap again. Have the owner reopen the same profile locally and check the count, bookmark, recording switch, notes and worksheet while offline. No new transfer is expected for a fully imported session.
+
+## Full shelf and same-session update
+
+From mobile run the following with an existing isolated output directory. The optional output directory receives synthetic shelf screenshots and a 1024 px opaque icon rendered from the existing BookFriend vector. Use that icon only in the isolated founder project's AppIcon asset set.
+
+    node --experimental-strip-types tools/check-founder-shelf.mjs "$OUTPUT"
+
+The component check supplies synthetic in-memory shelf metadata using the signed test index. Chromium opened all 33 grade and subject combinations by keyboard at each of 320, 390 and 768 CSS pixels with reduced motion. It checked focus return, grade and subject touch sizes, hidden removal buttons, visible IDs, label matching and horizontal overflow. This check does not test 33 package imports. The badge now reports saved content without inferring network connectivity. Unit tests passed 52/52 with the standard build, type checks, lint and diff checks passing.
+
+Xcode generic iOS Debug arm64 build succeeded with the pinned offline dependencies, existing development identity and no provisioning updates. The signed file-list SHA-256 is a373425018ffc39d519c0f4336929f5aa1d84b965e8eb07550eac9b6908d9d97. Deep strict signature verification passed. The embedded provisioning profile and entitlements match the installed recovery build. All seven session values including the 33-entry signed index matched the prior web payload and were absent in the standard build. The candidate contains the clean built web files and no QA driver or course files. No phone installation was performed in this update stage.
+
+On reconnection verify the designated wired phone, existing bundle, signed file-list digest and valid QA session. Use devicectl device install app over the existing bundle without removal. Launch and let the owner open the original local profile. Never use a simulator build or fresh bootstrap for this update.

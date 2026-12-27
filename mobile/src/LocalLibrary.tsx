@@ -159,8 +159,10 @@ export function LocalLibrary({ v }: { v: Vault }) {
           ) : (
             <strong>EMA · My library</strong>
           )}
-          <span>✓ Offline</span>
-          <button onClick={() => location.reload()}>Lock</button>
+          {books.length > 0 && <span>✓ Saved offline</span>}
+          <button aria-label="Lock profile" onClick={() => location.reload()}>
+            Lock
+          </button>
         </header>
       )}
       <main className={batch ? "library shelfPanel" : undefined}>

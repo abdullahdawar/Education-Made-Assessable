@@ -13,7 +13,7 @@
   z-index: 10;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 16px;
   margin: 0;
   background: var(--paper);
@@ -131,7 +131,7 @@
 .offlineShelf .languagePick {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 16px;
   margin: 0;
 }
@@ -226,4 +226,17 @@
 }
 .offlineShelf .storage input {
   width: 100%;
+}
+@media (max-width: 380px) {
+  .offlineShelf .shelfTop {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .offlineShelf .shelfTop span {
+    padding: 5px 6px;
+    font-size: 12px;
+  }
+  .offlineShelf .shelfTop button {
+    padding-inline: 9px;
+  }
 }
