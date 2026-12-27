@@ -7,9 +7,11 @@ d=$(mktemp -d "$PWD/../output/local/transfer.XXXXXX")
 trap 'rm -f "$d/key"' EXIT
 echo "$d"
 mkdir "$d/store"
-rev=2e6ee05bc24110d7c1d0f71073f02c59c2865684
-git show "$rev:backend/cmd/practice/main.go" > "$d/main.go"
-go build -o "$d/serve" "$d/main.go"
+rev=26bb4c31c2c0bee34fc11fdb50b2d6b5bbccd4a4
+for file in main snapshot voices; do
+  git show "$rev:backend/cmd/practice/$file.go" > "$d/$file.go"
+done
+go build -o "$d/serve" "$d/main.go" "$d/snapshot.go" "$d/voices.go"
 cat > "$d/config" <<'CONF'
 [req]
 distinguished_name=dn

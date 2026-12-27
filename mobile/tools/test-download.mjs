@@ -45,6 +45,7 @@ const origin = "https://127.0.0.1:8494";
 const server = spawn(d + "/serve", [], {
   stdio: "inherit",
   env: {
+    TMPDIR: d,
     EMA_PRACTICE_DIR: store,
     EMA_PRACTICE_PIN: key.pin,
     EMA_PRACTICE_CERT: d + "/cert",

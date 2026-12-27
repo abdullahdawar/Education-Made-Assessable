@@ -1,3 +1,10 @@
+import {
+  canonical,
+  reviewable,
+  maxCourses,
+  maxTransport,
+  maxCatalogBytes,
+} from "./courseRegistry.ts";
 import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
 import { openDB } from "idb";
@@ -33,10 +40,7 @@ function valid(a: Offer) {
   ensure(
     Object.keys(a).sort().join(" ") ===
       "bytes course expires manifestSha256 revision sha256" &&
-      typeof a.course === "string" &&
-      /^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$/.test(
-        a.course,
-      ) &&
+      canonical(a.course) &&
       typeof a.sha256 === "string" &&
       hex.test(a.sha256) &&
       typeof a.manifestSha256 === "string" &&
@@ -46,13 +50,14 @@ function valid(a: Offer) {
       Number.isSafeInteger(a.expires) &&
       Number.isSafeInteger(a.bytes) &&
       a.bytes >= 8 &&
-      a.bytes <= 66 * MiB,
+      a.bytes <= maxTransport,
   );
 }
 export function eligible(v: Vault, p: PracticePolicy, a: Offer) {
   const removed = v.state.removed?.[a.course];
   return (
     v.state.localOnly &&
+    reviewable(a.course) &&
     approved(p, a.manifestSha256) &&
     a.expires > Date.now() / 1000 + 180 * 86400 &&
     a.revision > (v.state.books[a.course]?.data.revision ?? 0) &&
@@ -184,14 +189,31 @@ export async function catalog(
   ensure(
     Object.keys(obj).join("") === "courses" &&
       Array.isArray(list) &&
-      list.length <= 36,
+      list.length <= maxCourses,
   );
   for (const a of list) valid(a);
   ensure(
     new Set(list.map((a) => a.course)).size === list.length &&
-      list.reduce((s, a) => s + a.bytes, 0) <= 256 * MiB,
+      list.reduce((s, a) => s + a.bytes, 0) <= maxCatalogBytes,
   );
   return list.filter((a) => eligible(v, p, a));
+}
+
+// An estimate is advisory. Request no persistent storage permission and
+// retain the existing atomic failure path when a WebView has no estimate.
+async function checkHeadroom(remaining: number) {
+  const store = globalThis.navigator?.storage;
+  if (!store?.estimate) return;
+  const estimate = await store.estimate().catch(() => undefined);
+  if (
+    estimate?.quota &&
+    estimate.usage !== undefined &&
+    estimate.quota - estimate.usage < remaining
+  )
+    throw new DOMException(
+      "Insufficient storage for remaining ranges",
+      "QuotaExceededError",
+    );
 }
 
 export async function download(
@@ -297,11 +319,16 @@ export async function download(
       await db.put("parts", a.sha256, prefix);
     }
     const digest = sha256.create();
+    let checked = false;
     for (let start = 0; start < a.bytes; start += chunk) {
       signal.throwIfAborted();
       const end = Math.min(a.bytes, start + chunk);
       let bytes = await read(start);
       if (!bytes) {
+        if (!checked) {
+          await checkHeadroom(a.bytes - start);
+          checked = true;
+        }
         report("Downloading " + start + " of " + a.bytes + " bytes");
         bytes = await request(
           path,

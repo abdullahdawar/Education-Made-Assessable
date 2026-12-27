@@ -1,3 +1,4 @@
+import { maxTransport, reviewable } from "./courseRegistry.ts";
 import { stage, discard, type Asset, type Media } from "./practiceMedia.ts";
 import { json, verify, verifyPreview } from "./packages.ts";
 import { checkBook, type Book } from "./reader.ts";
@@ -27,7 +28,7 @@ export async function importPractice(
   progress?: (bytes: number) => void,
   transfer?: { offer: import("./download.ts").Offer; signal: AbortSignal },
 ) {
-  ensure(v.state.localOnly && file.size > 0 && file.size <= 66 * 1024 * 1024);
+  ensure(v.state.localOnly && file.size > 0 && file.size <= maxTransport);
   const head = new Uint8Array(await file.slice(0, 8).arrayBuffer());
   const magic = String.fromCharCode(...head.slice(0, 4)),
     voices = magic === "EMA4",
@@ -59,10 +60,7 @@ export async function importPractice(
           ? "public-practice-media-v3"
           : framed
             ? "public-practice-media-v2"
-            : "public-practice-v1") &&
-      /^g[1-6]-(english|mathematics|science|urdu|pakistan-studies|computer-science)$/.test(
-        course,
-      ),
+            : "public-practice-v1") && reviewable(course),
   );
   const m = preview
     ? await verifyPreview(raw, pack.signature, policy.pin, course, voices)

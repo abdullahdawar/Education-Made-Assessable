@@ -1,3 +1,4 @@
+import { reviewable } from "./courseRegistry.ts";
 import { Downloads } from "./Downloads.tsx";
 import { LessonMedia } from "./LessonMedia.tsx";
 import { useEffect, useState } from "react";
@@ -24,6 +25,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
   const books = Object.values(state.books).filter(
     (b) =>
       available &&
+      reviewable(b.data.course) &&
       b.practicePin === policy.pin &&
       approved(policy, b.digest) &&
       b.expires! > Date.now() / 1000,
