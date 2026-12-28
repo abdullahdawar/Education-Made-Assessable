@@ -83,7 +83,7 @@ for(const [i,block] of blocks.entries()){
  for(const l of lessons)notes.push(sheet(l.title,para(l.body)))
  const step=iGrid.has(slug)?2:4
  for(let n=0;n<practice.length;n+=step)notes.push(sheet('مشق','<div class="practice">'+practice.slice(n,n+step).map(r=>'<h2>'+para(r.prompt)+'</h2>'+(r.program?grid(r.program)+para('زیادہ سے زیادہ بلاک: '+r.program.maxBlocks):'')+para(r.choices.map(c=>c.label).join('　 •　 '))).join('')+'</div>'))
- const work=tasks.map((t,j)=>['homework-'+(j+1),sheet('گھر کا کام <bdi dir="ltr">'+(j+1)+'</bdi>',para(t)+(slug==='pak3-maps-and-cardinal-directions'&&j<2?picture:'')+(s.homework[j].en.includes('Draw or write your reasoning')?para('اپنی وجہ لکھو یا تصویر بناؤ۔ جن حصوں سے فیصلہ کیا ان کے نام لکھو۔'):'')+worksheetSpace(slug,j)+'<div class="line"></div>' .repeat(slug==='pak3-maps-and-cardinal-directions'&&j<2?3:5))])
+ const work=tasks.map((t,j)=>['homework-'+(j+1),sheet('گھر کا کام <bdi dir="ltr">'+(j+1)+'</bdi>',para(t)+(slug==='reading-a-schematic-map'&&j<2?picture:'')+(s.homework[j].en.includes('Draw or write your reasoning')?para('اپنی وجہ لکھو یا تصویر بناؤ۔ جن حصوں سے فیصلہ کیا ان کے نام لکھو۔'):'')+worksheetSpace(slug,j)+'<div class="line"></div>' .repeat(slug==='reading-a-schematic-map'&&j<2?3:5))])
  for(const [name,html] of [['notes',notes.join('')],...work]){
  await page.setContent('<html lang="ur" dir="rtl"><meta charset="utf-8"><style>'+css+'</style>'+html)
  await page.evaluate(()=>document.fonts.ready)
