@@ -20,7 +20,10 @@ const grid=p=>'<table dir="ltr">'+Array.from({length:4},(_,i)=>'<tr>'+Array.from
  return '<td style="height:40px;text-align:center">'+(k+1)+(p?.start===k?' آغاز':p?.goal===k?' منزل':p?.blocked.includes(k)?' ×':'')+'</td>'
 }).join('')+'</tr>').join('')+'</table>'
 function worksheetSpace(slug,j){
- if(slug==='tenths-and-hundredths'&&[0,2].includes(j))return '<table dir="ltr">'+('<tr>'+('<td style="height:38px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
+ if((slug==='nets-and-grid-moves'&&j>0)||(slug==='shape-area-and-angle'&&j>=3)||(slug==='evidence-and-chance'&&j===2))return '<table dir="ltr">'+('<tr>'+('<td style="height:32px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
+
+ if(slug==='time-across-sixty'&&j===1)return '<svg width="300" height="300"><circle cx="150" cy="150" r="130" fill="none" stroke="#444"/>'+Array.from({length:12},(_,i)=>'<text font-family="Arial" text-anchor="middle" x="'+(150+110*Math.sin(i*Math.PI/6))+'" y="'+(157-110*Math.cos(i*Math.PI/6))+'">'+(i||12)+'</text>').join('')+'<circle cx="150" cy="150" r="3"/></svg>'
+ if((slug==='decimal-percent-and-ratio'&&j===0)||(slug==='tenths-and-hundredths'&&[0,2].includes(j)))return '<table dir="ltr">'+('<tr>'+('<td style="height:38px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
  if(slug==='decimal-scale-machines'&&[0,3].includes(j))return '<table dir="ltr"><tr>'+['ہزار','سینکڑا','دہائی','اکائی','دسواں','سوواں'].map(t=>'<th>'+t+'</th>').join('')+'</tr>'+('<tr>'+'<td></td>'.repeat(6)+'</tr>').repeat(4)+'</table>'
 
  if(slug==='shapes-area-and-measurement'&&j<6)return '<table>'+('<tr>'+('<td style="height:38px"></td>').repeat(14)+'</tr>').repeat(11)+'</table>'
@@ -36,7 +39,7 @@ function worksheetSpace(slug,j){
 }
 const iGrid=new Set(source.filter(s=>s.activities[0].rounds[0].program).map(s=>s.slug))
 const sheet=(heading,body)=>'<section><h1>'+heading+'</h1>'+body+'</section>'
-const para=t=>'<p>'+t.replace(/[0-9]+ [0-9]+\/[0-9]+|\([0-9]+, [0-9]+\)|[xy] = [0-9]+|(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*%?/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
+const para=t=>'<p>'+t.replace(/\([0-9]+,[0-9]+\)|[xy]=[0-9]+|[0-9]+ [0-9]+\/[0-9]+|\([0-9]+, [0-9]+\)|[xy] = [0-9]+|(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*%?/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
 const css='@page{size:A4;margin:0}body{margin:0;color:#153c37;font:20px/2 "Noto Nastaliq Urdu","Geeza Pro"}section{box-sizing:border-box;width:793px;height:1122px;padding:48px 60px;break-after:page}section:last-child{break-after:auto}h1,h2,p{margin:0 0 10px}h1{font-size:28px}h2{font-size:23px}img{width:400px;max-height:230px;display:block;margin:auto}.box{height:360px;border:1px solid #96a29a;margin:18px 0}.line{height:64px;border-bottom:1px solid #999}bdi{font:22px Arial;unicode-bidi:isolate}small{font-size:16px}aside{font-size:17px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #999;height:80px} .practice p{margin:0} .practice h2{font-size:20px;margin:0}'
 process.umask(0o077)
 const browser=await chromium.launch({executablePath:process.env.EMA_CHROMIUM})
