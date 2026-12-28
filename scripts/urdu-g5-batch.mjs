@@ -20,6 +20,9 @@ const grid=p=>'<table dir="ltr">'+Array.from({length:4},(_,i)=>'<tr>'+Array.from
  return '<td style="height:40px;text-align:center">'+(k+1)+(p?.start===k?' آغاز':p?.goal===k?' منزل':p?.blocked.includes(k)?' ×':'')+'</td>'
 }).join('')+'</tr>').join('')+'</table>'
 function worksheetSpace(slug,j){
+ if(slug==='tenths-and-hundredths'&&[0,2].includes(j))return '<table dir="ltr">'+('<tr>'+('<td style="height:38px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
+ if(slug==='decimal-scale-machines'&&[0,3].includes(j))return '<table dir="ltr"><tr>'+['ہزار','سینکڑا','دہائی','اکائی','دسواں','سوواں'].map(t=>'<th>'+t+'</th>').join('')+'</tr>'+('<tr>'+'<td></td>'.repeat(6)+'</tr>').repeat(4)+'</table>'
+
  if(slug==='shapes-area-and-measurement'&&j<6)return '<table>'+('<tr>'+('<td style="height:38px"></td>').repeat(14)+'</tr>').repeat(11)+'</table>'
  if(slug==='position-movement-and-reflection')return '<svg width="480" height="480"><defs><pattern id="grid" x="20" y="20" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#888"/></pattern></defs><rect x="20" y="20" width="440" height="440" fill="url(#grid)" stroke="#777" transform="translate(0 0)"/>'+Array.from({length:12},(_,i)=>'<text font-family="Arial" x="'+(20+40*i)+'" y="477">'+i+'</text><text font-family="Arial" x="0" y="'+(460-40*i)+'">'+i+'</text>').join('')+'</svg>'
 
