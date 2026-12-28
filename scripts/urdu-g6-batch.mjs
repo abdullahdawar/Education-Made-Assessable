@@ -20,6 +20,9 @@ const grid=p=>'<table dir="ltr">'+Array.from({length:4},(_,i)=>'<tr>'+Array.from
  return '<td style="height:40px;text-align:center">'+(k+1)+(p?.start===k?' آغاز':p?.goal===k?' منزل':p?.blocked.includes(k)?' ×':'')+'</td>'
 }).join('')+'</tr>').join('')+'</table>'
 function worksheetSpace(slug,j){
+ if(slug==='percentages-ratio-and-proportion'&&j===0)return '<table>'+('<tr>'+('<td style="height:38px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
+ if(slug==='coordinates-and-transformations')return '<svg width="440" height="440"><defs><pattern id="axes" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#999" fill="none"/></pattern></defs><rect width="440" height="440" fill="url(#axes)"/><path d="M0 220H440M220 0V440" stroke="#123" stroke-width="2"/></svg>'
+
  if((slug==='nets-and-grid-moves'&&j>0)||(slug==='shape-area-and-angle'&&j>=3)||(slug==='evidence-and-chance'&&j===2))return '<table dir="ltr">'+('<tr>'+('<td style="height:32px"></td>').repeat(10)+'</tr>').repeat(10)+'</table>'
 
  if(slug==='time-across-sixty'&&j===1)return '<svg width="300" height="300"><circle cx="150" cy="150" r="130" fill="none" stroke="#444"/>'+Array.from({length:12},(_,i)=>'<text font-family="Arial" text-anchor="middle" x="'+(150+110*Math.sin(i*Math.PI/6))+'" y="'+(157-110*Math.cos(i*Math.PI/6))+'">'+(i||12)+'</text>').join('')+'<circle cx="150" cy="150" r="3"/></svg>'
@@ -39,7 +42,7 @@ function worksheetSpace(slug,j){
 }
 const iGrid=new Set(source.filter(s=>s.activities[0].rounds[0].program).map(s=>s.slug))
 const sheet=(heading,body)=>'<section><h1>'+heading+'</h1>'+body+'</section>'
-const para=t=>'<p>'+t.replace(/\([0-9]+,[0-9]+\)|[xy]=[0-9]+|[0-9]+ [0-9]+\/[0-9]+|\([0-9]+, [0-9]+\)|[xy] = [0-9]+|(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*%?/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
+const para=t=>'<p>'+t.replace(/\(−?[0-9.]+,−?[0-9.]+\)|[xy]=[x−0-9]+|[0-9]+°|\([0-9]+\+[0-9]+\)×[0-9]+|[0-9]+n\s*[+−]\s*[0-9]+|[ab]=[0-9]+|a−b|\([0-9]+,[0-9]+\)|[xy]=[0-9]+|[0-9]+ [0-9]+\/[0-9]+|\([0-9]+, [0-9]+\)|[xy] = [0-9]+|(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*%?/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
 const css='@page{size:A4;margin:0}body{margin:0;color:#153c37;font:20px/2 "Noto Nastaliq Urdu","Geeza Pro"}section{box-sizing:border-box;width:793px;height:1122px;padding:48px 60px;break-after:page}section:last-child{break-after:auto}h1,h2,p{margin:0 0 10px}h1{font-size:28px}h2{font-size:23px}img{width:400px;max-height:230px;display:block;margin:auto}.box{height:360px;border:1px solid #96a29a;margin:18px 0}.line{height:64px;border-bottom:1px solid #999}bdi{font:22px Arial;unicode-bidi:isolate}small{font-size:16px}aside{font-size:17px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #999;height:80px} .practice p{margin:0} .practice h2{font-size:20px;margin:0}'
 process.umask(0o077)
 const browser=await chromium.launch({executablePath:process.env.EMA_CHROMIUM})
