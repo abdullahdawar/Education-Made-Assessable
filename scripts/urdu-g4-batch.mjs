@@ -20,13 +20,20 @@ const grid=p=>'<table dir="ltr">'+Array.from({length:4},(_,i)=>'<tr>'+Array.from
  return '<td style="height:40px;text-align:center">'+(k+1)+(p?.start===k?' آغاز':p?.goal===k?' منزل':p?.blocked.includes(k)?' ×':'')+'</td>'
 }).join('')+'</tr>').join('')+'</table>'
 function worksheetSpace(slug,j){
+ if(slug==='shapes-area-and-measurement'&&j<6)return '<table>'+('<tr>'+('<td style="height:38px"></td>').repeat(14)+'</tr>').repeat(11)+'</table>'
+ if(slug==='position-movement-and-reflection')return '<svg width="480" height="480"><defs><pattern id="grid" x="20" y="20" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#888"/></pattern></defs><rect x="20" y="20" width="440" height="440" fill="url(#grid)" stroke="#777" transform="translate(0 0)"/>'+Array.from({length:12},(_,i)=>'<text font-family="Arial" x="'+(20+40*i)+'" y="477">'+i+'</text><text font-family="Arial" x="0" y="'+(460-40*i)+'">'+i+'</text>').join('')+'</svg>'
+
+ if(slug==='time-and-timetables'&&j===1)return '<svg width="300" height="300"><circle cx="150" cy="150" r="130" fill="none" stroke="#444"/>'+Array.from({length:12},(_,i)=>'<text text-anchor="middle" font-family="Arial" x="'+(150+110*Math.sin(i*Math.PI/6))+'" y="'+(157-110*Math.cos(i*Math.PI/6))+'">'+(i||12)+'</text>').join('')+'<circle cx="150" cy="150" r="3"/></svg>'
+
+ if((slug==='multiplication-and-division'&&j===0)||(slug==='fractions-and-percentages'&&j===5))return '<table dir="ltr">'+Array.from({length:j===0?11:10},(_,i)=>'<tr>'+Array.from({length:j===0?11:10},(_,k)=>'<td style="height:38px">'+(j===0&&i*k===0?Math.max(i,k)||"":'')+'</td>').join('')+'</tr>').join('')+'</table>'
+
  if(slug==='numbers-above-and-below-zero'&&[2,3,4,5].includes(j))return '<div dir="ltr" style="border-top:1px solid;margin-top:80px;display:flex;justify-content:space-between">'+Array.from({length:16},(_,i)=>'<span style="border-left:1px solid;height:20px">'+(j===2?i-10:'')+'</span>').join('')+'</div>'
  if(subject==='computer-science'&&iGrid.has(slug))return grid()
  return '<div class="box"></div>'
 }
 const iGrid=new Set(source.filter(s=>s.activities[0].rounds[0].program).map(s=>s.slug))
 const sheet=(heading,body)=>'<section><h1>'+heading+'</h1>'+body+'</section>'
-const para=t=>'<p>'+t.replace(/(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
+const para=t=>'<p>'+t.replace(/\([0-9]+, [0-9]+\)|[xy] = [0-9]+|(?:Rs )?−?[0-9]+(?:,[0-9]+)*(?:\s*[+−×÷=→:/.<>]\s*−?[0-9]+)*%?/g,'<bdi dir="ltr">$&</bdi>')+'</p>'
 const css='@page{size:A4;margin:0}body{margin:0;color:#153c37;font:20px/2 "Noto Nastaliq Urdu","Geeza Pro"}section{box-sizing:border-box;width:793px;height:1122px;padding:48px 60px;break-after:page}section:last-child{break-after:auto}h1,h2,p{margin:0 0 10px}h1{font-size:28px}h2{font-size:23px}img{width:400px;max-height:230px;display:block;margin:auto}.box{height:360px;border:1px solid #96a29a;margin:18px 0}.line{height:64px;border-bottom:1px solid #999}bdi{font:22px Arial;unicode-bidi:isolate}small{font-size:16px}aside{font-size:17px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #999;height:80px} .practice p{margin:0} .practice h2{font-size:20px;margin:0}'
 process.umask(0o077)
 const browser=await chromium.launch({executablePath:process.env.EMA_CHROMIUM})
