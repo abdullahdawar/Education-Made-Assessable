@@ -90,7 +90,7 @@ for(const [i,block] of blocks.entries()){
  assert.equal(new Set(tasks).size,7)
  fs.mkdirSync(out,{mode:0o700})
  const picture='<img src="data:image/svg+xml;base64,'+svg.toString('base64')+'">'
- const notes=[sheet(title,picture+para(caption)+'<h2>ہم کیا سیکھیں گے؟</h2>'+goals.map(para).join(''))]
+ const notes=[sheet(title,picture+para(caption)+'<h2>ہم کیا سیکھیں گے؟</h2>'+[...new Set(goals)].map(para).join(''))]
  for(const l of lessons)notes.push(sheet(l.title,para(l.body)))
  const step=iGrid.has(slug)?2:4
  for(let n=0;n<practice.length;n+=step)notes.push(sheet('مشق','<div class="practice">'+practice.slice(n,n+step).map(r=>'<h2>'+para(r.prompt)+'</h2>'+(r.program?grid(r.program)+para('زیادہ سے زیادہ بلاک: '+r.program.maxBlocks):'')+para(r.choices.map(c=>c.label).join('　 •　 '))).join('')+'</div>'))
