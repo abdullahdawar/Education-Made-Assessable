@@ -1,0 +1,5 @@
+# Grade 1 Science · science-01 private review
+
+Use Node 24, pinned B mobile Playwright and local Chromium via EMA_CHROMIUM. With a fresh private output directory run node scripts/urdu-science-pilot.mjs /absolute/path/to/mobile. The converter refuses an existing destination. It checks both unified lesson hashes against the safe source map and retains the original plant and stone SVG. The authored source has two shorter topics and three rounds. The unified import has two lessons and four rounds. The notes include the two authored examples and the full unified lessons and practice. The manifest records source and derivative hashes and retains choice order. No official forms or answers.
+
+The private output contains four notes pages and seven single-page worksheets. Chromium embedded Noto Nastaliq Urdu and its bold face. All eleven pages yielded PDFKit text and were visually checked in a contact sheet for RTL layout, art and page boundaries. No overflow detected. Native review of joining, wording, print legibility and independent rights review remain pending. No publication or classroom changes.
