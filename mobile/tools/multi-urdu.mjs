@@ -1,0 +1,175 @@
+// Offline, scoped simulator materialization. All inputs stay in the private directory.
+import { createHash, generateKeyPairSync, sign } from "node:crypto";
+import {
+  readFileSync as read,
+  readdirSync as ls,
+  writeFileSync as write,
+} from "node:fs";
+import { dirname } from "node:path";
+import assert from "node:assert/strict";
+import { evidence } from "../src/batch.ts";
+import { frameFounder } from "./frame-media.mjs";
+const [a, d] = process.argv.slice(2),
+  root = a + "/output/local/",
+  base = root + "ema-templates/";
+const sha = (b) => createHash("sha256").update(b).digest("hex"),
+  sum = (x) => sha(JSON.stringify(x)),
+  json = (f) => JSON.parse(read(f)),
+  save = (name, b) => write(d + "/" + name, b, { flag: "wx", mode: 0o600 });
+function signer() {
+  const key = generateKeyPairSync("ed25519");
+  return {
+    pin: key.publicKey.export({ format: "jwk" }).x,
+    seal: (b) => sign(null, Buffer.from(b), key.privateKey),
+  };
+}
+assert.equal(
+  sha(read(base + "index.invalid.json")),
+  "971b863ef822864f167dcc5f4dc461fac214e234a58d40ab3a0b63c4d2624b8b",
+);
+const rows = json(d + "/subset"),
+  pages = read(d + "/subpages", "utf8");
+assert.equal(
+  sum(rows.map((x) => [x.course, x.unit, x.manifest, x.sha])),
+  "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
+);
+assert.equal(
+  sha(pages),
+  "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
+);
+const device = read(d + "/target", "utf8"),
+  attestation = sha(read(d + "/authorization")),
+  until = Math.floor(Date.now() / 1000) + 3500;
+assert.match(device, /^[a-f0-9]{64}$/);
+const orig = signer(),
+  extra = signer(),
+  pairs = [];
+const index = json(base + "index.invalid.json");
+Object.assign(index, { device, until, attestation, pin: orig.pin });
+for (const entry of index.entries) {
+  const c = entry.course,
+    folder = base + c + "/",
+    course = read(folder + "course.json"),
+    book = JSON.parse(course),
+    m = json(folder + "manifest.invalid.json");
+  assert.equal(entry.book, sha(course));
+  assert.equal(entry.manifest, sha(read(folder + "manifest.invalid.json")));
+  m.scope = ["founder-batch-v1", device, until, attestation].join("/");
+  for (const f of m.files) f.rightsExpiry = until;
+  const raw = Buffer.from(JSON.stringify(m)),
+    assets = m.files.slice(1);
+  entry.manifest = sha(raw);
+  entry.assets = sum(assets);
+  entry.voices = sum(evidence(book, assets).voices);
+  if (!["g2-science", "g4-mathematics", "g3-english"].includes(c)) continue;
+  const paths = new Map();
+  for (const u of book.units)
+    for (const f of ls(root + "ema-batch/" + c + "/" + u.id, {
+      recursive: true,
+      withFileTypes: true,
+    }))
+      if (f.isFile()) {
+        const path = f.parentPath + "/" + f.name;
+        paths.set(sha(read(path)), path);
+      }
+  const frame = frameFounder(
+    {
+      manifest: raw.toString("base64url"),
+      signature: orig.seal(raw).toString("base64url"),
+      course: course.toString("base64url"),
+    },
+    assets.map((x) => read(paths.get(x.sha256))),
+  );
+  save(c + ".ema", frame);
+  console.log(c, frame.length, assets.length);
+  if (c === "g3-english") continue;
+  const parts = [];
+  const units = book.units.map((u) => {
+    const files = rows.filter((x) => x.course === c && x.unit === u.id);
+    assert.equal(files.length, 8);
+    const dir = dirname(files[0].path) + "/",
+      m = json(dir + "manifest.json"),
+      w = json(dir + "written.json");
+    assert.equal(sha(read(dir + "manifest.json")), files[0].manifest);
+    assert.equal(sha(read(dir + "written.json")), m.files.written.sha256);
+    assert(
+      !m.review &&
+        m.status === "private-review" &&
+        m.course === c &&
+        m.unit === u.id,
+    );
+    const lessons = u.pages.map((p, i) => {
+      const l = w.lessons[i],
+        r = m.lessons[i];
+      assert(
+        l.id === p.id &&
+          r.id === p.id &&
+          r.source === sha(p.body.en) &&
+          r.ur === sum(l),
+      );
+      return { id: p.id, en: p.hashes.en, body: l.body, label: l.title };
+    });
+    assert.equal(lessons.length, w.lessons.length);
+    return {
+      id: u.id,
+      title: w.title,
+      manifest: files[0].manifest,
+      lessons,
+      files: files.map((x, i) => {
+        const id = i ? "homework-" + i : "notes";
+        assert.equal(m.files[id].sha256, x.sha);
+        const images = pages
+          .trim()
+          .split("\n")
+          .filter((l) => l.startsWith(x.sha + " "))
+          .map((l, j) => {
+            const [, n, len, hash] = l.split(" "),
+              file = d + "/png/" + hash + ".png";
+            assert(+n === j + 1 && sha(read(file)) === hash);
+            parts.push(file);
+            return { bytes: +len, sha: hash };
+          });
+        assert.equal(images.length, x.pages);
+        return { id, original: x.sha, images };
+      }),
+    };
+  });
+  const body = Buffer.from(
+    JSON.stringify({
+      scope: "founder-urdu-pages-v1",
+      device,
+      until,
+      course: c,
+      base: entry.manifest,
+      revision: 1,
+      locale: "ur",
+      units,
+    }),
+  );
+  const head = Buffer.concat([extra.seal(body), body]),
+    prefix = Buffer.alloc(8);
+  prefix.write("URP1");
+  prefix.writeUInt32BE(head.length, 4);
+  const path = d + "/" + c + ".urp";
+  save(c + ".urp", Buffer.concat([prefix, head]));
+  for (const part of parts) write(path, read(part), { flag: "a" });
+  const bytes = read(path).length;
+  console.log(c, parts.length, bytes, head.length);
+  pairs.push({ base: entry.manifest, target: sha(head), course: c, bytes });
+}
+const raw = JSON.stringify(index);
+save(
+  "env",
+  Object.entries({
+    DEVICE: device,
+    UNTIL: until,
+    PIN: orig.pin,
+    ATTESTATION: attestation,
+    INDEX: raw,
+    DIGEST: sha(raw),
+    SIGNATURE: orig.seal(raw).toString("base64url"),
+    SIDECARS: JSON.stringify({ pin: extra.pin, pairs }),
+  })
+    .map(([k, v]) => "export VITE_FOUNDER_" + k + "='" + v + "'")
+    .join("\n"),
+);

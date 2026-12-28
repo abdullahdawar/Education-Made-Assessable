@@ -87,6 +87,8 @@ export type State = {
     string,
     {
       expires?: number;
+      localRounds?: Record<string, number[]>;
+      extra?: import("./sidecar.ts").Extra;
       practicePin?: string;
       media?: import("./practiceMedia.ts").Media;
       data: import("./reader.ts").Book;

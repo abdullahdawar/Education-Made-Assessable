@@ -1,3 +1,4 @@
+import { discardExtra } from "./sidecar.ts";
 import { writtenBuild } from "./written.ts";
 import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
@@ -229,6 +230,7 @@ export async function importPractice(
       )
     : undefined;
   let previous: Media | undefined;
+  let extra: import("./sidecar.ts").Extra | undefined;
   try {
     await v.edit((d) => {
       transfer?.signal.throwIfAborted();
@@ -249,6 +251,7 @@ export async function importPractice(
               digest === removed.digest)),
       );
       previous = old?.media;
+      extra = old?.extra;
       delete d.removed?.[course];
       d.books[course] = {
         practicePin: policy.pin,
@@ -268,19 +271,23 @@ export async function importPractice(
     throw error;
   }
   // The encrypted vault pointer commits last. Old ciphertext has no usable key.
+  await discardExtra(extra).catch(() => {});
   await discard(previous).catch(() => {});
   return course;
 }
 
 export async function removePractice(v: Vault, course: string, digest: string) {
   let old: Media | undefined;
+  let extra: import("./sidecar.ts").Extra | undefined;
   await v.edit((d) => {
     const item = d.books[course];
     ensure(d.localOnly && item?.digest === digest);
     old = item.media;
+    extra = item.extra;
     (d.removed ??= {})[course] = { revision: item.data.revision, digest };
     delete d.books[course];
     delete d.bookmarks?.[course];
   });
+  await discardExtra(extra).catch(() => {});
   await discard(old).catch(() => {});
 }

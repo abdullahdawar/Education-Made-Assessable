@@ -13,6 +13,7 @@ export function Reader({
   book,
   lang,
   resources,
+  progress,
   writtenMath = false,
   localPractice = false,
   showSubject = batch,
@@ -24,6 +25,10 @@ export function Reader({
 }: {
   book: Book;
   lang: Locale;
+  progress?: {
+    saved?: Record<string, number[]>;
+    record: (unit: string, index: number) => void;
+  };
   writtenMath?: boolean;
   localPractice?: boolean;
   showSubject?: boolean;
@@ -48,7 +53,13 @@ export function Reader({
       : lang;
   const plain = batch && !!u.practice?.length && !u.practice[0].resourceId;
   const practice = !!u.practice?.length && (
-    <ReaderPractice key={u.id} rounds={u.practice} lang={activityLang} />
+    <ReaderPractice
+      initial={progress?.saved?.[u.id]}
+      record={(n) => progress?.record(u.id, n)}
+      key={u.id}
+      rounds={u.practice}
+      lang={activityLang}
+    />
   );
   return (
     <main className="reader" id="reader" tabIndex={-1}>
@@ -246,13 +257,17 @@ function Robot({ exercise, lang }: { exercise: Exercise; lang: Locale }) {
 }
 
 function ReaderPractice({
+  initial,
+  record,
   rounds,
   lang,
 }: {
+  initial?: number[];
+  record: (n: number) => void;
   rounds: import("./rounds.ts").ReaderRound[];
   lang: Locale;
 }) {
-  const [done, set] = useState<number[]>([]);
+  const [done, set] = useState<number[]>(initial ?? []);
   return (
     <div
       className="practiceCard"
@@ -266,7 +281,10 @@ function ReaderPractice({
         rounds={rounds}
         lang={lang}
         done={done}
-        finish={(n) => set((prev) => (prev.includes(n) ? prev : [...prev, n]))}
+        finish={(n) => {
+          record(n);
+          set((prev) => (prev.includes(n) ? prev : [...prev, n]));
+        }}
       />
     </div>
   );

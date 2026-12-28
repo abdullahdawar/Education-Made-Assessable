@@ -1,3 +1,5 @@
+import { enabled, overlay, installExtra } from "./sidecar.ts";
+import { UrduPages } from "./UrduPages.tsx";
 import { writtenRevision } from "./written.ts";
 import { configure6 } from "./public6.ts";
 import { StoryShelf, BookFriend, Horizon, subjectName } from "./StoryShelf.tsx";
@@ -120,7 +122,10 @@ export function LocalLibrary({ v }: { v: Vault }) {
       b.expires! > Date.now() / 1000,
   );
   const current = books.find((b) => b.data.course === selected) ?? books[0];
-  const book = current?.data;
+  const upgraded = enabled && current?.extra ? overlay(current) : undefined;
+  const book = upgraded ?? current?.data;
+  const abort = useRef<AbortController | null>(null);
+  useEffect(() => () => abort.current?.abort(), []);
   const expires = Math.min(...books.map((b) => b.expires! * 1000));
   useEffect(() => {
     if (!Number.isFinite(expires)) return;
@@ -280,6 +285,46 @@ export function LocalLibrary({ v }: { v: Vault }) {
                 Use your passphrase to reopen this profile. No school sync or
                 official credit.
               </p>
+              {enabled && books.length > 0 && (
+                <>
+                  <label>
+                    Add a signed Urdu reading update
+                    <input
+                      type="file"
+                      accept=".urp"
+                      disabled={busy}
+                      onChange={async (e) => {
+                        const f = e.currentTarget.files?.[0];
+                        e.currentTarget.value = "";
+                        if (!f || busy) return;
+                        const op = new AbortController();
+                        abort.current = op;
+                        setBusy(true);
+                        try {
+                          await installExtra(v, f, op.signal, (n) =>
+                            say(n + " of " + f.size + " bytes checked"),
+                          );
+                          say("Urdu reading saved offline.");
+                        } catch {
+                          say(
+                            op.signal.aborted
+                              ? "Update cancelled."
+                              : "Update rejected. Check the course, file and free space.",
+                          );
+                        } finally {
+                          abort.current = null;
+                          setBusy(false);
+                        }
+                      }}
+                    />
+                  </label>
+                  {abort.current && (
+                    <button onClick={() => abort.current?.abort()}>
+                      Cancel update
+                    </button>
+                  )}
+                </>
+              )}
               {available && !founder && (
                 <Downloads
                   v={v}
@@ -428,27 +473,45 @@ export function LocalLibrary({ v }: { v: Vault }) {
       </main>
       {book && (!dashboard || reading) && (
         <Reader
+          progress={
+            enabled
+              ? {
+                  saved: current.localRounds,
+                  record: (unit, n) =>
+                    void save((d) => {
+                      const item = d.books[book.course];
+                      if (item?.digest !== current.digest) return;
+                      const done = ((item.localRounds ??= {})[unit] ??= []);
+                      if (!done.includes(n)) done.push(n);
+                    }),
+                }
+              : undefined
+          }
           key={current.digest}
-          writtenMath={writtenRevision(book)}
+          writtenMath={!!upgraded || writtenRevision(book)}
           book={book}
           localPractice
           showSubject={dashboard}
           studyMedia={current.media}
           resources={(unit, page, locale) =>
-            current.media && (
-              <LessonMedia
-                book={book}
-                media={current.media}
-                unit={unit}
-                page={page}
-                locale={locale}
-                preferred={state.recordedVoice?.[locale]}
-                onVoice={(id) =>
-                  void save((d) => {
-                    (d.recordedVoice ??= {})[locale] = id;
-                  })
-                }
-              />
+            enabled && upgraded && locale === "ur" && !page ? (
+              <UrduPages key={unit} unit={unit} extra={current.extra!} />
+            ) : (
+              current.media && (
+                <LessonMedia
+                  book={book}
+                  media={current.media}
+                  unit={unit}
+                  page={page}
+                  locale={locale}
+                  preferred={state.recordedVoice?.[locale]}
+                  onVoice={(id) =>
+                    void save((d) => {
+                      (d.recordedVoice ??= {})[locale] = id;
+                    })
+                  }
+                />
+              )
             )
           }
           lang={lang}
