@@ -98,3 +98,14 @@ The encrypted local profile now journals a random staging identity and exact tar
 From mobile, node tools/test-urdu-recovery.mjs ran twice against disposable Chrome contexts. The test-only bundle exposes the post-admission writer, uses synthetic PNG pages and two encrypted local profiles, and crashes the renderer using CDP Page.crash after the third committed page. On re-entry, 11 rows remained when opening the unaffected profile, with its active page readable. Opening the interrupted profile removed three rows. The bookmark, local completion, media reference and saved voice selection survived. An expiry during staging rolled back. A fresh retry activated and decrypted after reopen. An equal revision was rejected after pointer removal and another reopen. This tests an actual Chrome renderer crash and IndexedDB. No iOS process kill, native SQLite fault, signed file selection or audio playback was exercised in this run.
 
 The preview scroll region has keyboard focus, fit width and 50-point zoom steps from 100% to 400%. The synthetic 390 × 844 browser test checked full size, keyboard End, right edge and fit reset. Original files are unchanged. npm test passed 61/61, npm run build and node_modules/.bin/oxlint src tests tools/test-urdu-recovery.mjs passed. No private scope, picker or founder clearance markers were found in ordinary JS.
+
+## Grade 1 unsigned input preparation
+
+Stream A d5f5cf023f3174f4f92840db63f7683db9b43df1 supplied the normalized private projection. From mobile run `node tools/grade1-sidecar-plan.mjs "$A" ../output/local/multi29` against the protected inventory ledger. Two runs matched. It checks the projection digest, original book and template hashes, all 28 unit manifests, written sources, 224 PDF originals and the ordered derivative ledger. The two normalized arrays below include the source manifest, lesson labels and bodies, base English hashes, original PDFs and ordered color page hashes. These are SHA-256 pins over UTF-8 JSON.stringify(units), before device binding. They confer no admission.
+
+| Course | Lessons | PNGs | PNG bytes | Unit array bytes | SHA-256 |
+|---|---:|---:|---:|---:|---|
+| Grade 1 Science |23|81|4161072|26877|537070b1bf55f151a8f493afe43df7552b64d897eca5ec8ebbeb954a13b15090|
+| Grade 1 Pakistan Studies |16|80|3825692|26194|9f2398bf465d98525532ac8c5eee5aaf042a80d25a58a22442cf8d3fddb4c4fc|
+
+The earlier mapping flags are resolved for these inputs. Safety, geography, faith and other review gates remain. Next validate regenerated color pages against these pins, then bind separately authorized pairs to a fresh simulator session. No change to the running two-course allowlist. Grade 1 Urdu requires a separate base revision. The plan verified eight unchanged original page objects among 27 Urdu-only pages, 120 PDF page hashes via the ledger, and candidate digest a11cfb5203d74301a18bb2c7b4972d64d404e6e1854b44cab138571ffde610f2. No placeholder English, signature, installation or audio.
