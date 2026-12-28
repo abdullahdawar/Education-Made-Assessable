@@ -1,0 +1,7 @@
+# Grade 1 Science Urdu · private review checkpoint
+
+The science-01 pilot and science-02 through science-08 cover eight units, 23 classroom lessons and 25 practice rounds. The seven new units add 21 lessons, 21 rounds, seven three-page notes PDFs and 49 single-page homework PDFs. Each unit has a local written.json, manifest.json and preview.png under output/local/urdu-science-NN. The pilot is in output/local/urdu-science-pilot.
+
+Use Node 24, pinned mobile Playwright, a local Chromium executable in EMA_CHROMIUM and the private output/local/urdu-science-data.txt. Run node scripts/urdu-science-batch.mjs /absolute/path/to/mobile with fresh output directories. Append a single science-NN to limit rendering. Then run swift scripts/urdu-science-check.swift output/local/urdu-science-0[2-8]. Preserve existing sets before reruns.
+
+Verified the safe source inventory, original SVGs, lesson hashes, authored homework and choice order. The renderer checks RTL section bounds and embedded Noto Nastaliq Urdu. PDFKit checked all 70 new pages for extracted Arabic-script text, expected page counts and exact file digests. Reviewed contact sheets for visible layout, diagrams, writing space and page breaks. Native educator review of terminology, glyphs at print size and age suitability remains pending. Check cross-topic objectives in units 2, 5 and 6 against the source. Keep private until rights and review gates are satisfied. No audio, assessment or classroom changes.
