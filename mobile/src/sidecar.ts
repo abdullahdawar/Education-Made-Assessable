@@ -141,11 +141,13 @@ const aes = (e: Extra) =>
     "encrypt",
     "decrypt",
   ]);
-function id(e: Extra, i: number) {
+type Address = Pick<Extra, "id" | "target">;
+function id(e: Address, i: number) {
   return "ur/" + e.id + "/" + e.target + "/" + i;
 }
-export async function discardExtra(e?: Extra) {
+export async function discardExtra(e?: Address) {
   if (!e) return;
+  ensure(/^[A-Za-z0-9_-]{32}$/.test(e.id) && hex(e.target));
   const d = await db();
   try {
     const t = d.transaction("assets", "readwrite");
@@ -265,21 +267,57 @@ export async function installExtra(
   );
   const images = validate(h, old.data, pair, device, until);
   const e = { header: h, target, key: enc(random(32)), id: enc(random(24)) };
-  await stagePages(e, file, end, images, signal, progress);
+  return writePages(v, e, file, end, images, signal, progress);
+}
+
+// Called only after signed admission. Staging never mutates the active book.
+async function writePages(
+  v: Vault,
+  e: Extra,
+  file: Blob,
+  end: number,
+  images: Pic[],
+  signal: AbortSignal,
+  progress: (n: number) => void,
+) {
+  const h = e.header;
+  function check(s: Vault["state"]) {
+    signal.throwIfAborted();
+    const current = s.books[h.course];
+    ensure(
+      s.localOnly &&
+        current?.digest === h.base &&
+        !current.extra &&
+        h.revision > (s.writtenFloor?.[h.course] ?? 0) &&
+        h.until > Date.now() / 1000,
+    );
+    return current;
+  }
+  await v.edit((s) => {
+    check(s);
+    ensure(!s.pendingPages);
+    s.pendingPages = { id: e.id, target: e.target };
+  });
   try {
+    await stagePages(e, file, end, images, signal, progress);
     await v.edit((s) => {
-      signal.throwIfAborted();
-      const current = s.books[h.course];
-      ensure(
-        current?.digest === pair.base &&
-          !current.extra &&
-          s.localOnly &&
-          until > Date.now() / 1000,
-      );
+      const current = check(s);
+      ensure(s.pendingPages?.id === e.id && s.pendingPages.target === e.target);
       current.extra = e;
+      (s.writtenFloor ??= {})[h.course] = h.revision;
+      delete s.pendingPages;
     });
   } catch (error) {
+    // If activation returned an ambiguous storage error, first claim the
+    // pending sequence. A failed claim leaves recovery to a fresh unlock.
+    await v.edit((s) => {
+      ensure(s.pendingPages?.id === e.id);
+    });
     await discardExtra(e);
+    await v.edit((s) => {
+      ensure(s.pendingPages?.id === e.id);
+      delete s.pendingPages;
+    });
     throw error;
   }
 }

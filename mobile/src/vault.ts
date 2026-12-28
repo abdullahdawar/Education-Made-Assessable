@@ -65,6 +65,8 @@ export type Release = {
 export type State = {
   schema: 2;
   localOnly?: true;
+  pendingPages?: { id: string; target: string };
+  writtenFloor?: Record<string, number>;
   recordedVoice?: Partial<Record<Locale, string>>;
   transfer?: { slot: string; secret: string };
   removed?: Record<string, { revision: number; digest: string }>;
@@ -399,6 +401,20 @@ export async function vault(
       d.schema = 2;
       d.books = {};
     });
+  // Claim the encrypted journal with a sequence-checked write before cleanup.
+  // An old opener cannot erase rows another writer just activated.
+  if (state.pendingPages) {
+    const pending = state.pendingPages;
+    ensure(
+      state.localOnly &&
+        !Object.values(state.books).some((b) => b.extra?.id === pending.id),
+    );
+    await edit(() => {});
+    await (await import("./sidecar.ts")).discardExtra(pending);
+    await edit((d) => {
+      delete d.pendingPages;
+    });
+  }
   return {
     get state() {
       return state;

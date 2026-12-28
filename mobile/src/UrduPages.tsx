@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { pageBlob, type Extra } from "./sidecar.ts";
 export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
   const files = extra.header.units.find((u) => u.id === unit)!.files;
@@ -60,10 +60,10 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
           )}
           {image?.pic === pic &&
             (image.url ? (
-              <img
+              <ZoomPage
+                key={pic.sha}
                 src={image.url}
                 alt={doc ? "مشق " + doc : "نوٹس " + (page + 1)}
-                style={{ width: "100%" }}
               />
             ) : (
               <p role="alert" lang="en">
@@ -73,5 +73,86 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
         </>
       )}
     </section>
+  );
+}
+
+export function ZoomPage({ src, alt }: { src: string; alt: string }) {
+  const [scale, set] = useState(100);
+  const viewport = useRef<HTMLDivElement>(null);
+  function zoom(next: number) {
+    const box = viewport.current;
+    if (!box) return;
+    const x = (box.scrollLeft + box.clientWidth / 2) / scale;
+    const y = (box.scrollTop + box.clientHeight / 2) / scale;
+    set(next);
+    requestAnimationFrame(() => {
+      box.scrollLeft = next === 100 ? 0 : x * next - box.clientWidth / 2;
+      box.scrollTop = next === 100 ? 0 : y * next - box.clientHeight / 2;
+    });
+  }
+  return (
+    <>
+      <div
+        dir="ltr"
+        role="group"
+        lang="en"
+        aria-label="Page zoom"
+        style={{
+          display: "flex",
+          alignItems: "center",
+          flexWrap: "wrap",
+          gap: 6,
+        }}
+      >
+        <button
+          type="button"
+          aria-label="Zoom out"
+          disabled={scale === 100}
+          onClick={() => zoom(scale - 50)}
+        >
+          −
+        </button>
+        <output aria-live="polite">{scale}%</output>
+        <button
+          type="button"
+          aria-label="Zoom in"
+          disabled={scale === 400}
+          onClick={() => zoom(scale + 50)}
+        >
+          +
+        </button>
+        <button
+          type="button"
+          disabled={scale === 100}
+          onClick={() => zoom(100)}
+        >
+          Fit width
+        </button>
+      </div>
+      <div
+        ref={viewport}
+        role="region"
+        tabIndex={0}
+        dir="ltr"
+        aria-label={alt}
+        style={{
+          width: "100%",
+          maxHeight: "65vh",
+          overflow: "auto",
+          overscrollBehavior: "contain",
+        }}
+      >
+        <img
+          src={src}
+          alt={alt}
+          style={{
+            display: "block",
+            maxWidth: "none",
+            width: scale + "%",
+            height: "auto",
+          }}
+        />
+      </div>
+    </>
   );
 }
