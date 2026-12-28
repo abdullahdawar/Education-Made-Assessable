@@ -13,6 +13,7 @@ export function Reader({
   book,
   lang,
   resources,
+  writtenMath = false,
   localPractice = false,
   showSubject = batch,
   studyMedia,
@@ -23,6 +24,7 @@ export function Reader({
 }: {
   book: Book;
   lang: Locale;
+  writtenMath?: boolean;
   localPractice?: boolean;
   showSubject?: boolean;
   studyMedia?: import("./practiceMedia.ts").Media;
@@ -139,7 +141,21 @@ export function Reader({
                 {translate(p.label, locale)}
               </h2>
               {(localPractice || !book.course.startsWith("g1-")) && (
-                <p style={{ whiteSpace: "pre-wrap" }}>{p.body[locale]}</p>
+                <p style={{ whiteSpace: "pre-wrap" }}>
+                  {writtenMath && locale === "ur"
+                    ? p.body[locale]!.split(
+                        /([+−-]?[0-9]+(?:,[0-9]+)*(?: *[+−=<>×÷-] *[+−-]?[0-9]+(?:,[0-9]+)*)*)/g,
+                      ).map((part, i) =>
+                        i % 2 ? (
+                          <bdi key={i} dir="ltr">
+                            {part}
+                          </bdi>
+                        ) : (
+                          part
+                        ),
+                      )
+                    : p.body[locale]}
+                </p>
               )}
               {!localPractice && (
                 <Narrator
