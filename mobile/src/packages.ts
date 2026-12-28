@@ -1,3 +1,4 @@
+import { writtenRevision } from "./written.ts";
 import { batch, studyScope, founder, until } from "./founder.ts";
 import { checkRound, checkForm } from "./rounds.ts";
 import { checkBook, type Book } from "./reader.ts";
@@ -126,7 +127,7 @@ async function verifyManifest(
             : voices
               ? "public-practice-media-v4"
               : "public-practice-media-v3") &&
-        m.files.length <= (study ? 385 : 193),
+        m.files.length <= (study ? (writtenRevision(m) ? 404 : 385) : 193),
     );
   let size = 0;
   for (const f of m.files) {

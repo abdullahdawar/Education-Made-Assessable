@@ -1,3 +1,4 @@
+import { writtenRevision } from "./written.ts";
 import { clearance } from "./founder.ts";
 import { voiceName } from "./recordedVoice.ts";
 import { ensure, hash } from "./vault.ts";
@@ -95,7 +96,7 @@ export async function previewBinding(book: Book, a: Asset, voices = false) {
         Number.isInteger(a.count) &&
         a.number! >= 1 &&
         a.number! <= a.count! &&
-        a.count! <= 5 &&
+        a.count! <= (writtenRevision(book) && a.locale === "ur" ? 7 : 5) &&
         a.path === ["notes", a.unit, a.locale, a.number + ".grayz"].join("/"),
     );
     const rows = unit.pages.map((p) => {

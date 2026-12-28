@@ -1,3 +1,4 @@
+import { writtenBuild } from "./written.ts";
 import registry from "./courseRegistry.json" with { type: "json" };
 import { ensure, hash, dec, utf } from "./vault.ts";
 import type { Book } from "./reader.ts";
@@ -66,7 +67,7 @@ export async function verifyIndex(
   exact(index, "attestation device entries pin until version");
   ensure(
     JSON.stringify(index) === raw &&
-      index.version === 1 &&
+      index.version === (writtenBuild ? 2 : 1) &&
       index.pin === pins.pin &&
       index.device === pins.device &&
       index.attestation === pins.attestation &&
@@ -77,7 +78,7 @@ export async function verifyIndex(
   );
   ensure(
     Array.isArray(index.entries) &&
-      index.entries.length === 33 &&
+      index.entries.length === (writtenBuild ? 2 : 33) &&
       candidates.length === 33,
   );
   const seen = new Set<string>();
@@ -87,7 +88,18 @@ export async function verifyIndex(
       "assets book count course gaps manifest plan revision source units voices",
     );
     ensure(
-      e.course === candidates[i] &&
+      (writtenBuild
+        ? e.course === "g4-mathematics" &&
+          e.revision === i + 1 &&
+          e.units === 10 &&
+          e.count === (i ? 403 : 272) &&
+          e.book ===
+            (i
+              ? "72f5e950dd92cda02ebc36978914f77f66b18d1e75196325c67ab808d1ee13d4"
+              : "1e6614f3a59995596b9128e88017f7b813a9ec69f59f76a5954bde5389d8eb6c") &&
+          e.plan ===
+            "c6baa306f34162ae5ef6d8033695cce239ad506d3ea73dd37a800a0bfb79c87f"
+        : e.course === candidates[i]) &&
         Number.isSafeInteger(e.revision) &&
         e.revision > 0 &&
         Number.isInteger(e.units) &&
@@ -95,7 +107,7 @@ export async function verifyIndex(
         e.units <= 13 &&
         Number.isInteger(e.count) &&
         e.count >= 1 &&
-        e.count <= 384 &&
+        e.count <= (writtenBuild ? 403 : 384) &&
         [
           e.manifest,
           e.book,

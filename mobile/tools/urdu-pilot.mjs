@@ -3,19 +3,24 @@ import { readFileSync as read } from "node:fs";
 import { createHash, generateKeyPairSync, sign } from "node:crypto";
 import { execFileSync as run } from "node:child_process";
 import assert from "node:assert/strict";
-const [root, target] = process.argv.slice(2);
+import { gzipSync } from "node:zlib";
+import { writeFileSync } from "node:fs";
+const [root, target, out] = process.argv.slice(2);
+const group = target === "course-review";
+
 const course = "g4-mathematics",
-  unit = "numbers-above-and-below-zero";
+  unit = group ? out.split("/").at(-1) : "numbers-above-and-below-zero";
 const base = root + "/output/local/",
   dir = base + "urdu-" + course + "-" + unit + "/",
   live = base + "unified-classroom/";
 const sha = (b) => createHash("sha256").update(b).digest("hex");
 const json = (f) => JSON.parse(read(f));
 const digest = sha(read(dir + "manifest.json"));
-assert.equal(
-  digest,
-  "4b200b94fd0940876ec73f5789dd8edf22ad7ad9b26e1eecebfcb52e01d7d533",
-);
+if (!group)
+  assert.equal(
+    digest,
+    "4b200b94fd0940876ec73f5789dd8edf22ad7ad9b26e1eecebfcb52e01d7d533",
+  );
 const m = json(dir + "manifest.json"),
   w = json(dir + "written.json");
 assert.equal(m.status, "private-review");
@@ -109,6 +114,34 @@ const files = Array.from({ length: 8 }, (_, i) => {
   );
   assert.equal(count, m.files[id].pages);
   const images = Array.from({ length: count }, (_, j) => {
+    if (group) {
+      const pgm = run(
+        "pdftoppm",
+        [
+          "-gray",
+          "-singlefile",
+          "-scale-to-x",
+          "1024",
+          "-scale-to-y",
+          "1448",
+          "-f",
+          String(j + 1),
+          path,
+        ],
+        { maxBuffer: 1600000 },
+      );
+      const header = Buffer.from("P5\n1024 1448\n255\n");
+      assert(
+        pgm.subarray(0, header.length).equals(header) &&
+          pgm.length === header.length + 1024 * 1448,
+      );
+      const data = gzipSync(pgm.subarray(header.length));
+      writeFileSync(out + "/" + id + "-" + (j + 1) + ".grayz", data, {
+        flag: "wx",
+      });
+      raster += data.length;
+      return { sha256: sha(data), bytes: data.length };
+    }
     const png = run("pdftoppm", [
       "-png",
       "-singlefile",
@@ -129,7 +162,21 @@ console.error({
   lessons: pages.length,
   resources: m.resources.length,
 });
-if (target) {
+if (group)
+  writeFileSync(
+    out + "/unit.json",
+    JSON.stringify({
+      digest,
+      unit,
+      pages,
+      files,
+      title: w.title,
+      bytes,
+      raster,
+    }),
+    { flag: "wx" },
+  );
+else if (target) {
   assert.match(target, /^[a-f0-9]{64}$/);
   const raw = Buffer.from(
     JSON.stringify({

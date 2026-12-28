@@ -1,3 +1,4 @@
+import { writtenRevision, writtenShape } from "./written.ts";
 import { holes } from "./batch.ts";
 import { reviewable } from "./courseRegistry.ts";
 import { batch, clearance } from "./founder.ts";
@@ -34,6 +35,7 @@ export function checkStudy(
   source: string,
   public6 = false,
 ) {
+  if (writtenRevision(book)) writtenShape(book, assets);
   const reading = batch && book.course !== "g2-science";
   ensure(
     public6
@@ -68,7 +70,7 @@ export function checkStudy(
       slug(pic.id) &&
         digest(pic.original) &&
         Array.isArray(worksheets) &&
-        worksheets.length <= 14,
+        worksheets.length <= (writtenRevision(book) ? 21 : 14),
     );
     const langs = Object.keys(pic.alt).sort().join(" ");
     ensure(langs === "en" || langs === "en ps" || (reading && langs === "ur"));
@@ -112,7 +114,10 @@ export function checkStudy(
     for (const w of worksheets) {
       keys(w, "count id locale original page");
       ensure(
-        /^homework-[1-7]$/.test(w.id) &&
+        (writtenRevision(book) && w.locale === "ur"
+          ? /^review-homework-[1-7]$/
+          : /^homework-[1-7]$/
+        ).test(w.id) &&
           typeof w.id === "string" &&
           (w.locale === "en" ||
             w.locale === "ps" ||

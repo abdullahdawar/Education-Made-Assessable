@@ -1,3 +1,4 @@
+import { writtenRevision } from "./written.ts";
 import { configure6 } from "./public6.ts";
 import { StoryShelf, BookFriend, Horizon, subjectName } from "./StoryShelf.tsx";
 import { translate, language } from "./reader.ts";
@@ -428,6 +429,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
       {book && (!dashboard || reading) && (
         <Reader
           key={current.digest}
+          writtenMath={writtenRevision(book)}
           book={book}
           localPractice
           showSubject={dashboard}

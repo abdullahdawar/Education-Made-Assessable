@@ -1,3 +1,4 @@
+import { writtenBuild } from "./written.ts";
 import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
 import { matches, type Public6 } from "./public6.ts";
@@ -198,7 +199,7 @@ export async function importPractice(
   if (batch) {
     const index = await loadIndex();
     await checkEntry(
-      index.entries.find((e) => e.course === course),
+      index.entries.find((e) => e.course === course && e.manifest === digest),
       book,
       assets,
       digest,
@@ -209,6 +210,11 @@ export async function importPractice(
     ensure(f.sha256 === courseHash);
     checkCoverage(book, assets);
   }
+  const baseManifest =
+    writtenBuild && m.revision === 2
+      ? (await loadIndex()).entries[0].manifest
+      : undefined;
+  if (baseManifest) ensure(v.state.books[course]?.digest === baseManifest);
   const media = framed
     ? await stage(
         book,
@@ -233,6 +239,8 @@ export async function importPractice(
       ensure(
         until > Date.now() / 1000 &&
           d.localOnly &&
+          (!baseManifest ||
+            (old?.data.revision === 1 && old.digest === baseManifest)) &&
           m.revision > (old?.data.revision ?? 0) &&
           (!removed ||
             m.revision > removed.revision ||

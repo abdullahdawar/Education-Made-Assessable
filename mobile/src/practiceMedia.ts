@@ -1,3 +1,4 @@
+import { writtenRevision } from "./written.ts";
 import { rgb, checkStudy, checkStudyFile } from "./study.ts";
 import {
   completePages,
@@ -189,7 +190,14 @@ export async function stage(
 ) {
   ensure(
     assets.length > 0 &&
-      assets.length <= (studySource ? 384 : preview ? 192 : 12) &&
+      assets.length <=
+        (studySource
+          ? writtenRevision(book)
+            ? 403
+            : 384
+          : preview
+            ? 192
+            : 12) &&
       assets.reduce((n, a) => n + a.bytes, 0) === payload.size,
   );
   if (preview) {
