@@ -39,12 +39,15 @@ const exact = (o: object, s: string) =>
   ensure(Object.keys(o).sort().join(" ") === s);
 const urduOnly =
   enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "urdu-base-v2";
+const ten =
+  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-ten-v1";
 const expanded =
-  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-eight-v1";
+  ten ||
+  (enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-eight-v1");
 const combined =
   expanded ||
   (enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1");
-const pairCount = expanded ? 8 : combined ? 5 : urduOnly ? 1 : 2;
+const pairCount = ten ? 10 : expanded ? 8 : combined ? 5 : urduOnly ? 1 : 2;
 const allowed = (c: string) =>
   combined
     ? [
@@ -53,6 +56,7 @@ const allowed = (c: string) =>
         "g1-urdu",
         "g2-science",
         "g4-mathematics",
+        ...(ten ? ["g5-mathematics", "g6-mathematics"] : []),
         ...(expanded ? ["g2-mathematics", "g3-mathematics", "g3-science"] : []),
       ].includes(c)
     : urduOnly
