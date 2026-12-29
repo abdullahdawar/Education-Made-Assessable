@@ -1,3 +1,4 @@
+import { originalBridge, importOriginals } from "./originalPDF.ts";
 import { enabled, overlay, installExtra } from "./sidecar.ts";
 import { UrduPages } from "./UrduPages.tsx";
 import { writtenRevision } from "./written.ts";
@@ -285,6 +286,41 @@ export function LocalLibrary({ v }: { v: Vault }) {
                 Use your passphrase to reopen this profile. No school sync or
                 official credit.
               </p>
+              {originalBridge && books.length > 0 && (
+                <label>
+                  Add original Urdu PDFs (Grades 2–6)
+                  <input
+                    type="file"
+                    accept="application/pdf"
+                    multiple
+                    disabled={busy}
+                    onChange={async (e) => {
+                      const files = Array.from(e.currentTarget.files ?? []);
+                      e.currentTarget.value = "";
+                      if (!files.length || busy) return;
+                      setBusy(true);
+                      let saved = 0;
+                      try {
+                        await importOriginals(books, files, (n) => {
+                          saved = n;
+                          say(
+                            n + " of " + files.length + " original PDFs saved",
+                          );
+                        });
+                        say(saved + " original PDFs saved offline.");
+                      } catch {
+                        say(
+                          "Stopped after " +
+                            saved +
+                            " files. Check all five Urdu courses, PDF files and free space. Saved files are kept.",
+                        );
+                      } finally {
+                        setBusy(false);
+                      }
+                    }}
+                  />
+                </label>
+              )}
               {enabled && books.length > 0 && (
                 <>
                   <label>

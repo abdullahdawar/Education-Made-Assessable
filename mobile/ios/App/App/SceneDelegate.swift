@@ -18,6 +18,13 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         }
         #endif
 
+        #if DEBUG && EMA_FOUNDER_PDF
+        if Bundle.main.bundleIdentifier?.hasPrefix("org.ema.founder.") == true {
+            let controller = window?.rootViewController as? CAPBridgeViewController
+            controller?.webView?.configuration.userContentController.addScriptMessageHandler(
+                OriginalPage(), contentWorld: .page, name: "emaOriginalPage")
+        }
+        #endif
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
     }
 
@@ -86,6 +93,59 @@ private final class CourseInbox: NSObject, WKScriptMessageHandlerWithReply {
             }
             replyHandler(data.base64EncodedString(), nil)
         } catch { replyHandler(nil, "Course read failed") }
+    }
+}
+#endif
+
+#if DEBUG && EMA_FOUNDER_PDF
+import WebKit
+import CryptoKit
+
+// Render only the pinned 368 legacy Urdu originals. No navigation, file paths,
+// document actions, external viewers, temporary files or export capability.
+private final class OriginalPage: NSObject, WKScriptMessageHandlerWithReply {
+    private static func digest(_ bytes: Data) -> String {
+        SHA256.hash(data: bytes).map { String(format: "%02x", $0) }.joined()
+    }
+
+    private static let approved: Set<String> = {
+        guard let url = Bundle.main.url(forResource: "pdf-pins", withExtension: nil),
+              let bytes = try? Data(contentsOf: url), bytes.count == 23919,
+              digest(bytes) == "fbd595c544042851653e8dfafc16ebc7363318072a7bea944aa56884258b2880",
+              let text = String(data: bytes, encoding: .ascii) else { return [] }
+        return Set(text.components(separatedBy: "\n"))
+    }()
+
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
+                               replyHandler: @escaping (Any?, String?) -> Void) {
+        let origin = message.frameInfo.securityOrigin
+        guard message.frameInfo.isMainFrame, origin.protocol == "capacitor", origin.host == "localhost",
+              let args = message.body as? [String: Any], args.count == 3,
+              let encoded = args["bytes"] as? String, encoded.utf8.count <= 131072,
+              let bytes = Data(base64Encoded: encoded), Self.approved.contains(Self.digest(bytes)),
+              let index = args["page"] as? Int, let count = args["count"] as? Int,
+              (1...5).contains(count), (1...count).contains(index),
+              let provider = CGDataProvider(data: bytes as CFData),
+              let document = CGPDFDocument(provider), !document.isEncrypted,
+              document.numberOfPages == count, let page = document.page(at: index) else {
+            replyHandler(nil, "Original unavailable")
+            return
+        }
+        let rect = CGRect(x: 0, y: 0, width: 1024, height: 1448)
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        format.opaque = true
+        let png = UIGraphicsImageRenderer(bounds: rect, format: format).pngData { renderer in
+            let ctx = renderer.cgContext
+            ctx.setFillColor(UIColor.white.cgColor)
+            ctx.fill(rect)
+            ctx.translateBy(x: 0, y: rect.height)
+            ctx.scaleBy(x: 1, y: -1)
+            ctx.concatenate(page.getDrawingTransform(.cropBox, rect: rect, rotate: 0, preserveAspectRatio: true))
+            ctx.drawPDFPage(page)
+        }
+        guard png.count <= 2097152 else { replyHandler(nil, "Page too large"); return }
+        replyHandler(png.base64EncodedString(), nil)
     }
 }
 #endif

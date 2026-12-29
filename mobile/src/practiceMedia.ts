@@ -165,7 +165,16 @@ export async function discard(m?: Media) {
   const db = await store();
   try {
     const tx = db.transaction("assets", "readwrite");
-    for (const a of m.assets) void tx.store.delete(address(m, a));
+    for (const a of m.assets) {
+      void tx.store.delete(address(m, a));
+      if (
+        a.locale === "ur" &&
+        a.number === 1 &&
+        a.original &&
+        a.clearance === "founder-device"
+      )
+        void tx.store.delete(originalAddress(m, a));
+    }
     await tx.done;
   } finally {
     db.close();
@@ -271,6 +280,63 @@ export async function readAsset(book: Book, m: Media, a: Asset) {
     );
     await check(book, a, data, m.voices, m.studySource);
     return new Blob([data], { type: a.mime });
+  } finally {
+    db.close();
+  }
+}
+
+function originalAddress(m: Media, a: Asset) {
+  return m.id + "/original/" + a.original;
+}
+function checkOriginal(m: Media, a: Asset) {
+  ensure(
+    m.assets.includes(a) &&
+      a.number === 1 &&
+      a.locale === "ur" &&
+      a.clearance === "founder-device" &&
+      a.rightsExpiry > Date.now() / 1000 &&
+      a.original &&
+      /^[0-9a-f]{64}$/.test(a.original) &&
+      (a.binding === "worksheet" || a.binding === "unit"),
+  );
+}
+export async function writeOriginal(
+  m: Media,
+  a: Asset,
+  bytes: Uint8Array<ArrayBuffer>,
+) {
+  checkOriginal(m, a);
+  ensure(bytes.length <= 98304 && (await hash(bytes)) === a.original);
+  const id = originalAddress(m, a),
+    iv = random(12),
+    cipher = await crypto.subtle.encrypt(
+      { name: "AES-GCM", iv, additionalData: utf(id) },
+      await aes(m),
+      bytes,
+    );
+  const db = await store();
+  try {
+    await db.put("assets", { iv, cipher }, id);
+  } finally {
+    db.close();
+  }
+}
+export async function readOriginal(m: Media, a: Asset) {
+  checkOriginal(m, a);
+  const id = originalAddress(m, a),
+    db = await store();
+  try {
+    const row = await db.get("assets", id);
+    ensure(row && row.cipher.byteLength <= 98304 + 16);
+    const bytes = new Uint8Array(
+      await crypto.subtle.decrypt(
+        { name: "AES-GCM", iv: row.iv, additionalData: utf(id) },
+        await aes(m),
+        row.cipher,
+      ),
+    );
+    ensure((await hash(bytes)) === a.original);
+    return bytes;
   } finally {
     db.close();
   }

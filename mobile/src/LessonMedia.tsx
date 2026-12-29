@@ -1,3 +1,4 @@
+import { originalBridge, eligiblePDF, renderOriginal } from "./originalPDF.ts";
 import { batch } from "./founder.ts";
 import { voiceName, sameRecording } from "./recordedVoice.ts";
 import { pixels } from "./preview.ts";
@@ -352,6 +353,14 @@ function Notes({
           Page unavailable. Retry or re-add the approved course.
         </p>
       )}
+      {originalBridge && eligiblePDF(book.course, pages[0]) && (
+        <Original
+          key={pages[0].original}
+          asset={pages[0]}
+          media={media}
+          label={label}
+        />
+      )}
       {item && (
         <>
           <p role="status">
@@ -377,5 +386,77 @@ function Notes({
         </>
       )}
     </section>
+  );
+}
+
+function Original({
+  asset,
+  media,
+  label,
+}: {
+  asset: Asset;
+  media: Media;
+  label: string;
+}) {
+  const [page, setPage] = useState(0),
+    [image, setImage] = useState(""),
+    [error, setError] = useState(false);
+  useEffect(() => {
+    if (!page) return;
+    let live = true;
+    renderOriginal(media, asset, page)
+      .then((url) => {
+        if (live) setImage(url);
+      })
+      .catch(() => {
+        if (live) {
+          setError(true);
+          setPage(0);
+        }
+      });
+    return () => {
+      live = false;
+    };
+  }, [page, media, asset]);
+  function go(n: number) {
+    setError(false);
+    setImage("");
+    setPage(n);
+  }
+  return (
+    <div>
+      <button aria-expanded={!!page} onClick={() => go(page ? 0 : 1)}>
+        {page ? "Close" : "Open"} original PDF · {label}
+      </button>
+      {error && (
+        <p role="alert">
+          Original unavailable. Add the matching PDF in Manage courses &amp;
+          storage.
+        </p>
+      )}
+      {!!page && (
+        <>
+          <p role="status">
+            {image ? "Page" : "Loading page"} {page} of {asset.count}
+          </p>
+          <button disabled={!image || page === 1} onClick={() => go(page - 1)}>
+            Previous PDF page
+          </button>
+          <button
+            disabled={!image || page === asset.count}
+            onClick={() => go(page + 1)}
+          >
+            Next PDF page
+          </button>
+          {image && (
+            <img
+              style={{ width: "100%" }}
+              src={image}
+              alt={label + " original PDF page " + page}
+            />
+          )}
+        </>
+      )}
+    </div>
   );
 }

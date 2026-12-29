@@ -32,6 +32,8 @@ assert.equal(
 const mode = process.argv[5];
 const combined = privateWrittenSet(mode);
 const seventeen = mode === "private-seventeen-v1";
+const fullLibrary = process.argv[6] === "all-originals";
+assert(!process.argv[6] || (fullLibrary && seventeen));
 const ten = mode === "private-ten-v1";
 const expanded = mode === "private-eight-v1";
 const onlyBase = process.argv[5] === "urdu-base-v2";
@@ -100,11 +102,12 @@ for (const entry of index.entries) {
   entry.assets = sum(assets);
   entry.voices = sum(evidence(book, assets).voices);
   if (
-    combined
+    !fullLibrary &&
+    (combined
       ? !combined.includes(c) && c !== "g3-english"
       : grade1
         ? !grade1.has(c)
-        : !["g2-science", "g4-mathematics", "g3-english"].includes(c)
+        : !["g2-science", "g4-mathematics", "g3-english"].includes(c))
   )
     continue;
   const paths = new Map();
@@ -127,7 +130,7 @@ for (const entry of index.entries) {
   );
   save(c + ".ema", frame);
   console.log(c, frame.length, assets.length);
-  if (c === "g3-english") continue;
+  if (c === "g3-english" || (fullLibrary && !combined.includes(c))) continue;
   const parts = [];
   const urduOnly = c === "g1-urdu";
   const units = grade1?.has(c)
