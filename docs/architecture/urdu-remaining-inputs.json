@@ -1,0 +1,193 @@
+[
+  {
+    "course": "g1-mathematics",
+    "template": "103319956820c6c14cfe831919d42c5c3c0b1ca2265a3de60f226ca1034eb3bc",
+    "book": "50f103235528e19745669be191ba1075d33763bc4083a69b7fb692239962021d",
+    "unsignedInputs": "df8efb39d6dc13a499aea1ef63f0a80d46913a56cfff17656e7b6cd605bc6ca5",
+    "documents": 104,
+    "pages": 130,
+    "review": [
+      "private-review-H1-held"
+    ]
+  },
+  {
+    "course": "g2-mathematics",
+    "template": "90a2d19aafc61b90da3544652b94906d9292f3643b28a4acb084995d5950fd2c",
+    "book": "d1d34b6ae7be9d70b93a57c1c954e37a7b45e8eb947dd33376534947e454d22d",
+    "unsignedInputs": "b51c728cf79023f983937d766179b9b4067113d44d7e71039150173a0cdfa59d",
+    "documents": 104,
+    "pages": 142,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g2-pakistan-studies",
+    "template": "95d6606b608712b461f60f6810c259c73ced2ea80f08bcaa46c40fc5524c0096",
+    "book": "fcadcc65c1134aa28afc39406209b1275f873d711f2d4a5bc6d166c5c266e791",
+    "unsignedInputs": "bc21fbe458ac35d887585aba937fc981581ed00cc15094640442f868c1a3e1b8",
+    "documents": 64,
+    "pages": 88,
+    "review": [
+      "geographic-review-required",
+      "private-review",
+      "religious-specialist-required"
+    ]
+  },
+  {
+    "course": "g3-mathematics",
+    "template": "1f828dbaba363fd10bf807d6036761d20897694de10f0e10ea1d59cabe6f0052",
+    "book": "d5bc3e52169109cf645747fe5aa559f00405071760069f0d7cdd756ecbe0b826",
+    "unsignedInputs": "857cc311c66c7fbb315aa1f3703b1e71e80af8c5b0cc94ecdda368a4b9a3d1b8",
+    "documents": 96,
+    "pages": 155,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g3-pakistan-studies",
+    "template": "7a9094a65ed751dd032a0441a63814b892737b46fd10c1244ce88b1ab4fc19c1",
+    "book": "593dce72812e7ac5f239c48d1d3e64d6f267c81f325d3cd9c8a5845e7b737798",
+    "unsignedInputs": "dff6b4201dfb22b91e3a0a9771ee0591b0b52e2ca2ab16536e2426cc6cde6044",
+    "documents": 64,
+    "pages": 97,
+    "review": [
+      "geographic-review-required",
+      "private-review"
+    ]
+  },
+  {
+    "course": "g3-science",
+    "template": "fc1e5c55014c6126720726360a5b90b327b647c5040bb2d7cf57e729c8309310",
+    "book": "36d68dfb0b9691fb4a89984c3f4f0713b8534a0b45c14f9911beaf01fd8c173d",
+    "unsignedInputs": "7b02e00fc6837c5698a750f2228748eebceb31a0d44e2b8e4fa461862111814c",
+    "documents": 96,
+    "pages": 144,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g4-computer-science",
+    "template": "3b27a94e4e9490cc7bd56d0ffb635f9e3cbaae0ad8b52876a28159059d04a949",
+    "book": "56a516ae162293e01e8de5d7ceea9ab81cb8ac6ee5adb4fb7ca3cb7acc73e20d",
+    "unsignedInputs": "ce7465019702edd0f28f8f257d6169467c02c6c3295de05093ec91a153bb0157",
+    "documents": 32,
+    "pages": 56,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g4-pakistan-studies",
+    "template": "e770f83e838e64e04b5378844c2e85f002c8c95a77cfbfee456dda1cf02ebce6",
+    "book": "1d101b9cd65bbd368bcc1f20c222e9551b8629d6c3daa79b97d8fb4e59508a1f",
+    "unsignedInputs": "c8ccee3c517134af4f57bdfb4c50b6630d30bc392136bdc1aea85cb5d8aa2cbc",
+    "documents": 88,
+    "pages": 146,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g4-science",
+    "template": "5a6907c4dd37ef1f975a0b5c9d4ab546840e9d60aed8100c889150b76d90d377",
+    "book": "2008bdfe38688b995f255155090194ed8e2c7a75e3782098f4d5205a2d248bee",
+    "unsignedInputs": "28c4ddea79ccf4a9de82345456c052feae005a85cc32ea78b8b455f57b5e96eb",
+    "documents": 80,
+    "pages": 130,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g5-computer-science",
+    "template": "b0dbcf6872231fd818e81f60c5326167e22b3727d7acfa5408f49ee6750ee980",
+    "book": "6fc5a87f8a6c767b5d7e80872a56f59d3fc9f4ed3319124a9f9c2bda2bd258a5",
+    "unsignedInputs": "e86461c9f8b6d26f0854d86970ac6727376f83dafa6e3fb799e66189d2ba2a94",
+    "documents": 40,
+    "pages": 60,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g5-mathematics",
+    "template": "1f28103c85d3b46b6e2fb6ab6e5bb517903e5c9603f574add6acb654df437d4c",
+    "book": "279be4404311a0544e8373f8d0e48d6f5ef430390ac95df0a15bd44b2facd9dc",
+    "unsignedInputs": "afb4cc241f7bf9d0529fa4784fdc5c0c803b9df64329f7aa89fe572430aa789b",
+    "documents": 88,
+    "pages": 133,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g5-pakistan-studies",
+    "template": "362f44386e438e7e5e4187e3c97e0ef44aa5cc1714efe1932ab9ed316d63d60a",
+    "book": "9e3875f9d81197979af82ac3eb19910ef53c83cf80e6b4a926f20614f87f0edf",
+    "unsignedInputs": "4805e2ae7004faeae63063022d9a71384395d151e7d428ee0c5985145d319a7e",
+    "documents": 72,
+    "pages": 108,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g5-science",
+    "template": "bddf152c56cba20179b151701d3eab87b79924c31827c1c0e738ecaf2fbb618c",
+    "book": "c2e1d59c433961fd18f5f56330968616759a7c95fd73465a1f12996ae808d58a",
+    "unsignedInputs": "cc6bb0ceaaff08f46c5651c9b123d7285b8fba60de9a9e785ac27b13a3a7abba",
+    "documents": 80,
+    "pages": 121,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g6-computer-science",
+    "template": "d7fbcb884092085211d07a830d405cdf0ff7bb55bd180765f60f9cfef73fbb99",
+    "book": "fdc03378f3d2560b12598df8416a794c1ec599e393800fef775edb4c7a1dad66",
+    "unsignedInputs": "dcee5dbf872a22d672cf2fc15950ef1e28ee5a8faabd4b9f6d8b52cd99a2ed34",
+    "documents": 40,
+    "pages": 60,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g6-mathematics",
+    "template": "d0ea5fa8b40198fe6159504e43538b4c7448d0dd098b03d161bb07343f8b93ab",
+    "book": "4e1b4d77435e4827a52eea29448617709f33c395f1d9d17ed03337dece92996f",
+    "unsignedInputs": "617a0161237c3664e2a01e40378e5f7793078bf40c31a06f4485feadedc9c0cc",
+    "documents": 64,
+    "pages": 96,
+    "review": [
+      "private-review"
+    ]
+  },
+  {
+    "course": "g6-pakistan-studies",
+    "template": "e1685e8331b0288fa4928873ebe3e47fbc7ed966c6dc4548016bf1076474d26e",
+    "book": "6e2d91b8a194d2e03f288860ca278785f03c4e77407bdaa1076f69e439e297dd",
+    "unsignedInputs": "dd4d40982861342b1c7bc6fdab4fe59df27b262dd52b77ccdd353c0db8b947cd",
+    "documents": 88,
+    "pages": 132,
+    "review": [
+      "geography-history-civics-review-required",
+      "religious-history-review-required"
+    ]
+  },
+  {
+    "course": "g6-science",
+    "template": "2d707861ab2bd685e0299ea1b2aa73cd37598a4c4235570a744158ea46a3b594",
+    "book": "51fb6cbc3684ef70d31b788696af260995ea51938b0e7d53d07f8683ecad3e32",
+    "unsignedInputs": "cd3ef5b84668f490afab1191ac9a3f8dc93726dc980229bc2df8315aa5c7ddb1",
+    "documents": 96,
+    "pages": 144,
+    "review": [
+      "scientific-safety-review-required"
+    ]
+  }
+]

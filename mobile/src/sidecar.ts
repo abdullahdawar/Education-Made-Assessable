@@ -25,6 +25,7 @@ type Header = {
   units: Unit[];
 };
 export type Pair = {
+  pin?: string;
   base: string;
   target: string;
   course: string;
@@ -38,29 +39,49 @@ const exact = (o: object, s: string) =>
   ensure(Object.keys(o).sort().join(" ") === s);
 const urduOnly =
   enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "urdu-base-v2";
-const pairCount = urduOnly ? 1 : 2;
+const combined =
+  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1";
+const pairCount = combined ? 5 : urduOnly ? 1 : 2;
 const allowed = (c: string) =>
-  urduOnly
-    ? c === "g1-urdu"
-    : (enabled &&
-      import.meta.env.VITE_FOUNDER_WRITTEN_SET === "grade1-review-v2"
-        ? ["g1-science", "g1-pakistan-studies"]
-        : ["g2-science", "g4-mathematics"]
-      ).includes(c);
+  combined
+    ? [
+        "g1-science",
+        "g1-pakistan-studies",
+        "g1-urdu",
+        "g2-science",
+        "g4-mathematics",
+      ].includes(c)
+    : urduOnly
+      ? c === "g1-urdu"
+      : (enabled &&
+        import.meta.env.VITE_FOUNDER_WRITTEN_SET === "grade1-review-v2"
+          ? ["g1-science", "g1-pakistan-studies"]
+          : ["g2-science", "g4-mathematics"]
+        ).includes(c);
 function policy() {
   ensure(enabled);
-  const p: { pin: string; pairs: Pair[] } = json(
+  const p: { pin: string; pairs: Pair[]; version?: number } = json(
     utf(import.meta.env.VITE_FOUNDER_SIDECARS),
   );
   ensure(
-    p.pin !== privatePolicy?.pin &&
-      /^[\w-]{43}$/.test(p.pin) &&
+    (combined
+      ? p.version === 1 &&
+        !Object.hasOwn(p, "pin") &&
+        new Set(p.pairs.map((a) => a.pin)).size === 5 &&
+        new Set(p.pairs.map((a) => a.base)).size === 5 &&
+        new Set(p.pairs.map((a) => a.target)).size === 5
+      : p.pin !== privatePolicy?.pin && /^[\w-]{43}$/.test(p.pin)) &&
       p.pairs.length === pairCount &&
       new Set(p.pairs.map((x) => x.course)).size === pairCount,
   );
   for (const a of p.pairs)
     ensure(
-      allowed(a.course) &&
+      (!combined ||
+        (typeof a.pin === "string" &&
+          a.pin !== privatePolicy?.pin &&
+          /^[\w-]{43}$/.test(a.pin) &&
+          enc(dec(a.pin)) === a.pin)) &&
+        allowed(a.course) &&
         hex(a.base) &&
         hex(a.target) &&
         Number.isSafeInteger(a.bytes) &&
@@ -76,16 +97,18 @@ export function validate(
   target: string,
   expires: number,
 ) {
+  const baseUpdate = h.course === "g1-urdu";
   exact(
     h,
-    urduOnly
+    baseUpdate
       ? "base book course device locale revision scope units until"
       : "base course device locale revision scope units until",
   );
   ensure(
-    h.scope === (urduOnly ? "founder-urdu-base-v2" : "founder-urdu-pages-v1") &&
+    h.scope ===
+      (baseUpdate ? "founder-urdu-base-v2" : "founder-urdu-pages-v1") &&
       h.locale === "ur" &&
-      h.revision === (urduOnly ? 2 : 1) &&
+      h.revision === (baseUpdate ? 2 : 1) &&
       hex(target) &&
       h.device === target &&
       h.until === expires &&
@@ -107,7 +130,7 @@ export function validate(
       base.id === u.id &&
         hex(u.manifest) &&
         u.title.trim() &&
-        u.lessons.length === (urduOnly ? 0 : base.pages.length) &&
+        u.lessons.length === (baseUpdate ? 0 : base.pages.length) &&
         u.files.length === 8,
     );
     for (const [j, l] of u.lessons.entries()) {
@@ -266,9 +289,13 @@ export async function installExtra(
   const pair = p.pairs.find((a) => a.target === target);
   ensure(pair && pair.bytes === file.size);
   const body = raw.slice(64),
-    key = await crypto.subtle.importKey("raw", dec(p.pin), "Ed25519", false, [
-      "verify",
-    ]);
+    key = await crypto.subtle.importKey(
+      "raw",
+      dec(combined ? pair.pin! : p.pin),
+      "Ed25519",
+      false,
+      ["verify"],
+    );
   ensure(await crypto.subtle.verify("Ed25519", key, raw.slice(0, 64), body));
   const h: Header = json(body),
     old = v.state.books[pair.course];
@@ -281,7 +308,8 @@ export async function installExtra(
         (x) => x.course === pair.course && x.manifest === pair.base,
       ),
   );
-  if (urduOnly) await verifyUrduBase(old.data, h.book, h.units);
+  if (pair.course === "g1-urdu")
+    await verifyUrduBase(old.data, h.book, h.units);
   const images = validate(h, old.data, pair, device, until);
   const e = { header: h, target, key: enc(random(32)), id: enc(random(24)) };
   return writePages(v, e, file, end, images, signal, progress);
@@ -349,7 +377,7 @@ export function overlay(b: Vault["state"]["books"][string]) {
   );
   if (!p) return;
   validate(e.header, b.data, p, device, until);
-  if (urduOnly) {
+  if (b.data.course === "g1-urdu") {
     const book = e.header.book!;
     return {
       ...book,
