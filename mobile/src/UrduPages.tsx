@@ -1,19 +1,33 @@
+import { writtenPDF, renderWrittenFile } from "./writtenPDF.ts";
+import type { Vault } from "./vault.ts";
 import { useEffect, useState, useRef } from "react";
 import { pageBlob, type Extra } from "./sidecar.ts";
-export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
+export function UrduPages({
+  vault,
+  extra,
+  unit,
+}: {
+  vault: Vault;
+  extra: Extra;
+  unit: string;
+}) {
   const files = extra.header.units.find((u) => u.id === unit)!.files;
   const [doc, pick] = useState(0),
     [page, turn] = useState(-1);
+  const [original, openOriginal] = useState(false);
   const pic = files[doc].images[page];
   const [image, set] = useState<{ pic: typeof pic; url: string }>();
   useEffect(() => {
     if (!pic) return;
     let active = true,
       url = "";
-    pageBlob(extra, pic)
+    const load = original
+      ? renderWrittenFile(vault, { e: extra, unit, doc: files[doc] }, page + 1)
+      : pageBlob(extra, pic);
+    load
       .then((blob) => {
         if (active) {
-          url = URL.createObjectURL(blob);
+          url = typeof blob === "string" ? blob : URL.createObjectURL(blob);
           set({ pic, url });
         }
       })
@@ -22,9 +36,9 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
       });
     return () => {
       active = false;
-      if (url) URL.revokeObjectURL(url);
+      if (url.startsWith("blob:")) URL.revokeObjectURL(url);
     };
-  }, [extra, pic]);
+  }, [extra, pic, original, vault, unit, doc, page, files]);
   return (
     <section lang="ur" dir="rtl">
       <label>
@@ -33,6 +47,8 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
           aria-label="Urdu document"
           value={doc}
           onChange={(e) => {
+            set(undefined);
+            openOriginal(false);
             pick(+e.target.value);
             turn(-1);
           }}
@@ -44,8 +60,29 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
           ))}
         </select>
       </label>
-      <button aria-expanded={!!pic} onClick={() => turn(pic ? -1 : 0)}>
-        {pic ? "بند کریں" : "صفحہ کھولیں"}
+      {writtenPDF && (
+        <button
+          lang="en"
+          dir="ltr"
+          aria-expanded={original && !!pic}
+          onClick={() => {
+            set(undefined);
+            openOriginal(true);
+            turn(original && pic ? -1 : 0);
+          }}
+        >
+          {original && pic ? "Close original PDF" : "Open original PDF"}
+        </button>
+      )}
+      <button
+        aria-expanded={!original && !!pic}
+        onClick={() => {
+          set(undefined);
+          openOriginal(false);
+          turn(!original && pic ? -1 : 0);
+        }}
+      >
+        {!original && pic ? "بند کریں" : "صفحہ کھولیں"}
       </button>
       {pic && (
         <>
@@ -63,11 +100,19 @@ export function UrduPages({ extra, unit }: { extra: Extra; unit: string }) {
               <ZoomPage
                 key={pic.sha}
                 src={image.url}
-                alt={doc ? "مشق " + doc : "نوٹس " + (page + 1)}
+                alt={
+                  original
+                    ? "Original PDF page " + (page + 1)
+                    : doc
+                      ? "مشق " + doc
+                      : "نوٹس " + (page + 1)
+                }
               />
             ) : (
               <p role="alert" lang="en">
-                Page unavailable. Close and retry.
+                {original
+                  ? "Original unavailable. Add the matching PDF under Manage courses & storage."
+                  : "Page unavailable. Close and retry."}
               </p>
             ))}
         </>

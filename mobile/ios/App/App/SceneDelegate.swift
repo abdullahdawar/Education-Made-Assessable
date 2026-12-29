@@ -23,6 +23,10 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             let controller = window?.rootViewController as? CAPBridgeViewController
             controller?.webView?.configuration.userContentController.addScriptMessageHandler(
                 OriginalPage(), contentWorld: .page, name: "emaOriginalPage")
+            #if EMA_WRITTEN_PDF_V1
+            controller?.webView?.configuration.userContentController.addScriptMessageHandler(
+                OriginalPage(), contentWorld: .page, name: "emaWrittenOriginalV1")
+            #endif
         }
         #endif
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
@@ -101,7 +105,7 @@ private final class CourseInbox: NSObject, WKScriptMessageHandlerWithReply {
 import WebKit
 import CryptoKit
 
-// Render only the pinned 368 legacy Urdu originals. No navigation, file paths,
+// Only independently pinned originals. No navigation, file paths,
 // document actions, external viewers, temporary files or export capability.
 private final class OriginalPage: NSObject, WKScriptMessageHandlerWithReply {
     private static func digest(_ bytes: Data) -> String {
@@ -116,15 +120,36 @@ private final class OriginalPage: NSObject, WKScriptMessageHandlerWithReply {
         return Set(text.components(separatedBy: "\n"))
     }()
 
+    #if EMA_WRITTEN_PDF_V1
+    private static let written: Set<String> = {
+        guard let url = Bundle.main.url(forResource: "written-pins", withExtension: nil),
+              let bytes = try? Data(contentsOf: url), bytes.count == 92194,
+              digest(bytes) == "9c8b3081bcef23b445f2fcc654678e5fa2cef0224a6d4adcf6f869f7aec192a1",
+              let text = String(data: bytes, encoding: .ascii) else { return [] }
+        return Set(text.components(separatedBy: "\n"))
+    }()
+    #endif
+
+    private static func admitted(_ name: String, data: Data, count: Int) -> Bool {
+        #if EMA_WRITTEN_PDF_V1
+        if name == "emaWrittenOriginalV1" {
+            return (1...8).contains(count) && data.count <= 98817 &&
+                written.contains("\(digest(data)) \(data.count) \(count)")
+        }
+        #endif
+        return name == "emaOriginalPage" && (1...5).contains(count) &&
+            data.count <= 98304 && approved.contains(digest(data))
+    }
+
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
                                replyHandler: @escaping (Any?, String?) -> Void) {
         let origin = message.frameInfo.securityOrigin
         guard message.frameInfo.isMainFrame, origin.protocol == "capacitor", origin.host == "localhost",
               let args = message.body as? [String: Any], args.count == 3,
-              let encoded = args["bytes"] as? String, encoded.utf8.count <= 131072,
-              let bytes = Data(base64Encoded: encoded), Self.approved.contains(Self.digest(bytes)),
+              let encoded = args["bytes"] as? String, encoded.utf8.count <= 131756,
+              let bytes = Data(base64Encoded: encoded),
               let index = args["page"] as? Int, let count = args["count"] as? Int,
-              (1...5).contains(count), (1...count).contains(index),
+              Self.admitted(message.name, data: bytes, count: count), (1...count).contains(index),
               let provider = CGDataProvider(data: bytes as CFData),
               let document = CGPDFDocument(provider), !document.isEncrypted,
               document.numberOfPages == count, let page = document.page(at: index) else {

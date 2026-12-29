@@ -252,6 +252,10 @@ export async function importPractice(
       );
       previous = old?.media;
       extra = old?.extra;
+      if (extra) {
+        ensure(!d.pendingPages);
+        d.pendingPages = { id: extra.id, target: extra.target };
+      }
       delete d.removed?.[course];
       d.books[course] = {
         practicePin: policy.pin,
@@ -271,7 +275,7 @@ export async function importPractice(
     throw error;
   }
   // The encrypted vault pointer commits last. Old ciphertext has no usable key.
-  await discardExtra(extra).catch(() => {});
+  await retireWritten(v, extra);
   await discard(previous).catch(() => {});
   return course;
 }
@@ -284,10 +288,32 @@ export async function removePractice(v: Vault, course: string, digest: string) {
     ensure(d.localOnly && item?.digest === digest);
     old = item.media;
     extra = item.extra;
+    if (extra) {
+      ensure(!d.pendingPages);
+      d.pendingPages = { id: extra.id, target: extra.target };
+    }
     (d.removed ??= {})[course] = { revision: item.data.revision, digest };
     delete d.books[course];
     delete d.bookmarks?.[course];
   });
-  await discardExtra(extra).catch(() => {});
+  await retireWritten(v, extra);
   await discard(old).catch(() => {});
+}
+
+// If cleanup fails after the vault commit, unlock recovery retries this exact
+// retired sequence. Its encryption key is no longer in the active library.
+async function retireWritten(v: Vault, extra?: import("./sidecar.ts").Extra) {
+  if (!extra) return;
+  try {
+    await discardExtra(extra);
+    await v.edit((d) => {
+      ensure(
+        d.pendingPages?.id === extra.id &&
+          d.pendingPages.target === extra.target,
+      );
+      delete d.pendingPages;
+    });
+  } catch {
+    // Keep the committed journal for the next unlock.
+  }
 }

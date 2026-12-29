@@ -1,5 +1,7 @@
 # Whole private library and original Urdu PDFs
 
+This records the legacy 368-file checkpoint. See [the later private iPad verification](written-originals-private.md) for the separate 1,264-file reader.
+
 Stream B simulator QA from 7bf22e1bebba00a3d2d663c5a3629c7f8c850a3d. No physical-device change, external distribution, public admission or educational clearance. All H1, official credit, Islamiyat and specialist exclusions remain. The five courses held for additional written Urdu have only their previously admitted original material.
 
 ## What the learner actually receives

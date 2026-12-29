@@ -1,3 +1,4 @@
+import { writtenPDF, importWrittenFiles } from "./writtenPDF.ts";
 import { originalBridge, importOriginals } from "./originalPDF.ts";
 import { enabled, overlay, installExtra } from "./sidecar.ts";
 import { UrduPages } from "./UrduPages.tsx";
@@ -286,6 +287,45 @@ export function LocalLibrary({ v }: { v: Vault }) {
                 Use your passphrase to reopen this profile. No school sync or
                 official credit.
               </p>
+              {writtenPDF && books.length > 0 && (
+                <label>
+                  Add originals for the 17 written Urdu updates
+                  <input
+                    type="file"
+                    multiple
+                    accept="application/pdf"
+                    data-written-originals
+                    disabled={busy}
+                    onChange={async (e) => {
+                      const files = Array.from(e.currentTarget.files ?? []);
+                      e.currentTarget.value = "";
+                      if (!files.length || busy) return;
+                      const op = new AbortController();
+                      abort.current = op;
+                      setBusy(true);
+                      let saved = 0;
+                      try {
+                        await importWrittenFiles(v, files, op.signal, (n) => {
+                          saved = n;
+                          say(
+                            n + " of " + files.length + " written PDFs saved",
+                          );
+                        });
+                        say(saved + " written PDFs saved offline.");
+                      } catch {
+                        say(
+                          "Stopped after " +
+                            saved +
+                            " files. Check all 17 updates, PDF files and free space. Saved files are kept.",
+                        );
+                      } finally {
+                        abort.current = null;
+                        setBusy(false);
+                      }
+                    }}
+                  />
+                </label>
+              )}
               {originalBridge && books.length > 0 && (
                 <label>
                   Add original Urdu PDFs (Grades 2–6)
@@ -532,7 +572,12 @@ export function LocalLibrary({ v }: { v: Vault }) {
           studyMedia={current.media}
           resources={(unit, page, locale) =>
             enabled && upgraded && locale === "ur" && !page ? (
-              <UrduPages key={unit} unit={unit} extra={current.extra!} />
+              <UrduPages
+                vault={v}
+                key={unit}
+                unit={unit}
+                extra={current.extra!}
+              />
             ) : (
               current.media && (
                 <LessonMedia

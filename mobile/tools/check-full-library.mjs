@@ -87,3 +87,56 @@ console.log({
   documents: allDocs.size,
   legacyPages,
 });
+
+// Only the explicit seventeen-course private cohort may supply written PDFs.
+// Derive lengths from the pinned source files, never from the incoming filename.
+if (process.argv[3] === "written-originals-v1") {
+  assert.equal(env.VITE_FOUNDER_WRITTEN_SET, "private-seventeen-v1");
+  const { writtenPin } = await import("../src/writtenPDF.ts");
+  const rows = JSON.parse(read(d + "/subset"));
+  const candidates = new Map(rows.map((row) => [row.sha, row]));
+  const lines = [];
+  assert.equal(rows.length, 1264);
+  for (const pair of JSON.parse(env.VITE_FOUNDER_SIDECARS).pairs) {
+    const frame = read(d + "/" + pair.course + ".urp"),
+      end = 8 + frame.readUInt32BE(4);
+    assert.equal(sha(frame.subarray(8, end)), pair.target);
+    const h = JSON.parse(frame.subarray(72, end));
+    assert.equal(h.course, pair.course);
+    assert.equal(h.base, pair.base);
+    assert.equal(h.device, index.device);
+    assert.equal(h.until, index.until);
+    for (const u of h.units)
+      for (const [i, f] of u.files.entries()) {
+        const r = candidates.get(f.original);
+        assert(
+          r &&
+            r.course === h.course &&
+            r.unit === u.id &&
+            r.manifest === u.manifest,
+        );
+        assert.equal(f.id, i ? "homework-" + i : "notes");
+        assert(r.path.endsWith("/" + f.id + ".pdf"));
+        const bytes = read(r.path);
+        assert.equal(sha(bytes), f.original);
+        assert.equal(bytes.length, r.bytes);
+        assert.equal(bytes.subarray(0, 5).toString(), "%PDF-");
+        assert(
+          bytes.length <= 98817 && f.images.length >= 1 && f.images.length <= 8,
+        );
+        if (r.pages) assert.equal(r.pages, f.images.length);
+        lines.push([f.original, bytes.length, f.images.length].join(" "));
+        candidates.delete(f.original);
+      }
+  }
+  assert.equal(candidates.size, 0);
+  const manifest = lines.sort().join("\n");
+  assert.equal(sha(manifest), writtenPin);
+  writeFileSync(d + "/written-pins", manifest, { flag: "wx", mode: 0o600 });
+  writeFileSync(
+    d + "/written-lengths",
+    lines.map((l) => l.split(" ")[1]).join(","),
+    { flag: "wx", mode: 0o600 },
+  );
+  console.log("Verified written originals", lines.length);
+}
