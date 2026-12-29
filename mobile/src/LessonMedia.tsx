@@ -1,7 +1,7 @@
 import { batch } from "./founder.ts";
-import { voiceName } from "./recordedVoice.ts";
+import { voiceName, sameRecording } from "./recordedVoice.ts";
 import { pixels } from "./preview.ts";
-import { useRef, useState, useEffect } from "react";
+import { memo, useRef, useState, useEffect } from "react";
 import { readAsset, type Media, type Asset } from "./practiceMedia.ts";
 import type { Book } from "./reader.ts";
 import type { Locale } from "./vault.ts";
@@ -146,7 +146,8 @@ function resetOnDetach(node: HTMLAudioElement | null) {
       node.load();
     };
 }
-function Resource({
+const Resource = batch ? memo(ResourceView, sameRecording) : ResourceView;
+function ResourceView({
   book,
   media,
   asset,

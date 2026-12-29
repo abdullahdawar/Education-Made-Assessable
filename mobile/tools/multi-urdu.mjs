@@ -1,3 +1,4 @@
+import { privateWrittenSet } from "../src/privateWrittenSet.ts";
 import { grade1Plans } from "./grade1-sidecar-plan.mjs";
 // Offline, scoped simulator materialization. All inputs stay in the private directory.
 import { createHash, generateKeyPairSync, sign } from "node:crypto";
@@ -28,9 +29,11 @@ assert.equal(
   sha(read(base + "index.invalid.json")),
   "971b863ef822864f167dcc5f4dc461fac214e234a58d40ab3a0b63c4d2624b8b",
 );
-const ten = process.argv[5] === "private-ten-v1";
-const expanded = ten || process.argv[5] === "private-eight-v1";
-const combined = expanded || process.argv[5] === "private-five-v1";
+const mode = process.argv[5];
+const combined = privateWrittenSet(mode);
+const seventeen = mode === "private-seventeen-v1";
+const ten = mode === "private-ten-v1";
+const expanded = mode === "private-eight-v1";
 const onlyBase = process.argv[5] === "urdu-base-v2";
 const grade1 = process.argv[4]
   ? grade1Plans(a, process.argv[4], onlyBase)
@@ -42,31 +45,35 @@ const rows = json(d + "/subset"),
   pages = read(d + "/subpages", "utf8");
 assert.equal(
   sum(rows.map((x) => [x.course, x.unit, x.manifest, x.sha])),
-  ten
-    ? "ed9c5748d8e4ec9c6701e2e5b5784378f7a232a19db9ea4ad5ef498dc83afb37"
-    : expanded
-      ? "301e883b3dcd9e22a93e7865d1f8b44058af9f43f82b5a3391846b2c1f7703c7"
-      : combined
-        ? "c1a4d5782339524206ce51fb218943e06b1912cfcaea5bcf31c545eb658c7052"
-        : onlyBase
-          ? "745ff078b687416e831e39569ba1c4529f3ed695cad1ef3c766b4e1794afde8e"
-          : grade1
-            ? "67838098e0ac06c04fd646638eac199e62812c790e8120a23b219c5dcd624fdf"
-            : "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
+  seventeen
+    ? "ffbcf855d164500d0ad80aef4c775229440a28c7c5b18ba4a1aa28382e0a1656"
+    : ten
+      ? "ed9c5748d8e4ec9c6701e2e5b5784378f7a232a19db9ea4ad5ef498dc83afb37"
+      : expanded
+        ? "301e883b3dcd9e22a93e7865d1f8b44058af9f43f82b5a3391846b2c1f7703c7"
+        : combined
+          ? "c1a4d5782339524206ce51fb218943e06b1912cfcaea5bcf31c545eb658c7052"
+          : onlyBase
+            ? "745ff078b687416e831e39569ba1c4529f3ed695cad1ef3c766b4e1794afde8e"
+            : grade1
+              ? "67838098e0ac06c04fd646638eac199e62812c790e8120a23b219c5dcd624fdf"
+              : "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
 );
 assert.equal(
   sha(pages),
-  ten
-    ? "747b64a31676ce36f8a154c4651db4a8d45ba84ec8ef90a8112f4b22b62423aa"
-    : expanded
-      ? "358228327eed6f65e963b5b04b890cf18aac6c0d5b9c23dad2c0d6ad1299ff36"
-      : combined
-        ? "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0"
-        : onlyBase
-          ? "61f5cc841e1169d31bc0919e8c1e9bae7e93c87f89f9849d3460b3da41dfb4fd"
-          : grade1
-            ? "2147ed4fde42bc1b4c507debce6920fab76914b9ced9da3c3d5188686090036d"
-            : "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
+  seventeen
+    ? "b9782b3ee37c1f4d6d317cd6b05fd465728e2de8ce391f8b17646e1c0e99ab01"
+    : ten
+      ? "747b64a31676ce36f8a154c4651db4a8d45ba84ec8ef90a8112f4b22b62423aa"
+      : expanded
+        ? "358228327eed6f65e963b5b04b890cf18aac6c0d5b9c23dad2c0d6ad1299ff36"
+        : combined
+          ? "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0"
+          : onlyBase
+            ? "61f5cc841e1169d31bc0919e8c1e9bae7e93c87f89f9849d3460b3da41dfb4fd"
+            : grade1
+              ? "2147ed4fde42bc1b4c507debce6920fab76914b9ced9da3c3d5188686090036d"
+              : "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
 );
 const device = read(d + "/target", "utf8"),
   attestation = sha(read(d + "/authorization")),
@@ -94,13 +101,7 @@ for (const entry of index.entries) {
   entry.voices = sum(evidence(book, assets).voices);
   if (
     combined
-      ? !grade1.has(c) &&
-        !(ten && ["g5-mathematics", "g6-mathematics"].includes(c)) &&
-        !(
-          expanded &&
-          ["g2-mathematics", "g3-mathematics", "g3-science"].includes(c)
-        ) &&
-        !["g2-science", "g4-mathematics", "g3-english"].includes(c)
+      ? !combined.includes(c) && c !== "g3-english"
       : grade1
         ? !grade1.has(c)
         : !["g2-science", "g4-mathematics", "g3-english"].includes(c)
@@ -248,15 +249,11 @@ save(
     SIGNATURE: orig.seal(raw).toString("base64url"),
     ...(grade1
       ? {
-          WRITTEN_SET: ten
-            ? "private-ten-v1"
-            : expanded
-              ? "private-eight-v1"
-              : combined
-                ? "private-five-v1"
-                : onlyBase
-                  ? "urdu-base-v2"
-                  : "grade1-review-v2",
+          WRITTEN_SET: combined
+            ? mode
+            : onlyBase
+              ? "urdu-base-v2"
+              : "grade1-review-v2",
         }
       : {}),
     SIDECARS: JSON.stringify(

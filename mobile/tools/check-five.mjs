@@ -53,7 +53,8 @@ for (const [i, entry] of JSON.parse(original).entries.entries()) {
     voices: sha(JSON.stringify(evidence(JSON.parse(book), assets).voices)),
   });
 }
-const ten = env.VITE_FOUNDER_WRITTEN_SET === "private-ten-v1";
+const seventeen = env.VITE_FOUNDER_WRITTEN_SET === "private-seventeen-v1";
+const ten = seventeen || env.VITE_FOUNDER_WRITTEN_SET === "private-ten-v1";
 const expanded = ten || env.VITE_FOUNDER_WRITTEN_SET === "private-eight-v1";
 assert(expanded || env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1");
 // Expose the private build guard to this in-memory test module only.
@@ -89,6 +90,8 @@ async function fixture(
 const { validate, verifyUrduBase, policy } = await fixture(p);
 assert.deepEqual(policy(), p);
 assert.throws((await fixture(p, "production")).policy);
+if (seventeen)
+  assert.throws((await fixture(p, "founder-batch", "private-ten-v1")).policy);
 if (ten)
   assert.throws((await fixture(p, "founder-batch", "private-eight-v1")).policy);
 if (expanded)
@@ -103,6 +106,8 @@ for (const mutate of [
   (x) => (x.pairs[0].course = "g2-pakistan-studies"),
   (x) => (x.pairs[0].course = "g3-pakistan-studies"),
   (x) => (x.pairs[0].course = "g3-islamiyat"),
+  (x) => (x.pairs[0].course = "g6-science"),
+  (x) => (x.pairs[0].course = "g6-pakistan-studies"),
 ]) {
   const bad = structuredClone(p);
   mutate(bad);
@@ -116,18 +121,20 @@ const ledger = new Set(
 
 assert.equal(index.entries.length, 33);
 assert.equal(p.version, 1);
-assert.equal(p.pairs.length, ten ? 10 : expanded ? 8 : 5);
+assert.equal(p.pairs.length, seventeen ? 17 : ten ? 10 : expanded ? 8 : 5);
 assert.equal(
   new Set([index.pin, ...p.pairs.map((x) => x.pin)]).size,
-  ten ? 11 : expanded ? 9 : 6,
+  seventeen ? 18 : ten ? 11 : expanded ? 9 : 6,
 );
 assert.equal(
   sha(read(d + "/subpages")),
-  ten
-    ? "747b64a31676ce36f8a154c4651db4a8d45ba84ec8ef90a8112f4b22b62423aa"
-    : expanded
-      ? "358228327eed6f65e963b5b04b890cf18aac6c0d5b9c23dad2c0d6ad1299ff36"
-      : "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0",
+  seventeen
+    ? "b9782b3ee37c1f4d6d317cd6b05fd465728e2de8ce391f8b17646e1c0e99ab01"
+    : ten
+      ? "747b64a31676ce36f8a154c4651db4a8d45ba84ec8ef90a8112f4b22b62423aa"
+      : expanded
+        ? "358228327eed6f65e963b5b04b890cf18aac6c0d5b9c23dad2c0d6ad1299ff36"
+        : "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0",
 );
 for (const pair of p.pairs) {
   const frame = read(d + "/" + pair.course + ".ema"),
