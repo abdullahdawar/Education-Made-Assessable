@@ -14,6 +14,7 @@ export function Reader({
   lang,
   resources,
   progress,
+  completeUrdu = false,
   writtenMath = false,
   localPractice = false,
   showSubject = batch,
@@ -29,6 +30,7 @@ export function Reader({
     saved?: Record<string, number[]>;
     record: (unit: string, index: number) => void;
   };
+  completeUrdu?: boolean;
   writtenMath?: boolean;
   localPractice?: boolean;
   showSubject?: boolean;
@@ -95,6 +97,7 @@ export function Reader({
       </label>
       <article key={u.id + lang}>
         {batch &&
+          !completeUrdu &&
           holes(book.course, u.id).map((pos) => (
             <p key={pos}>
               Urdu lesson {pos + 1} unavailable · missing verified text

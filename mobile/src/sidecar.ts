@@ -14,6 +14,7 @@ type Unit = {
   files: Sheet[];
 };
 type Header = {
+  book?: Book;
   scope: string;
   device: string;
   until: number;
@@ -35,11 +36,17 @@ export const enabled =
 const hex = (s: string) => typeof s === "string" && /^[a-f0-9]{64}$/.test(s);
 const exact = (o: object, s: string) =>
   ensure(Object.keys(o).sort().join(" ") === s);
+const urduOnly =
+  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "urdu-base-v2";
+const pairCount = urduOnly ? 1 : 2;
 const allowed = (c: string) =>
-  (enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "grade1-review-v2"
-    ? ["g1-science", "g1-pakistan-studies"]
-    : ["g2-science", "g4-mathematics"]
-  ).includes(c);
+  urduOnly
+    ? c === "g1-urdu"
+    : (enabled &&
+      import.meta.env.VITE_FOUNDER_WRITTEN_SET === "grade1-review-v2"
+        ? ["g1-science", "g1-pakistan-studies"]
+        : ["g2-science", "g4-mathematics"]
+      ).includes(c);
 function policy() {
   ensure(enabled);
   const p: { pin: string; pairs: Pair[] } = json(
@@ -48,8 +55,8 @@ function policy() {
   ensure(
     p.pin !== privatePolicy?.pin &&
       /^[\w-]{43}$/.test(p.pin) &&
-      p.pairs.length === 2 &&
-      new Set(p.pairs.map((x) => x.course)).size === 2,
+      p.pairs.length === pairCount &&
+      new Set(p.pairs.map((x) => x.course)).size === pairCount,
   );
   for (const a of p.pairs)
     ensure(
@@ -69,11 +76,16 @@ export function validate(
   target: string,
   expires: number,
 ) {
-  exact(h, "base course device locale revision scope units until");
+  exact(
+    h,
+    urduOnly
+      ? "base book course device locale revision scope units until"
+      : "base course device locale revision scope units until",
+  );
   ensure(
-    h.scope === "founder-urdu-pages-v1" &&
+    h.scope === (urduOnly ? "founder-urdu-base-v2" : "founder-urdu-pages-v1") &&
       h.locale === "ur" &&
-      h.revision === 1 &&
+      h.revision === (urduOnly ? 2 : 1) &&
       hex(target) &&
       h.device === target &&
       h.until === expires &&
@@ -95,7 +107,7 @@ export function validate(
       base.id === u.id &&
         hex(u.manifest) &&
         u.title.trim() &&
-        u.lessons.length === base.pages.length &&
+        u.lessons.length === (urduOnly ? 0 : base.pages.length) &&
         u.files.length === 8,
     );
     for (const [j, l] of u.lessons.entries()) {
@@ -269,6 +281,7 @@ export async function installExtra(
         (x) => x.course === pair.course && x.manifest === pair.base,
       ),
   );
+  if (urduOnly) await verifyUrduBase(old.data, h.book, h.units);
   const images = validate(h, old.data, pair, device, until);
   const e = { header: h, target, key: enc(random(32)), id: enc(random(24)) };
   return writePages(v, e, file, end, images, signal, progress);
@@ -336,6 +349,20 @@ export function overlay(b: Vault["state"]["books"][string]) {
   );
   if (!p) return;
   validate(e.header, b.data, p, device, until);
+  if (urduOnly) {
+    const book = e.header.book!;
+    return {
+      ...book,
+      units: book.units.map((u, i) => ({
+        ...u,
+        label: { ur: e.header.units[i].title },
+        pages: u.pages.map((page, j) => ({
+          ...page,
+          label: { ur: page.label.ur || "سبق " + (j + 1) },
+        })),
+      })),
+    };
+  }
   return {
     ...b.data,
     units: b.data.units.map((u, i) => {
@@ -351,4 +378,53 @@ export function overlay(b: Vault["state"]["books"][string]) {
       };
     }),
   };
+}
+
+// A new book signed against an immutable legacy base. Keep the old pointer
+// for legacy media verification and activate the new reader atomically.
+export async function verifyUrduBase(
+  base: Book,
+  book: Book | undefined,
+  units: Unit[],
+) {
+  ensure(
+    book &&
+      book.course === "g1-urdu" &&
+      book.revision === 2 &&
+      base.revision === 1 &&
+      (await hash(JSON.stringify(base))) ===
+        "1c8f6437bd0c4a5e050bbbaa245b8d0c1ddb4be2bb795b4faf178ac3c6559a5c" &&
+      (await hash(JSON.stringify(book))) ===
+        "a11cfb5203d74301a18bb2c7b4972d64d404e6e1854b44cab138571ffde610f2" &&
+      (await hash(JSON.stringify(units))) ===
+        "3ccb24afebf3a7a7dacbc6d220c76070e9a51ff3d54a474c330dbdf1a0c82907" &&
+      book.units.length === 12 &&
+      units.length === 12,
+  );
+  let kept = 0,
+    total = 0;
+  for (const [i, u] of book.units.entries()) {
+    const old = base.units[i];
+    ensure(
+      u.id === old.id &&
+        u.id === units[i].id &&
+        u.pages.length === (i < 9 ? 2 : 3),
+    );
+    for (const p of old.pages) {
+      ensure(
+        JSON.stringify(u.pages.find((x) => x.id === p.id)) ===
+          JSON.stringify(p),
+      );
+      kept++;
+    }
+    for (const p of u.pages) {
+      ensure(
+        Object.keys(p.body).join() === "ur" &&
+          p.body.ur &&
+          p.hashes.ur === (await hash(p.body.ur)),
+      );
+      total++;
+    }
+  }
+  ensure(kept === 8 && total === 27);
 }

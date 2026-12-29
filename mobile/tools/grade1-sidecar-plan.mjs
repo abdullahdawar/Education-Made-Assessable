@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync as read } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname } from "node:path";
-export function grade1Plans(a, ledger) {
+export function grade1Plans(a, ledger, urduOnly = false) {
   const plans = new Map();
   const base = a + "/output/local/",
     sha = (x) => createHash("sha256").update(x).digest("hex");
@@ -97,6 +97,11 @@ export function grade1Plans(a, ledger) {
         }
       }
       assert.deepEqual([originals, total], [8, 27]);
+      if (urduOnly)
+        plans.set(
+          c.course,
+          units.map((u) => ({ ...u, lessons: [] })),
+        );
       console.log(
         c.course,
         "base revision held",
@@ -107,7 +112,7 @@ export function grade1Plans(a, ledger) {
       continue;
     }
     const bytes = Buffer.from(JSON.stringify(units));
-    plans.set(c.course, units);
+    if (!urduOnly) plans.set(c.course, units);
     console.log(
       c.course,
       units.length,

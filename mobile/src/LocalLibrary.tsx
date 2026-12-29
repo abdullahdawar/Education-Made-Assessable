@@ -488,6 +488,7 @@ export function LocalLibrary({ v }: { v: Vault }) {
               : undefined
           }
           key={current.digest}
+          completeUrdu={!!upgraded && book.course === "g1-urdu"}
           writtenMath={!!upgraded || writtenRevision(book)}
           book={book}
           localPractice

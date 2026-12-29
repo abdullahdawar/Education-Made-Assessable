@@ -28,20 +28,27 @@ assert.equal(
   sha(read(base + "index.invalid.json")),
   "971b863ef822864f167dcc5f4dc461fac214e234a58d40ab3a0b63c4d2624b8b",
 );
-const grade1 = process.argv[4] ? grade1Plans(a, process.argv[4]) : null;
+const urduOnly = process.argv[5] === "urdu-base-v2";
+const grade1 = process.argv[4]
+  ? grade1Plans(a, process.argv[4], urduOnly)
+  : null;
 const rows = json(d + "/subset"),
   pages = read(d + "/subpages", "utf8");
 assert.equal(
   sum(rows.map((x) => [x.course, x.unit, x.manifest, x.sha])),
-  grade1
-    ? "67838098e0ac06c04fd646638eac199e62812c790e8120a23b219c5dcd624fdf"
-    : "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
+  urduOnly
+    ? "745ff078b687416e831e39569ba1c4529f3ed695cad1ef3c766b4e1794afde8e"
+    : grade1
+      ? "67838098e0ac06c04fd646638eac199e62812c790e8120a23b219c5dcd624fdf"
+      : "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
 );
 assert.equal(
   sha(pages),
-  grade1
-    ? "2147ed4fde42bc1b4c507debce6920fab76914b9ced9da3c3d5188686090036d"
-    : "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
+  urduOnly
+    ? "61f5cc841e1169d31bc0919e8c1e9bae7e93c87f89f9849d3460b3da41dfb4fd"
+    : grade1
+      ? "2147ed4fde42bc1b4c507debce6920fab76914b9ced9da3c3d5188686090036d"
+      : "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
 );
 const device = read(d + "/target", "utf8"),
   attestation = sha(read(d + "/authorization")),
@@ -150,9 +157,11 @@ for (const entry of index.entries) {
   if (grade1) {
     assert.equal(
       sum(units),
-      c === "g1-science"
-        ? "537070b1bf55f151a8f493afe43df7552b64d897eca5ec8ebbeb954a13b15090"
-        : "9f2398bf465d98525532ac8c5eee5aaf042a80d25a58a22442cf8d3fddb4c4fc",
+      urduOnly
+        ? "3ccb24afebf3a7a7dacbc6d220c76070e9a51ff3d54a474c330dbdf1a0c82907"
+        : c === "g1-science"
+          ? "537070b1bf55f151a8f493afe43df7552b64d897eca5ec8ebbeb954a13b15090"
+          : "9f2398bf465d98525532ac8c5eee5aaf042a80d25a58a22442cf8d3fddb4c4fc",
     );
     for (const u of units)
       for (const f of u.files)
@@ -164,12 +173,19 @@ for (const entry of index.entries) {
   }
   const body = Buffer.from(
     JSON.stringify({
-      scope: "founder-urdu-pages-v1",
+      ...(urduOnly
+        ? {
+            book: json(root + "g1-urdu-review-v2.json").courses.find(
+              (r) => r.course === c,
+            ).reviewRevision,
+          }
+        : {}),
+      scope: urduOnly ? "founder-urdu-base-v2" : "founder-urdu-pages-v1",
       device,
       until,
       course: c,
       base: entry.manifest,
-      revision: 1,
+      revision: urduOnly ? 2 : 1,
       locale: "ur",
       units,
     }),
@@ -196,7 +212,9 @@ save(
     INDEX: raw,
     DIGEST: sha(raw),
     SIGNATURE: orig.seal(raw).toString("base64url"),
-    ...(grade1 ? { WRITTEN_SET: "grade1-review-v2" } : {}),
+    ...(grade1
+      ? { WRITTEN_SET: urduOnly ? "urdu-base-v2" : "grade1-review-v2" }
+      : {}),
     SIDECARS: JSON.stringify({ pin: extra.pin, pairs }),
   })
     .map(([k, v]) => "export VITE_FOUNDER_" + k + "='" + v + "'")
