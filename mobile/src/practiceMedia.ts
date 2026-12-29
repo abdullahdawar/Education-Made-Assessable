@@ -1,3 +1,4 @@
+import { founder } from "./founder.ts";
 import { writtenRevision } from "./written.ts";
 import { rgb, checkStudy, checkStudyFile } from "./study.ts";
 import {
@@ -168,6 +169,7 @@ export async function discard(m?: Media) {
     for (const a of m.assets) {
       void tx.store.delete(address(m, a));
       if (
+        founder &&
         a.locale === "ur" &&
         a.number === 1 &&
         a.original &&

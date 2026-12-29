@@ -1,4 +1,5 @@
 import "fake-indexeddb/auto";
+import { build } from "vite";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { openDB } from "idb";
@@ -69,7 +70,24 @@ test("originals require exact file, held/foreign locales stay excluded, encrypte
   new Uint8Array(row.cipher)[0] ^= 1;
   await db.put("assets", row, key);
   await assert.rejects(readOriginal(m, a));
+  // Ordinary cleanup cannot touch private originals. Exercise the actual
+  // private build against the same encrypted row, without any device pins.
   await discard(m);
+  assert.equal(await db.count("assets"), 1);
+  const [{ output }] = await build({
+    configFile: false,
+    envFile: false,
+    mode: "founder-batch",
+    logLevel: "silent",
+    build: {
+      write: false,
+      lib: { entry: "src/practiceMedia.ts", formats: ["es"] },
+      rollupOptions: { output: { inlineDynamicImports: true } },
+    },
+  });
+  const code = Buffer.from(output[0].code).toString("base64");
+  const privateMedia = await import("data:text/javascript;base64," + code);
+  await privateMedia.discard(m);
   assert.equal(await db.count("assets"), 0);
   db.close();
 });
