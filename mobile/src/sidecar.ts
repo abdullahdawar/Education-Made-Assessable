@@ -35,7 +35,11 @@ export const enabled =
 const hex = (s: string) => typeof s === "string" && /^[a-f0-9]{64}$/.test(s);
 const exact = (o: object, s: string) =>
   ensure(Object.keys(o).sort().join(" ") === s);
-const allowed = (c: string) => ["g2-science", "g4-mathematics"].includes(c);
+const allowed = (c: string) =>
+  (enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "grade1-review-v2"
+    ? ["g1-science", "g1-pakistan-studies"]
+    : ["g2-science", "g4-mathematics"]
+  ).includes(c);
 function policy() {
   ensure(enabled);
   const p: { pin: string; pairs: Pair[] } = json(

@@ -1,3 +1,4 @@
+import { grade1Plans } from "./grade1-sidecar-plan.mjs";
 // Offline, scoped simulator materialization. All inputs stay in the private directory.
 import { createHash, generateKeyPairSync, sign } from "node:crypto";
 import {
@@ -27,15 +28,20 @@ assert.equal(
   sha(read(base + "index.invalid.json")),
   "971b863ef822864f167dcc5f4dc461fac214e234a58d40ab3a0b63c4d2624b8b",
 );
+const grade1 = process.argv[4] ? grade1Plans(a, process.argv[4]) : null;
 const rows = json(d + "/subset"),
   pages = read(d + "/subpages", "utf8");
 assert.equal(
   sum(rows.map((x) => [x.course, x.unit, x.manifest, x.sha])),
-  "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
+  grade1
+    ? "67838098e0ac06c04fd646638eac199e62812c790e8120a23b219c5dcd624fdf"
+    : "b6b4aca896dbee462d6e4aadd14c019cc5ac05291518094a9112b96f3b97fad9",
 );
 assert.equal(
   sha(pages),
-  "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
+  grade1
+    ? "2147ed4fde42bc1b4c507debce6920fab76914b9ced9da3c3d5188686090036d"
+    : "c71f21d3fddb0d65cbaedebb20e1dd32648dc3ea8da372e871d7177edc138db9",
 );
 const device = read(d + "/target", "utf8"),
   attestation = sha(read(d + "/authorization")),
@@ -61,7 +67,12 @@ for (const entry of index.entries) {
   entry.manifest = sha(raw);
   entry.assets = sum(assets);
   entry.voices = sum(evidence(book, assets).voices);
-  if (!["g2-science", "g4-mathematics", "g3-english"].includes(c)) continue;
+  if (
+    grade1
+      ? !grade1.has(c)
+      : !["g2-science", "g4-mathematics", "g3-english"].includes(c)
+  )
+    continue;
   const paths = new Map();
   for (const u of book.units)
     for (const f of ls(root + "ema-batch/" + c + "/" + u.id, {
@@ -84,56 +95,73 @@ for (const entry of index.entries) {
   console.log(c, frame.length, assets.length);
   if (c === "g3-english") continue;
   const parts = [];
-  const units = book.units.map((u) => {
-    const files = rows.filter((x) => x.course === c && x.unit === u.id);
-    assert.equal(files.length, 8);
-    const dir = dirname(files[0].path) + "/",
-      m = json(dir + "manifest.json"),
-      w = json(dir + "written.json");
-    assert.equal(sha(read(dir + "manifest.json")), files[0].manifest);
-    assert.equal(sha(read(dir + "written.json")), m.files.written.sha256);
-    assert(
-      !m.review &&
-        m.status === "private-review" &&
-        m.course === c &&
-        m.unit === u.id,
+  const units = grade1
+    ? grade1.get(c)
+    : book.units.map((u) => {
+        const files = rows.filter((x) => x.course === c && x.unit === u.id);
+        assert.equal(files.length, 8);
+        const dir = dirname(files[0].path) + "/",
+          m = json(dir + "manifest.json"),
+          w = json(dir + "written.json");
+        assert.equal(sha(read(dir + "manifest.json")), files[0].manifest);
+        assert.equal(sha(read(dir + "written.json")), m.files.written.sha256);
+        assert(
+          !m.review &&
+            m.status === "private-review" &&
+            m.course === c &&
+            m.unit === u.id,
+        );
+        const lessons = u.pages.map((p, i) => {
+          const l = w.lessons[i],
+            r = m.lessons[i];
+          assert(
+            l.id === p.id &&
+              r.id === p.id &&
+              r.source === sha(p.body.en) &&
+              r.ur === sum(l),
+          );
+          return { id: p.id, en: p.hashes.en, body: l.body, label: l.title };
+        });
+        assert.equal(lessons.length, w.lessons.length);
+        return {
+          id: u.id,
+          title: w.title,
+          manifest: files[0].manifest,
+          lessons,
+          files: files.map((x, i) => {
+            const id = i ? "homework-" + i : "notes";
+            assert.equal(m.files[id].sha256, x.sha);
+            const images = pages
+              .trim()
+              .split("\n")
+              .filter((l) => l.startsWith(x.sha + " "))
+              .map((l, j) => {
+                const [, n, len, hash] = l.split(" "),
+                  file = d + "/png/" + hash + ".png";
+                assert(+n === j + 1 && sha(read(file)) === hash);
+                parts.push(file);
+                return { bytes: +len, sha: hash };
+              });
+            assert.equal(images.length, x.pages);
+            return { id, original: x.sha, images };
+          }),
+        };
+      });
+  if (grade1) {
+    assert.equal(
+      sum(units),
+      c === "g1-science"
+        ? "537070b1bf55f151a8f493afe43df7552b64d897eca5ec8ebbeb954a13b15090"
+        : "9f2398bf465d98525532ac8c5eee5aaf042a80d25a58a22442cf8d3fddb4c4fc",
     );
-    const lessons = u.pages.map((p, i) => {
-      const l = w.lessons[i],
-        r = m.lessons[i];
-      assert(
-        l.id === p.id &&
-          r.id === p.id &&
-          r.source === sha(p.body.en) &&
-          r.ur === sum(l),
-      );
-      return { id: p.id, en: p.hashes.en, body: l.body, label: l.title };
-    });
-    assert.equal(lessons.length, w.lessons.length);
-    return {
-      id: u.id,
-      title: w.title,
-      manifest: files[0].manifest,
-      lessons,
-      files: files.map((x, i) => {
-        const id = i ? "homework-" + i : "notes";
-        assert.equal(m.files[id].sha256, x.sha);
-        const images = pages
-          .trim()
-          .split("\n")
-          .filter((l) => l.startsWith(x.sha + " "))
-          .map((l, j) => {
-            const [, n, len, hash] = l.split(" "),
-              file = d + "/png/" + hash + ".png";
-            assert(+n === j + 1 && sha(read(file)) === hash);
-            parts.push(file);
-            return { bytes: +len, sha: hash };
-          });
-        assert.equal(images.length, x.pages);
-        return { id, original: x.sha, images };
-      }),
-    };
-  });
+    for (const u of units)
+      for (const f of u.files)
+        for (const pic of f.images) {
+          const file = d + "/png/" + pic.sha + ".png";
+          assert.equal(sha(read(file)), pic.sha);
+          parts.push(file);
+        }
+  }
   const body = Buffer.from(
     JSON.stringify({
       scope: "founder-urdu-pages-v1",
@@ -168,6 +196,7 @@ save(
     INDEX: raw,
     DIGEST: sha(raw),
     SIGNATURE: orig.seal(raw).toString("base64url"),
+    ...(grade1 ? { WRITTEN_SET: "grade1-review-v2" } : {}),
     SIDECARS: JSON.stringify({ pin: extra.pin, pairs }),
   })
     .map(([k, v]) => "export VITE_FOUNDER_" + k + "='" + v + "'")
