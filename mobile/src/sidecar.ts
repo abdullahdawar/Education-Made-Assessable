@@ -39,9 +39,12 @@ const exact = (o: object, s: string) =>
   ensure(Object.keys(o).sort().join(" ") === s);
 const urduOnly =
   enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "urdu-base-v2";
+const expanded =
+  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-eight-v1";
 const combined =
-  enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1";
-const pairCount = combined ? 5 : urduOnly ? 1 : 2;
+  expanded ||
+  (enabled && import.meta.env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1");
+const pairCount = expanded ? 8 : combined ? 5 : urduOnly ? 1 : 2;
 const allowed = (c: string) =>
   combined
     ? [
@@ -50,6 +53,7 @@ const allowed = (c: string) =>
         "g1-urdu",
         "g2-science",
         "g4-mathematics",
+        ...(expanded ? ["g2-mathematics", "g3-mathematics", "g3-science"] : []),
       ].includes(c)
     : urduOnly
       ? c === "g1-urdu"
@@ -67,9 +71,9 @@ function policy() {
     (combined
       ? p.version === 1 &&
         !Object.hasOwn(p, "pin") &&
-        new Set(p.pairs.map((a) => a.pin)).size === 5 &&
-        new Set(p.pairs.map((a) => a.base)).size === 5 &&
-        new Set(p.pairs.map((a) => a.target)).size === 5
+        new Set(p.pairs.map((a) => a.pin)).size === pairCount &&
+        new Set(p.pairs.map((a) => a.base)).size === pairCount &&
+        new Set(p.pairs.map((a) => a.target)).size === pairCount
       : p.pin !== privatePolicy?.pin && /^[\w-]{43}$/.test(p.pin)) &&
       p.pairs.length === pairCount &&
       new Set(p.pairs.map((x) => x.course)).size === pairCount,

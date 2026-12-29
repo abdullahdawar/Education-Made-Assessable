@@ -53,24 +53,58 @@ for (const [i, entry] of JSON.parse(original).entries.entries()) {
     voices: sha(JSON.stringify(evidence(JSON.parse(book), assets).voices)),
   });
 }
-const compiled = await build({
-  entryPoints: ["src/sidecar.ts"],
-  bundle: true,
-  write: false,
-  format: "esm",
-  platform: "node",
-  define: {
-    "import.meta.env": JSON.stringify({
-      MODE: "founder-batch",
-      VITE_FOUNDER_WRITTEN_SET: "private-five-v1",
-      VITE_FOUNDER_SIDECARS: "configured",
-    }),
-  },
-});
-const { validate, verifyUrduBase } = await import(
-  "data:text/javascript;base64," +
-    Buffer.from(compiled.outputFiles[0].contents).toString("base64")
-);
+const expanded = env.VITE_FOUNDER_WRITTEN_SET === "private-eight-v1";
+assert(expanded || env.VITE_FOUNDER_WRITTEN_SET === "private-five-v1");
+// Expose the private build guard to this in-memory test module only.
+async function fixture(
+  policy,
+  mode = "founder-batch",
+  set = env.VITE_FOUNDER_WRITTEN_SET,
+) {
+  const compiled = await build({
+    stdin: {
+      contents: read("src/sidecar.ts", "utf8") + "\nexport {policy};",
+      resolveDir: process.cwd() + "/src",
+      loader: "ts",
+    },
+    bundle: true,
+    write: false,
+    format: "esm",
+    platform: "node",
+    define: {
+      "import.meta.env": JSON.stringify({
+        MODE: mode,
+        VITE_FOUNDER_PIN: index.pin,
+        VITE_FOUNDER_WRITTEN_SET: set,
+        VITE_FOUNDER_SIDECARS: JSON.stringify(policy),
+      }),
+    },
+  });
+  return import(
+    "data:text/javascript;base64," +
+      Buffer.from(compiled.outputFiles[0].contents).toString("base64")
+  );
+}
+const { validate, verifyUrduBase, policy } = await fixture(p);
+assert.deepEqual(policy(), p);
+assert.throws((await fixture(p, "production")).policy);
+if (expanded)
+  assert.throws((await fixture(p, "founder-batch", "private-five-v1")).policy);
+for (const mutate of [
+  (x) => x.pairs.pop(),
+  (x) => (x.pairs[0].pin = index.pin),
+  (x) => (x.pairs[0].pin = x.pairs[1].pin),
+  (x) => (x.pairs[0].base = x.pairs[1].base),
+  (x) => (x.pairs[0].target = x.pairs[1].target),
+  (x) => (x.pairs[0].course = "g1-mathematics"),
+  (x) => (x.pairs[0].course = "g2-pakistan-studies"),
+  (x) => (x.pairs[0].course = "g3-pakistan-studies"),
+  (x) => (x.pairs[0].course = "g3-islamiyat"),
+]) {
+  const bad = structuredClone(p);
+  mutate(bad);
+  assert.throws((await fixture(bad)).policy);
+}
 const ledger = new Set(
   read(d + "/subpages", "utf8")
     .trim()
@@ -79,11 +113,16 @@ const ledger = new Set(
 
 assert.equal(index.entries.length, 33);
 assert.equal(p.version, 1);
-assert.equal(p.pairs.length, 5);
-assert.equal(new Set([index.pin, ...p.pairs.map((x) => x.pin)]).size, 6);
+assert.equal(p.pairs.length, expanded ? 8 : 5);
+assert.equal(
+  new Set([index.pin, ...p.pairs.map((x) => x.pin)]).size,
+  expanded ? 9 : 6,
+);
 assert.equal(
   sha(read(d + "/subpages")),
-  "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0",
+  expanded
+    ? "358228327eed6f65e963b5b04b890cf18aac6c0d5b9c23dad2c0d6ad1299ff36"
+    : "7a67e307f5853e49a4b4439ef9d74b8839e13588876409fe315050e3c8f3e5e0",
 );
 for (const pair of p.pairs) {
   const frame = read(d + "/" + pair.course + ".ema"),
